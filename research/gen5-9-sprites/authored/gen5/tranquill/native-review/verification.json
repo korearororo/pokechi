@@ -1,0 +1,136 @@
+{
+  "identifier": "tranquill",
+  "structuralChecksPassed": true,
+  "visualApproval": false,
+  "animations": {
+    "normal_idle": {
+      "sha256": "df487f9cf521d1659583595eca0bd20949516c347a53c44aaf2fa1caaff9cc1c",
+      "frames": 4,
+      "bounds": [
+        [
+          10,
+          8,
+          39,
+          48
+        ],
+        [
+          8,
+          8,
+          37,
+          48
+        ],
+        [
+          8,
+          8,
+          37,
+          48
+        ],
+        [
+          7,
+          8,
+          37,
+          48
+        ]
+      ],
+      "distinctCroppedPoses": 4,
+      "durationMs": 1000
+    },
+    "normal_walk": {
+      "sha256": "5cfa193977c565c9ef9deaf1d7a0b926bce629479d319f5b0f32d16832ef8334",
+      "frames": 4,
+      "bounds": [
+        [
+          8,
+          10,
+          45,
+          48
+        ],
+        [
+          6,
+          11,
+          43,
+          48
+        ],
+        [
+          7,
+          11,
+          43,
+          48
+        ],
+        [
+          7,
+          10,
+          43,
+          48
+        ]
+      ],
+      "distinctCroppedPoses": 4,
+      "durationMs": 480
+    },
+    "shiny_idle": {
+      "sha256": "c57530a173a9254c3a6b988f609e26c5a99a8ad30290875973984d233e9c8a7d",
+      "frames": 4,
+      "bounds": [
+        [
+          10,
+          8,
+          39,
+          48
+        ],
+        [
+          8,
+          8,
+          37,
+          48
+        ],
+        [
+          8,
+          8,
+          37,
+          48
+        ],
+        [
+          7,
+          8,
+          37,
+          48
+        ]
+      ],
+      "distinctCroppedPoses": 4,
+      "durationMs": 1000
+    },
+    "shiny_walk": {
+      "sha256": "82cb4c26676241c1a54f4426fbbefa8f513d14eeda18388897bd6c39e7fe9d76",
+      "frames": 4,
+      "bounds": [
+        [
+          8,
+          10,
+          45,
+          48
+        ],
+        [
+          6,
+          11,
+          43,
+          48
+        ],
+        [
+          7,
+          11,
+          43,
+          48
+        ],
+        [
+          7,
+          11,
+          43,
+          48
+        ]
+      ],
+      "distinctCroppedPoses": 4,
+      "durationMs": 480
+    }
+  },
+  "matchingVisualReviewRecord": "accepted-for-generation-integration"
+}

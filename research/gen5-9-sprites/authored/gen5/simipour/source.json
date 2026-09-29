@@ -2,7 +2,8 @@
   "tool": "built-in image_gen",
   "prompts": [
     "prompt.txt",
-    "prompt-v2.txt"
+    "prompt-v2.txt",
+    "prompt-v3.txt"
   ],
   "reference": "battle/gen5/0516/{normal,shiny}.gif; pinned source in research manifest",
   "sheets": [
@@ -13,6 +14,10 @@
     {
       "file": "sheet-v2.png",
       "sha256": "ba2fb50243f62b1e695f9021feab310c621bd4f6fb0b74012d59327ebcee98e1"
+    },
+    {
+      "file": "sheet-v3.png",
+      "sha256": "dfc657034c4d90f87164e4c59a78f24d3eb3b47953c870135c27d28755eb99bc"
     }
   ],
   "grid": [
@@ -20,8 +25,6 @@
     4
   ],
   "productionReady": false,
-  "unresolved": [
-    "walk columns1 and3 do not clearly alternate the lead leg",
-    "full runtime and final-format review pending"
-  ]
+  "unresolved": [],
+  "acceptedOutput": "native-review/acceptance.json"
 }

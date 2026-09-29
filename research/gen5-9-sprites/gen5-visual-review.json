@@ -1,5 +1,5 @@
 {
-  "scope": "Original157 first-frame layouts with per-entry detailed reviews, plus6 hash-approved authored appearances; generation release still incomplete.",
+  "scope": "Original157 first-frame layouts with per-entry detailed reviews, plus8 hash-approved authored appearances; generation release still incomplete.",
   "reviewedAt": "2026-09-29",
   "entries": [
     {
@@ -1997,6 +1997,32 @@
       "allFramesStaticReview": "reviewed16frames",
       "fullMotionReview": "reviewed-native-and-enlarged-with-left-mirror",
       "acceptance": "authored/gen5/throh/native-review/acceptance.json",
+      "productionReady": false
+    },
+    {
+      "identifier": "simipour",
+      "sourceHashes": {
+        "normal_idle": "5c59f28aed4ed504c8fac493df09158b750f72eb1789ad830a98bcfea12222bc",
+        "normal_walk": "7798b07417157302c9bf5aa17774b6e8c4031161cfd76e934597d7de5fbf4f6a",
+        "shiny_idle": "3cc789389772ea8570255da8738cb9a646f1ac674eeaa0b36ef94dcac520e060",
+        "shiny_walk": "27c2b543eb4fa6cb169bc5f083a857b6f8f20df5b2056db2c97b6a95323d98bb"
+      },
+      "allFramesStaticReview": "reviewed16frames",
+      "fullMotionReview": "reviewed-native-and-enlarged-with-left-mirror",
+      "acceptance": "authored/gen5/simipour/native-review/acceptance.json",
+      "productionReady": false
+    },
+    {
+      "identifier": "tranquill",
+      "sourceHashes": {
+        "normal_idle": "df487f9cf521d1659583595eca0bd20949516c347a53c44aaf2fa1caaff9cc1c",
+        "normal_walk": "5cfa193977c565c9ef9deaf1d7a0b926bce629479d319f5b0f32d16832ef8334",
+        "shiny_idle": "c57530a173a9254c3a6b988f609e26c5a99a8ad30290875973984d233e9c8a7d",
+        "shiny_walk": "82cb4c26676241c1a54f4426fbbefa8f513d14eeda18388897bd6c39e7fe9d76"
+      },
+      "allFramesStaticReview": "reviewed16frames",
+      "fullMotionReview": "reviewed-native-and-enlarged-with-left-mirror",
+      "acceptance": "authored/gen5/tranquill/native-review/acceptance.json",
       "productionReady": false
     }
   ],

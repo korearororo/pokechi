@@ -1,0 +1,113 @@
+{
+  "identifier": "tranquill",
+  "source": "sheet-v2.png",
+  "sourceSha256": "c3f71b35155a6695ba75213653e1417fdb36577b519286f6d818b289297f1fc9",
+  "size": [
+    50,
+    50
+  ],
+  "alphaThreshold": 128,
+  "paletteColorsPerVariant": 255,
+  "sourceContentRows": [
+    [
+      24,
+      304
+    ],
+    [
+      330,
+      591
+    ],
+    [
+      636,
+      916
+    ],
+    [
+      942,
+      1203
+    ]
+  ],
+  "sourceRowBoundaries": [
+    0,
+    317,
+    613,
+    929,
+    1246
+  ],
+  "footBaseline": 48,
+  "dither": false,
+  "productionReady": false,
+  "animations": {
+    "normal_idle": {
+      "file": "authored/gen5/tranquill/native-review/normal_idle.gif",
+      "sha256": "df487f9cf521d1659583595eca0bd20949516c347a53c44aaf2fa1caaff9cc1c",
+      "frames": 4,
+      "durationMs": 1000,
+      "distinctFrames": 4,
+      "partialAlphaPixelsBeforeGif": [
+        759,
+        798,
+        783,
+        783
+      ],
+      "meanChannelQuantizationError": 1.107,
+      "maxChannelQuantizationError": 57,
+      "review": "pending"
+    },
+    "normal_walk": {
+      "file": "authored/gen5/tranquill/native-review/normal_walk.gif",
+      "sha256": "5cfa193977c565c9ef9deaf1d7a0b926bce629479d319f5b0f32d16832ef8334",
+      "frames": 4,
+      "durationMs": 480,
+      "distinctFrames": 4,
+      "partialAlphaPixelsBeforeGif": [
+        803,
+        839,
+        811,
+        805
+      ],
+      "meanChannelQuantizationError": 1.156,
+      "maxChannelQuantizationError": 62,
+      "review": "pending"
+    },
+    "shiny_idle": {
+      "file": "authored/gen5/tranquill/native-review/shiny_idle.gif",
+      "sha256": "c57530a173a9254c3a6b988f609e26c5a99a8ad30290875973984d233e9c8a7d",
+      "frames": 4,
+      "durationMs": 1000,
+      "distinctFrames": 4,
+      "partialAlphaPixelsBeforeGif": [
+        787,
+        839,
+        813,
+        813
+      ],
+      "meanChannelQuantizationError": 1.898,
+      "maxChannelQuantizationError": 60,
+      "review": "pending"
+    },
+    "shiny_walk": {
+      "file": "authored/gen5/tranquill/native-review/shiny_walk.gif",
+      "sha256": "82cb4c26676241c1a54f4426fbbefa8f513d14eeda18388897bd6c39e7fe9d76",
+      "frames": 4,
+      "durationMs": 480,
+      "distinctFrames": 4,
+      "partialAlphaPixelsBeforeGif": [
+        817,
+        841,
+        858,
+        813
+      ],
+      "meanChannelQuantizationError": 1.902,
+      "maxChannelQuantizationError": 47,
+      "review": "pending"
+    }
+  },
+  "sourceColumnBoundaries": [
+    0,
+    331,
+    646,
+    953,
+    1263
+  ],
+  "sampleCellSize": 347.55
+}

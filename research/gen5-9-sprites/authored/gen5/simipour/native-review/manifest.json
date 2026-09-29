@@ -1,0 +1,113 @@
+{
+  "identifier": "simipour",
+  "source": "sheet-v3.png",
+  "sourceSha256": "dfc657034c4d90f87164e4c59a78f24d3eb3b47953c870135c27d28755eb99bc",
+  "size": [
+    50,
+    50
+  ],
+  "alphaThreshold": 128,
+  "paletteColorsPerVariant": 255,
+  "sourceContentRows": [
+    [
+      37,
+      308
+    ],
+    [
+      344,
+      609
+    ],
+    [
+      661,
+      931
+    ],
+    [
+      956,
+      1221
+    ]
+  ],
+  "sourceRowBoundaries": [
+    0,
+    326,
+    635,
+    943,
+    1254
+  ],
+  "footBaseline": 48,
+  "dither": false,
+  "productionReady": false,
+  "animations": {
+    "normal_idle": {
+      "file": "authored/gen5/simipour/native-review/normal_idle.gif",
+      "sha256": "5c59f28aed4ed504c8fac493df09158b750f72eb1789ad830a98bcfea12222bc",
+      "frames": 4,
+      "durationMs": 1000,
+      "distinctFrames": 4,
+      "partialAlphaPixelsBeforeGif": [
+        1127,
+        1124,
+        1129,
+        1116
+      ],
+      "meanChannelQuantizationError": 1.955,
+      "maxChannelQuantizationError": 50,
+      "review": "pending"
+    },
+    "normal_walk": {
+      "file": "authored/gen5/simipour/native-review/normal_walk.gif",
+      "sha256": "7798b07417157302c9bf5aa17774b6e8c4031161cfd76e934597d7de5fbf4f6a",
+      "frames": 4,
+      "durationMs": 480,
+      "distinctFrames": 4,
+      "partialAlphaPixelsBeforeGif": [
+        1008,
+        925,
+        1015,
+        902
+      ],
+      "meanChannelQuantizationError": 1.587,
+      "maxChannelQuantizationError": 49,
+      "review": "pending"
+    },
+    "shiny_idle": {
+      "file": "authored/gen5/simipour/native-review/shiny_idle.gif",
+      "sha256": "3cc789389772ea8570255da8738cb9a646f1ac674eeaa0b36ef94dcac520e060",
+      "frames": 4,
+      "durationMs": 1000,
+      "distinctFrames": 4,
+      "partialAlphaPixelsBeforeGif": [
+        1137,
+        1126,
+        1118,
+        1108
+      ],
+      "meanChannelQuantizationError": 2.25,
+      "maxChannelQuantizationError": 54,
+      "review": "pending"
+    },
+    "shiny_walk": {
+      "file": "authored/gen5/simipour/native-review/shiny_walk.gif",
+      "sha256": "27c2b543eb4fa6cb169bc5f083a857b6f8f20df5b2056db2c97b6a95323d98bb",
+      "frames": 4,
+      "durationMs": 480,
+      "distinctFrames": 4,
+      "partialAlphaPixelsBeforeGif": [
+        1017,
+        935,
+        1008,
+        918
+      ],
+      "meanChannelQuantizationError": 1.786,
+      "maxChannelQuantizationError": 56,
+      "review": "pending"
+    }
+  },
+  "sourceColumnBoundaries": [
+    0,
+    328,
+    634,
+    941,
+    1254
+  ],
+  "sampleCellSize": 344.40000000000003
+}

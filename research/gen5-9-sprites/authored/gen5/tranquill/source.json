@@ -1,0 +1,24 @@
+{
+  "tool": "built-in image_gen",
+  "prompts": [
+    "prompt.txt",
+    "prompt-v2.txt"
+  ],
+  "reference": "battle/gen5/0520/{normal,shiny}.gif; pinned source in research manifest",
+  "sheets": [
+    {
+      "file": "sheet-v1.png",
+      "sha256": "ee1a1ddc13d15f117dc0eb3e6cc8182667f7360527042a7d12c07b22cae12660"
+    },
+    {
+      "file": "sheet-v2.png",
+      "sha256": "c3f71b35155a6695ba75213653e1417fdb36577b519286f6d818b289297f1fc9"
+    }
+  ],
+  "grid": [
+    4,
+    4
+  ],
+  "productionReady": false,
+  "acceptedOutput": "native-review/acceptance.json"
+}

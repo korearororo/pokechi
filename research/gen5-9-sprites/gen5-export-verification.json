@@ -1,8 +1,8 @@
 {
   "filesChecked": 628,
   "sourceFramesChecked": 3638,
-  "authoredFilesChecked": 24,
-  "authoredFramesChecked": 96,
+  "authoredFilesChecked": 32,
+  "authoredFramesChecked": 128,
   "checks": [
     "visible pixels",
     "palette",

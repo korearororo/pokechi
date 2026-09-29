@@ -4,9 +4,9 @@
     "idle": "front (PMD row0)",
     "walk": "right (PMD row2), explicit readability overrides in gen5-direction-overrides.json"
   },
-  "exported": 163,
-  "authoredApproved": 6,
-  "incomplete": 13,
+  "exported": 165,
+  "authoredApproved": 8,
+  "incomplete": 11,
   "entries": [
     {
       "identifier": "victini",
@@ -1639,7 +1639,77 @@
     },
     {
       "identifier": "simipour",
-      "status": "incomplete-source",
+      "number": 516,
+      "status": "exported-for-review",
+      "sourceType": "authored-approved",
+      "acceptance": "authored/gen5/simipour/native-review/acceptance.json",
+      "outputs": {
+        "normal_idle": {
+          "file": "prepared/gen5/simipour/normal_idle.gif",
+          "sha256": "5c59f28aed4ed504c8fac493df09158b750f72eb1789ad830a98bcfea12222bc",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 1000,
+          "durationsMs": [
+            250,
+            250,
+            250,
+            250
+          ]
+        },
+        "normal_walk": {
+          "file": "prepared/gen5/simipour/normal_walk.gif",
+          "sha256": "7798b07417157302c9bf5aa17774b6e8c4031161cfd76e934597d7de5fbf4f6a",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 480,
+          "durationsMs": [
+            120,
+            120,
+            120,
+            120
+          ]
+        },
+        "shiny_idle": {
+          "file": "prepared/gen5/simipour/shiny_idle.gif",
+          "sha256": "3cc789389772ea8570255da8738cb9a646f1ac674eeaa0b36ef94dcac520e060",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 1000,
+          "durationsMs": [
+            250,
+            250,
+            250,
+            250
+          ]
+        },
+        "shiny_walk": {
+          "file": "prepared/gen5/simipour/shiny_walk.gif",
+          "sha256": "27c2b543eb4fa6cb169bc5f083a857b6f8f20df5b2056db2c97b6a95323d98bb",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 480,
+          "durationsMs": [
+            120,
+            120,
+            120,
+            120
+          ]
+        }
+      },
+      "visualReview": "approved-authored-hashes",
       "productionReady": false
     },
     {
@@ -1902,7 +1972,77 @@
     },
     {
       "identifier": "tranquill",
-      "status": "incomplete-source",
+      "number": 520,
+      "status": "exported-for-review",
+      "sourceType": "authored-approved",
+      "acceptance": "authored/gen5/tranquill/native-review/acceptance.json",
+      "outputs": {
+        "normal_idle": {
+          "file": "prepared/gen5/tranquill/normal_idle.gif",
+          "sha256": "df487f9cf521d1659583595eca0bd20949516c347a53c44aaf2fa1caaff9cc1c",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 1000,
+          "durationsMs": [
+            250,
+            250,
+            250,
+            250
+          ]
+        },
+        "normal_walk": {
+          "file": "prepared/gen5/tranquill/normal_walk.gif",
+          "sha256": "5cfa193977c565c9ef9deaf1d7a0b926bce629479d319f5b0f32d16832ef8334",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 480,
+          "durationsMs": [
+            120,
+            120,
+            120,
+            120
+          ]
+        },
+        "shiny_idle": {
+          "file": "prepared/gen5/tranquill/shiny_idle.gif",
+          "sha256": "c57530a173a9254c3a6b988f609e26c5a99a8ad30290875973984d233e9c8a7d",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 1000,
+          "durationsMs": [
+            250,
+            250,
+            250,
+            250
+          ]
+        },
+        "shiny_walk": {
+          "file": "prepared/gen5/tranquill/shiny_walk.gif",
+          "sha256": "82cb4c26676241c1a54f4426fbbefa8f513d14eeda18388897bd6c39e7fe9d76",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 480,
+          "durationsMs": [
+            120,
+            120,
+            120,
+            120
+          ]
+        }
+      },
+      "visualReview": "approved-authored-hashes",
       "productionReady": false
     },
     {

@@ -1,0 +1,34 @@
+{
+  "identifier": "simipour",
+  "status": "accepted-for-generation-integration",
+  "reviewer": "Codex",
+  "reviewedAt": "2026-09-29",
+  "files": {
+    "normal_idle": {
+      "path": "authored/gen5/simipour/native-review/normal_idle.gif",
+      "sha256": "5c59f28aed4ed504c8fac493df09158b750f72eb1789ad830a98bcfea12222bc"
+    },
+    "normal_walk": {
+      "path": "authored/gen5/simipour/native-review/normal_walk.gif",
+      "sha256": "7798b07417157302c9bf5aa17774b6e8c4031161cfd76e934597d7de5fbf4f6a"
+    },
+    "shiny_idle": {
+      "path": "authored/gen5/simipour/native-review/shiny_idle.gif",
+      "sha256": "3cc789389772ea8570255da8738cb9a646f1ac674eeaa0b36ef94dcac520e060"
+    },
+    "shiny_walk": {
+      "path": "authored/gen5/simipour/native-review/shiny_walk.gif",
+      "sha256": "27c2b543eb4fa6cb169bc5f083a857b6f8f20df5b2056db2c97b6a95323d98bb"
+    }
+  },
+  "checks": [
+    "all16 decoded frames visually inspected",
+    "normal and shiny reference palettes",
+    "opposite near/far leg contact in walk frames1 and3 after v3 correction",
+    "front idle and right walk",
+    "actual50px/150px PixelPictureBox playback",
+    "left walk via FlipHorizontal",
+    "independent bounds alpha timing loop and distinct-pose checks"
+  ],
+  "scope": "Single authored appearance accepted; generation-wide review and app integration pending."
+}
