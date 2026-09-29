@@ -1,4 +1,4 @@
-# Pokechi Desktop 2.0.1
+﻿# Pokechi Desktop 2.1.0
 
 VS Code용 Pokechi를 Windows 독립 데스크톱 펫으로 옮긴 버전입니다. VS Code가 꺼져 있어도 모든 앱에서 발생하는 **타이핑 횟수만** 세어 포켓몬을 성장시킵니다.
 
@@ -41,3 +41,15 @@ powershell -ExecutionPolicy Bypass -File .\run.ps1
 원본 Pokechi 자산과 아이디어는 MIT License에 따라 포함했습니다. 자세한 내용은 `LICENSE.txt`를 참고하세요.
 
 한국어 기본 이름 493종은 [PokeAPI 한국어 종 이름 데이터](https://github.com/PokeAPI/pokeapi/blob/master/data/v2/csv/pokemon_species_names.csv)를 사용하고 [별도 한국어 이름 목록](https://github.com/jayckaiser/korean-pokemon/blob/master/korean_pokemon/names/ko.txt)과 전수 대조했습니다. 모습 차이의 이름은 [PokeAPI 폼 이름 데이터](https://github.com/PokeAPI/pokeapi/blob/master/data/v2/csv/pokemon_form_names.csv)를 기준으로 표기했습니다. 해당 데이터에 한국어 폼 명칭이 없는 아르세우스 타입과 성별 모습은 한글 구분 표기를 별도로 붙였습니다.
+
+## 자동 리롤 (2.1.0)
+
+카드 오른쪽의 `자동 OFF` 버튼을 눌러 켤 수 있습니다. 기본값은 OFF이며 설정은 재실행 후에도 유지됩니다.
+
+- 최종 진화에 도달하거나 진화가 없는 포켓몬이 부화하면 5초간 보여준 뒤 새 알을 받습니다.
+- 발견·이로치·성장 기록을 먼저 저장합니다. 저장 실패 시 현재 포켓몬을 유지합니다.
+- 도감에서 다시 꺼낸 포켓몬은 자동 전환 대기에서 해제합니다. 도감 창이나 수동 뽑기 확인창을 보는 동안 자동 전환을 기다립니다.
+- 전환 대기 중 종료했다면 재실행 후 5초를 다시 기다립니다. 도감을 모두 모으면 현재 포켓몬을 유지합니다.
+- 수동 `+` 뽑기는 기존 확인창을 유지합니다.
+
+개발 회귀 검사는 `powershell -NoProfile -ExecutionPolicy Bypass -File tests/run.ps1`로 실행합니다. UI 검증용 `tools/PetUiPreview.cs`는 diagnostics 폴더의 별도 저장을 사용하며 전역 키보드 훅을 설치하지 않습니다.

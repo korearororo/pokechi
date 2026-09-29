@@ -156,6 +156,7 @@ namespace PokechiDesktop
                 File.WriteAllLines(savePath, new[] { "stage=2", "activeKey=ivysaur", "activePath=bulbasaur,ivysaur,venusaur",
                     "discoveredKeys=bulbasaur,ivysaur", "progress=bulbasaur,ivysaur,venusaur;ivysaur;123" });
                 PetState previousVersion = PetState.Load(savePath, catalog);
+                Check(!previousVersion.AutoReroll && !previousVersion.AutoRerollPending, "Older saves must default automatic reroll OFF");
                 Check(!previousVersion.ActiveShiny && !previousVersion.HatchShiny && !previousVersion.Progress[previousVersion.ActivePath].IsShiny,
                     "Previous version saves must remain readable");
             }

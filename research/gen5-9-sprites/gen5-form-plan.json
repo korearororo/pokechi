@@ -1,0 +1,6338 @@
+{
+  "scope": "Gen5-introduced persistent appearances: 156 species, 176 forms. Includes Unfezant female; excludes Darmanitan Zen and Meloetta Pirouette.",
+  "source": {
+    "commit": "53e446556fbe5b63b503da41b38db1ae7a795a5a",
+    "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/tracker.json",
+    "sha256": "60a317fa0fd5bd00d83affa27c2681bb912a05501b46a7411bf65f4b49070e04"
+  },
+  "forms": 176,
+  "sourceMissingAnimations": 72,
+  "missing": [
+    {
+      "identifier": "simisear",
+      "variant": "normal",
+      "animation": "idle"
+    },
+    {
+      "identifier": "simisear",
+      "variant": "normal",
+      "animation": "walk"
+    },
+    {
+      "identifier": "simisear",
+      "variant": "shiny",
+      "animation": "idle"
+    },
+    {
+      "identifier": "simisear",
+      "variant": "shiny",
+      "animation": "walk"
+    },
+    {
+      "identifier": "simipour",
+      "variant": "normal",
+      "animation": "idle"
+    },
+    {
+      "identifier": "simipour",
+      "variant": "normal",
+      "animation": "walk"
+    },
+    {
+      "identifier": "simipour",
+      "variant": "shiny",
+      "animation": "idle"
+    },
+    {
+      "identifier": "simipour",
+      "variant": "shiny",
+      "animation": "walk"
+    },
+    {
+      "identifier": "tranquill",
+      "variant": "normal",
+      "animation": "idle"
+    },
+    {
+      "identifier": "tranquill",
+      "variant": "normal",
+      "animation": "walk"
+    },
+    {
+      "identifier": "tranquill",
+      "variant": "shiny",
+      "animation": "idle"
+    },
+    {
+      "identifier": "tranquill",
+      "variant": "shiny",
+      "animation": "walk"
+    },
+    {
+      "identifier": "blitzle",
+      "variant": "normal",
+      "animation": "idle"
+    },
+    {
+      "identifier": "blitzle",
+      "variant": "normal",
+      "animation": "walk"
+    },
+    {
+      "identifier": "blitzle",
+      "variant": "shiny",
+      "animation": "idle"
+    },
+    {
+      "identifier": "blitzle",
+      "variant": "shiny",
+      "animation": "walk"
+    },
+    {
+      "identifier": "zebstrika",
+      "variant": "normal",
+      "animation": "idle"
+    },
+    {
+      "identifier": "zebstrika",
+      "variant": "normal",
+      "animation": "walk"
+    },
+    {
+      "identifier": "zebstrika",
+      "variant": "shiny",
+      "animation": "idle"
+    },
+    {
+      "identifier": "zebstrika",
+      "variant": "shiny",
+      "animation": "walk"
+    },
+    {
+      "identifier": "throh",
+      "variant": "normal",
+      "animation": "idle"
+    },
+    {
+      "identifier": "throh",
+      "variant": "normal",
+      "animation": "walk"
+    },
+    {
+      "identifier": "throh",
+      "variant": "shiny",
+      "animation": "idle"
+    },
+    {
+      "identifier": "throh",
+      "variant": "shiny",
+      "animation": "walk"
+    },
+    {
+      "identifier": "crustle",
+      "variant": "normal",
+      "animation": "idle"
+    },
+    {
+      "identifier": "crustle",
+      "variant": "normal",
+      "animation": "walk"
+    },
+    {
+      "identifier": "crustle",
+      "variant": "shiny",
+      "animation": "idle"
+    },
+    {
+      "identifier": "crustle",
+      "variant": "shiny",
+      "animation": "walk"
+    },
+    {
+      "identifier": "tirtouga",
+      "variant": "normal",
+      "animation": "idle"
+    },
+    {
+      "identifier": "tirtouga",
+      "variant": "normal",
+      "animation": "walk"
+    },
+    {
+      "identifier": "tirtouga",
+      "variant": "shiny",
+      "animation": "idle"
+    },
+    {
+      "identifier": "tirtouga",
+      "variant": "shiny",
+      "animation": "walk"
+    },
+    {
+      "identifier": "carracosta",
+      "variant": "normal",
+      "animation": "idle"
+    },
+    {
+      "identifier": "carracosta",
+      "variant": "normal",
+      "animation": "walk"
+    },
+    {
+      "identifier": "carracosta",
+      "variant": "shiny",
+      "animation": "idle"
+    },
+    {
+      "identifier": "carracosta",
+      "variant": "shiny",
+      "animation": "walk"
+    },
+    {
+      "identifier": "karrablast",
+      "variant": "shiny",
+      "animation": "idle"
+    },
+    {
+      "identifier": "karrablast",
+      "variant": "shiny",
+      "animation": "walk"
+    },
+    {
+      "identifier": "amoonguss",
+      "variant": "normal",
+      "animation": "idle"
+    },
+    {
+      "identifier": "amoonguss",
+      "variant": "normal",
+      "animation": "walk"
+    },
+    {
+      "identifier": "amoonguss",
+      "variant": "shiny",
+      "animation": "idle"
+    },
+    {
+      "identifier": "amoonguss",
+      "variant": "shiny",
+      "animation": "walk"
+    },
+    {
+      "identifier": "frillish-male",
+      "variant": "normal",
+      "animation": "idle"
+    },
+    {
+      "identifier": "frillish-male",
+      "variant": "normal",
+      "animation": "walk"
+    },
+    {
+      "identifier": "frillish-male",
+      "variant": "shiny",
+      "animation": "idle"
+    },
+    {
+      "identifier": "frillish-male",
+      "variant": "shiny",
+      "animation": "walk"
+    },
+    {
+      "identifier": "frillish-female",
+      "variant": "normal",
+      "animation": "idle"
+    },
+    {
+      "identifier": "frillish-female",
+      "variant": "normal",
+      "animation": "walk"
+    },
+    {
+      "identifier": "frillish-female",
+      "variant": "shiny",
+      "animation": "idle"
+    },
+    {
+      "identifier": "frillish-female",
+      "variant": "shiny",
+      "animation": "walk"
+    },
+    {
+      "identifier": "shelmet",
+      "variant": "normal",
+      "animation": "idle"
+    },
+    {
+      "identifier": "shelmet",
+      "variant": "normal",
+      "animation": "walk"
+    },
+    {
+      "identifier": "shelmet",
+      "variant": "shiny",
+      "animation": "idle"
+    },
+    {
+      "identifier": "shelmet",
+      "variant": "shiny",
+      "animation": "walk"
+    },
+    {
+      "identifier": "stunfisk",
+      "variant": "normal",
+      "animation": "walk"
+    },
+    {
+      "identifier": "stunfisk",
+      "variant": "shiny",
+      "animation": "walk"
+    },
+    {
+      "identifier": "bouffalant",
+      "variant": "normal",
+      "animation": "idle"
+    },
+    {
+      "identifier": "bouffalant",
+      "variant": "normal",
+      "animation": "walk"
+    },
+    {
+      "identifier": "bouffalant",
+      "variant": "shiny",
+      "animation": "idle"
+    },
+    {
+      "identifier": "bouffalant",
+      "variant": "shiny",
+      "animation": "walk"
+    },
+    {
+      "identifier": "tornadus-therian",
+      "variant": "normal",
+      "animation": "idle"
+    },
+    {
+      "identifier": "tornadus-therian",
+      "variant": "normal",
+      "animation": "walk"
+    },
+    {
+      "identifier": "tornadus-therian",
+      "variant": "shiny",
+      "animation": "idle"
+    },
+    {
+      "identifier": "tornadus-therian",
+      "variant": "shiny",
+      "animation": "walk"
+    },
+    {
+      "identifier": "thundurus-therian",
+      "variant": "normal",
+      "animation": "idle"
+    },
+    {
+      "identifier": "thundurus-therian",
+      "variant": "normal",
+      "animation": "walk"
+    },
+    {
+      "identifier": "thundurus-therian",
+      "variant": "shiny",
+      "animation": "idle"
+    },
+    {
+      "identifier": "thundurus-therian",
+      "variant": "shiny",
+      "animation": "walk"
+    },
+    {
+      "identifier": "keldeo-resolute",
+      "variant": "normal",
+      "animation": "idle"
+    },
+    {
+      "identifier": "keldeo-resolute",
+      "variant": "normal",
+      "animation": "walk"
+    },
+    {
+      "identifier": "keldeo-resolute",
+      "variant": "shiny",
+      "animation": "idle"
+    },
+    {
+      "identifier": "keldeo-resolute",
+      "variant": "shiny",
+      "animation": "walk"
+    }
+  ],
+  "entries": [
+    {
+      "number": 494,
+      "identifier": "victini",
+      "pokemonFormId": 494,
+      "variants": {
+        "normal": {
+          "sourcePath": "0494",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!324999377946935297>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0494/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!324999377946935297>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 495,
+      "identifier": "snivy",
+      "pokemonFormId": 495,
+      "variants": {
+        "normal": {
+          "sourcePath": "0495",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 2,
+          "credits": {
+            "primary": "<@!319945906600411179>",
+            "secondary": [
+              "<@!350050109741858829>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0495/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 2,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [
+              "<@!350050109741858829>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 496,
+      "identifier": "servine",
+      "pokemonFormId": 496,
+      "variants": {
+        "normal": {
+          "sourcePath": "0496",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!319945906600411179>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0496/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!237286997645983744>",
+            "secondary": [
+              "<@!576876006636519434>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 497,
+      "identifier": "serperior",
+      "pokemonFormId": 497,
+      "variants": {
+        "normal": {
+          "sourcePath": "0497",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!319945906600411179>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0497/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!330751862590406656>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 498,
+      "identifier": "tepig",
+      "pokemonFormId": 498,
+      "variants": {
+        "normal": {
+          "sourcePath": "0498",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 2,
+          "credits": {
+            "primary": "<@!319945906600411179>",
+            "secondary": [
+              "<@!704349360929898516>",
+              "<@!169247379453640706>"
+            ],
+            "total": 4
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0498/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 2,
+          "credits": {
+            "primary": "<@!237286997645983744>",
+            "secondary": [
+              "<@!704349360929898516>",
+              "<@!169247379453640706>"
+            ],
+            "total": 3
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 499,
+      "identifier": "pignite",
+      "pokemonFormId": 499,
+      "variants": {
+        "normal": {
+          "sourcePath": "0499",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!319945906600411179>",
+            "secondary": [
+              "<@!237286997645983744>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0499/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!237286997645983744>",
+            "secondary": [
+              "<@!593113130213572610>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 500,
+      "identifier": "emboar",
+      "pokemonFormId": 500,
+      "variants": {
+        "normal": {
+          "sourcePath": "0500",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!319945906600411179>",
+            "secondary": [
+              "<@!237286997645983744>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0500/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!237286997645983744>",
+            "secondary": [
+              "<@!350050109741858829>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 501,
+      "identifier": "oshawott",
+      "pokemonFormId": 501,
+      "variants": {
+        "normal": {
+          "sourcePath": "0501",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 2,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [
+              "<@!215638650434617345>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0501/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 2,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 502,
+      "identifier": "dewott",
+      "pokemonFormId": 502,
+      "variants": {
+        "normal": {
+          "sourcePath": "0502",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!702275233125630042>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0502/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 0,
+          "credits": {
+            "primary": "<@!330751862590406656>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 503,
+      "identifier": "samurott",
+      "pokemonFormId": 503,
+      "variants": {
+        "normal": {
+          "sourcePath": "0503",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!276369635304275968>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0503/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!276369635304275968>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 504,
+      "identifier": "patrat",
+      "pokemonFormId": 504,
+      "variants": {
+        "normal": {
+          "sourcePath": "0504",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!872983950732165181>",
+            "secondary": [
+              "<@!544245909639397378>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0504/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!215638650434617345>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 505,
+      "identifier": "watchog",
+      "pokemonFormId": 505,
+      "variants": {
+        "normal": {
+          "sourcePath": "0505",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0505/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!215638650434617345>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 506,
+      "identifier": "lillipup",
+      "pokemonFormId": 506,
+      "variants": {
+        "normal": {
+          "sourcePath": "0506",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 2,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0506/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 2,
+          "credits": {
+            "primary": "<@!593113130213572610>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 507,
+      "identifier": "herdier",
+      "pokemonFormId": 507,
+      "variants": {
+        "normal": {
+          "sourcePath": "0507",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!283045864509800468>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0507/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 508,
+      "identifier": "stoutland",
+      "pokemonFormId": 508,
+      "variants": {
+        "normal": {
+          "sourcePath": "0508",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!702275233125630042>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0508/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!330751862590406656>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 509,
+      "identifier": "purrloin",
+      "pokemonFormId": 509,
+      "variants": {
+        "normal": {
+          "sourcePath": "0509",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0509/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!593113130213572610>",
+            "secondary": [
+              "<@!576876006636519434>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 510,
+      "identifier": "liepard",
+      "pokemonFormId": 510,
+      "variants": {
+        "normal": {
+          "sourcePath": "0510",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!283045864509800468>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0510/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!576876006636519434>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 511,
+      "identifier": "pansage",
+      "pokemonFormId": 511,
+      "variants": {
+        "normal": {
+          "sourcePath": "0511",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!823932975916777512>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0511/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 512,
+      "identifier": "simisage",
+      "pokemonFormId": 512,
+      "variants": {
+        "normal": {
+          "sourcePath": "0512",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0512/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 513,
+      "identifier": "pansear",
+      "pokemonFormId": 513,
+      "variants": {
+        "normal": {
+          "sourcePath": "0513",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!289213609773498368>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0513/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 514,
+      "identifier": "simisear",
+      "pokemonFormId": 514,
+      "variants": {
+        "normal": {
+          "sourcePath": "0514",
+          "idleListed": false,
+          "walkListed": false,
+          "trackerCompletion": 0,
+          "credits": {
+            "primary": "",
+            "secondary": [],
+            "total": 0
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0514/0000/0001",
+          "idleListed": false,
+          "walkListed": false,
+          "trackerCompletion": 0,
+          "credits": {
+            "primary": "",
+            "secondary": [],
+            "total": 0
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 515,
+      "identifier": "panpour",
+      "pokemonFormId": 515,
+      "variants": {
+        "normal": {
+          "sourcePath": "0515",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!823932975916777512>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0515/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 516,
+      "identifier": "simipour",
+      "pokemonFormId": 516,
+      "variants": {
+        "normal": {
+          "sourcePath": "0516",
+          "idleListed": false,
+          "walkListed": false,
+          "trackerCompletion": 0,
+          "credits": {
+            "primary": "",
+            "secondary": [],
+            "total": 0
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0516/0000/0001",
+          "idleListed": false,
+          "walkListed": false,
+          "trackerCompletion": 0,
+          "credits": {
+            "primary": "",
+            "secondary": [],
+            "total": 0
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 517,
+      "identifier": "munna",
+      "pokemonFormId": 517,
+      "variants": {
+        "normal": {
+          "sourcePath": "0517",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [
+              "<@!576876006636519434>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0517/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!330751862590406656>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 518,
+      "identifier": "musharna",
+      "pokemonFormId": 518,
+      "variants": {
+        "normal": {
+          "sourcePath": "0518",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0518/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!330751862590406656>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 519,
+      "identifier": "pidove",
+      "pokemonFormId": 519,
+      "variants": {
+        "normal": {
+          "sourcePath": "0519",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "POWERCRISTAL",
+            "secondary": [
+              "<@!330751862590406656>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0519/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!330751862590406656>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 520,
+      "identifier": "tranquill",
+      "pokemonFormId": 520,
+      "variants": {
+        "normal": {
+          "sourcePath": "0520",
+          "idleListed": false,
+          "walkListed": false,
+          "trackerCompletion": 0,
+          "credits": {
+            "primary": "",
+            "secondary": [],
+            "total": 0
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0520/0000/0001",
+          "idleListed": false,
+          "walkListed": false,
+          "trackerCompletion": 0,
+          "credits": {
+            "primary": "",
+            "secondary": [],
+            "total": 0
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 521,
+      "identifier": "unfezant-female",
+      "pokemonFormId": 521,
+      "variants": {
+        "normal": {
+          "sourcePath": "0521/0000/0000/0002",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!276369635304275968>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0521/0000/0001/0002",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!276369635304275968>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 521,
+      "identifier": "unfezant",
+      "pokemonFormId": 521,
+      "variants": {
+        "normal": {
+          "sourcePath": "0521",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!276369635304275968>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0521/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!276369635304275968>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 522,
+      "identifier": "blitzle",
+      "pokemonFormId": 522,
+      "variants": {
+        "normal": {
+          "sourcePath": "0522",
+          "idleListed": false,
+          "walkListed": false,
+          "trackerCompletion": 0,
+          "credits": {
+            "primary": "",
+            "secondary": [],
+            "total": 0
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0522/0000/0001",
+          "idleListed": false,
+          "walkListed": false,
+          "trackerCompletion": 0,
+          "credits": {
+            "primary": "",
+            "secondary": [],
+            "total": 0
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 523,
+      "identifier": "zebstrika",
+      "pokemonFormId": 523,
+      "variants": {
+        "normal": {
+          "sourcePath": "0523",
+          "idleListed": false,
+          "walkListed": false,
+          "trackerCompletion": 0,
+          "credits": {
+            "primary": "",
+            "secondary": [],
+            "total": 0
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0523/0000/0001",
+          "idleListed": false,
+          "walkListed": false,
+          "trackerCompletion": 0,
+          "credits": {
+            "primary": "",
+            "secondary": [],
+            "total": 0
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 524,
+      "identifier": "roggenrola",
+      "pokemonFormId": 524,
+      "variants": {
+        "normal": {
+          "sourcePath": "0524",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "POWERCRISTAL",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0524/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!330751862590406656>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 525,
+      "identifier": "boldore",
+      "pokemonFormId": 525,
+      "variants": {
+        "normal": {
+          "sourcePath": "0525",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!229131140903075840>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0525/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 526,
+      "identifier": "gigalith",
+      "pokemonFormId": 526,
+      "variants": {
+        "normal": {
+          "sourcePath": "0526",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!229131140903075840>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0526/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 527,
+      "identifier": "woobat",
+      "pokemonFormId": 527,
+      "variants": {
+        "normal": {
+          "sourcePath": "0527",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!319945906600411179>",
+            "secondary": [
+              "<@!576876006636519434>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0527/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!330751862590406656>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 528,
+      "identifier": "swoobat",
+      "pokemonFormId": 528,
+      "variants": {
+        "normal": {
+          "sourcePath": "0528",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!319945906600411179>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0528/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!330751862590406656>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 529,
+      "identifier": "drilbur",
+      "pokemonFormId": 529,
+      "variants": {
+        "normal": {
+          "sourcePath": "0529",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0529/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 530,
+      "identifier": "excadrill",
+      "pokemonFormId": 530,
+      "variants": {
+        "normal": {
+          "sourcePath": "0530",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!229131140903075840>",
+            "secondary": [
+              "<@!546904324098490368>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0530/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 531,
+      "identifier": "audino",
+      "pokemonFormId": 531,
+      "variants": {
+        "normal": {
+          "sourcePath": "0531",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [
+              "<@!356635814668664832>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0531/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!330751862590406656>",
+            "secondary": [
+              "<@!356635814668664832>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 532,
+      "identifier": "timburr",
+      "pokemonFormId": 532,
+      "variants": {
+        "normal": {
+          "sourcePath": "0532",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!503377084656254986>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0532/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!350050109741858829>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 533,
+      "identifier": "gurdurr",
+      "pokemonFormId": 533,
+      "variants": {
+        "normal": {
+          "sourcePath": "0533",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!229131140903075840>",
+            "secondary": [
+              "<@!656696412087648257>",
+              "<@!503377084656254986>"
+            ],
+            "total": 3
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0533/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 534,
+      "identifier": "conkeldurr",
+      "pokemonFormId": 534,
+      "variants": {
+        "normal": {
+          "sourcePath": "0534",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!656696412087648257>",
+            "secondary": [
+              "<@!229131140903075840>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0534/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 535,
+      "identifier": "tympole",
+      "pokemonFormId": 535,
+      "variants": {
+        "normal": {
+          "sourcePath": "0535",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!702275233125630042>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0535/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!593113130213572610>",
+            "secondary": [
+              "<@!702275233125630042>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 536,
+      "identifier": "palpitoad",
+      "pokemonFormId": 536,
+      "variants": {
+        "normal": {
+          "sourcePath": "0536",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!702275233125630042>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0536/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!624279546845200394>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 537,
+      "identifier": "seismitoad",
+      "pokemonFormId": 537,
+      "variants": {
+        "normal": {
+          "sourcePath": "0537",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!229131140903075840>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0537/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!350050109741858829>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 538,
+      "identifier": "throh",
+      "pokemonFormId": 538,
+      "variants": {
+        "normal": {
+          "sourcePath": "0538",
+          "idleListed": false,
+          "walkListed": false,
+          "trackerCompletion": 0,
+          "credits": {
+            "primary": "",
+            "secondary": [],
+            "total": 0
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0538/0000/0001",
+          "idleListed": false,
+          "walkListed": false,
+          "trackerCompletion": 0,
+          "credits": {
+            "primary": "",
+            "secondary": [],
+            "total": 0
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 539,
+      "identifier": "sawk",
+      "pokemonFormId": 539,
+      "variants": {
+        "normal": {
+          "sourcePath": "0539",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0539/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 540,
+      "identifier": "sewaddle",
+      "pokemonFormId": 540,
+      "variants": {
+        "normal": {
+          "sourcePath": "0540",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!237286997645983744>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0540/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!330751862590406656>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 541,
+      "identifier": "swadloon",
+      "pokemonFormId": 541,
+      "variants": {
+        "normal": {
+          "sourcePath": "0541",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0541/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!576876006636519434>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 542,
+      "identifier": "leavanny",
+      "pokemonFormId": 542,
+      "variants": {
+        "normal": {
+          "sourcePath": "0542",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [
+              "<@!350050109741858829>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0542/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!330751862590406656>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 543,
+      "identifier": "venipede",
+      "pokemonFormId": 543,
+      "variants": {
+        "normal": {
+          "sourcePath": "0543",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 2,
+          "credits": {
+            "primary": "<@!229131140903075840>",
+            "secondary": [
+              "<@!608107243329814529>",
+              "<@!702275233125630042>"
+            ],
+            "total": 4
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0543/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 0,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 544,
+      "identifier": "whirlipede",
+      "pokemonFormId": 544,
+      "variants": {
+        "normal": {
+          "sourcePath": "0544",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!350050109741858829>",
+            "secondary": [
+              "<@!229131140903075840>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0544/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!350050109741858829>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 545,
+      "identifier": "scolipede",
+      "pokemonFormId": 545,
+      "variants": {
+        "normal": {
+          "sourcePath": "0545",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0545/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!350050109741858829>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 546,
+      "identifier": "cottonee",
+      "pokemonFormId": 546,
+      "variants": {
+        "normal": {
+          "sourcePath": "0546",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0546/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 547,
+      "identifier": "whimsicott",
+      "pokemonFormId": 547,
+      "variants": {
+        "normal": {
+          "sourcePath": "0547",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!702275233125630042>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0547/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!330751862590406656>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 548,
+      "identifier": "petilil",
+      "pokemonFormId": 548,
+      "variants": {
+        "normal": {
+          "sourcePath": "0548",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 2,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0548/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 2,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 549,
+      "identifier": "lilligant",
+      "pokemonFormId": 549,
+      "variants": {
+        "normal": {
+          "sourcePath": "0549",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 2,
+          "credits": {
+            "primary": "POWERCRISTAL",
+            "secondary": [
+              "<@!544245909639397378>",
+              "<@!350050109741858829>"
+            ],
+            "total": 4
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0549/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 2,
+          "credits": {
+            "primary": "<@!350050109741858829>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 550,
+      "identifier": "basculin-red-striped",
+      "pokemonFormId": 550,
+      "variants": {
+        "normal": {
+          "sourcePath": "0550",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!872983950732165181>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0550/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 550,
+      "identifier": "basculin-blue-striped",
+      "pokemonFormId": 10066,
+      "variants": {
+        "normal": {
+          "sourcePath": "0550/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!872983950732165181>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0550/0001/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 551,
+      "identifier": "sandile",
+      "pokemonFormId": 551,
+      "variants": {
+        "normal": {
+          "sourcePath": "0551",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!150809243816165377>",
+            "secondary": [
+              "<@!544245909639397378>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0551/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [
+              "<@!593113130213572610>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 552,
+      "identifier": "krokorok",
+      "pokemonFormId": 552,
+      "variants": {
+        "normal": {
+          "sourcePath": "0552",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!229131140903075840>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0552/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 553,
+      "identifier": "krookodile",
+      "pokemonFormId": 553,
+      "variants": {
+        "normal": {
+          "sourcePath": "0553",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!229131140903075840>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0553/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!350050109741858829>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 554,
+      "identifier": "darumaka",
+      "pokemonFormId": 554,
+      "variants": {
+        "normal": {
+          "sourcePath": "0554",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!872983950732165181>",
+            "secondary": [
+              "<@!544245909639397378>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0554/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!576876006636519434>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 555,
+      "identifier": "darmanitan-standard",
+      "pokemonFormId": 555,
+      "variants": {
+        "normal": {
+          "sourcePath": "0555",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!229131140903075840>",
+            "secondary": [
+              "<@!653416391201783856>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0555/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!350050109741858829>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 556,
+      "identifier": "maractus",
+      "pokemonFormId": 556,
+      "variants": {
+        "normal": {
+          "sourcePath": "0556",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!702275233125630042>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0556/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!330751862590406656>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 557,
+      "identifier": "dwebble",
+      "pokemonFormId": 557,
+      "variants": {
+        "normal": {
+          "sourcePath": "0557",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 2,
+          "credits": {
+            "primary": "<@!872983950732165181>",
+            "secondary": [
+              "<@!883792430720225350>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0557/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 2,
+          "credits": {
+            "primary": "<@!883792430720225350>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 558,
+      "identifier": "crustle",
+      "pokemonFormId": 558,
+      "variants": {
+        "normal": {
+          "sourcePath": "0558",
+          "idleListed": false,
+          "walkListed": false,
+          "trackerCompletion": 0,
+          "credits": {
+            "primary": "",
+            "secondary": [],
+            "total": 0
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0558/0000/0001",
+          "idleListed": false,
+          "walkListed": false,
+          "trackerCompletion": 0,
+          "credits": {
+            "primary": "",
+            "secondary": [],
+            "total": 0
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 559,
+      "identifier": "scraggy",
+      "pokemonFormId": 559,
+      "variants": {
+        "normal": {
+          "sourcePath": "0559",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 2,
+          "credits": {
+            "primary": "<@!229131140903075840>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0559/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 2,
+          "credits": {
+            "primary": "<@!576876006636519434>",
+            "secondary": [
+              "<@!350050109741858829>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 560,
+      "identifier": "scrafty",
+      "pokemonFormId": 560,
+      "variants": {
+        "normal": {
+          "sourcePath": "0560",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0560/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!593113130213572610>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 561,
+      "identifier": "sigilyph",
+      "pokemonFormId": 561,
+      "variants": {
+        "normal": {
+          "sourcePath": "0561",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!229131140903075840>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0561/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 562,
+      "identifier": "yamask",
+      "pokemonFormId": 562,
+      "variants": {
+        "normal": {
+          "sourcePath": "0562",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!653416391201783856>",
+            "secondary": [
+              "<@!544245909639397378>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0562/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!576876006636519434>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 563,
+      "identifier": "cofagrigus",
+      "pokemonFormId": 563,
+      "variants": {
+        "normal": {
+          "sourcePath": "0563",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!872983950732165181>",
+            "secondary": [
+              "<@!544245909639397378>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0563/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 564,
+      "identifier": "tirtouga",
+      "pokemonFormId": 564,
+      "variants": {
+        "normal": {
+          "sourcePath": "0564",
+          "idleListed": false,
+          "walkListed": false,
+          "trackerCompletion": 0,
+          "credits": {
+            "primary": "",
+            "secondary": [],
+            "total": 0
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0564/0000/0001",
+          "idleListed": false,
+          "walkListed": false,
+          "trackerCompletion": 0,
+          "credits": {
+            "primary": "",
+            "secondary": [],
+            "total": 0
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 565,
+      "identifier": "carracosta",
+      "pokemonFormId": 565,
+      "variants": {
+        "normal": {
+          "sourcePath": "0565",
+          "idleListed": false,
+          "walkListed": false,
+          "trackerCompletion": 0,
+          "credits": {
+            "primary": "",
+            "secondary": [],
+            "total": 0
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0565/0000/0001",
+          "idleListed": false,
+          "walkListed": false,
+          "trackerCompletion": 0,
+          "credits": {
+            "primary": "",
+            "secondary": [],
+            "total": 0
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 566,
+      "identifier": "archen",
+      "pokemonFormId": 566,
+      "variants": {
+        "normal": {
+          "sourcePath": "0566",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!229131140903075840>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0566/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!215638650434617345>",
+            "secondary": [
+              "<@!330751862590406656>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 567,
+      "identifier": "archeops",
+      "pokemonFormId": 567,
+      "variants": {
+        "normal": {
+          "sourcePath": "0567",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!276369635304275968>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0567/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!576876006636519434>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 568,
+      "identifier": "trubbish",
+      "pokemonFormId": 568,
+      "variants": {
+        "normal": {
+          "sourcePath": "0568",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 2,
+          "credits": {
+            "primary": "POWERCRISTAL",
+            "secondary": [
+              "<@!810524028871114762>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0568/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 2,
+          "credits": {
+            "primary": "<@!330751862590406656>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 569,
+      "identifier": "garbodor",
+      "pokemonFormId": 569,
+      "variants": {
+        "normal": {
+          "sourcePath": "0569",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0569/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!350050109741858829>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 570,
+      "identifier": "zorua",
+      "pokemonFormId": 570,
+      "variants": {
+        "normal": {
+          "sourcePath": "0570",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 2,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [
+              "<@!544245909639397378>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0570/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 0,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 571,
+      "identifier": "zoroark",
+      "pokemonFormId": 571,
+      "variants": {
+        "normal": {
+          "sourcePath": "0571",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0571/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!350050109741858829>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 572,
+      "identifier": "minccino",
+      "pokemonFormId": 572,
+      "variants": {
+        "normal": {
+          "sourcePath": "0572",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 2,
+          "credits": {
+            "primary": "POWERCRISTAL",
+            "secondary": [
+              "<@!544245909639397378>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0572/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 2,
+          "credits": {
+            "primary": "<@!217899432652308480>",
+            "secondary": [
+              "<@!331183966508023808>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 573,
+      "identifier": "cinccino",
+      "pokemonFormId": 573,
+      "variants": {
+        "normal": {
+          "sourcePath": "0573",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [
+              "<@!356635814668664832>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0573/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 574,
+      "identifier": "gothita",
+      "pokemonFormId": 574,
+      "variants": {
+        "normal": {
+          "sourcePath": "0574",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0574/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!576876006636519434>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 575,
+      "identifier": "gothorita",
+      "pokemonFormId": 575,
+      "variants": {
+        "normal": {
+          "sourcePath": "0575",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0575/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!593113130213572610>",
+            "secondary": [
+              "<@!576876006636519434>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 576,
+      "identifier": "gothitelle",
+      "pokemonFormId": 576,
+      "variants": {
+        "normal": {
+          "sourcePath": "0576",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0576/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!576876006636519434>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 577,
+      "identifier": "solosis",
+      "pokemonFormId": 577,
+      "variants": {
+        "normal": {
+          "sourcePath": "0577",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 2,
+          "credits": {
+            "primary": "<@!215638650434617345>",
+            "secondary": [
+              "<@!402958234371227648>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0577/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 2,
+          "credits": {
+            "primary": "<@!215638650434617345>",
+            "secondary": [
+              "<@!356635814668664832>",
+              "<@!402958234371227648>"
+            ],
+            "total": 3
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 578,
+      "identifier": "duosion",
+      "pokemonFormId": 578,
+      "variants": {
+        "normal": {
+          "sourcePath": "0578",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "POWERCRISTAL",
+            "secondary": [
+              "<@!544245909639397378>",
+              "<@!356635814668664832>"
+            ],
+            "total": 4
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0578/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!330751862590406656>",
+            "secondary": [
+              "<@!356635814668664832>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 579,
+      "identifier": "reuniclus",
+      "pokemonFormId": 579,
+      "variants": {
+        "normal": {
+          "sourcePath": "0579",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0579/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 580,
+      "identifier": "ducklett",
+      "pokemonFormId": 580,
+      "variants": {
+        "normal": {
+          "sourcePath": "0580",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0580/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 581,
+      "identifier": "swanna",
+      "pokemonFormId": 581,
+      "variants": {
+        "normal": {
+          "sourcePath": "0581",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!503377084656254986>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0581/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 582,
+      "identifier": "vanillite",
+      "pokemonFormId": 582,
+      "variants": {
+        "normal": {
+          "sourcePath": "0582",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 2,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0582/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 2,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 583,
+      "identifier": "vanillish",
+      "pokemonFormId": 583,
+      "variants": {
+        "normal": {
+          "sourcePath": "0583",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!702275233125630042>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0583/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!576876006636519434>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 584,
+      "identifier": "vanilluxe",
+      "pokemonFormId": 584,
+      "variants": {
+        "normal": {
+          "sourcePath": "0584",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0584/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!153547941401853952>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 585,
+      "identifier": "deerling-spring",
+      "pokemonFormId": 585,
+      "variants": {
+        "normal": {
+          "sourcePath": "0585",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 2,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0585/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 2,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 585,
+      "identifier": "deerling-summer",
+      "pokemonFormId": 10068,
+      "variants": {
+        "normal": {
+          "sourcePath": "0585/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 2,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0585/0001/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 2,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 585,
+      "identifier": "deerling-autumn",
+      "pokemonFormId": 10069,
+      "variants": {
+        "normal": {
+          "sourcePath": "0585/0002",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 2,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0585/0002/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 2,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 585,
+      "identifier": "deerling-winter",
+      "pokemonFormId": 10070,
+      "variants": {
+        "normal": {
+          "sourcePath": "0585/0003",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 2,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0585/0003/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 2,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 586,
+      "identifier": "sawsbuck-spring",
+      "pokemonFormId": 586,
+      "variants": {
+        "normal": {
+          "sourcePath": "0586",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0586/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!593113130213572610>",
+            "secondary": [
+              "<@!544245909639397378>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 586,
+      "identifier": "sawsbuck-summer",
+      "pokemonFormId": 10071,
+      "variants": {
+        "normal": {
+          "sourcePath": "0586/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0586/0001/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 586,
+      "identifier": "sawsbuck-autumn",
+      "pokemonFormId": 10072,
+      "variants": {
+        "normal": {
+          "sourcePath": "0586/0002",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0586/0002/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 586,
+      "identifier": "sawsbuck-winter",
+      "pokemonFormId": 10073,
+      "variants": {
+        "normal": {
+          "sourcePath": "0586/0003",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0586/0003/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 587,
+      "identifier": "emolga",
+      "pokemonFormId": 587,
+      "variants": {
+        "normal": {
+          "sourcePath": "0587",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 2,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0587/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 2,
+          "credits": {
+            "primary": "<@!217899432652308480>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 588,
+      "identifier": "karrablast",
+      "pokemonFormId": 588,
+      "variants": {
+        "normal": {
+          "sourcePath": "0588",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!872983950732165181>",
+            "secondary": [
+              "<@!823932975916777512>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0588/0000/0001",
+          "idleListed": false,
+          "walkListed": false,
+          "trackerCompletion": 0,
+          "credits": {
+            "primary": "",
+            "secondary": [],
+            "total": 0
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 589,
+      "identifier": "escavalier",
+      "pokemonFormId": 589,
+      "variants": {
+        "normal": {
+          "sourcePath": "0589",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!702275233125630042>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0589/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!702275233125630042>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 590,
+      "identifier": "foongus",
+      "pokemonFormId": 590,
+      "variants": {
+        "normal": {
+          "sourcePath": "0590",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!702275233125630042>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0590/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!576876006636519434>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 591,
+      "identifier": "amoonguss",
+      "pokemonFormId": 591,
+      "variants": {
+        "normal": {
+          "sourcePath": "0591",
+          "idleListed": false,
+          "walkListed": false,
+          "trackerCompletion": 0,
+          "credits": {
+            "primary": "",
+            "secondary": [],
+            "total": 0
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0591/0000/0001",
+          "idleListed": false,
+          "walkListed": false,
+          "trackerCompletion": 0,
+          "credits": {
+            "primary": "",
+            "secondary": [],
+            "total": 0
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 592,
+      "identifier": "frillish-male",
+      "pokemonFormId": 592,
+      "variants": {
+        "normal": {
+          "sourcePath": "0592",
+          "idleListed": false,
+          "walkListed": false,
+          "trackerCompletion": 0,
+          "credits": {
+            "primary": "",
+            "secondary": [],
+            "total": 0
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0592/0000/0001",
+          "idleListed": false,
+          "walkListed": false,
+          "trackerCompletion": 0,
+          "credits": {
+            "primary": "",
+            "secondary": [],
+            "total": 0
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 592,
+      "identifier": "frillish-female",
+      "pokemonFormId": 10552,
+      "variants": {
+        "normal": {
+          "sourcePath": "0592/0000/0000/0002",
+          "idleListed": false,
+          "walkListed": false,
+          "trackerCompletion": 0,
+          "credits": {
+            "primary": "",
+            "secondary": [],
+            "total": 0
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0592/0000/0001/0002",
+          "idleListed": false,
+          "walkListed": false,
+          "trackerCompletion": 0,
+          "credits": {
+            "primary": "",
+            "secondary": [],
+            "total": 0
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 593,
+      "identifier": "jellicent-male",
+      "pokemonFormId": 593,
+      "variants": {
+        "normal": {
+          "sourcePath": "0593",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 0,
+          "credits": {
+            "primary": "<@!350050109741858829>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0593/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 0,
+          "credits": {
+            "primary": "<@!350050109741858829>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 593,
+      "identifier": "jellicent-female",
+      "pokemonFormId": 10553,
+      "variants": {
+        "normal": {
+          "sourcePath": "0593/0000/0000/0002",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 0,
+          "credits": {
+            "primary": "<@!1113856747564695633>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0593/0000/0001/0002",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 0,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 594,
+      "identifier": "alomomola",
+      "pokemonFormId": 594,
+      "variants": {
+        "normal": {
+          "sourcePath": "0594",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!656696412087648257>",
+            "secondary": [
+              "<@!544245909639397378>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0594/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 595,
+      "identifier": "joltik",
+      "pokemonFormId": 595,
+      "variants": {
+        "normal": {
+          "sourcePath": "0595",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0595/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!702275233125630042>",
+            "secondary": [
+              "<@!215638650434617345>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 596,
+      "identifier": "galvantula",
+      "pokemonFormId": 596,
+      "variants": {
+        "normal": {
+          "sourcePath": "0596",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!702275233125630042>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0596/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!330751862590406656>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 597,
+      "identifier": "ferroseed",
+      "pokemonFormId": 597,
+      "variants": {
+        "normal": {
+          "sourcePath": "0597",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!350050109741858829>",
+            "secondary": [
+              "<@!356635814668664832>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0597/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!350050109741858829>",
+            "secondary": [
+              "<@!356635814668664832>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 598,
+      "identifier": "ferrothorn",
+      "pokemonFormId": 598,
+      "variants": {
+        "normal": {
+          "sourcePath": "0598",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!276369635304275968>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0598/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!292039958829727744>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 599,
+      "identifier": "klink",
+      "pokemonFormId": 599,
+      "variants": {
+        "normal": {
+          "sourcePath": "0599",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!416340821617541141>",
+            "secondary": [
+              "<@!544245909639397378>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0599/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 600,
+      "identifier": "klang",
+      "pokemonFormId": 600,
+      "variants": {
+        "normal": {
+          "sourcePath": "0600",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0600/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 601,
+      "identifier": "klinklang",
+      "pokemonFormId": 601,
+      "variants": {
+        "normal": {
+          "sourcePath": "0601",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0601/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 602,
+      "identifier": "tynamo",
+      "pokemonFormId": 602,
+      "variants": {
+        "normal": {
+          "sourcePath": "0602",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!713792248348672040>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0602/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 603,
+      "identifier": "eelektrik",
+      "pokemonFormId": 603,
+      "variants": {
+        "normal": {
+          "sourcePath": "0603",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "POWERCRISTAL",
+            "secondary": [
+              "<@!229131140903075840>",
+              "<@!356635814668664832>"
+            ],
+            "total": 3
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0603/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 604,
+      "identifier": "eelektross",
+      "pokemonFormId": 604,
+      "variants": {
+        "normal": {
+          "sourcePath": "0604",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!229131140903075840>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0604/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 605,
+      "identifier": "elgyem",
+      "pokemonFormId": 605,
+      "variants": {
+        "normal": {
+          "sourcePath": "0605",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 2,
+          "credits": {
+            "primary": "<@!360948625901223950>",
+            "secondary": [
+              "<@!229131140903075840>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0605/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 2,
+          "credits": {
+            "primary": "<@!360948625901223950>",
+            "secondary": [
+              "<@!544245909639397378>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 606,
+      "identifier": "beheeyem",
+      "pokemonFormId": 606,
+      "variants": {
+        "normal": {
+          "sourcePath": "0606",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!229131140903075840>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0606/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!292039958829727744>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 607,
+      "identifier": "litwick",
+      "pokemonFormId": 607,
+      "variants": {
+        "normal": {
+          "sourcePath": "0607",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 2,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0607/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 2,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 608,
+      "identifier": "lampent",
+      "pokemonFormId": 608,
+      "variants": {
+        "normal": {
+          "sourcePath": "0608",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0608/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!576876006636519434>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 609,
+      "identifier": "chandelure",
+      "pokemonFormId": 609,
+      "variants": {
+        "normal": {
+          "sourcePath": "0609",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0609/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!330751862590406656>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 610,
+      "identifier": "axew",
+      "pokemonFormId": 610,
+      "variants": {
+        "normal": {
+          "sourcePath": "0610",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 2,
+          "credits": {
+            "primary": "<@!496032574179770379>",
+            "secondary": [
+              "<@!544245909639397378>",
+              "<@!350050109741858829>"
+            ],
+            "total": 3
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0610/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 2,
+          "credits": {
+            "primary": "<@!350050109741858829>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 611,
+      "identifier": "fraxure",
+      "pokemonFormId": 611,
+      "variants": {
+        "normal": {
+          "sourcePath": "0611",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!276369635304275968>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0611/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!276369635304275968>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 612,
+      "identifier": "haxorus",
+      "pokemonFormId": 612,
+      "variants": {
+        "normal": {
+          "sourcePath": "0612",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!872983950732165181>",
+            "secondary": [
+              "<@!544245909639397378>",
+              "<@!157796074457661440>"
+            ],
+            "total": 3
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0612/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [
+              "<@!157796074457661440>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 613,
+      "identifier": "cubchoo",
+      "pokemonFormId": 613,
+      "variants": {
+        "normal": {
+          "sourcePath": "0613",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!237286997645983744>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0613/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!593113130213572610>",
+            "secondary": [
+              "<@!576876006636519434>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 614,
+      "identifier": "beartic",
+      "pokemonFormId": 614,
+      "variants": {
+        "normal": {
+          "sourcePath": "0614",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0614/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 615,
+      "identifier": "cryogonal",
+      "pokemonFormId": 615,
+      "variants": {
+        "normal": {
+          "sourcePath": "0615",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0615/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 616,
+      "identifier": "shelmet",
+      "pokemonFormId": 616,
+      "variants": {
+        "normal": {
+          "sourcePath": "0616",
+          "idleListed": false,
+          "walkListed": false,
+          "trackerCompletion": 0,
+          "credits": {
+            "primary": "",
+            "secondary": [],
+            "total": 0
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0616/0000/0001",
+          "idleListed": false,
+          "walkListed": false,
+          "trackerCompletion": 0,
+          "credits": {
+            "primary": "",
+            "secondary": [],
+            "total": 0
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 617,
+      "identifier": "accelgor",
+      "pokemonFormId": 617,
+      "variants": {
+        "normal": {
+          "sourcePath": "0617",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!225949425292410880>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0617/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 618,
+      "identifier": "stunfisk",
+      "pokemonFormId": 618,
+      "variants": {
+        "normal": {
+          "sourcePath": "0618",
+          "idleListed": true,
+          "walkListed": false,
+          "trackerCompletion": 0,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0618/0000/0001",
+          "idleListed": true,
+          "walkListed": false,
+          "trackerCompletion": 0,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 619,
+      "identifier": "mienfoo",
+      "pokemonFormId": 619,
+      "variants": {
+        "normal": {
+          "sourcePath": "0619",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 2,
+          "credits": {
+            "primary": "<@!702275233125630042>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0619/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 2,
+          "credits": {
+            "primary": "<@!217899432652308480>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 620,
+      "identifier": "mienshao",
+      "pokemonFormId": 620,
+      "variants": {
+        "normal": {
+          "sourcePath": "0620",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0620/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!330751862590406656>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 621,
+      "identifier": "druddigon",
+      "pokemonFormId": 621,
+      "variants": {
+        "normal": {
+          "sourcePath": "0621",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0621/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!157796074457661440>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 622,
+      "identifier": "golett",
+      "pokemonFormId": 622,
+      "variants": {
+        "normal": {
+          "sourcePath": "0622",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 2,
+          "credits": {
+            "primary": "<@!229131140903075840>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0622/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 2,
+          "credits": {
+            "primary": "<@!350050109741858829>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 623,
+      "identifier": "golurk",
+      "pokemonFormId": 623,
+      "variants": {
+        "normal": {
+          "sourcePath": "0623",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!229131140903075840>",
+            "secondary": [
+              "<@!544245909639397378>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0623/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!479305531522154507>",
+            "secondary": [
+              "<@!544245909639397378>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 624,
+      "identifier": "pawniard",
+      "pokemonFormId": 624,
+      "variants": {
+        "normal": {
+          "sourcePath": "0624",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 2,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0624/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 2,
+          "credits": {
+            "primary": "<@!330751862590406656>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 625,
+      "identifier": "bisharp",
+      "pokemonFormId": 625,
+      "variants": {
+        "normal": {
+          "sourcePath": "0625",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 2,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0625/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 2,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 626,
+      "identifier": "bouffalant",
+      "pokemonFormId": 626,
+      "variants": {
+        "normal": {
+          "sourcePath": "0626",
+          "idleListed": false,
+          "walkListed": false,
+          "trackerCompletion": 0,
+          "credits": {
+            "primary": "",
+            "secondary": [],
+            "total": 0
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0626/0000/0001",
+          "idleListed": false,
+          "walkListed": false,
+          "trackerCompletion": 0,
+          "credits": {
+            "primary": "",
+            "secondary": [],
+            "total": 0
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 627,
+      "identifier": "rufflet",
+      "pokemonFormId": 627,
+      "variants": {
+        "normal": {
+          "sourcePath": "0627",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 2,
+          "credits": {
+            "primary": "<@!215638650434617345>",
+            "secondary": [
+              "<@!544245909639397378>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0627/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 2,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [
+              "<@!356635814668664832>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 628,
+      "identifier": "braviary",
+      "pokemonFormId": 628,
+      "variants": {
+        "normal": {
+          "sourcePath": "0628",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!330751862590406656>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0628/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!330751862590406656>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 629,
+      "identifier": "vullaby",
+      "pokemonFormId": 629,
+      "variants": {
+        "normal": {
+          "sourcePath": "0629",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0629/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 630,
+      "identifier": "mandibuzz",
+      "pokemonFormId": 630,
+      "variants": {
+        "normal": {
+          "sourcePath": "0630",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "POWERCRISTAL",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0630/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!330751862590406656>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 631,
+      "identifier": "heatmor",
+      "pokemonFormId": 631,
+      "variants": {
+        "normal": {
+          "sourcePath": "0631",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0631/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!350050109741858829>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 632,
+      "identifier": "durant",
+      "pokemonFormId": 632,
+      "variants": {
+        "normal": {
+          "sourcePath": "0632",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0632/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!861005464682889266>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 633,
+      "identifier": "deino",
+      "pokemonFormId": 633,
+      "variants": {
+        "normal": {
+          "sourcePath": "0633",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 2,
+          "credits": {
+            "primary": "JHONY_REX",
+            "secondary": [
+              "<@!237286997645983744>",
+              "<@!402958234371227648>"
+            ],
+            "total": 3
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0633/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 2,
+          "credits": {
+            "primary": "<@!330751862590406656>",
+            "secondary": [
+              "<@!402958234371227648>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 634,
+      "identifier": "zweilous",
+      "pokemonFormId": 634,
+      "variants": {
+        "normal": {
+          "sourcePath": "0634",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!872983950732165181>",
+            "secondary": [
+              "<@!544245909639397378>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0634/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!165623433458089984>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 635,
+      "identifier": "hydreigon",
+      "pokemonFormId": 635,
+      "variants": {
+        "normal": {
+          "sourcePath": "0635",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!276369635304275968>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0635/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!276369635304275968>",
+            "secondary": [
+              "<@!157796074457661440>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 636,
+      "identifier": "larvesta",
+      "pokemonFormId": 636,
+      "variants": {
+        "normal": {
+          "sourcePath": "0636",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0636/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 637,
+      "identifier": "volcarona",
+      "pokemonFormId": 637,
+      "variants": {
+        "normal": {
+          "sourcePath": "0637",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!608107243329814529>",
+            "secondary": [
+              "POWERCRISTAL",
+              "<@!229131140903075840>"
+            ],
+            "total": 3
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0637/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!350050109741858829>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 638,
+      "identifier": "cobalion",
+      "pokemonFormId": 638,
+      "variants": {
+        "normal": {
+          "sourcePath": "0638",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "POWERCRISTAL",
+            "secondary": [
+              "<@!217899432652308480>",
+              "<@!157796074457661440>"
+            ],
+            "total": 3
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0638/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!330751862590406656>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 639,
+      "identifier": "terrakion",
+      "pokemonFormId": 639,
+      "variants": {
+        "normal": {
+          "sourcePath": "0639",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0639/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 640,
+      "identifier": "virizion",
+      "pokemonFormId": 640,
+      "variants": {
+        "normal": {
+          "sourcePath": "0640",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0640/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!157796074457661440>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 641,
+      "identifier": "tornadus-incarnate",
+      "pokemonFormId": 641,
+      "variants": {
+        "normal": {
+          "sourcePath": "0641",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!276369635304275968>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0641/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!276369635304275968>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 641,
+      "identifier": "tornadus-therian",
+      "pokemonFormId": 10079,
+      "variants": {
+        "normal": {
+          "sourcePath": "0641/0001",
+          "idleListed": false,
+          "walkListed": false,
+          "trackerCompletion": 0,
+          "credits": {
+            "primary": "",
+            "secondary": [],
+            "total": 0
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0641/0001/0001",
+          "idleListed": false,
+          "walkListed": false,
+          "trackerCompletion": 0,
+          "credits": {
+            "primary": "",
+            "secondary": [],
+            "total": 0
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 642,
+      "identifier": "thundurus-incarnate",
+      "pokemonFormId": 642,
+      "variants": {
+        "normal": {
+          "sourcePath": "0642",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!276369635304275968>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0642/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!276369635304275968>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 642,
+      "identifier": "thundurus-therian",
+      "pokemonFormId": 10080,
+      "variants": {
+        "normal": {
+          "sourcePath": "0642/0001",
+          "idleListed": false,
+          "walkListed": false,
+          "trackerCompletion": 0,
+          "credits": {
+            "primary": "",
+            "secondary": [],
+            "total": 0
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0642/0001/0001",
+          "idleListed": false,
+          "walkListed": false,
+          "trackerCompletion": 0,
+          "credits": {
+            "primary": "",
+            "secondary": [],
+            "total": 0
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 643,
+      "identifier": "reshiram",
+      "pokemonFormId": 643,
+      "variants": {
+        "normal": {
+          "sourcePath": "0643",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 2,
+          "credits": {
+            "primary": "<@!276369635304275968>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0643/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 0,
+          "credits": {
+            "primary": "<@!276369635304275968>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 644,
+      "identifier": "zekrom",
+      "pokemonFormId": 644,
+      "variants": {
+        "normal": {
+          "sourcePath": "0644",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!276369635304275968>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0644/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!276369635304275968>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 645,
+      "identifier": "landorus-incarnate",
+      "pokemonFormId": 645,
+      "variants": {
+        "normal": {
+          "sourcePath": "0645",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!276369635304275968>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0645/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!276369635304275968>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 645,
+      "identifier": "landorus-therian",
+      "pokemonFormId": 10081,
+      "variants": {
+        "normal": {
+          "sourcePath": "0645/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!608107243329814529>",
+            "secondary": [
+              "<@!544245909639397378>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0645/0001/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 646,
+      "identifier": "kyurem",
+      "pokemonFormId": 646,
+      "variants": {
+        "normal": {
+          "sourcePath": "0646",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0646/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 646,
+      "identifier": "kyurem-black",
+      "pokemonFormId": 10082,
+      "variants": {
+        "normal": {
+          "sourcePath": "0646/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!276369635304275968>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0646/0001/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!276369635304275968>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 646,
+      "identifier": "kyurem-white",
+      "pokemonFormId": 10083,
+      "variants": {
+        "normal": {
+          "sourcePath": "0646/0002",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!276369635304275968>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0646/0002/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!276369635304275968>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 647,
+      "identifier": "keldeo-ordinary",
+      "pokemonFormId": 647,
+      "variants": {
+        "normal": {
+          "sourcePath": "0647",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0647/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!593113130213572610>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 647,
+      "identifier": "keldeo-resolute",
+      "pokemonFormId": 10084,
+      "variants": {
+        "normal": {
+          "sourcePath": "0647/0001",
+          "idleListed": false,
+          "walkListed": false,
+          "trackerCompletion": 0,
+          "credits": {
+            "primary": "",
+            "secondary": [],
+            "total": 0
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0647/0001/0001",
+          "idleListed": false,
+          "walkListed": false,
+          "trackerCompletion": 0,
+          "credits": {
+            "primary": "",
+            "secondary": [],
+            "total": 0
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 648,
+      "identifier": "meloetta-aria",
+      "pokemonFormId": 648,
+      "variants": {
+        "normal": {
+          "sourcePath": "0648",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 2,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [
+              "<@!417445868694667264>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0648/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 2,
+          "credits": {
+            "primary": "<@!593113130213572610>",
+            "secondary": [
+              "<@!544245909639397378>",
+              "<@!417445868694667264>"
+            ],
+            "total": 3
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 649,
+      "identifier": "genesect",
+      "pokemonFormId": 649,
+      "variants": {
+        "normal": {
+          "sourcePath": "0649",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!237286997645983744>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0649/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!237286997645983744>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 649,
+      "identifier": "genesect-douse",
+      "pokemonFormId": 10075,
+      "variants": {
+        "normal": {
+          "sourcePath": "0649/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!237286997645983744>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0649/0001/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!593113130213572610>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 649,
+      "identifier": "genesect-shock",
+      "pokemonFormId": 10076,
+      "variants": {
+        "normal": {
+          "sourcePath": "0649/0002",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!237286997645983744>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0649/0002/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!593113130213572610>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 649,
+      "identifier": "genesect-burn",
+      "pokemonFormId": 10077,
+      "variants": {
+        "normal": {
+          "sourcePath": "0649/0003",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!237286997645983744>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0649/0003/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!593113130213572610>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 649,
+      "identifier": "genesect-chill",
+      "pokemonFormId": 10078,
+      "variants": {
+        "normal": {
+          "sourcePath": "0649/0004",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!237286997645983744>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0649/0004/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "trackerCompletion": 1,
+          "credits": {
+            "primary": "<@!593113130213572610>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "visualReview": "pending",
+      "productionReady": false
+    }
+  ]
+}

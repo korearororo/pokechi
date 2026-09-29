@@ -1,0 +1,45 @@
+{
+  "pokeapiCommit": "89289e314ae20a34e8159a34a5fe646e656d6149",
+  "files": [
+    {
+      "file": "pokemon_species.csv",
+      "url": "https://raw.githubusercontent.com/PokeAPI/pokeapi/89289e314ae20a34e8159a34a5fe646e656d6149/data/v2/csv/pokemon_species.csv",
+      "sha256": "e66e2eeb25fd3836b0ebab6bf87bbf01960aa3c0555e2bac495fa8393c5e0c45"
+    },
+    {
+      "file": "pokemon.csv",
+      "url": "https://raw.githubusercontent.com/PokeAPI/pokeapi/89289e314ae20a34e8159a34a5fe646e656d6149/data/v2/csv/pokemon.csv",
+      "sha256": "16c81c33188b0eac403aa2f759fcbe9e42c611f722d263f5b5a6a5bff9f8ce6b"
+    },
+    {
+      "file": "pokemon_forms.csv",
+      "url": "https://raw.githubusercontent.com/PokeAPI/pokeapi/89289e314ae20a34e8159a34a5fe646e656d6149/data/v2/csv/pokemon_forms.csv",
+      "sha256": "99bf8f7ad4dc1f2e291357a090cef6a575623ec3cbf9030d0e33656e6e608ae2"
+    },
+    {
+      "file": "version_groups.csv",
+      "url": "https://raw.githubusercontent.com/PokeAPI/pokeapi/89289e314ae20a34e8159a34a5fe646e656d6149/data/v2/csv/version_groups.csv",
+      "sha256": "28da8d89d8eb4966941f81a9e62b3990510ed4d76dd774158246551a8e7707a7"
+    },
+    {
+      "file": "pokemon_species_names.csv",
+      "url": "https://raw.githubusercontent.com/PokeAPI/pokeapi/89289e314ae20a34e8159a34a5fe646e656d6149/data/v2/csv/pokemon_species_names.csv",
+      "sha256": "820cde17074cdb1c2b0595c997fb8f998e773bd5da3bb525dec85703c86c5fd9"
+    },
+    {
+      "file": "pokemon_form_names.csv",
+      "url": "https://raw.githubusercontent.com/PokeAPI/pokeapi/89289e314ae20a34e8159a34a5fe646e656d6149/data/v2/csv/pokemon_form_names.csv",
+      "sha256": "f496066d02fab12c18d10cce0af2f748d09cb7e296ecc784cc8682f8c4da8625"
+    },
+    {
+      "file": "pokemon_types.csv",
+      "url": "https://raw.githubusercontent.com/PokeAPI/pokeapi/89289e314ae20a34e8159a34a5fe646e656d6149/data/v2/csv/pokemon_types.csv",
+      "sha256": "f1fc4bfd657a034ea3bf6972423b10276424aa068577b304a78a08996425ba05"
+    },
+    {
+      "file": "pokemon_evolution.csv",
+      "url": "https://raw.githubusercontent.com/PokeAPI/pokeapi/89289e314ae20a34e8159a34a5fe646e656d6149/data/v2/csv/pokemon_evolution.csv",
+      "sha256": "e78be51c8805551fffccd5551a556e752e4a76ff1b52482b53b409dd3882e1dd"
+    }
+  ]
+}

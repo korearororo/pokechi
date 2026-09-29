@@ -1,0 +1,32 @@
+{
+  "5": {
+    "candidate-persistent": 175,
+    "excluded-temporary": 2,
+    "review-gender": 1,
+    "review-nonvisual": 0
+  },
+  "6": {
+    "candidate-persistent": 129,
+    "excluded-temporary": 52,
+    "review-gender": 0,
+    "review-nonvisual": 0
+  },
+  "7": {
+    "candidate-persistent": 203,
+    "excluded-temporary": 6,
+    "review-gender": 0,
+    "review-nonvisual": 6
+  },
+  "8": {
+    "candidate-persistent": 208,
+    "excluded-temporary": 41,
+    "review-gender": 0,
+    "review-nonvisual": 0
+  },
+  "9": {
+    "candidate-persistent": 147,
+    "excluded-temporary": 52,
+    "review-gender": 0,
+    "review-nonvisual": 0
+  }
+}

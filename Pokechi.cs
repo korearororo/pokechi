@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Drawing;
@@ -15,8 +15,8 @@ using Microsoft.Win32;
 [assembly: System.Reflection.AssemblyDescription("A desktop Pokemon companion that grows while you type")]
 [assembly: System.Reflection.AssemblyCompany("Pokechi Desktop")]
 [assembly: System.Reflection.AssemblyProduct("Pokechi Desktop")]
-[assembly: System.Reflection.AssemblyVersion("2.0.1.0")]
-[assembly: System.Reflection.AssemblyFileVersion("2.0.1.0")]
+[assembly: System.Reflection.AssemblyVersion("2.1.0.0")]
+[assembly: System.Reflection.AssemblyFileVersion("2.1.0.0")]
 
 namespace PokechiDesktop
 {
@@ -52,6 +52,8 @@ namespace PokechiDesktop
         public string ActivePath = "";
         public bool ActiveShiny;
         public bool HatchShiny;
+        public bool AutoReroll;
+        public bool AutoRerollPending;
         public readonly HashSet<string> DiscoveredKeys = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
         public readonly HashSet<string> ShinyKeys = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
         public readonly Dictionary<string, PokemonProgress> Progress = new Dictionary<string, PokemonProgress>(StringComparer.OrdinalIgnoreCase);
@@ -101,6 +103,8 @@ namespace PokechiDesktop
                         case "stage": state.Stage = (int)value; break;
                         case "activeShiny": state.ActiveShiny = value == 1; break;
                         case "hatchShiny": state.HatchShiny = value == 1; break;
+                        case "autoReroll": state.AutoReroll = value == 1; break;
+                        case "autoRerollPending": state.AutoRerollPending = value == 1; break;
                         case "xp": state.Xp = (int)value; break;
                         case "total": state.Total = value; break;
                         case "line": state.Line = (int)value; break;
@@ -166,6 +170,7 @@ namespace PokechiDesktop
                 "stage=" + Stage, "xp=" + Xp, "total=" + Total,
                 "activeKey=" + ActiveKey, "hatchKey=" + HatchKey, "activePath=" + ActivePath,
                 "activeShiny=" + (ActiveShiny ? 1 : 0), "hatchShiny=" + (HatchShiny ? 1 : 0),
+                "autoReroll=" + (AutoReroll ? 1 : 0), "autoRerollPending=" + (AutoRerollPending ? 1 : 0),
                 "canGain=" + CanGain, "discoveredKeys=" + string.Join(",", DiscoveredKeys),
                 "shinyKeys=" + string.Join(",", ShinyKeys),
                 "left=" + Left, "top=" + Top
@@ -324,6 +329,87 @@ namespace PokechiDesktop
         }
     }
 
+    internal sealed class PetActionButton : Button
+    {
+        private string glyph;
+        internal string Glyph { get { return glyph; } set { glyph = value; Invalidate(); } }
+        private bool hovered;
+        private bool pressed;
+
+        public PetActionButton(string glyph)
+        {
+            this.glyph = glyph;
+            SetStyle(ControlStyles.UserPaint | ControlStyles.AllPaintingInWmPaint | ControlStyles.OptimizedDoubleBuffer, true);
+            FlatStyle = FlatStyle.Flat;
+            FlatAppearance.BorderSize = 0;
+            Cursor = Cursors.Hand;
+            Size = new Size(24, 24);
+        }
+
+        protected override void OnMouseEnter(EventArgs e) { hovered = true; Invalidate(); base.OnMouseEnter(e); }
+        protected override void OnMouseLeave(EventArgs e) { hovered = false; Invalidate(); base.OnMouseLeave(e); }
+        protected override void OnMouseDown(MouseEventArgs e) { if (e.Button == MouseButtons.Left) pressed = true; Invalidate(); base.OnMouseDown(e); }
+        protected override void OnMouseUp(MouseEventArgs e) { pressed = false; Invalidate(); base.OnMouseUp(e); }
+        protected override void OnMouseCaptureChanged(EventArgs e) { pressed = false; Invalidate(); base.OnMouseCaptureChanged(e); }
+        protected override void OnKeyDown(KeyEventArgs e) { if (e.KeyCode == Keys.Space) pressed = true; Invalidate(); base.OnKeyDown(e); }
+        protected override void OnKeyUp(KeyEventArgs e) { pressed = false; Invalidate(); base.OnKeyUp(e); }
+        protected override void OnLostFocus(EventArgs e) { pressed = false; Invalidate(); base.OnLostFocus(e); }
+        protected override void OnPaint(PaintEventArgs e) { Draw(e.Graphics, ClientRectangle, glyph, hovered, pressed && (hovered || Focused), Enabled, Focused && ShowFocusCues); }
+
+        internal static void Draw(Graphics graphics, Rectangle bounds, string glyph, bool hovered, bool pressed, bool enabled, bool focused)
+        {
+            var saved = graphics.Save();
+            graphics.TranslateTransform(bounds.X, bounds.Y);
+            if (glyph.StartsWith("자동"))
+            {
+                bool on = glyph == "자동 ON";
+                using (var fill = new SolidBrush(!enabled ? Color.FromArgb(42, 49, 59) : on ? Color.FromArgb(33, 88, 87) : Color.FromArgb(34, 46, 63))) graphics.FillRectangle(fill, 0, 0, bounds.Width, bounds.Height);
+                using (var border = new Pen(hovered || on ? Color.FromArgb(143, 225, 201) : Color.FromArgb(113, 137, 160))) graphics.DrawRectangle(border, 0, 0, bounds.Width - 1, bounds.Height - 1);
+                using (var font = new Font("Malgun Gothic", 7f, FontStyle.Bold))
+                using (var autoInk = new SolidBrush(Color.White))
+                using (var format = new StringFormat { Alignment = StringAlignment.Center, LineAlignment = StringAlignment.Center })
+                    graphics.DrawString(glyph, font, autoInk, new RectangleF(1, pressed ? 1 : 0, bounds.Width - 2, bounds.Height - 1), format);
+                if (focused) ControlPaint.DrawFocusRectangle(graphics, new Rectangle(2, 2, bounds.Width - 4, bounds.Height - 4));
+                graphics.Restore(saved);
+                return;
+            }
+            graphics.ScaleTransform(bounds.Width / 24f, bounds.Height / 24f);
+            graphics.SmoothingMode = SmoothingMode.None;
+            Color top = !enabled ? Color.FromArgb(48, 55, 65) : pressed ? Color.FromArgb(32, 53, 72) : hovered ? Color.FromArgb(89, 128, 154) : Color.FromArgb(65, 87, 112);
+            using (var background = new SolidBrush(Color.FromArgb(20, 29, 42))) graphics.FillRectangle(background, 0, 0, 24, 24);
+            using (var fill = new LinearGradientBrush(new Rectangle(1, 1, 22, 22), top, Color.FromArgb(27, 38, 54), 90f)) graphics.FillRectangle(fill, 1, 1, 22, 22);
+            using (var border = new Pen(enabled && hovered ? Color.FromArgb(178, 222, 236) : Color.FromArgb(113, 137, 160))) graphics.DrawRectangle(border, 1, 1, 21, 21);
+            using (var shine = new Pen(Color.FromArgb(pressed ? 45 : 115, 220, 239, 255))) graphics.DrawLine(shine, 3, 3, 20, 3);
+            if (pressed) graphics.TranslateTransform(0, 1);
+            Color ink = enabled ? Color.FromArgb(240, 248, 255) : Color.FromArgb(118, 128, 139);
+            if (glyph == "ball")
+            {
+                graphics.SmoothingMode = SmoothingMode.AntiAlias;
+                using (var red = new SolidBrush(enabled ? Color.FromArgb(239, 91, 97) : Color.FromArgb(124, 106, 111)))
+                using (var white = new SolidBrush(ink))
+                using (var dark = new Pen(Color.FromArgb(22, 30, 42), 1.5f))
+                {
+                    graphics.FillPie(red, 5, 5, 14, 14, 180, 180);
+                    graphics.FillPie(white, 5, 5, 14, 14, 0, 180);
+                    graphics.DrawEllipse(dark, 5, 5, 14, 14);
+                    graphics.DrawLine(dark, 5, 12, 19, 12);
+                    graphics.FillEllipse(white, 10, 10, 4, 4);
+                    graphics.DrawEllipse(dark, 10, 10, 4, 4);
+                }
+            }
+            else
+            {
+                using (var brush = new SolidBrush(ink))
+                {
+                    graphics.FillRectangle(brush, 7, 11, 10, 2);
+                    if (glyph == "+") graphics.FillRectangle(brush, 11, 7, 2, 10);
+                }
+            }
+            if (focused) ControlPaint.DrawFocusRectangle(graphics, new Rectangle(3, 3, 18, 18), ink, Color.FromArgb(27, 38, 54));
+            graphics.Restore(saved);
+        }
+    }
+
     internal sealed class PetWindow : Form
     {
         private readonly string basePath = AppDomain.CurrentDomain.BaseDirectory;
@@ -347,12 +433,21 @@ namespace PokechiDesktop
         private DateTime walkAgainAt;
         private bool isIdle;
         private ShinySparkles shinySparkles;
-        private static readonly Rectangle newPokemonButtonBounds = new Rectangle(182, 13, 19, 19);
-        private static readonly Rectangle dexButtonBounds = new Rectangle(207, 13, 19, 19);
-        private static readonly Rectangle minimizeButtonBounds = new Rectangle(232, 13, 19, 19);
+        private static readonly Rectangle newPokemonButtonBounds = new Rectangle(178, 10, 24, 24);
+        private static readonly Rectangle dexButtonBounds = new Rectangle(203, 10, 24, 24);
+        private static readonly Rectangle minimizeButtonBounds = new Rectangle(228, 10, 24, 24);
+        private readonly ToolTip actionToolTip = new ToolTip();
+        private PetActionButton autoRerollButton;
+        private DateTime? autoRerollAt;
+        private bool choosingNewPokemon;
+        internal const int AutoRerollDelaySeconds = 5;
 
-        public PetWindow()
+        public PetWindow() : this(AppDomain.CurrentDomain.BaseDirectory, Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData), "Pokechi", "state.txt"), true) { }
+
+        internal PetWindow(string assetRoot, string savePath, bool enableKeyboard)
         {
+            basePath = assetRoot;
+            statePath = savePath;
             catalog = new PokemonCatalog(basePath);
             state = PetState.Load(statePath, catalog);
             LoadCardThemes();
@@ -373,6 +468,14 @@ namespace PokechiDesktop
             sprite.SizeMode = PictureBoxSizeMode.Zoom;
             sprite.BackColor = Color.Transparent;
             Controls.Add(sprite);
+            AddActionButton(newPokemonButtonBounds, "+", "새 포켓몬", ResetPokemon);
+            AddActionButton(dexButtonBounds, "ball", "도감 열기", ShowPokedex);
+            AddActionButton(minimizeButtonBounds, "−", "최소화", HideToTray);
+            autoRerollButton = new PetActionButton("자동 OFF") { Bounds = new Rectangle(182, 36, 66, 17), TabIndex = 4 };
+            autoRerollButton.Click += delegate { ToggleAutoReroll(); };
+            Controls.Add(autoRerollButton);
+            UpdateAutoRerollButton();
+            if (state.AutoRerollPending) ScheduleAutoReroll(DateTime.UtcNow);
 
             MouseDown += BeginDrag;
             MouseMove += MoveDrag;
@@ -402,14 +505,17 @@ namespace PokechiDesktop
             tray.MouseClick += delegate(object sender, MouseEventArgs e) { if (e.Button == MouseButtons.Left) RestoreWindow(); };
 
             saveTimer.Interval = 1000;
-            saveTimer.Tick += delegate { if (dirty) SaveState(); };
+            saveTimer.Tick += delegate { ProcessAutoReroll(DateTime.UtcNow); if (dirty) SaveState(); };
             saveTimer.Start();
             walkTimer.Interval = 45;
             walkTimer.Tick += delegate { WalkStep(); };
             walkTimer.Start();
             UpdateSprite();
-            keyboard = new KeyboardHook();
-            keyboard.Typed += OnTyped;
+            if (enableKeyboard)
+            {
+                keyboard = new KeyboardHook();
+                keyboard.Typed += OnTyped;
+            }
         }
 
         protected override void OnPaint(PaintEventArgs e)
@@ -457,12 +563,15 @@ namespace PokechiDesktop
             using (var shinyGold = new SolidBrush(Color.FromArgb(255, 219, 93)))
             using (var gray = new SolidBrush(Color.FromArgb(174, 188, 211)))
             {
-                graphics.DrawString(name, title, shiny ? shinyGold : white, new RectangleF(19, 11, 160, 25), new StringFormat { FormatFlags = StringFormatFlags.NoWrap, Trimming = StringTrimming.EllipsisCharacter });
-                graphics.DrawString(stageText + "   ·   누적 타이핑 " + total.ToString("N0"), small, gray, 20, 38);
+                using (var format = new StringFormat { FormatFlags = StringFormatFlags.NoWrap, Trimming = StringTrimming.EllipsisCharacter })
+                    graphics.DrawString(name, title, shiny ? shinyGold : white, new RectangleF(19, 11, 156, 25), format);
+                using (var format = new StringFormat { FormatFlags = StringFormatFlags.NoWrap, Trimming = StringTrimming.EllipsisCharacter })
+                    graphics.DrawString(stageText + " · 누적 " + total.ToString("N0"), small, gray, new RectangleF(20, 38, 159, 16), format);
             }
             DrawPixelButton(graphics, newPokemonButtonBounds, "+");
             DrawPokedexButton(graphics, dexButtonBounds);
             DrawPixelButton(graphics, minimizeButtonBounds, "−");
+            PetActionButton.Draw(graphics, new Rectangle(182, 36, 66, 17), "자동 OFF", false, false, true, false);
             var bar = new Rectangle(20, 55, 218, 9);
             using (var track = new SolidBrush(Color.FromArgb(255, 8, 11, 19))) graphics.FillRectangle(track, bar);
             using (var pen = new Pen(Color.FromArgb(255, 69, 80, 105))) graphics.DrawRectangle(pen, bar);
@@ -478,14 +587,15 @@ namespace PokechiDesktop
 
         private static void DrawPixelButton(Graphics graphics, Rectangle bounds, string glyph)
         {
-            using (var bg = new SolidBrush(Color.FromArgb(255, 34, 42, 61))) graphics.FillRectangle(bg, bounds);
-            using (var pen = new Pen(Color.FromArgb(255, 91, 105, 137))) graphics.DrawRectangle(pen, bounds);
-            using (var font = new Font("Malgun Gothic", 9f, FontStyle.Bold))
-            using (var brush = new SolidBrush(Color.FromArgb(225, 234, 244)))
-            {
-                var format = new StringFormat { Alignment = StringAlignment.Center, LineAlignment = StringAlignment.Center };
-                graphics.DrawString(glyph, font, brush, bounds, format);
-            }
+            PetActionButton.Draw(graphics, bounds, glyph, false, false, true, false);
+        }
+
+        private void AddActionButton(Rectangle bounds, string glyph, string label, Action action)
+        {
+            var button = new PetActionButton(glyph) { Bounds = bounds, AccessibleName = label, AccessibleDescription = label, TabIndex = Controls.Count };
+            button.Click += delegate { action(); };
+            actionToolTip.SetToolTip(button, label);
+            Controls.Add(button);
         }
 
         private void LoadCardThemes()
@@ -506,33 +616,7 @@ namespace PokechiDesktop
 
         private static void DrawPokedexButton(Graphics graphics, Rectangle bounds)
         {
-            DrawPixelButton(graphics, bounds, "");
-            SmoothingMode previous = graphics.SmoothingMode;
-            graphics.SmoothingMode = SmoothingMode.AntiAlias;
-            var ball = new Rectangle(bounds.X + 2, bounds.Y + 2, 15, 15);
-            using (var red = new SolidBrush(Color.FromArgb(235, 70, 74)))
-            using (var white = new SolidBrush(Color.FromArgb(245, 246, 249)))
-            using (var dark = new SolidBrush(Color.FromArgb(19, 25, 36)))
-            using (var outline = new Pen(Color.FromArgb(19, 25, 36), 1.4f))
-            using (var band = new Pen(Color.FromArgb(19, 25, 36), 2f))
-            {
-                graphics.FillPie(red, ball, 180, 180);
-                graphics.FillPie(white, ball, 0, 180);
-                graphics.DrawEllipse(outline, ball);
-                graphics.DrawLine(band, ball.X + 1, ball.Y + 7, ball.Right - 2, ball.Y + 7);
-                graphics.FillEllipse(dark, ball.X + 5, ball.Y + 5, 5, 5);
-                graphics.FillEllipse(white, ball.X + 6, ball.Y + 6, 3, 3);
-            }
-            graphics.SmoothingMode = previous;
-        }
-
-        protected override void OnMouseClick(MouseEventArgs e)
-        {
-            base.OnMouseClick(e);
-            if (e.Button != MouseButtons.Left) return;
-            if (newPokemonButtonBounds.Contains(e.Location)) ResetPokemon();
-            else if (dexButtonBounds.Contains(e.Location)) ShowPokedex();
-            else if (minimizeButtonBounds.Contains(e.Location)) HideToTray();
+            PetActionButton.Draw(graphics, bounds, "ball", false, false, true, false);
         }
 
         private void OnTyped()
@@ -552,6 +636,7 @@ namespace PokechiDesktop
                     state.Xp = 0;
                     state.DiscoveredKeys.Add(state.ActiveKey);
                     if (state.ActiveShiny) state.ShinyKeys.Add(state.ActiveKey);
+                    ScheduleAutoReroll(DateTime.UtcNow);
                     UpdateSprite();
                     if (pokedex != null && !pokedex.IsDisposed) pokedex.RefreshDiscoveries();
                     tray.ShowBalloonTip(2200, "Pokechi", (state.ActiveShiny ? "이로치 " : "") + catalog.Get(state.ActiveKey).Name + (hatched ? "가 부화했어요!" : "로 진화했어요!"), ToolTipIcon.Info);
@@ -634,8 +719,19 @@ namespace PokechiDesktop
                 MessageBox.Show("도감의 포켓몬을 모두 발견했습니다!", "Pokechi", MessageBoxButtons.OK, MessageBoxIcon.Information);
                 return;
             }
-            if (MessageBox.Show("현재 포켓몬은 보관하고 새로운 몬스터볼을 받을까요?\n이미 발견한 포켓몬은 다시 나오지 않습니다.", "Pokechi", MessageBoxButtons.YesNo, MessageBoxIcon.Question) != DialogResult.Yes) return;
+            choosingNewPokemon = true;
+            DialogResult choice;
+            try { choice = MessageBox.Show(this, "현재 포켓몬은 보관하고 새로운 몬스터볼을 받을까요?\n이미 발견한 포켓몬은 다시 나오지 않습니다.", "Pokechi", MessageBoxButtons.YesNo, MessageBoxIcon.Question); }
+            finally { choosingNewPokemon = false; }
+            if (choice != DialogResult.Yes) return;
             RememberProgress();
+            if (!TrySaveState()) return;
+            StartNextPokemon(next);
+        }
+
+        private void StartNextPokemon(PokemonSpecies next)
+        {
+            CancelAutoReroll();
             state.Stage = 0;
             state.Xp = 0;
             state.ActiveKey = "";
@@ -647,6 +743,55 @@ namespace PokechiDesktop
             dirty = true;
             UpdateSprite();
             SaveState();
+        }
+
+        private bool IsGrowthComplete()
+        {
+            var path = catalog.GetPath(state.ActivePath);
+            return state.Stage > 0 && state.CanGain != 0 && path != null && state.Stage >= path.Keys.Length;
+        }
+
+        private void ScheduleAutoReroll(DateTime now)
+        {
+            state.AutoRerollPending = state.AutoReroll && IsGrowthComplete();
+            autoRerollAt = state.AutoRerollPending ? (DateTime?)now.AddSeconds(AutoRerollDelaySeconds) : null;
+            dirty = true;
+        }
+
+        private void CancelAutoReroll()
+        {
+            state.AutoRerollPending = false;
+            autoRerollAt = null;
+            dirty = true;
+        }
+
+        private void ToggleAutoReroll()
+        {
+            state.AutoReroll = !state.AutoReroll;
+            if (state.AutoReroll) ScheduleAutoReroll(DateTime.UtcNow); else CancelAutoReroll();
+            UpdateAutoRerollButton();
+            SaveState();
+        }
+
+        private void UpdateAutoRerollButton()
+        {
+            autoRerollButton.Glyph = state.AutoReroll ? "자동 ON" : "자동 OFF";
+            autoRerollButton.AccessibleName = "자동 리롤 " + (state.AutoReroll ? "켜짐" : "꺼짐");
+            autoRerollButton.AccessibleDescription = "성장 완료 후 5초 뒤 새 알 받기. 도감에서 다시 꺼낸 포켓몬은 유지합니다.";
+            actionToolTip.SetToolTip(autoRerollButton, autoRerollButton.AccessibleName + " · 성장 완료 후 5초 뒤 새 알");
+        }
+
+        internal void ProcessAutoReroll(DateTime now)
+        {
+            if (!state.AutoReroll || !state.AutoRerollPending || !autoRerollAt.HasValue || now < autoRerollAt.Value) return;
+            if (choosingNewPokemon || (pokedex != null && !pokedex.IsDisposed && pokedex.Visible)) return;
+            if (!IsGrowthComplete()) { CancelAutoReroll(); return; }
+            // Save discovery, shiny and path progress before choosing the next egg.
+            RememberProgress();
+            if (!TrySaveState()) return;
+            var next = catalog.Draw(state.DiscoveredKeys);
+            if (next == null) { CancelAutoReroll(); SaveState(); return; }
+            StartNextPokemon(next);
         }
 
         private void ToggleVisible() { if (!Visible || WindowState == FormWindowState.Minimized) RestoreWindow(); else Hide(); }
@@ -690,6 +835,7 @@ namespace PokechiDesktop
         private void SelectPokemonFromPokedex(string key, bool shiny)
         {
             if (!state.DiscoveredKeys.Contains(key)) return;
+            CancelAutoReroll();
             RememberProgress();
             EvolutionPath path = null;
             PokemonProgress progress = null;
@@ -731,14 +877,20 @@ namespace PokechiDesktop
 
         private void SaveState()
         {
+            TrySaveState();
+        }
+
+        private bool TrySaveState()
+        {
             state.Left = Left; state.Top = Top;
-            try { state.Save(statePath); dirty = false; } catch { }
+            try { state.Save(statePath); dirty = false; return true; } catch { return false; }
         }
 
         protected override void OnFormClosing(FormClosingEventArgs e)
         {
             saveTimer.Stop();
             walkTimer.Stop();
+            actionToolTip.Dispose();
             SaveState();
             if (keyboard != null) keyboard.Dispose();
             if (pokedex != null && !pokedex.IsDisposed) pokedex.Close();
