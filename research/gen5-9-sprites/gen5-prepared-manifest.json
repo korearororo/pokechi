@@ -4,9 +4,9 @@
     "idle": "front (PMD row0)",
     "walk": "right (PMD row2), explicit readability overrides in gen5-direction-overrides.json"
   },
-  "exported": 162,
-  "authoredApproved": 5,
-  "incomplete": 14,
+  "exported": 163,
+  "authoredApproved": 6,
+  "incomplete": 13,
   "entries": [
     {
       "identifier": "victini",
@@ -3247,7 +3247,77 @@
     },
     {
       "identifier": "throh",
-      "status": "incomplete-source",
+      "number": 538,
+      "status": "exported-for-review",
+      "sourceType": "authored-approved",
+      "acceptance": "authored/gen5/throh/native-review/acceptance.json",
+      "outputs": {
+        "normal_idle": {
+          "file": "prepared/gen5/throh/normal_idle.gif",
+          "sha256": "a2d3f37b61f7adbaf692fc16701d768ce9ab1b57978fbfe7c14598096a7701f0",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 1000,
+          "durationsMs": [
+            250,
+            250,
+            250,
+            250
+          ]
+        },
+        "normal_walk": {
+          "file": "prepared/gen5/throh/normal_walk.gif",
+          "sha256": "fda0d236670b44e441f09e76529c4fa0b28faf28b516a1533878fded3b97e949",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 480,
+          "durationsMs": [
+            120,
+            120,
+            120,
+            120
+          ]
+        },
+        "shiny_idle": {
+          "file": "prepared/gen5/throh/shiny_idle.gif",
+          "sha256": "726b18ec34bc9193fe31075129df62233ba5e94123182f5e0450192d0cdfcb8a",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 1000,
+          "durationsMs": [
+            250,
+            250,
+            250,
+            250
+          ]
+        },
+        "shiny_walk": {
+          "file": "prepared/gen5/throh/shiny_walk.gif",
+          "sha256": "6976eff68d08210c1bf80287d7b7ec069b243139e390414f05fd189af590575c",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 480,
+          "durationsMs": [
+            120,
+            120,
+            120,
+            120
+          ]
+        }
+      },
+      "visualReview": "approved-authored-hashes",
       "productionReady": false
     },
     {

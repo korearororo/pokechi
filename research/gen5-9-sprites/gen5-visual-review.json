@@ -1,5 +1,5 @@
 {
-  "scope": "Original157 first-frame layouts with per-entry detailed reviews, plus5 hash-approved authored appearances; generation release still incomplete.",
+  "scope": "Original157 first-frame layouts with per-entry detailed reviews, plus6 hash-approved authored appearances; generation release still incomplete.",
   "reviewedAt": "2026-09-29",
   "entries": [
     {
@@ -1984,6 +1984,19 @@
       "allFramesStaticReview": "reviewed16frames",
       "fullMotionReview": "reviewed-native-and-enlarged-with-left-mirror",
       "acceptance": "authored/gen5/bouffalant/native-review/acceptance.json",
+      "productionReady": false
+    },
+    {
+      "identifier": "throh",
+      "sourceHashes": {
+        "normal_idle": "a2d3f37b61f7adbaf692fc16701d768ce9ab1b57978fbfe7c14598096a7701f0",
+        "normal_walk": "fda0d236670b44e441f09e76529c4fa0b28faf28b516a1533878fded3b97e949",
+        "shiny_idle": "726b18ec34bc9193fe31075129df62233ba5e94123182f5e0450192d0cdfcb8a",
+        "shiny_walk": "6976eff68d08210c1bf80287d7b7ec069b243139e390414f05fd189af590575c"
+      },
+      "allFramesStaticReview": "reviewed16frames",
+      "fullMotionReview": "reviewed-native-and-enlarged-with-left-mirror",
+      "acceptance": "authored/gen5/throh/native-review/acceptance.json",
       "productionReady": false
     }
   ],

@@ -1,0 +1,34 @@
+{
+  "identifier": "throh",
+  "status": "accepted-for-generation-integration",
+  "reviewer": "Codex",
+  "reviewedAt": "2026-09-29",
+  "files": {
+    "normal_idle": {
+      "path": "authored/gen5/throh/native-review/normal_idle.gif",
+      "sha256": "a2d3f37b61f7adbaf692fc16701d768ce9ab1b57978fbfe7c14598096a7701f0"
+    },
+    "normal_walk": {
+      "path": "authored/gen5/throh/native-review/normal_walk.gif",
+      "sha256": "fda0d236670b44e441f09e76529c4fa0b28faf28b516a1533878fded3b97e949"
+    },
+    "shiny_idle": {
+      "path": "authored/gen5/throh/native-review/shiny_idle.gif",
+      "sha256": "726b18ec34bc9193fe31075129df62233ba5e94123182f5e0450192d0cdfcb8a"
+    },
+    "shiny_walk": {
+      "path": "authored/gen5/throh/native-review/shiny_walk.gif",
+      "sha256": "6976eff68d08210c1bf80287d7b7ec069b243139e390414f05fd189af590575c"
+    }
+  },
+  "checks": [
+    "all16 decoded frames visually inspected",
+    "normal and shiny colors compared with reference",
+    "articulated bipedal walk poses",
+    "front idle and right walk",
+    "actual50px/150px PixelPictureBox playback",
+    "left walk via FlipHorizontal",
+    "independent bounds alpha timing loop and distinct-pose checks"
+  ],
+  "scope": "Single authored appearance accepted; generation-wide review and app integration pending."
+}

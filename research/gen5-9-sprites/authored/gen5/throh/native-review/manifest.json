@@ -1,0 +1,113 @@
+{
+  "identifier": "throh",
+  "source": "sheet-v1.png",
+  "sourceSha256": "dd85f54be45cefa73e5d6a200b71e901ca3996f01e61400495e1624228888837",
+  "size": [
+    50,
+    50
+  ],
+  "alphaThreshold": 128,
+  "paletteColorsPerVariant": 255,
+  "sourceContentRows": [
+    [
+      28,
+      260
+    ],
+    [
+      296,
+      544
+    ],
+    [
+      587,
+      821
+    ],
+    [
+      854,
+      1098
+    ]
+  ],
+  "sourceRowBoundaries": [
+    0,
+    278,
+    565,
+    837,
+    1122
+  ],
+  "footBaseline": 48,
+  "dither": false,
+  "productionReady": false,
+  "animations": {
+    "normal_idle": {
+      "file": "authored/gen5/throh/native-review/normal_idle.gif",
+      "sha256": "a2d3f37b61f7adbaf692fc16701d768ce9ab1b57978fbfe7c14598096a7701f0",
+      "frames": 4,
+      "durationMs": 1000,
+      "distinctFrames": 4,
+      "partialAlphaPixelsBeforeGif": [
+        864,
+        893,
+        826,
+        894
+      ],
+      "meanChannelQuantizationError": 1.168,
+      "maxChannelQuantizationError": 24,
+      "review": "pending"
+    },
+    "normal_walk": {
+      "file": "authored/gen5/throh/native-review/normal_walk.gif",
+      "sha256": "fda0d236670b44e441f09e76529c4fa0b28faf28b516a1533878fded3b97e949",
+      "frames": 4,
+      "durationMs": 480,
+      "distinctFrames": 4,
+      "partialAlphaPixelsBeforeGif": [
+        790,
+        804,
+        721,
+        750
+      ],
+      "meanChannelQuantizationError": 0.96,
+      "maxChannelQuantizationError": 24,
+      "review": "pending"
+    },
+    "shiny_idle": {
+      "file": "authored/gen5/throh/native-review/shiny_idle.gif",
+      "sha256": "726b18ec34bc9193fe31075129df62233ba5e94123182f5e0450192d0cdfcb8a",
+      "frames": 4,
+      "durationMs": 1000,
+      "distinctFrames": 4,
+      "partialAlphaPixelsBeforeGif": [
+        884,
+        912,
+        859,
+        920
+      ],
+      "meanChannelQuantizationError": 1.194,
+      "maxChannelQuantizationError": 37,
+      "review": "pending"
+    },
+    "shiny_walk": {
+      "file": "authored/gen5/throh/native-review/shiny_walk.gif",
+      "sha256": "6976eff68d08210c1bf80287d7b7ec069b243139e390414f05fd189af590575c",
+      "frames": 4,
+      "durationMs": 480,
+      "distinctFrames": 4,
+      "partialAlphaPixelsBeforeGif": [
+        802,
+        805,
+        710,
+        743
+      ],
+      "meanChannelQuantizationError": 1.024,
+      "maxChannelQuantizationError": 39,
+      "review": "pending"
+    }
+  },
+  "sourceColumnBoundaries": [
+    0,
+    352,
+    702,
+    1047,
+    1402
+  ],
+  "sampleCellSize": 372.75
+}
