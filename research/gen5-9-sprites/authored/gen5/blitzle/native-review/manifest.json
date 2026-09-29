@@ -1,0 +1,105 @@
+{
+  "identifier": "blitzle",
+  "source": "sheet-v2.png",
+  "sourceSha256": "7e0dd73b95c06adf44430c451aca7e310594559be04c7cb7ff55c31002413f29",
+  "size": [
+    50,
+    50
+  ],
+  "alphaThreshold": 128,
+  "paletteColorsPerVariant": 255,
+  "sourceContentRows": [
+    [
+      38,
+      299
+    ],
+    [
+      335,
+      593
+    ],
+    [
+      644,
+      905
+    ],
+    [
+      940,
+      1198
+    ]
+  ],
+  "sourceRowBoundaries": [
+    0,
+    317,
+    618,
+    922,
+    1254
+  ],
+  "footBaseline": 48,
+  "dither": false,
+  "productionReady": false,
+  "animations": {
+    "normal_idle": {
+      "file": "authored/gen5/blitzle/native-review/normal_idle.gif",
+      "sha256": "0867d705a8133ba1364efcffa00ac0ca2cdc23044eccf9d34d1bc221899018ea",
+      "frames": 4,
+      "durationMs": 1000,
+      "distinctFrames": 4,
+      "partialAlphaPixelsBeforeGif": [
+        677,
+        694,
+        701,
+        693
+      ],
+      "meanChannelQuantizationError": 0.744,
+      "maxChannelQuantizationError": 70,
+      "review": "pending"
+    },
+    "normal_walk": {
+      "file": "authored/gen5/blitzle/native-review/normal_walk.gif",
+      "sha256": "28b929eb8a1a8cc4eca87acb79405f7bafa9f088c618a39d03e3dfc6c5052bfa",
+      "frames": 4,
+      "durationMs": 480,
+      "distinctFrames": 4,
+      "partialAlphaPixelsBeforeGif": [
+        960,
+        952,
+        1016,
+        1015
+      ],
+      "meanChannelQuantizationError": 0.659,
+      "maxChannelQuantizationError": 88,
+      "review": "pending"
+    },
+    "shiny_idle": {
+      "file": "authored/gen5/blitzle/native-review/shiny_idle.gif",
+      "sha256": "79897683e383d9865274d0670ae514274373bbeec34ea3e2d9c0cb9a4994a565",
+      "frames": 4,
+      "durationMs": 1000,
+      "distinctFrames": 4,
+      "partialAlphaPixelsBeforeGif": [
+        727,
+        694,
+        719,
+        702
+      ],
+      "meanChannelQuantizationError": 1.313,
+      "maxChannelQuantizationError": 72,
+      "review": "pending"
+    },
+    "shiny_walk": {
+      "file": "authored/gen5/blitzle/native-review/shiny_walk.gif",
+      "sha256": "923944448aa939e134a3376a27f653d820abdeb96aaa68b952de3d4c57e18b65",
+      "frames": 4,
+      "durationMs": 480,
+      "distinctFrames": 4,
+      "partialAlphaPixelsBeforeGif": [
+        1008,
+        997,
+        1045,
+        1033
+      ],
+      "meanChannelQuantizationError": 1.095,
+      "maxChannelQuantizationError": 38,
+      "review": "pending"
+    }
+  }
+}

@@ -81,3 +81,9 @@
 - 원본3638프레임과628GIF의 픽셀·팔레트·알파·순서·상대 움직임·루프·크기·시간 비교 통과. 첫 프레임 검수10장 확인. 전체 움직임 검수와19모습 보완은 남아 있다.
 - 내장 image_gen으로 줄뮤마 실제 걷기 시트2회 제작·실제50px/150px 표시/프레임 전환 검수. 최종 자산 규격과 윤곽 보정 전이라 누락 수에서 제외하지 않았다. 바오키 요청은 출력 안전 검사 거부로 결과 없음.
 - 상세: research/gen5-9-sprites/FORM_SCOPE.md, authored/gen5/blitzle/REVIEW.md. 재현: CollectGen5Forms.py → PrepareGen5Sprites.py → VerifyPreparedSprites.py, 시각 검수 SpriteReview.cs.
+
+### 줄뮤마 GIF 변환 검증
+
+- 제작 시트에서50px GIF4개/16프레임 추출. 행 간격 차이로 생긴 경계 잘림을 수정하고 행별 발 기준선을 통일했다. 원본 및 변환 오차 기록 보존.
+- PackageAuthoredSprite.py 및 별도 VerifyAuthoredSprite.py 추가. 프레임 여백·해시·이진 알파·서로 다른 자세·루프·시간 검사 통과. SpriteReview 빌드 및 실제50px/150px 표시 확인, 검수 창 종료.
+- 전체 미술 검수 전이므로5세대 미완성19모습 집계와 앱 연결 상태 유지. 현재 실행 앱은1~4세대다.

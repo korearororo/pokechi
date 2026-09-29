@@ -17,7 +17,7 @@ namespace PokechiDesktop
         private int frame;
         private bool paused;
 
-        private SpriteReview(string root)
+        private SpriteReview(string root, string authoredReview)
         {
             Text = "Pokechi 5세대 자산 검수 — 미출시";
             ClientSize = new Size(900, 620);
@@ -25,9 +25,11 @@ namespace PokechiDesktop
             ForeColor = Color.White;
             DoubleBuffered = true;
             folders = Directory.GetDirectories(Path.Combine(root, "research", "gen5-9-sprites", "prepared", "gen5")).OrderBy(x => Path.GetFileName(x)).ToArray();
+            if (!string.IsNullOrEmpty(authoredReview))
+                folders = new[] { Path.Combine(root, "research", "gen5-9-sprites", "authored", "gen5", authoredReview, "native-review") }.Concat(folders).ToArray();
             selection.DropDownStyle = ComboBoxStyle.DropDownList;
             selection.Bounds = new Rectangle(20, 15, 300, 28);
-            selection.Items.AddRange(folders.Select(Path.GetFileName).ToArray());
+            selection.Items.AddRange(folders.Select(x => Path.GetFileName(x) == "native-review" ? authoredReview + " (제작본)" : Path.GetFileName(x)).ToArray());
             selection.AccessibleName = "검수할 포켓몬";
             selection.SelectedIndexChanged += delegate { LoadSelected(); };
             Controls.Add(selection);
@@ -90,11 +92,11 @@ namespace PokechiDesktop
         }
 
         [STAThread]
-        private static void Main()
+        private static void Main(string[] args)
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new SpriteReview(Directory.GetCurrentDirectory()));
+            Application.Run(new SpriteReview(Directory.GetCurrentDirectory(), args.Length > 0 ? args[0] : null));
         }
     }
 }
