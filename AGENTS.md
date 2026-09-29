@@ -1,0 +1,48 @@
+# Pokechi 작업 가이드
+
+이 문서는 이 저장소에서 작업하는 AI 코딩 에이전트를 위한 지침이다. 사용자와의 대화는 한국어로 진행한다. 변경 전에 관련 코드를 읽고, 기존 사용자 데이터와 무관한 작업물은 보존한다.
+
+## 현재 제품 범위
+
+- Pokechi Desktop 2.0.1은 Windows용 독립 WinForms 앱이다. VS Code 확장이나 Electron 프로젝트가 아니다.
+- 현재 앱에 연결된 도감은 1~4세대, 553개 모습(전국도감 번호 493종)이다. 5~9세대 자료는 `research/gen5-9-sprites/`에 수집했지만 앱과 설치 파일에는 아직 연결되지 않았다.
+- 전역 키보드 훅은 타이핑 키의 횟수만 센다. 문자 내용·키 이름·입력 대상 앱을 기록하거나 전송하는 기능을 추가하지 않는다.
+- 포켓몬 선택은 미발견 모습 우선, 미진화체/단일 진화 포켓몬 → 1차 진화체 → 최종 진화체 순서다. 일반 후보와 희귀 후보가 함께 남아 있을 때 희귀 그룹 확률은 2%, 새 알의 이로치 확률은 1/128이다. 변경 요청이 없다면 이 규칙을 유지한다.
+
+## 주요 파일
+
+- `Pokechi.cs`: 앱 진입점, 저장 상태, 키보드 훅, 펫 창, 도감 창, 파티클과 UI.
+- `PokemonCatalog.cs`: 종·진화 데이터 로딩, 스프라이트 경로, 뽑기와 이로치 확률.
+- `assets/pokemon-data.js`, `assets/pokemon-evolutions.js`, `assets/pokemon-names-ko.csv`: 현재 도감 데이터. 데이터 형식은 `PokemonCatalog`의 파서에 의존한다.
+- `assets/pokemon/`: 실제 앱에서 사용하는 1~4세대 일반/이로치 대기·걷기 GIF. `assets/generation-themes/`는 카드 테마 이미지.
+- `Installer.cs`: 사용자별 Windows 설치/제거 프로그램.
+- `build.ps1`, `run.ps1`: 빌드·실행 진입점. `run.ps1`은 `dist/Pokechi.exe`가 이미 있으면 다시 빌드하지 않는다.
+- `tests/CatalogTests.cs`: 도감, 확률, 저장 호환성, 도감 UI 등의 회귀 테스트.
+- `research/gen5-9-sprites/`: 후속 세대 자산 조사·원본·보완본. 현황은 `SUMMARY.md`, `AVAILABILITY.md`, `completed-17/README.md`를 읽는다.
+
+## 다른 Windows PC에서 이어서 작업하기
+
+1. `git clone https://github.com/korearororo/pokechi.git`으로 저장소를 받는다.
+2. PowerShell에서 저장소 폴더로 이동해 `powershell -ExecutionPolicy Bypass -File .\build.ps1`을 실행한다. `build.ps1`은 `C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe`를 사용하므로 이 컴파일러가 있는 Windows 환경이 필요하다. 현재 빌드에는 Node.js 또는 .NET SDK가 필요 없다.
+3. 앱을 실행하려면 `run.cmd`를 열거나 `powershell -ExecutionPolicy Bypass -File .\run.ps1`을 실행한다. 코드·자산 변경 후에는 `run.ps1`만 호출하지 말고 먼저 `build.ps1`을 다시 실행한다.
+4. 빌드 결과는 `dist/Pokechi.exe`, `Pokechi-Windows.zip`, `Pokechi-Setup.exe`다. 이 파일들은 Git에 포함되지 않으며 새 PC에서 다시 생성한다.
+
+회귀 테스트(저장소 루트에서 PowerShell):
+
+```powershell
+& 'C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe' /nologo /codepage:65001 /target:exe /main:PokechiDesktop.Tests /out:tests\CatalogTests.exe /reference:System.dll /reference:System.Core.dll /reference:System.Drawing.dll /reference:System.Windows.Forms.dll Pokechi.cs PokemonCatalog.cs tests\CatalogTests.cs
+if ($LASTEXITCODE -ne 0) { throw 'Test compilation failed' }
+& .\tests\CatalogTests.exe
+if ($LASTEXITCODE -ne 0) { throw 'Tests failed' }
+```
+
+WinForms UI 테스트가 포함되어 있으므로 Windows 데스크톱 세션에서 실행한다. 화면 배치·애니메이션 변경은 자동 테스트 외에 실제 앱에서 확인한다.
+
+## 상태, 배포 및 안전
+
+- 사용자 성장 기록은 저장소 밖의 `%APPDATA%\Pokechi\state.txt`에 있다. 클론하거나 빌드해도 기존 PC의 플레이 상태가 새 PC로 자동 복사되지 않는다. 상태 이전이 필요하면 앱을 종료한 뒤 이 파일을 별도로 백업·이동한다. 테스트를 위해 실제 사용자 상태 파일을 덮어쓰지 않는다.
+- `.gitignore`는 `dist/`, `diagnostics/`, `*.exe`, `*.zip`을 제외한다. 설치 파일을 배포하려면 빌드한 파일을 별도 전달하거나 GitHub Release에 첨부한다.
+- `assets/`에는 현재 실행에 필요한 파일이 있다. 빌드·설치 패키지에서 이를 누락하지 않는다. 스프라이트 이름/경로를 바꾸면 카탈로그 로딩과 테스트도 함께 확인한다.
+- 외부 포켓몬 이미지·타입 아이콘의 재배포 권리는 별도로 확인해야 한다. 특히 `assets/type-icons/SOURCE.txt`와 `research/gen5-9-sprites/licenses/`의 출처·조건을 검토하고, 조사 자산을 곧바로 배포 패키지에 넣지 않는다.
+- 저장 형식을 수정할 때 기존 `state.txt`와 레거시 저장 파일을 읽을 수 있게 유지하고, 필요하면 백업·마이그레이션 테스트를 추가한다.
+- 변경 후 관련 테스트와 빌드를 실행하고, 수행하지 못한 검증은 결과에 명시한다. 사용자 요청 없이 기존 진행 데이터 삭제, 대량 자산 교체, 릴리스 게시 또는 확률/게임 규칙 변경을 하지 않는다.
