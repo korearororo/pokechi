@@ -1,0 +1,18 @@
+{
+  "tool": "built-in image_gen",
+  "sheets": [
+    {
+      "file": "sheet-v1.png",
+      "sha256": "4d751e92f387bda4158dcd7badbb1cc16627689c66e8b7165880288739c58f66"
+    },
+    {
+      "file": "sheet-v2.png",
+      "sha256": "7e0dd73b95c06adf44430c451aca7e310594559be04c7cb7ff55c31002413f29"
+    }
+  ],
+  "grid": [
+    4,
+    4
+  ],
+  "productionReady": false
+}

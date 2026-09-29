@@ -45,3 +45,15 @@ python tools/PlanGen5Forms.py
 ```
 
 메타데이터 다운로드는 저장된 커밋을 재사용한다. 프레임 검사는 Pillow가 필요하다. 나머지 세 스크립트는 Python 표준 라이브러리만 사용한다.
+
+## 2026-09-29 원본 수집·변환 진행
+
+- tools/CollectGen5Forms.py: 추가 폼 포함704애니메이션 항목 중632개 로컬 구조 검증 통과,72개 미확보. 네트워크 오류0. 원본 경로·SHA-256·종별 credits.txt는 gen5-collected-forms.json과 해당 원본 폴더에 보존했다.
+- tools/PrepareGen5Sprites.py: 일반/이로치 대기/걷기가 모두 있는157모습의628GIF를 prepared/gen5에 생성했다. 19모습은 일부 또는 전체 원본이 없어 내보내지 않았다.
+- 원본 프레임을 새로 그리거나 재채색하지 않는 형식 변환이다. 정면 대기(row0), 오른쪽 걷기(row2), 공통 캔버스와 상대 움직임을 유지했다. XML의1/60초 단위 시간을 GIF의1/100초 단위로 누적 반올림했다.
+- tools/VerifyPreparedSprites.py: GIF628개/원본3638프레임의 가시 픽셀·색·알파·프레임 순서·상대 위치·루프·일반/이로치 캔버스·재생 시간 검증 통과. 원본 도트 자체의 정확성 검사와 구분한다.
+- 첫 프레임 검수 이미지10장(157모습×4상태) 확인. 결과와 파일 해시는 gen5-visual-review.json. 전체 움직임 검수는 미완료이며 기어르 계열 등 얇은 옆모습의50px 가독성은 후속 확인한다.
+- tools/SpriteReview.cs: 현재 앱과 동일한 PixelPictureBox로50px/150px 검수 창을 구성했다. 실제 창에서 어지리더 GIF재생과 줄뮤마 신규 시트의 서로 다른 걷기 프레임·일시정지·다음 프레임 입력을 확인하고 종료했다.
+- 신규 줄뮤마는 내장 image_gen으로2개 시트를 제작했으나 최종 파일 규격/픽셀 경계/일반·이로치 윤곽 검수가 남아있다. authored/gen5/blitzle/REVIEW.md 참조. productionReady와 원본 누락 수는 변경하지 않았다.
+- 바오키 생성은 출력 안전 검사 거부로 결과 없음. authored/generation-attempts.json에 요청 ID·프롬프트 기록. 다른 서비스/API로 우회하지 않았다.
+- 앱 도감과 설치 패키지는 여전히1~4세대다. 이 연구 결과를5세대 완료로 표시하지 않는다.

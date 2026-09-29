@@ -1,0 +1,15 @@
+{
+  "filesChecked": 628,
+  "sourceFramesChecked": 3638,
+  "checks": [
+    "visible pixels",
+    "palette",
+    "alpha",
+    "frame order",
+    "relative motion",
+    "loop",
+    "canvas equality",
+    "timing within GIF precision"
+  ],
+  "visualReview": "Separate; pixel identity does not validate source art."
+}

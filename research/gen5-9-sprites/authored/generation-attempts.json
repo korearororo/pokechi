@@ -1,0 +1,26 @@
+{
+  "tool": "built-in image_gen",
+  "attempts": [
+    {
+      "identifier": "simisear",
+      "status": "output-safety-rejected",
+      "requestId": "f7a89fb6-afdc-4595-8d0d-20e29634de1c",
+      "prompt": "Create a production pixel-art animation sprite sheet for Simisear (#514, 바오키) for a small desktop pet game. Reference image 1 is canonical NORMAL Simisear anatomy/palette, reference image 2 is canonical SHINY Simisear palette. These are visual references, not edit targets. Use actual transparent background. Square canvas, exactly 4 columns x 4 rows, sixteen equal cells, no gutters, no labels, no gridlines, no watermark. Each frame centered at exactly the same scale and baseline inside its cell; leave generous transparent padding. Art style: authentic Nintendo DS mystery-dungeon-style tiny pixel sprites, dark crisp pixel outline, solid limited palette, no antialiasing or painterly detail. Render on a logical 256x256 pixel grid (each cell64x64, character about36x42 logical pixels), enlarged by an integer factor if needed. Row1: NORMAL front-facing idle breathing loop, four distinct frames with subtle head and arm changes. Row2: NORMAL walking facing screen-right, four distinct anatomically drawn gait phases: left foot forward, passing, right foot forward, passing; arms counter-swing and flame-shaped tail curves slightly. Do not simulate walking by translating or shaking a still pose. Row3: SHINY front-facing idle corresponding exactly to row1 poses. Row4: SHINY walking screen-right corresponding exactly to row2 poses. Preserve unmistakable Simisear silhouette: two large round ears, red/orange flame tuft on head, cream face and chest ruff and hands/feet, long thin red/orange tail ending in red/orange lobed flame-shaped fan; sleepy eyes, rounded muzzle, red/orange torso and limbs. Shiny uses the brighter orange and pale gold coloring shown in reference2. No actual fire particles, no ground shadow, no scenery. Exactly16 nonoverlapping complete bodies, each one framed within its own cell, consistent anatomy between all frames.",
+      "assetCreated": false
+    },
+    {
+      "identifier": "blitzle",
+      "status": "generated-awaiting-pixel-and-motion-review",
+      "path": "gen5/blitzle/sheet-v1.png",
+      "promptFile": "gen5/blitzle/prompt.txt",
+      "productionReady": false
+    },
+    {
+      "identifier": "blitzle",
+      "status": "revised-sheet-native-size-previewed-not-final",
+      "path": "gen5/blitzle/sheet-v2.png",
+      "promptFile": "gen5/blitzle/prompt-v2.txt",
+      "productionReady": false
+    }
+  ]
+}

@@ -4,3 +4,5 @@ diagnostics/
 *.zip
 *.user
 *.suo
+__pycache__/
+*.pyc
