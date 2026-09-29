@@ -1,0 +1,34 @@
+{
+  "identifier": "crustle",
+  "status": "accepted-for-generation-integration",
+  "reviewer": "Codex",
+  "reviewedAt": "2026-09-29",
+  "files": {
+    "normal_idle": {
+      "path": "authored/gen5/crustle/native-review/normal_idle.gif",
+      "sha256": "7f4331d5666d05ba4ab5e4a391463f79b630372ff778e476ba6e6ca8b693527a"
+    },
+    "normal_walk": {
+      "path": "authored/gen5/crustle/native-review/normal_walk.gif",
+      "sha256": "f0689e51dd58a9a84cf644011d31f72e4f45b0829f41e97ba7135bc33cf614be"
+    },
+    "shiny_idle": {
+      "path": "authored/gen5/crustle/native-review/shiny_idle.gif",
+      "sha256": "8219bdbe07353990b5833567574838b6d4235583f2657cdbd8545671da105a2f"
+    },
+    "shiny_walk": {
+      "path": "authored/gen5/crustle/native-review/shiny_walk.gif",
+      "sha256": "a372f0812f131e1052b92effa82e724450033c2d0b92c7372e666c286c094687"
+    }
+  },
+  "checks": [
+    "all16 decoded frames visually inspected",
+    "normal and shiny colors compared with reference",
+    "articulated crab leg poses",
+    "front idle and right walk",
+    "actual50px/150px PixelPictureBox playback",
+    "left walk via FlipHorizontal",
+    "independent bounds alpha timing loop and distinct-pose checks"
+  ],
+  "scope": "Single authored appearance accepted; generation-wide review and app integration pending."
+}

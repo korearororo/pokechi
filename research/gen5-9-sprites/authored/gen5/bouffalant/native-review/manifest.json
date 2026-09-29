@@ -1,0 +1,113 @@
+{
+  "identifier": "bouffalant",
+  "source": "sheet-v1.png",
+  "sourceSha256": "0e347a318544498d15a246f3737c250a3a4fb95d500f289c691792ea721630d6",
+  "size": [
+    50,
+    50
+  ],
+  "alphaThreshold": 128,
+  "paletteColorsPerVariant": 255,
+  "sourceContentRows": [
+    [
+      57,
+      297
+    ],
+    [
+      349,
+      582
+    ],
+    [
+      658,
+      898
+    ],
+    [
+      946,
+      1183
+    ]
+  ],
+  "sourceRowBoundaries": [
+    0,
+    323,
+    620,
+    922,
+    1254
+  ],
+  "footBaseline": 48,
+  "dither": false,
+  "productionReady": false,
+  "animations": {
+    "normal_idle": {
+      "file": "authored/gen5/bouffalant/native-review/normal_idle.gif",
+      "sha256": "02e5c4a3a5ab1c1af7fd937f2deb8e6a0602b6f96f5f2bc099f49d2619849858",
+      "frames": 4,
+      "durationMs": 1000,
+      "distinctFrames": 4,
+      "partialAlphaPixelsBeforeGif": [
+        1026,
+        1024,
+        1033,
+        1014
+      ],
+      "meanChannelQuantizationError": 1.503,
+      "maxChannelQuantizationError": 51,
+      "review": "pending"
+    },
+    "normal_walk": {
+      "file": "authored/gen5/bouffalant/native-review/normal_walk.gif",
+      "sha256": "846868706ecfedef3ae0c734ab6442420f690c78228db49c882bddff7f20b7e5",
+      "frames": 4,
+      "durationMs": 480,
+      "distinctFrames": 4,
+      "partialAlphaPixelsBeforeGif": [
+        1041,
+        1090,
+        1080,
+        1078
+      ],
+      "meanChannelQuantizationError": 1.109,
+      "maxChannelQuantizationError": 53,
+      "review": "pending"
+    },
+    "shiny_idle": {
+      "file": "authored/gen5/bouffalant/native-review/shiny_idle.gif",
+      "sha256": "d49a26fc7f63fbbc8d1f007dd22cf297aa260b1b7fd228db5e390a28177ab11d",
+      "frames": 4,
+      "durationMs": 1000,
+      "distinctFrames": 4,
+      "partialAlphaPixelsBeforeGif": [
+        986,
+        1011,
+        988,
+        997
+      ],
+      "meanChannelQuantizationError": 1.708,
+      "maxChannelQuantizationError": 57,
+      "review": "pending"
+    },
+    "shiny_walk": {
+      "file": "authored/gen5/bouffalant/native-review/shiny_walk.gif",
+      "sha256": "a3cb7bddbf628d4558518ad403572b9f29fc4242498f039541bea43265b7156d",
+      "frames": 4,
+      "durationMs": 480,
+      "distinctFrames": 4,
+      "partialAlphaPixelsBeforeGif": [
+        1048,
+        1081,
+        1099,
+        1100
+      ],
+      "meanChannelQuantizationError": 1.163,
+      "maxChannelQuantizationError": 56,
+      "review": "pending"
+    }
+  },
+  "sourceColumnBoundaries": [
+    0,
+    316,
+    628,
+    943,
+    1254
+  ],
+  "sampleCellSize": 331.8
+}

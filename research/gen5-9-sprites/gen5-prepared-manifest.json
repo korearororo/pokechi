@@ -4,9 +4,9 @@
     "idle": "front (PMD row0)",
     "walk": "right (PMD row2), explicit readability overrides in gen5-direction-overrides.json"
   },
-  "exported": 160,
-  "authoredApproved": 3,
-  "incomplete": 16,
+  "exported": 162,
+  "authoredApproved": 5,
+  "incomplete": 14,
   "entries": [
     {
       "identifier": "victini",
@@ -4824,7 +4824,77 @@
     },
     {
       "identifier": "crustle",
-      "status": "incomplete-source",
+      "number": 558,
+      "status": "exported-for-review",
+      "sourceType": "authored-approved",
+      "acceptance": "authored/gen5/crustle/native-review/acceptance.json",
+      "outputs": {
+        "normal_idle": {
+          "file": "prepared/gen5/crustle/normal_idle.gif",
+          "sha256": "7f4331d5666d05ba4ab5e4a391463f79b630372ff778e476ba6e6ca8b693527a",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 1000,
+          "durationsMs": [
+            250,
+            250,
+            250,
+            250
+          ]
+        },
+        "normal_walk": {
+          "file": "prepared/gen5/crustle/normal_walk.gif",
+          "sha256": "f0689e51dd58a9a84cf644011d31f72e4f45b0829f41e97ba7135bc33cf614be",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 480,
+          "durationsMs": [
+            120,
+            120,
+            120,
+            120
+          ]
+        },
+        "shiny_idle": {
+          "file": "prepared/gen5/crustle/shiny_idle.gif",
+          "sha256": "8219bdbe07353990b5833567574838b6d4235583f2657cdbd8545671da105a2f",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 1000,
+          "durationsMs": [
+            250,
+            250,
+            250,
+            250
+          ]
+        },
+        "shiny_walk": {
+          "file": "prepared/gen5/crustle/shiny_walk.gif",
+          "sha256": "a372f0812f131e1052b92effa82e724450033c2d0b92c7372e666c286c094687",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 480,
+          "durationsMs": [
+            120,
+            120,
+            120,
+            120
+          ]
+        }
+      },
+      "visualReview": "approved-authored-hashes",
       "productionReady": false
     },
     {
@@ -10581,7 +10651,77 @@
     },
     {
       "identifier": "bouffalant",
-      "status": "incomplete-source",
+      "number": 626,
+      "status": "exported-for-review",
+      "sourceType": "authored-approved",
+      "acceptance": "authored/gen5/bouffalant/native-review/acceptance.json",
+      "outputs": {
+        "normal_idle": {
+          "file": "prepared/gen5/bouffalant/normal_idle.gif",
+          "sha256": "02e5c4a3a5ab1c1af7fd937f2deb8e6a0602b6f96f5f2bc099f49d2619849858",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 1000,
+          "durationsMs": [
+            250,
+            250,
+            250,
+            250
+          ]
+        },
+        "normal_walk": {
+          "file": "prepared/gen5/bouffalant/normal_walk.gif",
+          "sha256": "846868706ecfedef3ae0c734ab6442420f690c78228db49c882bddff7f20b7e5",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 480,
+          "durationsMs": [
+            120,
+            120,
+            120,
+            120
+          ]
+        },
+        "shiny_idle": {
+          "file": "prepared/gen5/bouffalant/shiny_idle.gif",
+          "sha256": "d49a26fc7f63fbbc8d1f007dd22cf297aa260b1b7fd228db5e390a28177ab11d",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 1000,
+          "durationsMs": [
+            250,
+            250,
+            250,
+            250
+          ]
+        },
+        "shiny_walk": {
+          "file": "prepared/gen5/bouffalant/shiny_walk.gif",
+          "sha256": "a3cb7bddbf628d4558518ad403572b9f29fc4242498f039541bea43265b7156d",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 480,
+          "durationsMs": [
+            120,
+            120,
+            120,
+            120
+          ]
+        }
+      },
+      "visualReview": "approved-authored-hashes",
       "productionReady": false
     },
     {

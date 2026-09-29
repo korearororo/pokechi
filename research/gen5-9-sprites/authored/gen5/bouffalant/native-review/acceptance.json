@@ -1,0 +1,34 @@
+{
+  "identifier": "bouffalant",
+  "status": "accepted-for-generation-integration",
+  "reviewer": "Codex",
+  "reviewedAt": "2026-09-29",
+  "files": {
+    "normal_idle": {
+      "path": "authored/gen5/bouffalant/native-review/normal_idle.gif",
+      "sha256": "02e5c4a3a5ab1c1af7fd937f2deb8e6a0602b6f96f5f2bc099f49d2619849858"
+    },
+    "normal_walk": {
+      "path": "authored/gen5/bouffalant/native-review/normal_walk.gif",
+      "sha256": "846868706ecfedef3ae0c734ab6442420f690c78228db49c882bddff7f20b7e5"
+    },
+    "shiny_idle": {
+      "path": "authored/gen5/bouffalant/native-review/shiny_idle.gif",
+      "sha256": "d49a26fc7f63fbbc8d1f007dd22cf297aa260b1b7fd228db5e390a28177ab11d"
+    },
+    "shiny_walk": {
+      "path": "authored/gen5/bouffalant/native-review/shiny_walk.gif",
+      "sha256": "a3cb7bddbf628d4558518ad403572b9f29fc4242498f039541bea43265b7156d"
+    }
+  },
+  "checks": [
+    "all16 decoded frames visually inspected",
+    "normal and shiny colors compared with reference",
+    "articulated four-legged walk poses",
+    "front idle and right walk",
+    "actual50px/150px PixelPictureBox playback",
+    "left walk via FlipHorizontal",
+    "independent bounds alpha timing loop and distinct-pose checks"
+  ],
+  "scope": "Single authored appearance accepted; generation-wide review and app integration pending."
+}

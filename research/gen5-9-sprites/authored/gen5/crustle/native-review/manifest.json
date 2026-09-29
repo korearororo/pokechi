@@ -1,0 +1,113 @@
+{
+  "identifier": "crustle",
+  "source": "sheet-v1.png",
+  "sourceSha256": "32dedd2b9e7cfe093acb572a76c362532d5fcdf02d6c2b7c6a79d22ca1fa18e1",
+  "size": [
+    50,
+    50
+  ],
+  "alphaThreshold": 128,
+  "paletteColorsPerVariant": 255,
+  "sourceContentRows": [
+    [
+      31,
+      287
+    ],
+    [
+      325,
+      588
+    ],
+    [
+      635,
+      891
+    ],
+    [
+      930,
+      1193
+    ]
+  ],
+  "sourceRowBoundaries": [
+    0,
+    306,
+    611,
+    910,
+    1223
+  ],
+  "footBaseline": 48,
+  "dither": false,
+  "productionReady": false,
+  "animations": {
+    "normal_idle": {
+      "file": "authored/gen5/crustle/native-review/normal_idle.gif",
+      "sha256": "7f4331d5666d05ba4ab5e4a391463f79b630372ff778e476ba6e6ca8b693527a",
+      "frames": 4,
+      "durationMs": 1000,
+      "distinctFrames": 4,
+      "partialAlphaPixelsBeforeGif": [
+        1209,
+        1227,
+        1227,
+        1220
+      ],
+      "meanChannelQuantizationError": 1.234,
+      "maxChannelQuantizationError": 117,
+      "review": "pending"
+    },
+    "normal_walk": {
+      "file": "authored/gen5/crustle/native-review/normal_walk.gif",
+      "sha256": "f0689e51dd58a9a84cf644011d31f72e4f45b0829f41e97ba7135bc33cf614be",
+      "frames": 4,
+      "durationMs": 480,
+      "distinctFrames": 4,
+      "partialAlphaPixelsBeforeGif": [
+        1236,
+        1269,
+        1252,
+        1275
+      ],
+      "meanChannelQuantizationError": 1.167,
+      "maxChannelQuantizationError": 82,
+      "review": "pending"
+    },
+    "shiny_idle": {
+      "file": "authored/gen5/crustle/native-review/shiny_idle.gif",
+      "sha256": "8219bdbe07353990b5833567574838b6d4235583f2657cdbd8545671da105a2f",
+      "frames": 4,
+      "durationMs": 1000,
+      "distinctFrames": 4,
+      "partialAlphaPixelsBeforeGif": [
+        1219,
+        1253,
+        1242,
+        1259
+      ],
+      "meanChannelQuantizationError": 1.141,
+      "maxChannelQuantizationError": 91,
+      "review": "pending"
+    },
+    "shiny_walk": {
+      "file": "authored/gen5/crustle/native-review/shiny_walk.gif",
+      "sha256": "a372f0812f131e1052b92effa82e724450033c2d0b92c7372e666c286c094687",
+      "frames": 4,
+      "durationMs": 480,
+      "distinctFrames": 4,
+      "partialAlphaPixelsBeforeGif": [
+        1236,
+        1263,
+        1251,
+        1268
+      ],
+      "meanChannelQuantizationError": 1.106,
+      "maxChannelQuantizationError": 67,
+      "review": "pending"
+    }
+  },
+  "sourceColumnBoundaries": [
+    0,
+    331,
+    657,
+    976,
+    1286
+  ],
+  "sampleCellSize": 347.55
+}
