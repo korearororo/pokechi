@@ -37,6 +37,15 @@ def main():
                          'distinctCroppedPoses': len(signatures), 'durationMs': sum(d for _, d in frames)}
     report = {'identifier': args.identifier, 'structuralChecksPassed': True,
               'visualApproval': False, 'animations': results}
+    acceptance_path = folder / 'acceptance.json'
+    if acceptance_path.exists():
+        acceptance = json.loads(acceptance_path.read_text(encoding='utf-8'))
+        assert acceptance['identifier'] == args.identifier
+        assert set(acceptance['files']) == set(results)
+        for name, evidence in acceptance['files'].items():
+            assert evidence['sha256'] == results[name]['sha256'], 'Visual review is stale: ' + name
+        report['matchingVisualReviewRecord'] = acceptance['status']
+        # Automated checks verify the recorded hashes, not the visual judgment.
     (folder / 'verification.json').write_text(json.dumps(report, indent=2) + '\n', encoding='utf-8')
     print(json.dumps(report, indent=2))
 

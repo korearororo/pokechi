@@ -1,0 +1,34 @@
+{
+  "identifier": "tirtouga",
+  "status": "accepted-for-generation-integration",
+  "reviewer": "Codex",
+  "reviewedAt": "2026-09-29",
+  "files": {
+    "normal_idle": {
+      "path": "authored/gen5/tirtouga/native-review/normal_idle.gif",
+      "sha256": "c6b950606c7a8748b2ef216d037f42e8a0efe5a2ed4ef57be3d979ff5a0e51b8"
+    },
+    "normal_walk": {
+      "path": "authored/gen5/tirtouga/native-review/normal_walk.gif",
+      "sha256": "6bca8944b4265573d875d172310624a8e741d07e9f6f0e12fa8c40b6f7e1d11f"
+    },
+    "shiny_idle": {
+      "path": "authored/gen5/tirtouga/native-review/shiny_idle.gif",
+      "sha256": "b6af8f2c1ba8807e977065052981aae6102996e142e7be7a7d06e63598b4f10d"
+    },
+    "shiny_walk": {
+      "path": "authored/gen5/tirtouga/native-review/shiny_walk.gif",
+      "sha256": "2c53f270e07c6221c38edef725e7ed4fef465b68d97ce071dfc9b4ecc36dea14"
+    }
+  },
+  "checks": [
+    "all16 decoded frames visually inspected",
+    "normal and shiny colors compared with source reference",
+    "distinct articulated walk poses",
+    "front idle and right walk",
+    "50px and150px actual PixelPictureBox rendering",
+    "left walk via FlipHorizontal",
+    "bounds alpha timing and loop validated independently"
+  ],
+  "scope": "This authored asset is accepted. Gen5 overall completeness, other sprites, catalog integration and release remain pending."
+}

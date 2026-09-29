@@ -1,0 +1,16 @@
+{
+  "tool": "built-in image_gen",
+  "prompt": "prompt.txt",
+  "reference": "battle/gen5/0564/{normal,shiny}.gif; pinned source in research manifest",
+  "sheets": [
+    {
+      "file": "sheet-v1.png",
+      "sha256": "f9dfd3a905a9f98fd3f0eac4b464835995757ef46ee0fad920fc41ca890861fa"
+    }
+  ],
+  "grid": [
+    4,
+    4
+  ],
+  "productionReady": false
+}

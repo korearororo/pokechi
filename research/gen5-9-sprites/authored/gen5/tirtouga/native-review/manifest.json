@@ -1,0 +1,105 @@
+{
+  "identifier": "tirtouga",
+  "source": "sheet-v1.png",
+  "sourceSha256": "f9dfd3a905a9f98fd3f0eac4b464835995757ef46ee0fad920fc41ca890861fa",
+  "size": [
+    50,
+    50
+  ],
+  "alphaThreshold": 128,
+  "paletteColorsPerVariant": 255,
+  "sourceContentRows": [
+    [
+      129,
+      286
+    ],
+    [
+      378,
+      545
+    ],
+    [
+      650,
+      807
+    ],
+    [
+      901,
+      1068
+    ]
+  ],
+  "sourceRowBoundaries": [
+    0,
+    332,
+    597,
+    854,
+    1121
+  ],
+  "footBaseline": 48,
+  "dither": false,
+  "productionReady": false,
+  "animations": {
+    "normal_idle": {
+      "file": "authored/gen5/tirtouga/native-review/normal_idle.gif",
+      "sha256": "c6b950606c7a8748b2ef216d037f42e8a0efe5a2ed4ef57be3d979ff5a0e51b8",
+      "frames": 4,
+      "durationMs": 1000,
+      "distinctFrames": 4,
+      "partialAlphaPixelsBeforeGif": [
+        719,
+        699,
+        745,
+        740
+      ],
+      "meanChannelQuantizationError": 1.431,
+      "maxChannelQuantizationError": 74,
+      "review": "pending"
+    },
+    "normal_walk": {
+      "file": "authored/gen5/tirtouga/native-review/normal_walk.gif",
+      "sha256": "6bca8944b4265573d875d172310624a8e741d07e9f6f0e12fa8c40b6f7e1d11f",
+      "frames": 4,
+      "durationMs": 480,
+      "distinctFrames": 4,
+      "partialAlphaPixelsBeforeGif": [
+        748,
+        734,
+        742,
+        716
+      ],
+      "meanChannelQuantizationError": 1.337,
+      "maxChannelQuantizationError": 85,
+      "review": "pending"
+    },
+    "shiny_idle": {
+      "file": "authored/gen5/tirtouga/native-review/shiny_idle.gif",
+      "sha256": "b6af8f2c1ba8807e977065052981aae6102996e142e7be7a7d06e63598b4f10d",
+      "frames": 4,
+      "durationMs": 1000,
+      "distinctFrames": 4,
+      "partialAlphaPixelsBeforeGif": [
+        648,
+        620,
+        712,
+        658
+      ],
+      "meanChannelQuantizationError": 1.362,
+      "maxChannelQuantizationError": 78,
+      "review": "pending"
+    },
+    "shiny_walk": {
+      "file": "authored/gen5/tirtouga/native-review/shiny_walk.gif",
+      "sha256": "2c53f270e07c6221c38edef725e7ed4fef465b68d97ce071dfc9b4ecc36dea14",
+      "frames": 4,
+      "durationMs": 480,
+      "distinctFrames": 4,
+      "partialAlphaPixelsBeforeGif": [
+        784,
+        702,
+        738,
+        748
+      ],
+      "meanChannelQuantizationError": 1.316,
+      "maxChannelQuantizationError": 85,
+      "review": "pending"
+    }
+  }
+}

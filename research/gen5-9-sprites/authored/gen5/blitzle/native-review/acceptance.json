@@ -1,0 +1,34 @@
+{
+  "identifier": "blitzle",
+  "status": "accepted-for-generation-integration",
+  "reviewer": "Codex",
+  "reviewedAt": "2026-09-29",
+  "files": {
+    "normal_idle": {
+      "path": "authored/gen5/blitzle/native-review/normal_idle.gif",
+      "sha256": "0867d705a8133ba1364efcffa00ac0ca2cdc23044eccf9d34d1bc221899018ea"
+    },
+    "normal_walk": {
+      "path": "authored/gen5/blitzle/native-review/normal_walk.gif",
+      "sha256": "28b929eb8a1a8cc4eca87acb79405f7bafa9f088c618a39d03e3dfc6c5052bfa"
+    },
+    "shiny_idle": {
+      "path": "authored/gen5/blitzle/native-review/shiny_idle.gif",
+      "sha256": "79897683e383d9865274d0670ae514274373bbeec34ea3e2d9c0cb9a4994a565"
+    },
+    "shiny_walk": {
+      "path": "authored/gen5/blitzle/native-review/shiny_walk.gif",
+      "sha256": "923944448aa939e134a3376a27f653d820abdeb96aaa68b952de3d4c57e18b65"
+    }
+  },
+  "checks": [
+    "all16 decoded frames visually inspected",
+    "normal and shiny colors compared with source reference",
+    "distinct articulated walk poses",
+    "front idle and right walk",
+    "50px and150px actual PixelPictureBox rendering",
+    "left walk via FlipHorizontal",
+    "bounds alpha timing and loop validated independently"
+  ],
+  "scope": "This authored asset is accepted. Gen5 overall completeness, other sprites, catalog integration and release remain pending."
+}

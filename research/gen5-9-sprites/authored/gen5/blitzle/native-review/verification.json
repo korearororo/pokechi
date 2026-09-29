@@ -131,5 +131,6 @@
       "distinctCroppedPoses": 4,
       "durationMs": 480
     }
-  }
+  },
+  "matchingVisualReviewRecord": "accepted-for-generation-integration"
 }

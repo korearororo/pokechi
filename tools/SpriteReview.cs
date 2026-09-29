@@ -25,7 +25,7 @@ namespace PokechiDesktop
             ForeColor = Color.White;
             DoubleBuffered = true;
             folders = Directory.GetDirectories(Path.Combine(root, "research", "gen5-9-sprites", "prepared", "gen5")).OrderBy(x => Path.GetFileName(x)).ToArray();
-            if (!string.IsNullOrEmpty(authoredReview))
+            if (!string.IsNullOrEmpty(authoredReview) && Directory.Exists(Path.Combine(root, "research", "gen5-9-sprites", "authored", "gen5", authoredReview, "native-review")))
                 folders = new[] { Path.Combine(root, "research", "gen5-9-sprites", "authored", "gen5", authoredReview, "native-review") }.Concat(folders).ToArray();
             selection.DropDownStyle = ComboBoxStyle.DropDownList;
             selection.Bounds = new Rectangle(20, 15, 300, 28);
@@ -42,6 +42,12 @@ namespace PokechiDesktop
             var step = new Button { Text = "제작본 다음 프레임", Bounds = new Rectangle(595, 14, 155, 28) };
             step.Click += delegate { frame = (frame + 1) % 4; Invalidate(); };
             Controls.Add(step);
+            var mirror = new Button { Text = "걷기 좌우 반전", Bounds = new Rectangle(760, 14, 125, 28), AccessibleName = "걷기 좌우 반전" };
+            mirror.Click += delegate {
+                for (int i = 0; i < images.Length; i++)
+                    if (i % 4 == 1 || i % 4 == 3) { images[i].FlipHorizontal = !images[i].FlipHorizontal; images[i].Invalidate(); }
+            };
+            Controls.Add(mirror);
             string[] labels = { "일반 대기", "일반 오른쪽 걷기", "이로치 대기", "이로치 오른쪽 걷기" };
             for (int i = 0; i < 4; i++)
             {
@@ -56,7 +62,10 @@ namespace PokechiDesktop
             animation.Interval = 125;
             animation.Tick += delegate { if (!paused) { frame = (frame + 1) % 4; Invalidate(); } };
             animation.Start();
-            if (folders.Length > 0) selection.SelectedIndex = 0;
+            if (folders.Length > 0) {
+                int requested = Array.FindIndex(folders, x => Path.GetFileName(x) == authoredReview);
+                selection.SelectedIndex = requested >= 0 ? requested : 0;
+            }
         }
 
         private void LoadSelected()
