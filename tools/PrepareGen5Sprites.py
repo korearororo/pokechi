@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parents[1] / 'research' / 'gen5-9-sprites'
 OUT = ROOT / 'prepared' / 'gen5'
 DIAGNOSTICS = ROOT.parents[1] / 'diagnostics' / 'gen5-review'
 
-def extract(folder, animation):
+def extract(folder, animation, walk_row=2):
     tree = ET.parse(folder / 'AnimData.xml')
     definitions = {a.findtext('Name'): a for a in tree.findall('./Anims/Anim')}
     definition = definitions[animation]
@@ -37,7 +37,7 @@ def extract(folder, animation):
     sheet = Image.open(folder / (animation + '-Anim.png')).convert('RGBA')
     # Native PMD row0 faces down/front; row2 faces right. Left is mirrored by
     # the existing desktop pet renderer. Confirmed against Victini/Snivy sheets.
-    direction = 0 if animation == 'Idle' or sheet.height == height else 2
+    direction = 0 if animation == 'Idle' or sheet.height == height else walk_row
     frames = [sheet.crop((i * width, direction * height, (i + 1) * width, (direction + 1) * height)) for i in range(len(ticks))]
     if any(f.getbbox() is None for f in frames):
         raise ValueError('Empty output frame')
@@ -68,6 +68,7 @@ def save_gif(frames, durations, target):
 def main():
     collected = json.loads((ROOT / 'gen5-collected-forms.json').read_text(encoding='utf-8'))
     plan = json.loads((ROOT / 'gen5-form-plan.json').read_text(encoding='utf-8'))
+    direction_overrides = json.loads((ROOT / 'gen5-direction-overrides.json').read_text(encoding='utf-8'))['walkRows']
     variants = {(v['identifier'], v['variant']): v for v in collected['variants']}
     results, previews = [], []
     for entry in plan['entries']:
@@ -78,7 +79,7 @@ def main():
         animations = {}
         for variant in ('normal', 'shiny'):
             for animation in ('Idle', 'Walk'):
-                animations[(variant, animation)] = extract(ROOT / variants[(identifier, variant)]['folder'], animation)
+                animations[(variant, animation)] = extract(ROOT / variants[(identifier, variant)]['folder'], animation, direction_overrides.get(identifier, 2))
         # Keep a common center and crop across all four animations. Do not align
         # each frame separately: that would remove intentional gait/breathing.
         max_width = max(f.width for fs, _ in animations.values() for f in fs)
@@ -109,7 +110,7 @@ def main():
             outputs[variant + '_' + animation.lower()] = save_gif(normalized, durations, target)
             preview_frames.append(normalized[0])
         results.append({'identifier': identifier, 'number': entry['number'], 'status': 'exported-for-review',
-                        'outputs': outputs, 'visualReview': 'pending', 'productionReady': False})
+                        'outputs': outputs, 'walkSourceRow': direction_overrides.get(identifier, 2), 'visualReview': 'pending', 'productionReady': False})
         previews.append((identifier, preview_frames))
     DIAGNOSTICS.mkdir(parents=True, exist_ok=True)
     for page in range(math.ceil(len(previews) / 16)):
@@ -125,7 +126,7 @@ def main():
                 sheet.paste(scaled, (x + col * 105 + 10, y + 34), scaled)
         sheet.save(DIAGNOSTICS / ('page-' + str(page + 1).zfill(2) + '.png'))
     payload = {'note': 'Review exports only. 0 appearances are certified for production.',
-               'directions': {'idle': 'front (PMD row0)', 'walk': 'right (PMD row2)'},
+               'directions': {'idle': 'front (PMD row0)', 'walk': 'right (PMD row2), explicit readability overrides in gen5-direction-overrides.json'},
                'exported': len(previews), 'incomplete': len(results) - len(previews), 'entries': results}
     (ROOT / 'gen5-prepared-manifest.json').write_text(json.dumps(payload, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     print('Exported for review:', len(previews), 'appearances;', len(results) - len(previews), 'incomplete')

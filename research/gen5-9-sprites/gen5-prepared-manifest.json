@@ -2,7 +2,7 @@
   "note": "Review exports only. 0 appearances are certified for production.",
   "directions": {
     "idle": "front (PMD row0)",
-    "walk": "right (PMD row2)"
+    "walk": "right (PMD row2), explicit readability overrides in gen5-direction-overrides.json"
   },
   "exported": 157,
   "incomplete": 19,
@@ -77,6 +77,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -150,6 +151,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -225,6 +227,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -300,6 +303,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -377,6 +381,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -458,6 +463,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -537,6 +543,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -614,6 +621,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -689,6 +697,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -762,6 +771,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -841,6 +851,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -918,6 +929,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -1001,6 +1013,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -1078,6 +1091,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -1171,6 +1185,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -1242,6 +1257,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -1309,6 +1325,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -1384,6 +1401,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -1457,6 +1475,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -1532,6 +1551,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -1612,6 +1632,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -1702,6 +1723,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -1795,6 +1817,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -1872,6 +1895,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -1950,6 +1974,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -2023,6 +2048,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -2108,6 +2134,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -2187,6 +2214,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -2270,6 +2298,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -2359,6 +2388,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -2440,6 +2470,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -2511,6 +2542,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -2584,6 +2616,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -2657,6 +2690,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -2726,6 +2760,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -2805,6 +2840,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -2892,6 +2928,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -2969,6 +3006,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -3046,6 +3084,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -3131,6 +3170,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -3217,6 +3257,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -3306,6 +3347,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -3379,6 +3421,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -3456,6 +3499,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -3529,6 +3573,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -3598,6 +3643,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -3671,6 +3717,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -3748,6 +3795,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -3837,6 +3885,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -3918,6 +3967,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -3991,6 +4041,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -4064,6 +4115,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -4137,6 +4189,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -4210,6 +4263,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -4303,6 +4357,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -4376,6 +4431,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -4461,6 +4517,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -4540,6 +4597,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -4615,6 +4673,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -4688,6 +4747,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -4762,6 +4822,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -4839,6 +4900,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -4920,6 +4982,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -5009,6 +5072,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -5082,6 +5146,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -5167,6 +5232,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -5248,6 +5314,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -5325,6 +5392,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -5398,6 +5466,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -5473,6 +5542,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -5546,6 +5616,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -5627,6 +5698,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -5704,6 +5776,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -5777,6 +5850,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -5870,6 +5944,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -5943,6 +6018,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -6028,6 +6104,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -6117,6 +6194,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -6206,6 +6284,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -6281,6 +6360,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -6356,6 +6436,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -6433,6 +6514,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -6522,6 +6604,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -6637,6 +6720,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -6720,6 +6804,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -6803,6 +6888,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -6886,6 +6972,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -6969,6 +7056,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -7066,6 +7154,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -7163,6 +7252,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -7260,6 +7350,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -7357,6 +7448,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -7434,6 +7526,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -7512,6 +7605,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -7587,6 +7681,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -7687,6 +7782,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -7772,6 +7868,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -7869,6 +7966,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -7954,6 +8052,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -8039,6 +8138,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -8130,6 +8230,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -8201,6 +8302,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -8211,7 +8313,7 @@
       "outputs": {
         "normal_idle": {
           "file": "prepared/gen5/klink/normal_idle.gif",
-          "sha256": "e322fe63bd7778be4c4d64ae4780d7035fcdcb8395a5e9298f0c434dc1ebf962",
+          "sha256": "3cd1fe9cdcade05689f30370ce80ef93e97c2956e87879d23b3949821b09741a",
           "size": [
             32,
             32
@@ -8233,7 +8335,7 @@
         },
         "normal_walk": {
           "file": "prepared/gen5/klink/normal_walk.gif",
-          "sha256": "f2eb25a73af15a1f674318a08d67c5bf9d46201b16550fcfa292dc69441b2e40",
+          "sha256": "e9202446d9e43f6bdce21a17ebba5815bb1656c40638af35a74113ee0ea76b57",
           "size": [
             32,
             32
@@ -8255,7 +8357,7 @@
         },
         "shiny_idle": {
           "file": "prepared/gen5/klink/shiny_idle.gif",
-          "sha256": "81b8274d7125f3fd36991d2a308d119a38d46e6999baed862ea2888f11422480",
+          "sha256": "aa2037eee31175cab53c4792dd826b46a811e350b6d05005e7cc2f6c5a138995",
           "size": [
             32,
             32
@@ -8277,7 +8379,7 @@
         },
         "shiny_walk": {
           "file": "prepared/gen5/klink/shiny_walk.gif",
-          "sha256": "0851d939eb1724b618e979f96a7b8848158f1e958ac683c1e718a4fda24dd23a",
+          "sha256": "b33225d1ed39f94da33cdb8102b22b62b20cf50d8a9902e2773bc41e6060fc57",
           "size": [
             32,
             32
@@ -8298,6 +8400,7 @@
           ]
         }
       },
+      "walkSourceRow": 1,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -8330,7 +8433,7 @@
         },
         "normal_walk": {
           "file": "prepared/gen5/klang/normal_walk.gif",
-          "sha256": "302dc0ae91bdbc74ba94c61323387a9ba91541d828b740f0bf1d25d31a1d8286",
+          "sha256": "aaec404895bcff5b5220c3d6aea2a9737f63279dfda34477eabd23b9d7d27c0b",
           "size": [
             38,
             38
@@ -8374,7 +8477,7 @@
         },
         "shiny_walk": {
           "file": "prepared/gen5/klang/shiny_walk.gif",
-          "sha256": "d9c8b6dfb8171bb2379ece2ca5b5c9f957f8636d70649c6a0c043dc56e137019",
+          "sha256": "8037b282a81474f65917be95d4ac7ae338032e7808c3d5dfb9ba518c677fa84d",
           "size": [
             38,
             38
@@ -8395,6 +8498,7 @@
           ]
         }
       },
+      "walkSourceRow": 1,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -8405,10 +8509,10 @@
       "outputs": {
         "normal_idle": {
           "file": "prepared/gen5/klinklang/normal_idle.gif",
-          "sha256": "5182373f1ef98ebac1721c0fcad38241a8506885259dcf2990cbd83813949304",
+          "sha256": "df57f6d31cd07662f7af02d4609b19eb6cf17160018bea66540db5be90f33cbb",
           "size": [
-            44,
-            44
+            42,
+            42
           ],
           "sourceFrames": 10,
           "durationMs": 1000,
@@ -8427,10 +8531,10 @@
         },
         "normal_walk": {
           "file": "prepared/gen5/klinklang/normal_walk.gif",
-          "sha256": "71c72dfcd607818cbf9f96fc780d60b3b26dc3f3906e307bb5a96644f31f467a",
+          "sha256": "d06f380b8ea08e0ce321acd4fd8618b6b10ba3a00a73b7300af79999e7f54a87",
           "size": [
-            44,
-            44
+            42,
+            42
           ],
           "sourceFrames": 10,
           "durationMs": 1000,
@@ -8449,10 +8553,10 @@
         },
         "shiny_idle": {
           "file": "prepared/gen5/klinklang/shiny_idle.gif",
-          "sha256": "ba0411cf72fc46f6e015376432ddd66bb5485d314270337cb4c3e34cccc2ec0b",
+          "sha256": "2f24057a6f9477c6c381c4d323529a7c960193d3561753334f14ff46be6b1f12",
           "size": [
-            44,
-            44
+            42,
+            42
           ],
           "sourceFrames": 10,
           "durationMs": 1000,
@@ -8471,10 +8575,10 @@
         },
         "shiny_walk": {
           "file": "prepared/gen5/klinklang/shiny_walk.gif",
-          "sha256": "0ca1a7ee4166de27ff885331209d81e0f45d40721fdfa38271b0104a9f9e90ff",
+          "sha256": "69b6ceb885889e24bf72913350b3f6b7d7350a47281e23c77c601e0406f397d0",
           "size": [
-            44,
-            44
+            42,
+            42
           ],
           "sourceFrames": 10,
           "durationMs": 1000,
@@ -8492,6 +8596,7 @@
           ]
         }
       },
+      "walkSourceRow": 1,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -8565,6 +8670,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -8648,6 +8754,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -8733,6 +8840,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -8822,6 +8930,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -8907,6 +9016,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -8980,6 +9090,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -9069,6 +9180,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -9158,6 +9270,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -9231,6 +9344,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -9300,6 +9414,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -9373,6 +9488,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -9460,6 +9576,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -9553,6 +9670,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -9583,7 +9701,7 @@
         },
         "normal_walk": {
           "file": "prepared/gen5/cryogonal/normal_walk.gif",
-          "sha256": "470ec0c4965a64e446d37b196a306c0e7f98a3dd44abe7dd6b7a9c9b7e59d50a",
+          "sha256": "530627b3033212a1cf0a3adbaa212904bc637b03cccfefa7256e240923268ac7",
           "size": [
             36,
             36
@@ -9623,7 +9741,7 @@
         },
         "shiny_walk": {
           "file": "prepared/gen5/cryogonal/shiny_walk.gif",
-          "sha256": "0a8745bc74a3a4aaa358dfa5b57471e8f6a9c3e9a31f83f334f98a598cd28d23",
+          "sha256": "76f4e23928e0288723951eb1fc4ce038371534af04bda12fad0369a56d615427",
           "size": [
             36,
             36
@@ -9642,6 +9760,7 @@
           ]
         }
       },
+      "walkSourceRow": 1,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -9720,6 +9839,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -9798,6 +9918,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -9867,6 +9988,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -9944,6 +10066,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -10019,6 +10142,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -10092,6 +10216,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -10163,6 +10288,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -10238,6 +10364,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -10320,6 +10447,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -10393,6 +10521,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -10466,6 +10595,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -10563,6 +10693,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -10640,6 +10771,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -10711,6 +10843,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -10788,6 +10921,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -10861,6 +10995,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -10942,6 +11077,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -11025,6 +11161,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -11104,6 +11241,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -11197,6 +11335,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -11278,6 +11417,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -11371,6 +11511,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -11464,6 +11605,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -11562,6 +11704,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -11646,6 +11789,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -11743,6 +11887,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -11836,6 +11981,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -11913,6 +12059,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -11982,6 +12129,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -12075,6 +12223,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -12144,6 +12293,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -12237,6 +12387,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -12321,6 +12472,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -12394,6 +12546,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -12467,6 +12620,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -12540,6 +12694,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -12613,6 +12768,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     },
@@ -12686,6 +12842,7 @@
           ]
         }
       },
+      "walkSourceRow": 2,
       "visualReview": "pending",
       "productionReady": false
     }

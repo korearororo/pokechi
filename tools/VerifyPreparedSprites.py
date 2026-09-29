@@ -18,7 +18,7 @@ def visible_signature(frame):
             pixels[offset:offset + 3] = b'\0\0\0'
     return tile.size, hashlib.sha256(pixels).hexdigest(), bounds
 
-def verify(source, animation, output):
+def verify(source, animation, output, walk_row):
     definitions = {a.findtext('Name'): a for a in ET.parse(source / 'AnimData.xml').findall('./Anims/Anim')}
     spec = definitions[animation]
     while spec.findtext('CopyOf'):
@@ -26,7 +26,7 @@ def verify(source, animation, output):
     w, h = int(spec.findtext('FrameWidth')), int(spec.findtext('FrameHeight'))
     ticks = [int(d.text) for d in spec.findall('./Durations/Duration')]
     sheet = Image.open(source / (animation + '-Anim.png')).convert('RGBA')
-    row = 0 if animation == 'Idle' or sheet.height == h else 2
+    row = 0 if animation == 'Idle' or sheet.height == h else walk_row
     originals = [sheet.crop((i*w, row*h, (i+1)*w, (row+1)*h)) for i in range(len(ticks))]
     with Image.open(ROOT / output['file']) as gif:
         decoded = [(frame.convert('RGBA').copy(), frame.info['duration']) for frame in ImageSequence.Iterator(gif)]
@@ -56,17 +56,21 @@ def verify(source, animation, output):
 def main():
     manifest = json.loads((ROOT / 'gen5-prepared-manifest.json').read_text(encoding='utf-8'))
     collection = json.loads((ROOT / 'gen5-collected-forms.json').read_text(encoding='utf-8'))
+    overrides = json.loads((ROOT / 'gen5-direction-overrides.json').read_text(encoding='utf-8'))['walkRows']
     variants = {(v['identifier'], v['variant']): v for v in collection['variants']}
     checked, frames = 0, 0
     for entry in manifest['entries']:
         if entry['status'] != 'exported-for-review':
             continue
         sizes = {tuple(data['size']) for data in entry['outputs'].values()}
+        expected_row = overrides.get(entry['identifier'], 2)
+        assert entry['walkSourceRow'] == expected_row, 'Wrong source direction'
         assert len(sizes) == 1, 'Normal/shiny/idle/walk canvas mismatch'
         for name, data in entry['outputs'].items():
             variant, animation = name.split('_')
             try:
-                frames += verify(ROOT / variants[(entry['identifier'], variant)]['folder'], animation.title(), data)
+                assert hashlib.sha256((ROOT / data['file']).read_bytes()).hexdigest() == data['sha256'], 'Stale output hash'
+                frames += verify(ROOT / variants[(entry['identifier'], variant)]['folder'], animation.title(), data, expected_row)
             except Exception as error:
                 raise AssertionError(entry['identifier'] + '/' + name + ': ' + str(error)) from error
             checked += 1

@@ -1,0 +1,25 @@
+{
+  "tool": "built-in image_gen",
+  "sheets": [
+    {
+      "file": "sheet-v1.png",
+      "sha256": "5fc633006c94ef29b511cb3e275b95566c4ea97c7fa88a86e9194197fef4c092",
+      "size": [
+        1254,
+        1254
+      ]
+    }
+  ],
+  "reference": "battle/gen5/0523/{normal,shiny}.gif; pinned PokeAPI source in research manifest",
+  "productionReady": false,
+  "unresolved": [
+    "walking direction is left instead of required right",
+    "pixel/alpha and full motion review pending"
+  ],
+  "editAttempt": {
+    "prompt": "prompt-v2.txt",
+    "status": "output-safety-rejection",
+    "requestId": "8fa84bc6-d6cb-4587-89f2-95dce4a32fb7",
+    "output": null
+  }
+}

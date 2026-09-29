@@ -1,0 +1,4 @@
+{
+  "reason": "At50px, edge-on flat bodies lose their recognizable shape. Use original front-right locomotion frames; do not synthesize poses.",
+  "walkRows": {"klink": 1, "klang": 1, "klinklang": 1, "cryogonal": 1}
+}

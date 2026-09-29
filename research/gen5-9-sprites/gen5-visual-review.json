@@ -1,5 +1,5 @@
 {
-  "scope": "First-frame contact sheets, pages 01-10; separate from full animation review",
+  "scope": "First-frame layouts for157 appearances; all-frame static reviews explicitly recorded per entry. Runtime motion approval is separate.",
   "reviewedAt": "2026-09-29",
   "entries": [
     {
@@ -1223,44 +1223,72 @@
         "shiny_idle": "59dcafc4ad722d5d2186a6c5ba8350f277781b4168052965639dcbd0cb10c551",
         "shiny_walk": "8bb3b4376176357b8d8eea86cdc8d65ffd5db009f0e0458adbb69747c95f4306"
       },
-      "fullMotionReview": "pending",
-      "productionReady": false
+      "fullMotionReview": "pending-runtime-loop-review",
+      "productionReady": false,
+      "allFramesStaticReview": {
+        "status": "reviewed",
+        "decodedFrames": 14,
+        "scalePx": 50,
+        "tool": "tools/RenderSpriteFrames.py",
+        "findings": "All leg poses and variant colors visible; no direction override needed."
+      }
     },
     {
       "identifier": "klink",
       "firstFrameLayout": "reviewed",
       "sourceHashes": {
-        "normal_idle": "e322fe63bd7778be4c4d64ae4780d7035fcdcb8395a5e9298f0c434dc1ebf962",
-        "normal_walk": "f2eb25a73af15a1f674318a08d67c5bf9d46201b16550fcfa292dc69441b2e40",
-        "shiny_idle": "81b8274d7125f3fd36991d2a308d119a38d46e6999baed862ea2888f11422480",
-        "shiny_walk": "0851d939eb1724b618e979f96a7b8848158f1e958ac683c1e718a4fda24dd23a"
+        "normal_idle": "3cd1fe9cdcade05689f30370ce80ef93e97c2956e87879d23b3949821b09741a",
+        "normal_walk": "e9202446d9e43f6bdce21a17ebba5815bb1656c40638af35a74113ee0ea76b57",
+        "shiny_idle": "aa2037eee31175cab53c4792dd826b46a811e350b6d05005e7cc2f6c5a138995",
+        "shiny_walk": "b33225d1ed39f94da33cdb8102b22b62b20cf50d8a9902e2773bc41e6060fc57"
       },
-      "fullMotionReview": "pending",
-      "productionReady": false
+      "fullMotionReview": "pending-runtime-loop-review",
+      "productionReady": false,
+      "allFramesStaticReview": {
+        "status": "reviewed",
+        "decodedFrames": 40,
+        "scalePx": 50,
+        "tool": "tools/RenderSpriteFrames.py",
+        "findings": "No clipping or variant swap; source gait/rotation changes across frames. Front-right source row improves flat-body recognition."
+      }
     },
     {
       "identifier": "klang",
       "firstFrameLayout": "reviewed",
       "sourceHashes": {
         "normal_idle": "f18cbffba6a274e0a13506b3943860e6c1551692bb866ccbd6362109937726b2",
-        "normal_walk": "302dc0ae91bdbc74ba94c61323387a9ba91541d828b740f0bf1d25d31a1d8286",
+        "normal_walk": "aaec404895bcff5b5220c3d6aea2a9737f63279dfda34477eabd23b9d7d27c0b",
         "shiny_idle": "c9f226e50c9b5c73a902f4a00d094197eacbd803c5fbeaca370945ed8512c238",
-        "shiny_walk": "d9c8b6dfb8171bb2379ece2ca5b5c9f957f8636d70649c6a0c043dc56e137019"
+        "shiny_walk": "8037b282a81474f65917be95d4ac7ae338032e7808c3d5dfb9ba518c677fa84d"
       },
-      "fullMotionReview": "pending",
-      "productionReady": false
+      "fullMotionReview": "pending-runtime-loop-review",
+      "productionReady": false,
+      "allFramesStaticReview": {
+        "status": "reviewed",
+        "decodedFrames": 40,
+        "scalePx": 50,
+        "tool": "tools/RenderSpriteFrames.py",
+        "findings": "No clipping or variant swap; source gait/rotation changes across frames. Front-right source row improves flat-body recognition."
+      }
     },
     {
       "identifier": "klinklang",
       "firstFrameLayout": "reviewed",
       "sourceHashes": {
-        "normal_idle": "5182373f1ef98ebac1721c0fcad38241a8506885259dcf2990cbd83813949304",
-        "normal_walk": "71c72dfcd607818cbf9f96fc780d60b3b26dc3f3906e307bb5a96644f31f467a",
-        "shiny_idle": "ba0411cf72fc46f6e015376432ddd66bb5485d314270337cb4c3e34cccc2ec0b",
-        "shiny_walk": "0ca1a7ee4166de27ff885331209d81e0f45d40721fdfa38271b0104a9f9e90ff"
+        "normal_idle": "df57f6d31cd07662f7af02d4609b19eb6cf17160018bea66540db5be90f33cbb",
+        "normal_walk": "d06f380b8ea08e0ce321acd4fd8618b6b10ba3a00a73b7300af79999e7f54a87",
+        "shiny_idle": "2f24057a6f9477c6c381c4d323529a7c960193d3561753334f14ff46be6b1f12",
+        "shiny_walk": "69b6ceb885889e24bf72913350b3f6b7d7350a47281e23c77c601e0406f397d0"
       },
-      "fullMotionReview": "pending",
-      "productionReady": false
+      "fullMotionReview": "pending-runtime-loop-review",
+      "productionReady": false,
+      "allFramesStaticReview": {
+        "status": "reviewed",
+        "decodedFrames": 40,
+        "scalePx": 50,
+        "tool": "tools/RenderSpriteFrames.py",
+        "findings": "No clipping or variant swap; source gait/rotation changes across frames. Front-right source row improves flat-body recognition."
+      }
     },
     {
       "identifier": "tynamo",
@@ -1423,12 +1451,19 @@
       "firstFrameLayout": "reviewed",
       "sourceHashes": {
         "normal_idle": "b67b8e510e1224f5305c0a76118c74cd5b373fb8cadd891f22db0240a83f1a44",
-        "normal_walk": "470ec0c4965a64e446d37b196a306c0e7f98a3dd44abe7dd6b7a9c9b7e59d50a",
+        "normal_walk": "530627b3033212a1cf0a3adbaa212904bc637b03cccfefa7256e240923268ac7",
         "shiny_idle": "e5fa35005316db45fa967bde80c4ee4dcae55212f970d33c952591ea3576187c",
-        "shiny_walk": "0a8745bc74a3a4aaa358dfa5b57471e8f6a9c3e9a31f83f334f98a598cd28d23"
+        "shiny_walk": "76f4e23928e0288723951eb1fc4ce038371534af04bda12fad0369a56d615427"
       },
-      "fullMotionReview": "pending",
-      "productionReady": false
+      "fullMotionReview": "pending-runtime-loop-review",
+      "productionReady": false,
+      "allFramesStaticReview": {
+        "status": "reviewed",
+        "decodedFrames": 32,
+        "scalePx": 50,
+        "tool": "tools/RenderSpriteFrames.py",
+        "findings": "No clipping or variant swap; source gait/rotation changes across frames. Front-right source row improves flat-body recognition."
+      }
     },
     {
       "identifier": "accelgor",
