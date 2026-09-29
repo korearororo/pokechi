@@ -44,6 +44,8 @@ powershell -ExecutionPolicy Bypass -File .\run.ps1
 
 ## 자동 리롤 (2.1.0)
 
+현재 구현, 그래픽 자산 위치, 검증 결과와 남은 작업은 [작업 인수인계](WORK_SUMMARY.md)를 참고하세요. 그래픽 전체 파일 목록은 [graphics-inventory.json](research/graphics-inventory.json)입니다.
+
 카드 오른쪽의 `자동 OFF` 버튼을 눌러 켤 수 있습니다. 기본값은 OFF이며 설정은 재실행 후에도 유지됩니다.
 
 - 최종 진화에 도달하거나 진화가 없는 포켓몬이 부화하면 5초간 보여준 뒤 새 알을 받습니다.
