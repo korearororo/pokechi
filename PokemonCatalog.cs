@@ -1,0 +1,216 @@
+using System;
+using System.Collections.Generic;
+using System.IO;
+using System.Linq;
+using System.Text.RegularExpressions;
+
+namespace PokechiDesktop
+{
+    internal sealed class PokemonSpecies
+    {
+        public string Key;
+        public string Name;
+        public int Number;
+        public string[] Types = new string[0];
+        public string Rarity = "normal";
+        public bool IsRare { get { return Rarity == "sub-legendary" || Rarity == "legendary" || Rarity == "mythical"; } }
+        public int Generation { get { return Number <= 151 ? 1 : Number <= 251 ? 2 : Number <= 386 ? 3 : 4; } }
+        public string Folder;
+        public int Tier = int.MaxValue;
+    }
+
+    internal sealed class EvolutionPath
+    {
+        public string[] Keys;
+        public string Id { get { return string.Join(",", Keys); } }
+        public int IndexOf(string key) { return Array.IndexOf(Keys, key); }
+    }
+
+    internal sealed class PokemonCatalog
+    {
+        public const int ShinyOdds = 128;
+        public const int RarePercent = 2;
+        public readonly List<PokemonSpecies> Species = new List<PokemonSpecies>();
+        public readonly List<EvolutionPath> Paths = new List<EvolutionPath>();
+        private readonly Dictionary<string, PokemonSpecies> byKey = new Dictionary<string, PokemonSpecies>(StringComparer.OrdinalIgnoreCase);
+        private readonly Dictionary<string, EvolutionPath> byPath = new Dictionary<string, EvolutionPath>(StringComparer.OrdinalIgnoreCase);
+        private readonly Random random = new Random();
+        private readonly string root;
+
+        public PokemonCatalog(string basePath)
+        {
+            root = Path.Combine(basePath, "assets", "pokemon");
+            string data = File.ReadAllText(Path.Combine(basePath, "assets", "pokemon-data.js"));
+            foreach (Match match in Regex.Matches(data, @"(?ms)^    ([A-Za-z0-9_]+):\s*\{\s*\r?\n\s*id:\s*(\d+),\s*\r?\n\s*name:\s*'([^']+)'(?<body>.*?)^    \},?"))
+            {
+                var species = new PokemonSpecies { Key = match.Groups[1].Value, Number = int.Parse(match.Groups[2].Value), Name = match.Groups[3].Value };
+                Match rarity = Regex.Match(match.Groups["body"].Value, "rarity:\\s*\"([^\"]+)\"");
+                if (rarity.Success) species.Rarity = rarity.Groups[1].Value;
+                Match types = Regex.Match(match.Groups["body"].Value, @"types:\s*\[([^\]]*)\]");
+                if (!types.Success) throw new InvalidDataException("Missing types: " + species.Key);
+                species.Types = Regex.Matches(types.Groups[1].Value, "\"([a-z]+)\"")
+                    .Cast<Match>().Select(type => type.Groups[1].Value).ToArray();
+                ApplyCurrentTypes(species);
+                if (species.Types.Length < 1 || species.Types.Length > 2 || species.Types.Any(type => !KnownTypes.Contains(type)))
+                    throw new InvalidDataException("Invalid types: " + species.Key);
+                Species.Add(species);
+                byKey.Add(species.Key, species);
+            }
+            var koreanNames = new Dictionary<int, string>();
+            foreach (string line in File.ReadAllLines(Path.Combine(basePath, "assets", "pokemon-names-ko.csv")).Skip(1))
+            {
+                int comma = line.IndexOf(',');
+                int number;
+                if (comma < 1 || !int.TryParse(line.Substring(0, comma), out number) || koreanNames.ContainsKey(number))
+                    throw new InvalidDataException("Invalid Korean name entry: " + line);
+                koreanNames.Add(number, line.Substring(comma + 1).Trim());
+            }
+            if (koreanNames.Count != 493 || koreanNames.Values.Any(string.IsNullOrWhiteSpace))
+                throw new InvalidDataException("Incomplete Korean name catalog.");
+            foreach (PokemonSpecies species in Species)
+            {
+                string baseName;
+                if (!koreanNames.TryGetValue(species.Number, out baseName)) throw new InvalidDataException("Missing Korean name: " + species.Number);
+                species.Name = LocalizedName(species, baseName);
+            }
+            var folders = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
+            foreach (string file in Directory.GetFiles(root, "default_idle_8fps.gif", SearchOption.AllDirectories))
+            {
+                string folder = Path.GetDirectoryName(file);
+                string key = Normalize(Path.GetFileName(folder));
+                if (!folders.ContainsKey(key)) folders.Add(key, folder);
+            }
+            foreach (PokemonSpecies species in Species)
+            {
+                string folder;
+                if (!folders.TryGetValue(Normalize(species.Key), out folder)) throw new InvalidDataException("Missing sprite: " + species.Key);
+                species.Folder = folder;
+            }
+            string evolutions = File.ReadAllText(Path.Combine(basePath, "assets", "pokemon-evolutions.js"));
+            foreach (Match match in Regex.Matches(evolutions, @"\{ base: '([^']+)', evolutions: \[([^\]]*)\] \}"))
+            {
+                var keys = new List<string> { match.Groups[1].Value };
+                foreach (Match stage in Regex.Matches(match.Groups[2].Value, @"'([^']+)'")) keys.Add(stage.Groups[1].Value);
+                var path = new EvolutionPath { Keys = keys.ToArray() };
+                Paths.Add(path);
+                byPath[path.Id] = path;
+                for (int i = 0; i < path.Keys.Length; i++)
+                {
+                    PokemonSpecies species;
+                    if (!byKey.TryGetValue(path.Keys[i], out species)) throw new InvalidDataException("Unknown species: " + path.Keys[i]);
+                    species.Tier = Math.Min(species.Tier, i);
+                }
+            }
+            if (Species.Count != 553 || Species.Exists(species => species.Tier == int.MaxValue))
+                throw new InvalidDataException("Incomplete Pokechi catalog.");
+        }
+
+        private static readonly HashSet<string> KnownTypes = new HashSet<string>(StringComparer.Ordinal)
+        {
+            "normal", "fighting", "flying", "poison", "ground", "rock", "bug", "ghost", "steel",
+            "fire", "water", "grass", "electric", "psychic", "ice", "dragon", "dark", "fairy"
+        };
+
+        private static void ApplyCurrentTypes(PokemonSpecies species)
+        {
+            switch (species.Number)
+            {
+                case 35: case 36: case 173: case 175: case 209: case 210:
+                    species.Types = new[] { "fairy" }; break;
+                case 39: case 40: case 174: case 298:
+                    species.Types = new[] { "normal", "fairy" }; break;
+                case 122: case 280: case 281: case 282: case 439:
+                    species.Types = new[] { "psychic", "fairy" }; break;
+                case 176: case 468:
+                    species.Types = new[] { "fairy", "flying" }; break;
+                case 183: case 184:
+                    species.Types = new[] { "water", "fairy" }; break;
+                case 303:
+                    species.Types = new[] { "steel", "fairy" }; break;
+            }
+            switch (species.Key)
+            {
+                case "rotom_fan": species.Types = new[] { "electric", "flying" }; break;
+                case "rotom_frost": species.Types = new[] { "electric", "ice" }; break;
+                case "rotom_heat": species.Types = new[] { "electric", "fire" }; break;
+                case "rotom_mow": species.Types = new[] { "electric", "grass" }; break;
+                case "rotom_wash": species.Types = new[] { "electric", "water" }; break;
+            }
+        }
+
+        public PokemonSpecies Get(string key)
+        {
+            PokemonSpecies value;
+            return key != null && byKey.TryGetValue(key, out value) ? value : null;
+        }
+
+        public EvolutionPath GetPath(string id)
+        {
+            EvolutionPath value;
+            return id != null && byPath.TryGetValue(id, out value) ? value : null;
+        }
+
+        public EvolutionPath PickPath(string key, string preferredPath)
+        {
+            var preferred = GetPath(preferredPath);
+            if (preferred != null && preferred.IndexOf(key) >= 0) return preferred;
+            var candidates = Paths.Where(path => path.IndexOf(key) >= 0).ToList();
+            return candidates.Count == 0 ? null : candidates[random.Next(candidates.Count)];
+        }
+
+        public PokemonSpecies Draw(HashSet<string> discovered)
+        {
+            var remaining = Species.Where(species => !discovered.Contains(species.Key)).ToList();
+            if (remaining.Count == 0) return null;
+            int tier = remaining.Min(species => species.Tier);
+            var candidates = remaining.Where(species => species.Tier == tier).ToList();
+            var common = candidates.Where(species => !species.IsRare).ToList();
+            var rare = candidates.Where(species => species.IsRare).ToList();
+            if (rare.Count == 0) return common[random.Next(common.Count)];
+            if (common.Count > 0 && random.Next(100) >= RarePercent) return common[random.Next(common.Count)];
+            var speciesGroups = rare.GroupBy(species => species.Number).ToList();
+            var group = speciesGroups[random.Next(speciesGroups.Count)].ToList();
+            return group[random.Next(group.Count)];
+        }
+
+        public bool RollShiny() { return random.Next(ShinyOdds) == 0; }
+
+        public string Sprite(string key, bool walking, bool shiny = false)
+        {
+            PokemonSpecies species = Get(key);
+            if (species == null) return null;
+            string color = shiny ? "shiny" : "default";
+            string path = Path.Combine(species.Folder, color + (walking ? "_walk_8fps.gif" : "_idle_8fps.gif"));
+            return File.Exists(path) ? path : Path.Combine(species.Folder, color + "_idle_8fps.gif");
+        }
+
+        private static string Normalize(string value) { return value.Replace("_", "").Replace("-", "").ToLowerInvariant(); }
+
+        private static string LocalizedName(PokemonSpecies species, string baseName)
+        {
+            Match variantMatch = Regex.Match(species.Name, @"\(([^)]+)\)$");
+            if (!variantMatch.Success) return baseName;
+            string variant = variantMatch.Groups[1].Value;
+            if (species.Number == 201) return baseName + " (" + variant + ")";
+            if (species.Number == 386) return baseName + " (" + Form(variant, "Attack", "어택폼", "Defense", "디펜스폼", "Speed", "스피드폼") + ")";
+            if (species.Number == 412 || species.Number == 413) return baseName + " (" + Form(variant, "Plant", "초목도롱", "Sandy", "모래땅도롱", "Trash", "슈레도롱") + ")";
+            if (species.Number == 415) return baseName + " (" + Form(variant, "Female", "암컷", "Male", "수컷") + ")";
+            if (species.Number == 422 || species.Number == 423) return baseName + " (" + Form(variant, "East", "동쪽바다", "West", "서쪽바다") + ")";
+            if (species.Number == 479) return Form(variant, "Fan", "스핀로토무", "Frost", "프로스트로토무", "Heat", "히트로토무", "Mow", "커트로토무", "Wash", "워시로토무");
+            if (species.Number == 487) return baseName + " (" + Form(variant, "Origin", "오리진폼") + ")";
+            if (species.Number == 492) return baseName + " (" + Form(variant, "Sky", "스카이폼") + ")";
+            if (species.Number == 493) return baseName + " (" + Form(variant,
+                "Bug", "벌레 타입", "Dark", "악 타입", "Dragon", "드래곤 타입", "Electric", "전기 타입",
+                "Fighting", "격투 타입", "Fire", "불꽃 타입", "Flying", "비행 타입", "Ghost", "고스트 타입",
+                "Grass", "풀 타입", "Ground", "땅 타입", "Ice", "얼음 타입", "Poison", "독 타입",
+                "Psychic", "에스퍼 타입", "Rock", "바위 타입", "Steel", "강철 타입", "Water", "물 타입") + ")";
+            throw new InvalidDataException("Unknown Korean form name: " + species.Key);
+        }
+
+        private static string Form(string variant, params string[] pairs)
+        {
+            for (int i = 0; i < pairs.Length; i += 2) if (variant == pairs[i]) return pairs[i + 1];
+            throw new InvalidDataException("Unknown Korean form: " + variant);
+        }
+    }
+}

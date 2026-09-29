@@ -1,0 +1,6 @@
+dist/
+diagnostics/
+*.exe
+*.zip
+*.user
+*.suo
