@@ -1,5 +1,5 @@
 {
-  "scope": "First-frame layouts for157 appearances; all-frame static reviews explicitly recorded per entry. Runtime motion approval is separate.",
+  "scope": "Original157 first-frame layouts with per-entry detailed reviews, plus3 hash-approved authored appearances; generation release still incomplete.",
   "reviewedAt": "2026-09-29",
   "entries": [
     {
@@ -1919,6 +1919,45 @@
         "shiny_walk": "009f4d8e3848ce2f30fb428f97c3030ade141c892089d8cc1fdf10eccf32c8b3"
       },
       "fullMotionReview": "pending",
+      "productionReady": false
+    },
+    {
+      "identifier": "blitzle",
+      "sourceHashes": {
+        "normal_idle": "0867d705a8133ba1364efcffa00ac0ca2cdc23044eccf9d34d1bc221899018ea",
+        "normal_walk": "28b929eb8a1a8cc4eca87acb79405f7bafa9f088c618a39d03e3dfc6c5052bfa",
+        "shiny_idle": "79897683e383d9865274d0670ae514274373bbeec34ea3e2d9c0cb9a4994a565",
+        "shiny_walk": "923944448aa939e134a3376a27f653d820abdeb96aaa68b952de3d4c57e18b65"
+      },
+      "allFramesStaticReview": "reviewed16frames",
+      "fullMotionReview": "reviewed-native-and-enlarged-with-left-mirror",
+      "acceptance": "authored/gen5/blitzle/native-review/acceptance.json",
+      "productionReady": false
+    },
+    {
+      "identifier": "tirtouga",
+      "sourceHashes": {
+        "normal_idle": "c6b950606c7a8748b2ef216d037f42e8a0efe5a2ed4ef57be3d979ff5a0e51b8",
+        "normal_walk": "6bca8944b4265573d875d172310624a8e741d07e9f6f0e12fa8c40b6f7e1d11f",
+        "shiny_idle": "b6af8f2c1ba8807e977065052981aae6102996e142e7be7a7d06e63598b4f10d",
+        "shiny_walk": "2c53f270e07c6221c38edef725e7ed4fef465b68d97ce071dfc9b4ecc36dea14"
+      },
+      "allFramesStaticReview": "reviewed16frames",
+      "fullMotionReview": "reviewed-native-and-enlarged-with-left-mirror",
+      "acceptance": "authored/gen5/tirtouga/native-review/acceptance.json",
+      "productionReady": false
+    },
+    {
+      "identifier": "carracosta",
+      "sourceHashes": {
+        "normal_idle": "17cac9e66974ed60b622695295332781e2b6e18fcd9235f5e989e8bcc8ca5641",
+        "normal_walk": "f5084401bcd765bbdc8414dd17e183aafddc52f9346a7261fdadf4fc25172de7",
+        "shiny_idle": "b210cda41f48ad43bda1d0d3e39ba39ceeb46fa008fe00487653e0a472404196",
+        "shiny_walk": "3c0ecc9ce13f3bc895423f73c8f9c8c82511839c4dcc621638ef6359e9d3307f"
+      },
+      "allFramesStaticReview": "reviewed16frames",
+      "fullMotionReview": "reviewed-native-and-enlarged-with-left-mirror",
+      "acceptance": "authored/gen5/carracosta/native-review/acceptance.json",
       "productionReady": false
     }
   ],

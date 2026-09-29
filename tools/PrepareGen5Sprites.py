@@ -6,9 +6,10 @@ Original source sheets remain unchanged. Incomplete appearances are not exported
 import hashlib
 import json
 import math
+import shutil
 import xml.etree.ElementTree as ET
 from pathlib import Path
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFont, ImageSequence
 
 ROOT = Path(__file__).resolve().parents[1] / 'research' / 'gen5-9-sprites'
 OUT = ROOT / 'prepared' / 'gen5'
@@ -70,10 +71,36 @@ def main():
     plan = json.loads((ROOT / 'gen5-form-plan.json').read_text(encoding='utf-8'))
     direction_overrides = json.loads((ROOT / 'gen5-direction-overrides.json').read_text(encoding='utf-8'))['walkRows']
     variants = {(v['identifier'], v['variant']): v for v in collected['variants']}
-    results, previews = [], []
+    results, previews, authored_count = [], [], 0
     for entry in plan['entries']:
         identifier = entry['identifier']
         if any(variants[(identifier, v)]['animations'][a]['status'] != 'structurally-valid' for v in ('normal', 'shiny') for a in ('Idle', 'Walk')):
+            approval_path = ROOT / 'authored' / 'gen5' / identifier / 'native-review' / 'acceptance.json'
+            if approval_path.exists():
+                approval = json.loads(approval_path.read_text(encoding='utf-8'))
+                assert approval['identifier'] == identifier and approval['status'] == 'accepted-for-generation-integration'
+                names = ['normal_idle', 'normal_walk', 'shiny_idle', 'shiny_walk']
+                assert set(approval['files']) == set(names), 'Incomplete authored approval'
+                outputs, frames = {}, []
+                for name in names:
+                    evidence = approval['files'][name]
+                    source = ROOT / evidence['path']
+                    assert hashlib.sha256(source.read_bytes()).hexdigest() == evidence['sha256'], 'Stale authored approval: ' + identifier
+                    target = OUT / identifier / (name + '.gif')
+                    target.parent.mkdir(parents=True, exist_ok=True)
+                    shutil.copyfile(source, target)
+                    with Image.open(target) as gif:
+                        decoded = [(f.convert('RGBA').copy(), f.info['duration']) for f in ImageSequence.Iterator(gif)]
+                        size = list(gif.size)
+                    frames.append(decoded[0][0])
+                    outputs[name] = {'file': target.relative_to(ROOT).as_posix(), 'sha256': evidence['sha256'], 'size': size,
+                                     'sourceFrames': len(decoded), 'durationMs': sum(d for _, d in decoded), 'durationsMs': [d for _, d in decoded]}
+                results.append({'identifier': identifier, 'number': entry['number'], 'status': 'exported-for-review',
+                                'sourceType': 'authored-approved', 'acceptance': approval_path.relative_to(ROOT).as_posix(),
+                                'outputs': outputs, 'visualReview': 'approved-authored-hashes', 'productionReady': False})
+                previews.append((identifier, frames))
+                authored_count += 1
+                continue
             results.append({'identifier': identifier, 'status': 'incomplete-source', 'productionReady': False})
             continue
         animations = {}
@@ -125,9 +152,9 @@ def main():
                 scaled = frame.resize((frame.width * max(1, factor), frame.height * max(1, factor)), Image.Resampling.NEAREST)
                 sheet.paste(scaled, (x + col * 105 + 10, y + 34), scaled)
         sheet.save(DIAGNOSTICS / ('page-' + str(page + 1).zfill(2) + '.png'))
-    payload = {'note': 'Review exports only. 0 appearances are certified for production.',
+    payload = {'note': 'Research exports only. Authored approvals are hash-bound; generation-wide review and app integration remain incomplete.',
                'directions': {'idle': 'front (PMD row0)', 'walk': 'right (PMD row2), explicit readability overrides in gen5-direction-overrides.json'},
-               'exported': len(previews), 'incomplete': len(results) - len(previews), 'entries': results}
+               'exported': len(previews), 'authoredApproved': authored_count, 'incomplete': len(results) - len(previews), 'entries': results}
     (ROOT / 'gen5-prepared-manifest.json').write_text(json.dumps(payload, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     print('Exported for review:', len(previews), 'appearances;', len(results) - len(previews), 'incomplete')
 

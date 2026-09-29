@@ -58,11 +58,35 @@ def main():
     collection = json.loads((ROOT / 'gen5-collected-forms.json').read_text(encoding='utf-8'))
     overrides = json.loads((ROOT / 'gen5-direction-overrides.json').read_text(encoding='utf-8'))['walkRows']
     variants = {(v['identifier'], v['variant']): v for v in collection['variants']}
-    checked, frames = 0, 0
+    checked, frames, authored_files, authored_frames = 0, 0, 0, 0
     for entry in manifest['entries']:
         if entry['status'] != 'exported-for-review':
             continue
         sizes = {tuple(data['size']) for data in entry['outputs'].values()}
+        assert len(sizes) == 1, 'Normal/shiny/idle/walk canvas mismatch'
+        if entry.get('sourceType') == 'authored-approved':
+            approval = json.loads((ROOT / entry['acceptance']).read_text(encoding='utf-8'))
+            assert approval['identifier'] == entry['identifier']
+            assert approval['status'] == 'accepted-for-generation-integration'
+            assert set(approval['files']) == set(entry['outputs'])
+            for name, data in entry['outputs'].items():
+                evidence = approval['files'][name]
+                expected = hashlib.sha256((ROOT / evidence['path']).read_bytes()).hexdigest()
+                actual = hashlib.sha256((ROOT / data['file']).read_bytes()).hexdigest()
+                assert actual == expected == evidence['sha256'] == data['sha256'], 'Authored approval/copy mismatch'
+                with Image.open(ROOT / data['file']) as gif:
+                    assert gif.info.get('loop') == 0 and list(gif.size) == data['size']
+                    decoded = [(f.convert('RGBA').copy(), f.info['duration']) for f in ImageSequence.Iterator(gif)]
+                assert len(decoded) == data['sourceFrames']
+                assert [d for _, d in decoded] == data['durationsMs']
+                assert sum(d for _, d in decoded) == data['durationMs']
+                for frame, duration in decoded:
+                    assert frame.getchannel('A').getbbox() is not None
+                    assert set(frame.getchannel('A').tobytes()) <= {0, 255}
+                    assert duration > 0 and duration % 10 == 0
+                authored_files += 1
+                authored_frames += len(decoded)
+            continue
         expected_row = overrides.get(entry['identifier'], 2)
         assert entry['walkSourceRow'] == expected_row, 'Wrong source direction'
         assert len(sizes) == 1, 'Normal/shiny/idle/walk canvas mismatch'
@@ -75,6 +99,7 @@ def main():
                 raise AssertionError(entry['identifier'] + '/' + name + ': ' + str(error)) from error
             checked += 1
     report = {'filesChecked': checked, 'sourceFramesChecked': frames,
+              'authoredFilesChecked': authored_files, 'authoredFramesChecked': authored_frames,
               'checks': ['visible pixels', 'palette', 'alpha', 'frame order', 'relative motion', 'loop', 'canvas equality', 'timing within GIF precision'],
               'visualReview': 'Separate; pixel identity does not validate source art.'}
     (ROOT / 'gen5-export-verification.json').write_text(json.dumps(report, indent=2) + '\n', encoding='utf-8')

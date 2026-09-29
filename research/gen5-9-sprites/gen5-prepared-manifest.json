@@ -1,11 +1,12 @@
 {
-  "note": "Review exports only. 0 appearances are certified for production.",
+  "note": "Research exports only. Authored approvals are hash-bound; generation-wide review and app integration remain incomplete.",
   "directions": {
     "idle": "front (PMD row0)",
     "walk": "right (PMD row2), explicit readability overrides in gen5-direction-overrides.json"
   },
-  "exported": 157,
-  "incomplete": 19,
+  "exported": 160,
+  "authoredApproved": 3,
+  "incomplete": 16,
   "entries": [
     {
       "identifier": "victini",
@@ -2054,7 +2055,77 @@
     },
     {
       "identifier": "blitzle",
-      "status": "incomplete-source",
+      "number": 522,
+      "status": "exported-for-review",
+      "sourceType": "authored-approved",
+      "acceptance": "authored/gen5/blitzle/native-review/acceptance.json",
+      "outputs": {
+        "normal_idle": {
+          "file": "prepared/gen5/blitzle/normal_idle.gif",
+          "sha256": "0867d705a8133ba1364efcffa00ac0ca2cdc23044eccf9d34d1bc221899018ea",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 1000,
+          "durationsMs": [
+            250,
+            250,
+            250,
+            250
+          ]
+        },
+        "normal_walk": {
+          "file": "prepared/gen5/blitzle/normal_walk.gif",
+          "sha256": "28b929eb8a1a8cc4eca87acb79405f7bafa9f088c618a39d03e3dfc6c5052bfa",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 480,
+          "durationsMs": [
+            120,
+            120,
+            120,
+            120
+          ]
+        },
+        "shiny_idle": {
+          "file": "prepared/gen5/blitzle/shiny_idle.gif",
+          "sha256": "79897683e383d9865274d0670ae514274373bbeec34ea3e2d9c0cb9a4994a565",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 1000,
+          "durationsMs": [
+            250,
+            250,
+            250,
+            250
+          ]
+        },
+        "shiny_walk": {
+          "file": "prepared/gen5/blitzle/shiny_walk.gif",
+          "sha256": "923944448aa939e134a3376a27f653d820abdeb96aaa68b952de3d4c57e18b65",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 480,
+          "durationsMs": [
+            120,
+            120,
+            120,
+            120
+          ]
+        }
+      },
+      "visualReview": "approved-authored-hashes",
       "productionReady": false
     },
     {
@@ -5152,12 +5223,152 @@
     },
     {
       "identifier": "tirtouga",
-      "status": "incomplete-source",
+      "number": 564,
+      "status": "exported-for-review",
+      "sourceType": "authored-approved",
+      "acceptance": "authored/gen5/tirtouga/native-review/acceptance.json",
+      "outputs": {
+        "normal_idle": {
+          "file": "prepared/gen5/tirtouga/normal_idle.gif",
+          "sha256": "c6b950606c7a8748b2ef216d037f42e8a0efe5a2ed4ef57be3d979ff5a0e51b8",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 1000,
+          "durationsMs": [
+            250,
+            250,
+            250,
+            250
+          ]
+        },
+        "normal_walk": {
+          "file": "prepared/gen5/tirtouga/normal_walk.gif",
+          "sha256": "6bca8944b4265573d875d172310624a8e741d07e9f6f0e12fa8c40b6f7e1d11f",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 480,
+          "durationsMs": [
+            120,
+            120,
+            120,
+            120
+          ]
+        },
+        "shiny_idle": {
+          "file": "prepared/gen5/tirtouga/shiny_idle.gif",
+          "sha256": "b6af8f2c1ba8807e977065052981aae6102996e142e7be7a7d06e63598b4f10d",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 1000,
+          "durationsMs": [
+            250,
+            250,
+            250,
+            250
+          ]
+        },
+        "shiny_walk": {
+          "file": "prepared/gen5/tirtouga/shiny_walk.gif",
+          "sha256": "2c53f270e07c6221c38edef725e7ed4fef465b68d97ce071dfc9b4ecc36dea14",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 480,
+          "durationsMs": [
+            120,
+            120,
+            120,
+            120
+          ]
+        }
+      },
+      "visualReview": "approved-authored-hashes",
       "productionReady": false
     },
     {
       "identifier": "carracosta",
-      "status": "incomplete-source",
+      "number": 565,
+      "status": "exported-for-review",
+      "sourceType": "authored-approved",
+      "acceptance": "authored/gen5/carracosta/native-review/acceptance.json",
+      "outputs": {
+        "normal_idle": {
+          "file": "prepared/gen5/carracosta/normal_idle.gif",
+          "sha256": "17cac9e66974ed60b622695295332781e2b6e18fcd9235f5e989e8bcc8ca5641",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 1000,
+          "durationsMs": [
+            250,
+            250,
+            250,
+            250
+          ]
+        },
+        "normal_walk": {
+          "file": "prepared/gen5/carracosta/normal_walk.gif",
+          "sha256": "f5084401bcd765bbdc8414dd17e183aafddc52f9346a7261fdadf4fc25172de7",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 480,
+          "durationsMs": [
+            120,
+            120,
+            120,
+            120
+          ]
+        },
+        "shiny_idle": {
+          "file": "prepared/gen5/carracosta/shiny_idle.gif",
+          "sha256": "b210cda41f48ad43bda1d0d3e39ba39ceeb46fa008fe00487653e0a472404196",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 1000,
+          "durationsMs": [
+            250,
+            250,
+            250,
+            250
+          ]
+        },
+        "shiny_walk": {
+          "file": "prepared/gen5/carracosta/shiny_walk.gif",
+          "sha256": "3c0ecc9ce13f3bc895423f73c8f9c8c82511839c4dcc621638ef6359e9d3307f",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 480,
+          "durationsMs": [
+            120,
+            120,
+            120,
+            120
+          ]
+        }
+      },
+      "visualReview": "approved-authored-hashes",
       "productionReady": false
     },
     {

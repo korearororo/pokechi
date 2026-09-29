@@ -20,6 +20,7 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('identifier')
     parser.add_argument('--sheet', default='sheet-v2.png')
+    parser.add_argument('--adaptive-columns', action='store_true', help='Separate nonuniform generated columns using transparent gutters')
     args = parser.parse_args()
     folder = RESEARCH / 'authored' / 'gen5' / args.identifier
     source = folder / args.sheet
@@ -40,6 +41,20 @@ def main():
         raise ValueError('Cannot identify exactly4 separate animation rows; manual layout review required')
     boundaries = [0] + [(spans[i-1][1] + spans[i][0]) // 2 for i in range(1, 4)] + [image.height]
     cell_width = image.width / 4
+    column_boundaries = [i * cell_width for i in range(5)]
+    if args.adaptive_columns:
+        counts = [sum(alpha[y * image.width + x] >= 128 for y in range(image.height)) for x in range(image.width)]
+        column_spans, start = [], None
+        for x, count in enumerate(counts + [0]):
+            if count > 10 and start is None:
+                start = x
+            if count <= 10 and start is not None:
+                column_spans.append((start, x))
+                start = None
+        if len(column_spans) != 4:
+            raise ValueError('Cannot identify exactly4 columns; inspect the generated layout')
+        column_boundaries = [0] + [(column_spans[i-1][1] + column_spans[i][0]) // 2 for i in range(1, 4)] + [image.width]
+        cell_width = max(b-a for a,b in zip(column_boundaries, column_boundaries[1:])) * 1.05
     for row in range(4):
         frames = []
         # Isolate each full row before padding so adjacent poses cannot leak
@@ -47,8 +62,15 @@ def main():
         band = image.crop((0, boundaries[row], image.width, boundaries[row+1]))
         origin_y = spans[row][1] - cell_width * 48 / 50 - boundaries[row]
         for column in range(4):
-            box = (column * cell_width, origin_y, (column + 1) * cell_width, origin_y + cell_width)
-            frame = band.transform((50, 50), Image.Transform.EXTENT, box, Image.Resampling.NEAREST)
+            if args.adaptive_columns:
+                left, right = column_boundaries[column:column+2]
+                cell = band.crop((left, 0, right, band.height))
+                origin_x = (cell.width - cell_width) / 2
+                box = (origin_x, origin_y, origin_x + cell_width, origin_y + cell_width)
+            else:
+                cell = band
+                box = (column * cell_width, origin_y, (column + 1) * cell_width, origin_y + cell_width)
+            frame = cell.transform((50, 50), Image.Transform.EXTENT, box, Image.Resampling.NEAREST)
             frames.append(frame)
         all_frames.append(frames)
     report = {'identifier': args.identifier, 'source': args.sheet,
@@ -56,6 +78,9 @@ def main():
               'size': [50, 50], 'alphaThreshold': 128, 'paletteColorsPerVariant': 255,
               'sourceContentRows': spans, 'sourceRowBoundaries': boundaries, 'footBaseline': 48,
               'dither': False, 'productionReady': False, 'animations': {}}
+    if args.adaptive_columns:
+        report['sourceColumnBoundaries'] = column_boundaries
+        report['sampleCellSize'] = cell_width
     decoded_rows = []
     for variant, rows in [('normal', [0, 1]), ('shiny', [2, 3])]:
         rgb_pixels = [p[:3] for row in rows for frame in all_frames[row] for p in pixels(frame) if p[3] >= 128]
