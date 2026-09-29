@@ -1,0 +1,3 @@
+# Preserve downloaded source bytes so provenance SHA-256 values survive Windows checkouts.
+research/gen5-9-sprites/metadata/*.csv -text
+research/gen5-9-sprites/metadata/sprite-tracker.json -text
