@@ -101,7 +101,7 @@ namespace PokechiDesktop
                     species.Tier = Math.Min(species.Tier, i);
                 }
             }
-            if (Species.Count != 553 || Species.Exists(species => species.Tier == int.MaxValue))
+            if (Species.Count != 554 || Species.Exists(species => species.Tier == int.MaxValue))
                 throw new InvalidDataException("Incomplete Pokechi catalog.");
         }
 
@@ -201,7 +201,7 @@ namespace PokechiDesktop
             if (species.Number == 492) return baseName + " (" + Form(variant, "Sky", "스카이폼") + ")";
             if (species.Number == 493) return baseName + " (" + Form(variant,
                 "Bug", "벌레 타입", "Dark", "악 타입", "Dragon", "드래곤 타입", "Electric", "전기 타입",
-                "Fighting", "격투 타입", "Fire", "불꽃 타입", "Flying", "비행 타입", "Ghost", "고스트 타입",
+                "Fairy", "페어리 타입", "Fighting", "격투 타입", "Fire", "불꽃 타입", "Flying", "비행 타입", "Ghost", "고스트 타입",
                 "Grass", "풀 타입", "Ground", "땅 타입", "Ice", "얼음 타입", "Poison", "독 타입",
                 "Psychic", "에스퍼 타입", "Rock", "바위 타입", "Steel", "강철 타입", "Water", "물 타입") + ")";
             throw new InvalidDataException("Unknown Korean form name: " + species.Key);

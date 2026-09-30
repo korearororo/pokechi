@@ -1,0 +1,47 @@
+<div id="arceus-reward-preview" class="viz-dotted-background">
+  <div class="arceus-stage">
+    <div class="arceus-card" role="img" aria-label="아르세우스 보상 액자 시안: 밝은 백금색 액자의 가장자리에서 여러 타입 색상이 은은하게 비치며, 상단 중앙에 작은 오팔빛 보석이 놓인 포켓치 정보 카드">
+      <div class="arceus-prism"></div>
+      <div class="arceus-metal"></div>
+      <div class="arceus-inner"></div>
+      <div class="arceus-opal"></div>
+      <div class="arceus-content">
+        <div class="arceus-name">아르세우스</div>
+        <div class="arceus-meta">성장 완료 · 누적 18,240</div>
+        <div class="arceus-actions" aria-hidden="true"><span>＋</span><span>◉</span><span>−</span></div>
+        <div class="arceus-auto">자동 OFF</div>
+        <div class="arceus-track"><div class="arceus-progress"></div></div>
+        <div class="arceus-status">성장 완료</div>
+      </div>
+    </div>
+  </div>
+</div>
+<style>
+  #arceus-reward-preview { display:flex; justify-content:center; padding:28px 10px; }
+  #arceus-reward-preview .arceus-stage { width:min(100%, 520px); }
+  #arceus-reward-preview .arceus-card { position:relative; box-sizing:border-box; width:100%; height:154px; isolation:isolate; overflow:hidden; clip-path:polygon(2.2% 0,97.8% 0,100% 7%,100% 93%,97.8% 100%,2.2% 100%,0 93%,0 7%); background:linear-gradient(133deg,#e8e9e8 0%,#8c969e 14%,#eff4f3 27%,#808e98 44%,#e5e3dc 65%,#6e7b87 79%,#f4eee0 100%); box-shadow:0 9px 28px #111b3470; font-family:'Malgun Gothic',sans-serif; color:#fff; }
+  #arceus-reward-preview .arceus-prism { position:absolute; inset:0; opacity:.48; background:linear-gradient(112deg,transparent 0%,#a8dce1 10%,transparent 19%,#efd7a9 29%,transparent 40%,#d6afe9 52%,transparent 63%,#b6d5ad 74%,transparent 84%,#e3b9bb 94%,transparent 100%); }
+  #arceus-reward-preview .arceus-metal { position:absolute; inset:4px; clip-path:polygon(2% 0,98% 0,100% 7%,100% 93%,98% 100%,2% 100%,0 93%,0 7%); background:linear-gradient(150deg,#304055,#0e1625 34%,#162339 61%,#384350); box-shadow:inset 0 0 0 2px #aeb6b5; }
+  #arceus-reward-preview .arceus-inner { position:absolute; inset:10px; clip-path:polygon(1.8% 0,98.2% 0,100% 7%,100% 93%,98.2% 100%,1.8% 100%,0 93%,0 7%); background:linear-gradient(120deg,#1b2137 0%,#111824 45%,#222638 100%); box-shadow:inset 0 0 0 1px #d4c7a27a; }
+  #arceus-reward-preview .arceus-inner:after { content:""; position:absolute; inset:0; opacity:.13; background:radial-gradient(ellipse at 52% -7%,#dfd9b5,transparent 42%); }
+  #arceus-reward-preview .arceus-opal { position:absolute; top:2px; left:50%; width:22px; height:12px; transform:translateX(-50%); clip-path:polygon(18% 0,82% 0,100% 50%,77% 100%,23% 100%,0 50%); background:linear-gradient(115deg,#c2e6e9,#eee4c7 42%,#dbc8ea 72%,#d5efdc); box-shadow:0 0 8px #f5f1e6; }
+  #arceus-reward-preview .arceus-content { position:absolute; inset:0; }
+  #arceus-reward-preview .arceus-name { position:absolute; left:28px; top:18px; font-size:22px; font-weight:500; }
+  #arceus-reward-preview .arceus-meta { position:absolute; left:30px; top:72px; font-size:15px; color:#cbd3de; }
+  #arceus-reward-preview .arceus-actions { position:absolute; right:14px; top:13px; display:flex; gap:4px; }
+  #arceus-reward-preview .arceus-actions span { display:grid; place-items:center; width:43px; height:43px; background:linear-gradient(#61798d,#24364a 48%,#152438); box-shadow:inset 0 0 0 2px #879bac, inset 0 0 0 4px #24364a; color:#edf3f4; font-size:21px; }
+  #arceus-reward-preview .arceus-auto { position:absolute; top:72px; right:22px; color:#d7e0e8; border:1px solid #9bafc3; padding:1px 6px; font-size:13px; }
+  #arceus-reward-preview .arceus-track { position:absolute; left:30px; right:30px; bottom:31px; height:13px; background:#080d17; box-shadow:0 0 0 1px #62738e; }
+  #arceus-reward-preview .arceus-progress { position:absolute; inset:3px; background:linear-gradient(90deg,#b5dce3,#f0e6be 43%,#d4bee2 71%,#c3e0c7); }
+  #arceus-reward-preview .arceus-status { position:absolute; bottom:11px; left:50%; transform:translateX(-50%); white-space:nowrap; font-size:12px; color:#dfe5e9; }
+  @media(max-width:410px) {
+    #arceus-reward-preview .arceus-card { height:120px; }
+    #arceus-reward-preview .arceus-name { left:20px; top:14px; font-size:16px; }
+    #arceus-reward-preview .arceus-meta { left:21px; top:55px; font-size:11px; }
+    #arceus-reward-preview .arceus-actions { right:10px; top:10px; }
+    #arceus-reward-preview .arceus-actions span { width:29px; height:29px; font-size:16px; }
+    #arceus-reward-preview .arceus-auto { top:52px; right:17px; font-size:11px; }
+    #arceus-reward-preview .arceus-track { left:21px; right:21px; bottom:24px; height:10px; }
+    #arceus-reward-preview .arceus-status { bottom:8px; font-size:11px; }
+  }
+</style>

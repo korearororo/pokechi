@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pokechi · 전설 액자형 카드 기준</title>
+  <style>
+    :root { font-family: "Malgun Gothic", sans-serif; color: #e8edf4; background: #17191b; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; background: radial-gradient(ellipse at 50% 0, #222b34 0, #17191b 57%); }
+    body::before { content: ""; position: fixed; inset: 0; pointer-events: none; opacity: .34; background-image: radial-gradient(#77818a 1px, transparent 1px); background-size: 16px 16px; mask-image: linear-gradient(#000, transparent 80%); }
+    main { position: relative; max-width: 900px; margin: auto; padding: 30px 24px 40px; }
+    h1 { margin: 0; font-size: 21px; font-weight: 600; letter-spacing: -.035em; }
+    .intro { margin: 9px 0 28px; color: #abb5c2; font-size: 12px; line-height: 1.7; }
+    .comparison { max-width: 420px; margin: 0 auto; }
+    .option { border-top: 1px solid #3c4853; padding-top: 14px; min-width: 0; }
+    .option h2 { font-size: 15px; font-weight: 600; margin: 0 0 4px; color: #e6eef4; }
+    .option p { font-size: 11px; line-height: 1.6; color: #9faab7; margin: 0; }
+    .stage { margin-top: 19px; height: 220px; display: flex; justify-content: center; align-items: flex-start; }
+    .app { width: 260px; height: 142px; position: relative; transform: scale(1.35); transform-origin: top center; isolation: isolate; user-select: none; }
+    .card { position: absolute; left: 5px; top: 5px; width: 248px; height: 74px; isolation: isolate; }
+    .surface { position: absolute; inset: 0; background: linear-gradient(rgba(9,13,24,.64), rgba(9,13,24,.68)), url('../../assets/generation-themes/gen1-version-v2.png') center/100% 100%; }
+    .name, .meta, .bar, .xp, .actions { position: absolute; z-index: 2; }
+    .name { left: 14px; top: 5px; font-size: 12px; font-weight: 700; color: #bdeeff; }
+    .meta { left: 14px; top: 29px; color: #bdcbe0; font-size: 9px; font-weight: 700; white-space: nowrap; }
+    .bar { left: 14px; top: 49px; width: 218px; height: 9px; border: 1px solid #455069; background: #080b13; }
+    .bar::after { content: ""; display: block; margin: 2px; width: 45%; height: 3px; background: #ffef53; }
+    .xp { right: 15px; top: 59px; color: #d2deeb; font: 700 7px Consolas, monospace; }
+    .actions { right: 8px; top: 7px; display: flex; gap: 6px; }
+    .actions span { width: 19px; height: 19px; display: grid; place-items: center; border: 1px solid #5b6989; background: #222a3d; color: #e1eaf4; font-size: 12px; font-weight: 700; line-height: 1; }
+    .ball { width: 12px; height: 12px; border: 1px solid #131924; border-radius: 50%; background: linear-gradient(#eb464a 0 45%, #131924 45% 56%, #f5f6f9 56%); position: relative; }
+    .ball::after { content: ""; position: absolute; width: 4px; height: 4px; left: 3px; top: 4px; border: 1px solid #131924; border-radius: 50%; background: white; }
+    .sprite { position: absolute; left: 105px; top: 84px; width: 50px; height: 50px; object-fit: contain; image-rendering: pixelated; }
+    /* One repeatable three-layer chamfered metal frame, with a dark inset seam. */
+    .framed .card { padding: 4px; background: linear-gradient(135deg, #dcebf3 0, #92b4c8 13%, #496476 31%, #26394a 58%, #8eb4c8 81%, #d7e8f1 100%); clip-path: polygon(6px 0, calc(100% - 6px) 0, 100% 6px, 100% calc(100% - 6px), calc(100% - 6px) 100%, 6px 100%, 0 calc(100% - 6px), 0 6px); }
+    .framed .card::before { content: ""; position: absolute; inset: 2px; border: 1px solid #172d3c; pointer-events: none; z-index: 1; clip-path: polygon(4px 0, calc(100% - 4px) 0, 100% 4px, 100% calc(100% - 4px), calc(100% - 4px) 100%, 4px 100%, 0 calc(100% - 4px), 0 4px); }
+    .framed .surface { inset: 4px; border: 1px solid rgba(148,193,214,.34); }
+    .framed .keystone { position: absolute; z-index: 3; left: 50%; top: 0; width: 16px; height: 5px; transform: translateX(-50%); background: linear-gradient(90deg, #466478, #dcebf3 50%, #466478); clip-path: polygon(0 0, 100% 0, 75% 100%, 25% 100%); }
+    .framed .corner { position: absolute; z-index: 3; width: 4px; height: 4px; background: #d6e7ef; opacity: .65; transform: rotate(45deg); }
+    .framed .corner.tl { left: 4px; top: 4px; } .framed .corner.br { right: 4px; bottom: 4px; }
+    .caption { border-left: 2px solid #7797aa; padding: 2px 0 2px 10px; min-height: 42px; }
+    .caption b { font-size: 11px; color: #d0e0e9; }
+    .caption span { display: block; margin-top: 4px; font-size: 10px; line-height: 1.6; color: #91a0ad; }
+    .foot { margin-top: 24px; text-align: center; color: #72808f; font-size: 10px; }
+    @media(max-width: 720px) { .stage { height: 215px; } }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>전설 카드 · 액자형 기준 시안</h1>
+    <p class="intro">포켓몬 일러스트와 임의의 선 장식은 제외합니다. 248×74 카드에 공통 구조의 절삭 금속 액자를 사용하고, 포켓몬별로 금속 색조만 조절합니다.</p>
+    <div class="comparison">
+      <section class="option framed">
+        <h2>프리저 · 은빛 액자</h2>
+        <p>공통 프레임의 재질과 두께를 확인하기 위한 첫 적용 예시입니다.</p>
+        <div class="stage"><div class="app"><div class="card"><div class="surface"></div><i class="keystone"></i><i class="corner tl"></i><i class="corner br"></i><span class="name">프리저</span><span class="meta">성장 1단계 · 누적 타이핑 500</span><div class="bar"></div><span class="xp">250 / 1000</span><div class="actions"><span>+</span><span><i class="ball"></i></span><span>−</span></div></div><img class="sprite" src="../../assets/pokemon/gen1/articuno/default_idle_8fps.gif" alt="프리저 스프라이트"></div></div>
+        <div class="caption"><b>통일할 요소</b><span>절삭된 모서리·밝은 금속면·어두운 이음새·안쪽 홈을 모든 전설 카드에 같은 비율로 적용합니다.</span></div>
+      </section>
+    </div>
+    <p class="foot">시안 전용 · 현재 앱에는 미적용</p>
+  </main>
+</body>
+</html>

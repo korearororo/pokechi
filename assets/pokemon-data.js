@@ -4408,6 +4408,16 @@ exports.POKEMON_DATA = {
         originalSpriteSize: 64,
         types: ["electric" /* PokemonElementType.electric */],
     },
+    arceus_fairy: {
+        id: 493,
+        name: 'Arceus (Fairy)',
+        generation: types_1.PokemonGeneration.Gen4,
+        cry: 'Arceus!',
+        possibleColors: ["default" /* PokemonColor.default */, "shiny" /* PokemonColor.shiny */],
+        rarity: "mythical" /* PokemonRarity.mythical */,
+        originalSpriteSize: 64,
+        types: ["fairy" /* PokemonElementType.fairy */],
+    },
     arceus_fighting: {
         id: 493,
         name: 'Arceus (Fighting)',

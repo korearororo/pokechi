@@ -22,7 +22,8 @@ powershell -ExecutionPolicy Bypass -File .\run.ps1
 - 부화한 포켓몬은 좌우로 걷다가 가끔 멈춰 정면을 바라봅니다.
 - 카드의 `+` 버튼으로 새 포켓몬을 뽑고, 몬스터볼 버튼으로 도감을 열며, `−` 버튼으로 작업 표시줄에 최소화합니다.
 - 트레이 아이콘을 한 번 클릭하면 펫을 다시 표시합니다.
-- 도감은 원본 확장의 1~4세대 553종을 스크롤 목록으로 보여주며, 모두 뽑기 또는 진화로 발견할 수 있습니다.
+- 도감은 1~4세대 전국도감 493종의 554개 모습을 스크롤 목록으로 보여주며, 모두 뽑기 또는 진화로 발견할 수 있습니다.
+- 아르세우스 18타입 모습을 모두 발견하면, 이후 아르세우스를 띄웠을 때 전 타입을 은은하게 표현한 보상 액자가 표시됩니다.
 - 포켓몬 이름은 한국어로 표시됩니다. 도감에서 세대를 선택하거나 `발견한 포켓몬만 보기`를 체크해 목록을 좁힐 수 있습니다.
 - 도감에서 발견한 포켓몬 카드를 누르면 메인 화면으로 다시 데려옵니다. 진화 경로별 성장 단계와 XP는 따로 보존됩니다.
 - 트레이 메뉴에서 항상 위 표시, Windows 자동 시작, 새 포켓몬, 종료를 선택할 수 있습니다.
@@ -39,6 +40,8 @@ powershell -ExecutionPolicy Bypass -File .\run.ps1
 전역 키보드 훅은 문자, 키 이름, 입력 대상 앱을 저장하거나 전송하지 않습니다. 글자/숫자/문장부호/스페이스·엔터·백스페이스 같은 타이핑 키의 **키다운 횟수만** 앱 내부 카운터에 더합니다. 네트워크 통신은 없습니다.
 
 원본 Pokechi 자산과 아이디어는 MIT License에 따라 포함했습니다. 자세한 내용은 `LICENSE.txt`를 참고하세요.
+
+추가된 페어리 아르세우스 스프라이트는 별도 [SpriteCollab CC BY-NC 4.0 출처·저작자 표시](assets/pokemon/gen4/arceus_fairy/SOURCE.txt)를 따릅니다. MIT 허가 대상에 포함되는 것으로 간주하지 마세요. 포켓몬 캐릭터 자체의 권리도 별개이므로 외부 배포 전에 검토해야 합니다.
 
 한국어 기본 이름 493종은 [PokeAPI 한국어 종 이름 데이터](https://github.com/PokeAPI/pokeapi/blob/master/data/v2/csv/pokemon_species_names.csv)를 사용하고 [별도 한국어 이름 목록](https://github.com/jayckaiser/korean-pokemon/blob/master/korean_pokemon/names/ko.txt)과 전수 대조했습니다. 모습 차이의 이름은 [PokeAPI 폼 이름 데이터](https://github.com/PokeAPI/pokeapi/blob/master/data/v2/csv/pokemon_form_names.csv)를 기준으로 표기했습니다. 해당 데이터에 한국어 폼 명칭이 없는 아르세우스 타입과 성별 모습은 한글 구분 표기를 별도로 붙였습니다.
 

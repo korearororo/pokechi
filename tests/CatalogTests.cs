@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.Drawing;
+using System.Drawing.Imaging;
 using System.IO;
 using System.Linq;
 using System.Windows.Forms;
@@ -15,18 +16,76 @@ namespace PokechiDesktop
         private static int Main()
         {
             var catalog = new PokemonCatalog(Directory.GetCurrentDirectory());
-            Check(catalog.Species.Count == 553, "Expected 553 species");
+            Check(catalog.Species.Count == 554, "Expected 554 forms");
             Check(catalog.Species.Select(species => species.Number).Distinct().Count() == 493, "Expected all 493 National Dex numbers");
             Check(catalog.Species.All(species => species.Name.Any(ch => ch >= '가' && ch <= '힣')), "Every display name needs Korean text");
-            Check(catalog.Species.Select(species => species.Name).Distinct().Count() == 553, "Every form needs a distinct Korean name");
+            Check(catalog.Species.Select(species => species.Name).Distinct().Count() == 554, "Every form needs a distinct Korean name");
             Check(catalog.Get("bulbasaur").Name == "이상해씨" && catalog.Get("pikachu").Name == "피카츄", "Representative names must match Korean sources");
             Check(catalog.Get("deoxys_attack").Name == "테오키스 (어택폼)" && catalog.Get("rotom_heat").Name == "히트로토무", "Form names must be localized");
             Check(catalog.Get("arceus_bug").Name == "아르세우스 (벌레 타입)", "Type forms must be distinguishable");
+            Check(catalog.Get("arceus_fairy").Name == "아르세우스 (페어리 타입)" && string.Join("/", catalog.Get("arceus_fairy").Types) == "fairy",
+                "Fairy Arceus must be localized and typed correctly");
             Check(catalog.Species.All(species => species.Tier >= 0 && species.Tier <= 2), "Every species needs a valid tier");
             Check(catalog.Species.All(species => File.Exists(catalog.Sprite(species.Key, false))), "Every species needs a sprite");
             Check(catalog.Species.All(species => File.Exists(catalog.Sprite(species.Key, false, true)) && File.Exists(catalog.Sprite(species.Key, true, true))), "Every species needs shiny sprites");
+            foreach (string color in new[] { "default", "shiny" })
+                foreach (string motion in new[] { "idle", "walk" })
+                    using (var image = Image.FromFile(Path.Combine(Directory.GetCurrentDirectory(), "assets", "pokemon", "gen4", "arceus_fairy", color + "_" + motion + "_8fps.gif")))
+                        Check(image.Width == 64 && image.Height == 64 && image.GetFrameCount(FrameDimension.Time) == (motion == "idle" ? 6 : 8),
+                            "Fairy Arceus must have complete 64px animations");
             Check(catalog.Paths.All(path => path.Keys.All(key => catalog.Get(key) != null)), "Every evolution path must resolve");
-            Check(catalog.Species.Count(species => species.Tier == 0 && species.IsRare) == 56, "Rare source data must include all 56 initial forms");
+            Check(catalog.Species.Count(species => species.Tier == 0 && species.IsRare) == 57, "Rare source data must include all 57 initial forms");
+
+            using (var ordinary = new Bitmap(260, 84))
+            using (var framed = new Bitmap(260, 84))
+            using (var reward = new Bitmap(260, 84))
+            using (var ordinaryGraphics = Graphics.FromImage(ordinary))
+            using (var framedGraphics = Graphics.FromImage(framed))
+            using (var rewardGraphics = Graphics.FromImage(reward))
+            {
+                ordinaryGraphics.Clear(Color.Black);
+                framedGraphics.Clear(Color.Black);
+                rewardGraphics.Clear(Color.Black);
+                PetWindow.DrawInfoCard(ordinaryGraphics, null, "프리져", false, "성장 1단계", 500, .5f, "250 / 500");
+                PetWindow.DrawInfoCard(framedGraphics, null, "프리져", false, "성장 1단계", 500, .5f, "250 / 500", catalog.Get("articuno"));
+                Check(ordinary.GetPixel(6, 40).ToArgb() != framed.GetPixel(6, 40).ToArgb(), "Articuno must receive a distinct metal frame");
+                Check(ordinary.GetPixel(80, 42).ToArgb() == framed.GetPixel(80, 42).ToArgb(), "The frame must preserve the card interior");
+                Check(!LegendaryFrameRenderer.TryDraw(framedGraphics, new Rectangle(5, 5, 248, 74), catalog.Get("mewtwo")),
+                    "The first rollout must not change other legendary cards");
+                var arceusForms = new HashSet<string>(catalog.Species.Where(species => species.Number == 493).Select(species => species.Key), StringComparer.OrdinalIgnoreCase);
+                Check(arceusForms.Count == 18 && LegendaryFrameRenderer.HasArceusReward(arceusForms),
+                    "All 18 Arceus types must unlock the reward");
+                arceusForms.Remove("arceus_fairy");
+                Check(!LegendaryFrameRenderer.HasArceusReward(arceusForms), "The reward must stay locked at 17 types");
+                Check(LegendaryFrameRenderer.TryDraw(rewardGraphics, new Rectangle(5, 5, 248, 74), catalog.Get("arceus_water"), true),
+                    "The reward frame must apply to every Arceus form");
+                Check(reward.GetPixel(6, 40).ToArgb() != Color.Black.ToArgb(), "The reward must draw a visible frame");
+                Check(!LegendaryFrameRenderer.TryDraw(rewardGraphics, new Rectangle(5, 5, 248, 74), catalog.Get("arceus"), false),
+                    "Arceus must not show the reward before all 18 types are found");
+                Check(!LegendaryFrameRenderer.TryDraw(rewardGraphics, new Rectangle(5, 5, 248, 74), catalog.Get("mewtwo"), true),
+                    "The Arceus reward must not affect other Pokemon");
+            }
+
+            string rewardSavePath = Path.Combine(Path.GetTempPath(), "pokechi-arceus-reward-" + Guid.NewGuid().ToString("N") + ".txt");
+            try
+            {
+                var rewardState = new PetState {
+                    Stage = 1, ActiveKey = "arceus", HatchKey = "arceus",
+                    ActivePath = catalog.PickPath("arceus", null).Id
+                };
+                foreach (var form in catalog.Species.Where(species => species.Number == 493)) rewardState.DiscoveredKeys.Add(form.Key);
+                rewardState.Save(rewardSavePath);
+                var restored = PetState.Load(rewardSavePath, catalog);
+                Check(restored.DiscoveredKeys.Count(key => catalog.Get(key).Number == 493) == 18 &&
+                      LegendaryFrameRenderer.HasArceusReward(restored.DiscoveredKeys),
+                    "The reward must survive saving and restarting");
+                restored.ActiveKey = "arceus_water";
+                restored.ActivePath = catalog.PickPath(restored.ActiveKey, null).Id;
+                restored.Save(rewardSavePath);
+                Check(LegendaryFrameRenderer.HasArceusReward(PetState.Load(rewardSavePath, catalog).DiscoveredKeys),
+                    "Selecting another discovered Arceus form must preserve the reward");
+            }
+            finally { if (File.Exists(rewardSavePath)) File.Delete(rewardSavePath); }
 
             var sparkleStart = new DateTime(2026, 1, 1, 0, 0, 0, DateTimeKind.Utc);
             var sparkles = new ShinySparkles(new Random(42), sparkleStart);
@@ -64,7 +123,7 @@ namespace PokechiDesktop
 
             var discovered = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
             int lastTier = 0;
-            for (int i = 0; i < 553; i++)
+            for (int i = 0; i < 554; i++)
             {
                 PokemonSpecies drawn = catalog.Draw(discovered);
                 Check(drawn != null && !discovered.Contains(drawn.Key), "Draw must not repeat");
@@ -93,13 +152,13 @@ namespace PokechiDesktop
             using (var dex = new PokedexWindow(catalog, filterState, delegate(string key, bool shiny) { selectedKey = key; selectedShiny = shiny; }))
             {
                 var grid = dex.Controls.OfType<FlowLayoutPanel>().Single();
-                Check(grid.Controls.Count == 553 && grid.AutoScroll, "Dex must contain 553 scrollable cards");
+                Check(grid.Controls.Count == 554 && grid.AutoScroll, "Dex must contain 554 scrollable cards");
                 Check(dex.Icon != null, "Dex window needs the app icon");
                 var generations = dex.Controls.OfType<PokedexRegionButton>().OrderBy(button => button.GenerationIndex).ToArray();
                 Check(generations.Length == 5 && generations[0].Selected, "Dex should show five generation buttons with all selected");
                 var discoveredOnly = dex.Controls.OfType<CheckBox>().Single();
                 dex.Show();
-                Check(grid.Controls.Cast<Control>().Count(card => card.Visible) == 553, "All generations should be visible by default");
+                Check(grid.Controls.Cast<Control>().Count(card => card.Visible) == 554, "All generations should be visible by default");
                 var shinyCard = grid.Controls.OfType<PokedexCard>().Single(card => card.Key == "bulbasaur");
                 var normalCard = grid.Controls.OfType<PokedexCard>().Single(card => card.Key == "chikorita");
                 var hiddenCard = grid.Controls.OfType<PokedexCard>().Single(card => card.Key == "clefairy");

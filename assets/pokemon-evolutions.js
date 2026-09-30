@@ -353,6 +353,7 @@ const SINGLE_STAGE_SPECIES = [
     { base: 'arceus_dark', evolutions: [] },
     { base: 'arceus_dragon', evolutions: [] },
     { base: 'arceus_electric', evolutions: [] },
+    { base: 'arceus_fairy', evolutions: [] },
     { base: 'arceus_fighting', evolutions: [] },
     { base: 'arceus_fire', evolutions: [] },
     { base: 'arceus_flying', evolutions: [] },

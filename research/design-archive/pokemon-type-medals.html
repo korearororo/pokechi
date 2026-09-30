@@ -1,0 +1,71 @@
+<div id="pokechi-type-preview" class="viz-dotted-background">
+<style>
+#pokechi-type-preview { padding: 18px 10px 10px; }
+#pokechi-type-preview .viz-carousel { width: 100%; }
+#pokechi-type-preview [data-variant] { min-height: 385px; }
+#pokechi-type-preview .dex { background: light-dark(#ead5a9,#1e2732); border: 3px solid light-dark(#8e5946,#b98561); border-radius: 18px; box-shadow: 0 12px 32px #0005; padding: 15px; color: light-dark(#402d2e,#f8e9d7); max-width: 650px; margin: auto; font: 500 14px/1.35 "Malgun Gothic",sans-serif; }
+#pokechi-type-preview .head { display:flex; align-items:center; justify-content:space-between; background: light-dark(#8f3b40,#723638); border: 2px solid light-dark(#e2a75f,#d49e67); border-radius: 12px; color:#fff3df; padding: 11px 14px; margin-bottom:12px; }
+#pokechi-type-preview .head strong { font-size: 18px; letter-spacing: 1px; }
+#pokechi-type-preview .head span { font-size: 12px; opacity:.85; }
+#pokechi-type-preview .grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; }
+#pokechi-type-preview .pokemon { position:relative; min-width:0; background: light-dark(#f8ead0,#303743); border: 2px solid light-dark(#c49a69,#8e775f); border-radius: 12px; padding: 9px; box-shadow: inset 0 2px 0 #fff5, 0 3px 0 #513b3a44; }
+#pokechi-type-preview .pokemon .id { color:light-dark(#806258,#c7ad97); font-size:11px; letter-spacing:1px; }
+#pokechi-type-preview .portrait { height:89px; display:flex; align-items:center; justify-content:center; margin-bottom:4px; background:radial-gradient(circle at center,#fff5,transparent 65%); }
+#pokechi-type-preview .portrait img { width:73px; height:73px; object-fit:contain; image-rendering:pixelated; }
+#pokechi-type-preview .name { font-size:16px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+#pokechi-type-preview .types { display:flex; gap:6px; margin-top:8px; min-height:38px; align-items:center; }
+#pokechi-type-preview .type { display:inline-flex; align-items:center; justify-content:center; flex:0 0 auto; width:var(--medal-size,31px); height:var(--medal-size,31px); border-radius:50%; position:relative; background:radial-gradient(circle at 32% 22%,#ffffffb5 0 6%,#ffffff24 23%, transparent 38%),radial-gradient(circle at 65% 78%,#0009,transparent 55%),var(--type-color); border:1px solid #ffffff91; box-shadow: inset 0 2px 4px #fff8, inset 0 -3px 5px #0006, 0 2px 3px #0006; }
+#pokechi-type-preview .type:before { content:""; position:absolute; inset:2px 4px auto 4px; height:10px; border-radius:50%; background:linear-gradient(#fff8,#fff0); }
+#pokechi-type-preview .type img { width:calc(var(--medal-size,31px) * .61); height:calc(var(--medal-size,31px) * .61); position:relative; filter:drop-shadow(0 1px 1px #0007); }
+#pokechi-type-preview .type.grass { --type-color:#579b57; }
+#pokechi-type-preview .type.poison { --type-color:#9867b6; }
+#pokechi-type-preview .type.electric { --type-color:#dfb837; }
+#pokechi-type-preview .type.fire { --type-color:#d76b43; }
+#pokechi-type-preview .type.water { --type-color:#4b96b8; }
+#pokechi-type-preview .type.flying { --type-color:#7399cc; }
+#pokechi-type-preview .type-label { color:light-dark(#65504c,#e9d9c7); font-size:12px; }
+#pokechi-type-preview .pokemon.compact .types { gap:5px; }
+#pokechi-type-preview .pokemon.compact .type-pair { display:flex; align-items:center; gap:4px; min-width:0; }
+#pokechi-type-preview .pokemon.compact .type { --medal-size:25px; }
+#pokechi-type-preview .pokemon.compact .type-label { font-size:11px; }
+#pokechi-type-preview .pokemon.compact .name-row { display:flex; align-items:center; justify-content:space-between; gap:4px; }
+#pokechi-type-preview .pokemon.compact .types { margin-top:4px; }
+#pokechi-type-preview .footer { display:flex; justify-content:space-between; border-top:1px solid light-dark(#a97d61,#756352); margin-top:12px; padding:9px 2px 0; font-size:11px; color:light-dark(#775b52,#cab7a3); }
+@media(max-width:520px){ #pokechi-type-preview .grid {grid-template-columns:repeat(2,minmax(0,1fr));} #pokechi-type-preview [data-variant]{min-height:500px;} #pokechi-type-preview .dex{padding:10px;} }
+@media(max-width:360px){ #pokechi-type-preview .grid{grid-template-columns:1fr;} #pokechi-type-preview [data-variant]{min-height:850px;} }
+</style>
+<div class="viz-carousel" aria-label="포케치 타입 아이콘 카드 시안" data-previous-label="이전" data-next-label="다음">
+<section data-variant="유리구슬 + 타입명" aria-label="유리구슬과 타입명을 나란히 놓은 카드">
+  <div class="dex">
+    <div class="head"><strong>POKÉDEX <span>도감</span></strong><span>발견 084 / 493</span></div>
+    <div class="grid">
+      <article class="pokemon"><span class="id">NO. 001</span><div class="portrait"><img src="data:image/gif;base64,R0lGODdhIAAgAHcAACH/C05FVFNDQVBFMi4wAwEAAAAh+QQFCgAAACwAAAAAIAAgAIMAAAAAAABoEBhAYDBAQEC4MBhgqBBAmFBo0HiI4CDIyMjo6PgAAAAAAAAAAAAAAAAEfxDISau9OOvNu/9gKI5kaZ5oqq5s67ZDzA4GPaRBYCRGn5u6hJC3MwRIut5wRzyKdARarzcgGEeEAOJA6HYPiAA3RDhoEehtWkwgc9MHcDoqysq3960zJF4I7gcCC2YjYgoFaWgFCoR1Ynl4ATdPZo+RYpNPkjmcA3F7Kj8vGxEAIfkEBQoAAAAsAAAAACAAIACAAAAAAAAAAh6Ej6nL7Q+jnLTai7PevPsPhuJIluaJpurKtu4LmwUAIfkECQoAAAAsAAAAACAAIACDAAAAAAAAaBAYQGAwQEBAuDAYYKgQQJhQaNB4iOAgyMjI6Oj4AAAAAAAAAAAAAAAABH8QyEmrvTjrzbv/YCiOZGmeaKqubOu2Q8wOBj2kQWAkRp+buoSQtzMESLrecEc8inQEWq83IBhHhADiQOh2D4gAN0Q4aBHobVpMIHPTB3A6KsrKt/etMyReCO4HAgtmI2IKBWloBQqEdWJ5eAE3T2aPkWKTT5I5nANxeyo/LxsRACH5BAUKAAAALAAAAAAgACAAgwAAAAAAAGgQGEBgMEBAQLgwGGCoEECYUGjQeIjgIMjIyOjo+AAAAAAAAAAAAAAAAASAEMhJq7046827/2AojmRpnmiqrmzrvu4gs4NRD2kQGInh66ZdYtjjGQKknY/IKyJFO0LN5xsQjiLCIYA4EL7fAyJAyG4RaLQYHfCKrOnDGq0th9rxeZcMPSwEcwcCC1sjbQoFaWgFCoVvbXpdW3YhA1uQkjqOd3IDOp+eT4aiIREAIfkEBQoAAAAsAAAAACAAIACAAAAAAAAAAh6Ej6nL7Q+jnLTai7PevPsPhuJIluaJpurKtu4LmwUAIfkEBQoAAAAsAAAAACAAIACAAAAAAAAAAh6Ej6nL7Q+jnLTai7PevPsPhuJIluaJpurKtu4LmwUAOw==" alt="이상해씨"></div><div class="name">이상해씨</div><div class="types"><span class="type grass"><img src="https://cdn.jsdelivr.net/gh/duiker101/pokemon-type-svg-icons@master/icons/grass.svg" alt="풀"></span><span class="type poison"><img src="https://cdn.jsdelivr.net/gh/duiker101/pokemon-type-svg-icons@master/icons/poison.svg" alt="독"></span><span class="type-label">풀 · 독</span></div></article>
+      <article class="pokemon"><span class="id">NO. 025</span><div class="portrait"><img src="data:image/gif;base64,R0lGODdhIAAgAHcAACH/C05FVFNDQVBFMi4wAwEAAAAh+QQFCgAAACwAAAAAIAAgAIMAAAAAAAAwMDBwUDiQOBiYcDjIWDjIoED40FDo6PgAAAAAAAAAAAAAAAAAAAAAAAAEixDISau9OOvNu/9gKI5kaZ5oqq5e4GpuAAaCIF+0PdfITQWImq+FKAYGyAHQKAocioUn4lAoHoYfZ3HLxYIEUu5BUFpyuyJhMcFl95qFgKHXRRi8nIGgQJgjClV2BCN7BTZgB4mHJHsDB3o1Ao5IJEpPjo9TR5VXTomdj2Wfo6EmLpFgcSwAL6uuIBEAIfkEBQoAAAAsAAAAACAAIACAAAAAAAAAAh6Ej6nL7Q+jnLTai7PevPsPhuJIluaJpurKtu4LmwUAIfkECQoAAAAsAAAAACAAIACDAAAAAAAAMDAwcFA4kDgYmHA4yFg4yKBA+NBQ6Oj4AAAAAAAAAAAAAAAAAAAAAAAABIsQyEmrvTjrzbv/YCiOZGmeaKquXuBqbgAGgiBftD3XyE0FiJqvhSgGBsgB0CgKHIqFJ+JQKB6GH2dxy8WCBFLuQVBacrsiYTHBZfeahYCh10UYvJyBoECYIwpVdgQjewU2YAeJhyR7Awd6NQKOSCRKT46PU0eVV06JnY9ln6OhJi6RYHEsAC+rriARACH5BAUKAAAALAAAAAAgACAAgwAAAAAAADAwMHBQOJA4GJhwOMhYOMigQPjQUOjo+AAAAAAAAAAAAAAAAAAAAAAAAASPEMhJq7046827/2AojmRpnmiqrqwYvNobgIEgzFd90zaCUwGE7ecJInyD5MDocx2OhSfiUDgeiJ+A9Mg9YkGCLfcgKDG73C9neEx03c1QoBAw+LpBg3ozEBQIdggFVQgGBCN+BTdhB42LJH4DB302ApJJJEtPkpNTAQOZV1qNopMlnKSke0VRlTerWbAtGxEAIfkEBQoAAAAsAAAAACAAIACAAAAAAAAAAh6Ej6nL7Q+jnLTai7PevPsPhuJIluaJpurKtu4LmwUAIfkEBQoAAAAsAAAAACAAIACAAAAAAAAAAh6Ej6nL7Q+jnLTai7PevPsPhuJIluaJpurKtu4LmwUAOw==" alt="피카츄"></div><div class="name">피카츄</div><div class="types"><span class="type electric"><img src="https://cdn.jsdelivr.net/gh/duiker101/pokemon-type-svg-icons@master/icons/electric.svg" alt="전기"></span><span class="type-label">전기</span></div></article>
+      <article class="pokemon"><span class="id">NO. 252</span><div class="portrait"><img src="data:image/gif;base64,R0lGODdhIAAgAHcAACH/C05FVFNDQVBFMi4wAwEAAAAh+QQJHgAAACwAAAAAIAAgAIMAAAAAAABoGBgwSBhAaCiQICC4MDCYqCD42FjI2HgAAAAAAAAAAAAAAAAAAAAAAAAEbhDISau9OOvNu/9gKI5kaZ5oqq5smw7DBKNDkgRAYMdmbes7E3Bn+5WGxSKONDwknEYmQud0BqbHKaKoXY502+TW+3USEucDeTQIBA5wN4+pNrgDdvURLjD4BXFCAQUChQVuNG4CBARzKogukSARACH5BAkeAAAALAAAAAAgACAAgwAAAAAAAGgYGDBIGEBoKJAgILgwMJioIPjYWMjYeAAAAAAAAAAAAAAAAAAAAAAAAARtEMhJq7046827/2AojmRpnmiqrmybDsMEo0OSBEBgx2Zt6zsTcGf7lYbFIo40PCScRiZC53QGpscpoqhdjnTb5Nb7dRIS5wN5NAgEDnA3j6k2uAN29REuMPgFcUIBBQKFBW40BAQCciqILpAjEQA7" alt="나무지기"></div><div class="name">나무지기</div><div class="types"><span class="type grass"><img src="https://cdn.jsdelivr.net/gh/duiker101/pokemon-type-svg-icons@master/icons/grass.svg" alt="풀"></span><span class="type-label">풀</span></div></article>
+    </div>
+    <div class="footer"><span>발견된 포켓몬만 보기 ✓</span><span>제1세대 ▾</span></div>
+  </div>
+</section>
+<section data-variant="카드 우측 메달" aria-label="이름 오른쪽에 타입 메달을 놓은 카드" hidden>
+  <div class="dex">
+    <div class="head"><strong>POKÉDEX <span>도감</span></strong><span>발견 084 / 493</span></div>
+    <div class="grid">
+      <article class="pokemon compact"><span class="id">NO. 001</span><div class="portrait"><img src="data:image/gif;base64,R0lGODdhIAAgAHcAACH/C05FVFNDQVBFMi4wAwEAAAAh+QQFCgAAACwAAAAAIAAgAIMAAAAAAABoEBhAYDBAQEC4MBhgqBBAmFBo0HiI4CDIyMjo6PgAAAAAAAAAAAAAAAAEfxDISau9OOvNu/9gKI5kaZ5oqq5s67ZDzA4GPaRBYCRGn5u6hJC3MwRIut5wRzyKdARarzcgGEeEAOJA6HYPiAA3RDhoEehtWkwgc9MHcDoqysq3960zJF4I7gcCC2YjYgoFaWgFCoR1Ynl4ATdPZo+RYpNPkjmcA3F7Kj8vGxEAIfkEBQoAAAAsAAAAACAAIACAAAAAAAAAAh6Ej6nL7Q+jnLTai7PevPsPhuJIluaJpurKtu4LmwUAIfkECQoAAAAsAAAAACAAIACDAAAAAAAAaBAYQGAwQEBAuDAYYKgQQJhQaNB4iOAgyMjI6Oj4AAAAAAAAAAAAAAAABH8QyEmrvTjrzbv/YCiOZGmeaKqubOu2Q8wOBj2kQWAkRp+buoSQtzMESLrecEc8inQEWq83IBhHhADiQOh2D4gAN0Q4aBHobVpMIHPTB3A6KsrKt/etMyReCO4HAgtmI2IKBWloBQqEdWJ5eAE3T2aPkWKTT5I5nANxeyo/LxsRACH5BAUKAAAALAAAAAAgACAAgwAAAAAAAGgQGEBgMEBAQLgwGGCoEECYUGjQeIjgIMjIyOjo+AAAAAAAAAAAAAAAAASAEMhJq7046827/2AojmRpnmiqrmzrvu4gs4NRD2kQGInh66ZdYtjjGQKknY/IKyJFO0LN5xsQjiLCIYA4EL7fAyJAyG4RaLQYHfCKrOnDGq0th9rxeZcMPSwEcwcCC1sjbQoFaWgFCoVvbXpdW3YhA1uQkjqOd3IDOp+eT4aiIREAIfkEBQoAAAAsAAAAACAAIACAAAAAAAAAAh6Ej6nL7Q+jnLTai7PevPsPhuJIluaJpurKtu4LmwUAIfkEBQoAAAAsAAAAACAAIACAAAAAAAAAAh6Ej6nL7Q+jnLTai7PevPsPhuJIluaJpurKtu4LmwUAOw==" alt="이상해씨"></div><div class="name-row"><div class="name">이상해씨</div></div><div class="types"><span class="type-pair"><span class="type grass"><img src="https://cdn.jsdelivr.net/gh/duiker101/pokemon-type-svg-icons@master/icons/grass.svg" alt=""></span><span class="type-label">풀</span></span><span class="type-pair"><span class="type poison"><img src="https://cdn.jsdelivr.net/gh/duiker101/pokemon-type-svg-icons@master/icons/poison.svg" alt=""></span><span class="type-label">독</span></span></div></article>
+      <article class="pokemon compact"><span class="id">NO. 025</span><div class="portrait"><img src="data:image/gif;base64,R0lGODdhIAAgAHcAACH/C05FVFNDQVBFMi4wAwEAAAAh+QQFCgAAACwAAAAAIAAgAIMAAAAAAAAwMDBwUDiQOBiYcDjIWDjIoED40FDo6PgAAAAAAAAAAAAAAAAAAAAAAAAEixDISau9OOvNu/9gKI5kaZ5oqq5e4GpuAAaCIF+0PdfITQWImq+FKAYGyAHQKAocioUn4lAoHoYfZ3HLxYIEUu5BUFpyuyJhMcFl95qFgKHXRRi8nIGgQJgjClV2BCN7BTZgB4mHJHsDB3o1Ao5IJEpPjo9TR5VXTomdj2Wfo6EmLpFgcSwAL6uuIBEAIfkEBQoAAAAsAAAAACAAIACAAAAAAAAAAh6Ej6nL7Q+jnLTai7PevPsPhuJIluaJpurKtu4LmwUAIfkECQoAAAAsAAAAACAAIACDAAAAAAAAMDAwcFA4kDgYmHA4yFg4yKBA+NBQ6Oj4AAAAAAAAAAAAAAAAAAAAAAAABIsQyEmrvTjrzbv/YCiOZGmeaKquXuBqbgAGgiBftD3XyE0FiJqvhSgGBsgB0CgKHIqFJ+JQKB6GH2dxy8WCBFLuQVBacrsiYTHBZfeahYCh10UYvJyBoECYIwpVdgQjewU2YAeJhyR7Awd6NQKOSCRKT46PU0eVV06JnY9ln6OhJi6RYHEsAC+rriARACH5BAUKAAAALAAAAAAgACAAgwAAAAAAADAwMHBQOJA4GJhwOMhYOMigQPjQUOjo+AAAAAAAAAAAAAAAAAAAAAAAAASPEMhJq7046827/2AojmRpnmiqrqwYvNobgIEgzFd90zaCUwGE7ecJInyD5MDocx2OhSfiUDgeiJ+A9Mg9YkGCLfcgKDG73C9neEx03c1QoBAw+LpBg3ozEBQIdggFVQgGBCN+BTdhB42LJH4DB302ApJJJEtPkpNTAQOZV1qNopMlnKSke0VRlTerWbAtGxEAIfkEBQoAAAAsAAAAACAAIACAAAAAAAAAAh6Ej6nL7Q+jnLTai7PevPsPhuJIluaJpurKtu4LmwUAIfkEBQoAAAAsAAAAACAAIACAAAAAAAAAAh6Ej6nL7Q+jnLTai7PevPsPhuJIluaJpurKtu4LmwUAOw==" alt="피카츄"></div><div class="name-row"><div class="name">피카츄</div></div><div class="types"><span class="type-pair"><span class="type electric"><img src="https://cdn.jsdelivr.net/gh/duiker101/pokemon-type-svg-icons@master/icons/electric.svg" alt=""></span><span class="type-label">전기</span></span></div></article>
+      <article class="pokemon compact"><span class="id">NO. 252</span><div class="portrait"><img src="data:image/gif;base64,R0lGODdhIAAgAHcAACH/C05FVFNDQVBFMi4wAwEAAAAh+QQJHgAAACwAAAAAIAAgAIMAAAAAAABoGBgwSBhAaCiQICC4MDCYqCD42FjI2HgAAAAAAAAAAAAAAAAAAAAAAAAEbhDISau9OOvNu/9gKI5kaZ5oqq5smw7DBKNDkgRAYMdmbes7E3Bn+5WGxSKONDwknEYmQud0BqbHKaKoXY502+TW+3USEucDeTQIBA5wN4+pNrgDdvURLjD4BXFCAQUChQVuNG4CBARzKogukSARACH5BAkeAAAALAAAAAAgACAAgwAAAAAAAGgYGDBIGEBoKJAgILgwMJioIPjYWMjYeAAAAAAAAAAAAAAAAAAAAAAAAARtEMhJq7046827/2AojmRpnmiqrmybDsMEo0OSBEBgx2Zt6zsTcGf7lYbFIo40PCScRiZC53QGpscpoqhdjnTb5Nb7dRIS5wN5NAgEDnA3j6k2uAN29REuMPgFcUIBBQKFBW40BAQCciqILpAjEQA7" alt="나무지기"></div><div class="name-row"><div class="name">나무지기</div></div><div class="types"><span class="type-pair"><span class="type grass"><img src="https://cdn.jsdelivr.net/gh/duiker101/pokemon-type-svg-icons@master/icons/grass.svg" alt=""></span><span class="type-label">풀</span></span></div></article>
+    </div>
+    <div class="footer"><span>발견된 포켓몬만 보기 ✓</span><span>제1세대 ▾</span></div>
+  </div>
+</section>
+</div>
+</div>
+<script>
+const pokechiPreview = document.getElementById("pokechi-type-preview");
+const medalSettings = { size: 31 };
+function drawMedalSize() { pokechiPreview.style.setProperty("--medal-size", medalSettings.size + "px"); }
+drawMedalSize();
+if (globalThis.Tweak) {
+  const medalTweak = new Tweak({ container: pokechiPreview.querySelector('[data-variant="유리구슬 + 타입명"] .dex'), onChange: drawMedalSize });
+  medalTweak.addSlider(medalSettings, "size", { label: "타입 구슬 크기", min: 24, max: 38, unit: "px" });
+}
+</script>

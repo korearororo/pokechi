@@ -1,0 +1,4 @@
+Fairy Arceus idle/walk sprites: PMDCollab/SpriteCollab, commit 53e446556fbe5b63b503da41b38db1ae7a795a5a, sprite/0493/0017.
+Contributors: Emboarger and baronessfaron (normal); baronessfaron (shiny).
+License for contributor art: CC BY-NC 4.0. See research/arceus-fairy/README.md in the source repository and https://creativecommons.org/licenses/by-nc/4.0/.
+The sprites were mechanically resized/repackaged for Pokechi. Pokemon character rights are separate.

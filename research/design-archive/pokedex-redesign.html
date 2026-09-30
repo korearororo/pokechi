@@ -1,0 +1,114 @@
+<div id="dex-redesign" class="viz-carousel viz-dotted-background" aria-label="포켓치 도감 개편 시안" data-previous-label="이전 시안" data-next-label="다음 시안">
+  <section data-variant="도감 장부" aria-label="도감 장부형 화면">
+    <div class="dex-window dex-ledger">
+      <header class="dex-head">
+        <div class="dex-identity"><span class="dex-ball" aria-hidden="true"></span><div><small>POKECHI DESKTOP</small><h2>포켓치 도감</h2></div></div>
+        <div class="dex-window-actions" aria-hidden="true"><span>−</span><span>×</span></div>
+      </header>
+      <div class="dex-ledger-controls">
+        <nav class="dex-gen-tabs" aria-label="세대 선택"><button type="button" class="is-active" data-gen="all">전체</button><button type="button" data-gen="1">1세대</button><button type="button" data-gen="2">2세대</button><button type="button" data-gen="3">3세대</button><button type="button" data-gen="4">4세대</button></nav>
+        <label class="dex-check"><input type="checkbox" data-found-only> 발견한 포켓몬만</label>
+      </div>
+      <div class="dex-ledger-grid">
+        <article class="dex-ledger-card" data-gen="1" data-found="true"><div class="dex-card-art electric">⚡</div><div><small>No.025</small><strong>피카츄</strong><span>등록 완료</span></div><b aria-label="이로치 전환">★</b></article>
+        <article class="dex-ledger-card" data-gen="1" data-found="true"><div class="dex-card-art leaf">🌱</div><div><small>No.001</small><strong>이상해씨</strong><span>등록 완료</span></div></article>
+        <article class="dex-ledger-card" data-gen="1" data-found="false"><div class="dex-card-art unknown">?</div><div><small>No.004</small><strong>미발견</strong><span>기록 없음</span></div></article>
+        <article class="dex-ledger-card" data-gen="2" data-found="true"><div class="dex-card-art fire">🔥</div><div><small>No.155</small><strong>브케인</strong><span>등록 완료</span></div></article>
+        <article class="dex-ledger-card" data-gen="3" data-found="true"><div class="dex-card-art leaf">🌿</div><div><small>No.252</small><strong>나무지기</strong><span>등록 완료</span></div></article>
+        <article class="dex-ledger-card" data-gen="4" data-found="false"><div class="dex-card-art unknown">?</div><div><small>No.393</small><strong>미발견</strong><span>기록 없음</span></div></article>
+      </div>
+      <footer class="dex-foot"><span>카드를 누르면 포켓몬을 다시 불러옵니다</span><span>★ 이로치 모습 전환</span></footer>
+    </div>
+  </section>
+  <section data-variant="탐험 기록" aria-label="탐험 기록형 화면" hidden>
+    <div class="dex-window dex-explorer">
+      <header class="dex-head"><div class="dex-identity"><span class="dex-ball" aria-hidden="true"></span><div><small>POKECHI DESKTOP</small><h2>포켓치 도감</h2></div></div><div class="dex-window-actions" aria-hidden="true"><span>−</span><span>×</span></div></header>
+      <div class="dex-explorer-body">
+        <aside class="dex-sidebar"><small>세대별 기록</small><nav aria-label="세대 선택"><button type="button" class="is-active" data-gen="all">전체 도감</button><button type="button" data-gen="1">1세대 · 관동</button><button type="button" data-gen="2">2세대 · 성도</button><button type="button" data-gen="3">3세대 · 호연</button><button type="button" data-gen="4">4세대 · 신오</button></nav><label class="dex-check"><input type="checkbox" data-found-only> 발견한 포켓몬만</label></aside>
+        <main class="dex-explorer-main"><div class="dex-section-head"><div><small>POKÉMON RECORDS</small><h3>포켓몬 목록</h3></div><span>★ 이로치 표시</span></div>
+          <div class="dex-explorer-list">
+            <article data-gen="1" data-found="true"><div class="dex-list-art electric">⚡</div><div><small>No.025 · 1세대</small><strong>피카츄</strong><span>발견 완료</span></div><b>★</b></article>
+            <article data-gen="1" data-found="true"><div class="dex-list-art leaf">🌱</div><div><small>No.001 · 1세대</small><strong>이상해씨</strong><span>발견 완료</span></div></article>
+            <article data-gen="2" data-found="true"><div class="dex-list-art fire">🔥</div><div><small>No.155 · 2세대</small><strong>브케인</strong><span>발견 완료</span></div></article>
+            <article data-gen="3" data-found="true"><div class="dex-list-art leaf">🌿</div><div><small>No.252 · 3세대</small><strong>나무지기</strong><span>발견 완료</span></div></article>
+            <article data-gen="4" data-found="false"><div class="dex-list-art unknown">?</div><div><small>No.393 · 4세대</small><strong>미발견</strong><span>기록 없음</span></div></article>
+          </div>
+        </main>
+      </div>
+    </div>
+  </section>
+</div>
+<style>
+#dex-redesign { padding: 18px 0 42px; }
+#dex-redesign > section { min-height: 555px; }
+#dex-redesign .dex-window { --dex-accent:#e8c75c; box-sizing:border-box; width:min(100%,790px); height:520px; margin:auto; background:#101824; color:#f2f3ed; border:2px solid #687a89; box-shadow:8px 8px 0 #1b2633; font-family:'Malgun Gothic',sans-serif; overflow:hidden; }
+#dex-redesign .dex-window * { box-sizing:border-box; }
+#dex-redesign .dex-head { height:70px; padding:12px 20px; display:flex; align-items:center; justify-content:space-between; background:linear-gradient(90deg,#263c4a,#182634 70%); border-bottom:2px solid #71808b; }
+#dex-redesign .dex-identity { display:flex; align-items:center; gap:12px; }
+#dex-redesign .dex-identity small, #dex-redesign .dex-section-head small, #dex-redesign .dex-sidebar>small { color:#aab7c1; letter-spacing:.12em; }
+#dex-redesign h2, #dex-redesign h3 { margin:0; font-weight:500; }
+#dex-redesign .dex-identity h2 { color:#fff7df; }
+#dex-redesign .dex-ball { width:34px; height:34px; border:2px solid #e6e8e4; border-radius:50%; background:linear-gradient(#ce5557 0 44%,#17202a 44% 57%,#f4f0e4 57%); position:relative; flex:none; }
+#dex-redesign .dex-ball:after { content:''; position:absolute; width:10px; height:10px; border:2px solid #17202a; background:#f4f0e4; border-radius:50%; left:10px; top:10px; }
+#dex-redesign .dex-window-actions { display:flex; gap:8px; }
+#dex-redesign .dex-window-actions span { display:grid; place-items:center; width:26px; height:26px; border:1px solid #8998a5; color:#f2f3ed; background:#2a3847; }
+#dex-redesign .dex-ledger-controls { min-height:68px; padding:14px 20px; display:flex; align-items:center; justify-content:space-between; gap:14px; background:#16212d; border-bottom:1px solid #435665; }
+#dex-redesign .dex-gen-tabs { display:flex; flex-wrap:wrap; gap:4px; }
+#dex-redesign button { font:inherit; color:#cbd5d9; background:#273645; border:1px solid #536779; padding:7px 10px; }
+#dex-redesign button.is-active { color:#1b2430; background:var(--dex-accent); border-color:var(--dex-accent); }
+#dex-redesign .dex-check { display:flex; align-items:center; gap:6px; color:#dbe2e5; white-space:nowrap; }
+#dex-redesign .dex-check input { accent-color:var(--dex-accent); }
+#dex-redesign .dex-ledger-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; padding:20px; }
+#dex-redesign .dex-ledger-card { position:relative; height:135px; padding:10px; display:flex; gap:10px; align-items:center; border:2px solid #617588; background:linear-gradient(145deg,#223442,#172431); }
+#dex-redesign .dex-ledger-card[data-found="false"] { opacity:.6; }
+#dex-redesign .dex-ledger-card>div:nth-child(2), #dex-redesign .dex-explorer-list article>div:nth-child(2) { display:flex; flex-direction:column; gap:6px; min-width:0; }
+#dex-redesign .dex-ledger-card small, #dex-redesign .dex-explorer-list small { color:#aab9c2; }
+#dex-redesign .dex-ledger-card strong, #dex-redesign .dex-explorer-list strong { font-weight:500; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+#dex-redesign .dex-ledger-card span:not(.dex-ball), #dex-redesign .dex-explorer-list article span { color:var(--dex-accent); }
+#dex-redesign .dex-ledger-card b, #dex-redesign .dex-explorer-list b { position:absolute; right:8px; top:6px; color:var(--dex-accent); font-weight:500; }
+#dex-redesign .dex-card-art, #dex-redesign .dex-list-art { display:grid; place-items:center; flex:none; color:#e9f1e9; border:1px solid #738894; background:#172735; }
+#dex-redesign .dex-card-art { width:70px; height:85px; }
+#dex-redesign .dex-list-art { width:68px; height:68px; }
+#dex-redesign .electric { background:linear-gradient(145deg,#64532b,#263645); }
+#dex-redesign .leaf { background:linear-gradient(145deg,#305e4e,#253644); }
+#dex-redesign .fire { background:linear-gradient(145deg,#764836,#293342); }
+#dex-redesign .unknown { color:#6c7d88; background:#1b2732; }
+#dex-redesign .dex-foot { display:flex; justify-content:space-between; margin:0 20px; padding-top:10px; border-top:1px solid #485a69; color:#a7b5bd; }
+#dex-redesign .dex-explorer { --dex-accent:#d7bb75; }
+#dex-redesign .dex-explorer-body { display:grid; grid-template-columns:190px 1fr; height:448px; }
+#dex-redesign .dex-sidebar { padding:22px 14px; background:#192938; border-right:2px solid #465d6d; display:flex; flex-direction:column; gap:16px; }
+#dex-redesign .dex-sidebar nav { display:flex; flex-direction:column; gap:7px; }
+#dex-redesign .dex-sidebar button { width:100%; text-align:left; }
+#dex-redesign .dex-sidebar .dex-check { white-space:normal; }
+#dex-redesign .dex-explorer-main { padding:22px; min-width:0; }
+#dex-redesign .dex-section-head { display:flex; justify-content:space-between; align-items:end; padding-bottom:14px; border-bottom:1px solid #526572; }
+#dex-redesign .dex-section-head>span { color:var(--dex-accent); }
+#dex-redesign .dex-explorer-list { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; padding-top:16px; }
+#dex-redesign .dex-explorer-list article { position:relative; min-height:100px; display:flex; gap:12px; align-items:center; padding:12px; background:#1e2d3b; border-left:3px solid #8198aa; }
+#dex-redesign .dex-explorer-list article[data-found="false"] { opacity:.55; }
+#dex-redesign [hidden] { display:none !important; }
+@media (max-width:650px) { #dex-redesign>section { min-height:710px; } #dex-redesign .dex-window { height:675px; } #dex-redesign .dex-ledger-controls { align-items:flex-start; flex-direction:column; } #dex-redesign .dex-ledger-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:7px; padding:10px; } #dex-redesign .dex-ledger-card { height:105px; padding:6px; gap:6px; } #dex-redesign .dex-card-art { width:42px; height:60px; } #dex-redesign .dex-foot { display:none; } #dex-redesign .dex-explorer-body { grid-template-columns:1fr; height:auto; } #dex-redesign .dex-sidebar { padding:10px; gap:8px; } #dex-redesign .dex-sidebar nav { flex-direction:row; flex-wrap:wrap; gap:4px; } #dex-redesign .dex-sidebar button { width:auto; } #dex-redesign .dex-explorer-main { padding:10px; } #dex-redesign .dex-explorer-list { grid-template-columns:1fr; } #dex-redesign .dex-explorer-list article { min-height:73px; } #dex-redesign .dex-list-art { width:48px; height:48px; } }
+</style>
+<script>
+(() => {
+  const root = document.getElementById('dex-redesign');
+  if (!root) return;
+  for (const variant of root.querySelectorAll('[data-variant]')) {
+    const windowEl = variant.querySelector('.dex-window');
+    const state = { accent: variant.dataset.variant === '도감 장부' ? '#e8c75c' : '#d7bb75' };
+    const render = () => { windowEl.style.setProperty('--dex-accent', state.accent); };
+    render();
+    if (globalThis.Tweak) {
+      const tweak = new Tweak({ container: windowEl, onChange: render });
+      tweak.addColorPicker(state, 'accent', { label: variant.dataset.variant + ' 강조색', reference: '--dex-accent' });
+    }
+    const buttons = [...variant.querySelectorAll('button[data-gen]')];
+    const check = variant.querySelector('[data-found-only]');
+    const cards = [...variant.querySelectorAll('article[data-gen]')];
+    let selectedGen = 'all';
+    const apply = () => { for (const card of cards) card.hidden = (selectedGen !== 'all' && card.dataset.gen !== selectedGen) || (check.checked && card.dataset.found !== 'true'); };
+    for (const button of buttons) button.addEventListener('click', () => { selectedGen = button.dataset.gen; for (const peer of buttons) peer.classList.toggle('is-active', peer === button); apply(); });
+    check.addEventListener('change', apply);
+  }
+})();
+</script>

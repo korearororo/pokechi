@@ -410,6 +410,148 @@ namespace PokechiDesktop
         }
     }
 
+    internal static class LegendaryFrameRenderer
+    {
+        private static readonly string[] arceusForms = {
+            "arceus", "arceus_bug", "arceus_dark", "arceus_dragon", "arceus_electric",
+            "arceus_fairy", "arceus_fighting", "arceus_fire", "arceus_flying",
+            "arceus_ghost", "arceus_grass", "arceus_ground", "arceus_ice",
+            "arceus_poison", "arceus_psychic", "arceus_rock", "arceus_steel", "arceus_water"
+        };
+
+        internal static bool HasArceusReward(ISet<string> discovered)
+        {
+            return discovered != null && arceusForms.All(discovered.Contains);
+        }
+
+        internal static bool TryDraw(Graphics graphics, Rectangle card, PokemonSpecies species)
+        {
+            return TryDraw(graphics, card, species, false);
+        }
+
+        internal static bool TryDraw(Graphics graphics, Rectangle card, PokemonSpecies species, bool arceusReward)
+        {
+            if (species != null && species.Number == 493 && arceusReward)
+            {
+                DrawArceusReward(graphics, card);
+                return true;
+            }
+            if (species == null || !string.Equals(species.Key, "articuno", StringComparison.OrdinalIgnoreCase)) return false;
+            var oldSmoothing = graphics.SmoothingMode;
+            graphics.SmoothingMode = SmoothingMode.AntiAlias;
+            try
+            {
+                using (var outer = Chamfer(card, 6))
+                using (var inner = Chamfer(Rectangle.Inflate(card, -4, -4), 4))
+                using (var ring = new GraphicsPath(FillMode.Alternate))
+                using (var metal = new LinearGradientBrush(card, Color.White, Color.DarkSlateGray, LinearGradientMode.ForwardDiagonal))
+                using (var seam = new Pen(Color.FromArgb(225, 22, 47, 62), 1f))
+                {
+                    ring.AddPath(outer, false);
+                    ring.AddPath(inner, false);
+                    metal.InterpolationColors = new ColorBlend {
+                        Colors = new[] {
+                            Color.FromArgb(237, 248, 251), Color.FromArgb(158, 204, 223),
+                            Color.FromArgb(67, 105, 125), Color.FromArgb(39, 66, 82),
+                            Color.FromArgb(147, 193, 214), Color.FromArgb(225, 240, 247)
+                        },
+                        Positions = new[] { 0f, .18f, .37f, .60f, .82f, 1f }
+                    };
+                    graphics.FillPath(metal, ring);
+                    graphics.DrawPath(seam, inner);
+                }
+                var cap = new[] {
+                    new Point(card.X + 115, card.Y), new Point(card.X + 133, card.Y),
+                    new Point(card.X + 129, card.Y + 6), new Point(card.X + 119, card.Y + 6)
+                };
+                using (var typeMetal = new LinearGradientBrush(new Rectangle(card.X + 115, card.Y, 18, 6),
+                    Color.FromArgb(128, 217, 231), Color.FromArgb(143, 169, 204), LinearGradientMode.Horizontal))
+                using (var capEdge = new Pen(Color.FromArgb(217, 239, 247), 1f))
+                using (var rivet = new SolidBrush(Color.FromArgb(215, 235, 243)))
+                {
+                    graphics.FillPolygon(typeMetal, cap);
+                    graphics.DrawPolygon(capEdge, cap);
+                    graphics.FillPolygon(rivet, Diamond(card.X + 9, card.Y + 9));
+                    graphics.FillPolygon(rivet, Diamond(card.Right - 10, card.Bottom - 10));
+                }
+                return true;
+            }
+            finally { graphics.SmoothingMode = oldSmoothing; }
+        }
+
+        private static void DrawArceusReward(Graphics graphics, Rectangle card)
+        {
+            var oldSmoothing = graphics.SmoothingMode;
+            graphics.SmoothingMode = SmoothingMode.AntiAlias;
+            try
+            {
+                using (var outer = Chamfer(card, 6))
+                using (var inner = Chamfer(Rectangle.Inflate(card, -5, -5), 4))
+                using (var ring = new GraphicsPath(FillMode.Alternate))
+                using (var platinum = new LinearGradientBrush(card, Color.White, Color.Gray, LinearGradientMode.ForwardDiagonal))
+                using (var prism = new LinearGradientBrush(card, Color.White, Color.White, LinearGradientMode.Horizontal))
+                using (var outerEdge = new Pen(Color.FromArgb(241, 246, 242), 1f))
+                using (var innerEdge = new Pen(Color.FromArgb(112, 123, 139), 1f))
+                {
+                    ring.AddPath(outer, false);
+                    ring.AddPath(inner, false);
+                    platinum.InterpolationColors = new ColorBlend {
+                        Colors = new[] {
+                            Color.FromArgb(242, 243, 237), Color.FromArgb(155, 170, 178),
+                            Color.FromArgb(232, 237, 232), Color.FromArgb(99, 116, 129),
+                            Color.FromArgb(219, 218, 207), Color.FromArgb(241, 237, 224)
+                        },
+                        Positions = new[] { 0f, .17f, .35f, .58f, .78f, 1f }
+                    };
+                    graphics.FillPath(platinum, ring);
+                    prism.InterpolationColors = new ColorBlend {
+                        Colors = new[] {
+                            Color.FromArgb(78, 159, 207, 219), Color.FromArgb(70, 230, 192, 147),
+                            Color.FromArgb(76, 201, 166, 221), Color.FromArgb(72, 155, 203, 165),
+                            Color.FromArgb(76, 224, 169, 174), Color.FromArgb(74, 175, 192, 227)
+                        },
+                        Positions = new[] { 0f, .18f, .4f, .61f, .82f, 1f }
+                    };
+                    graphics.FillPath(prism, ring);
+                    graphics.DrawPath(outerEdge, outer);
+                    graphics.DrawPath(innerEdge, inner);
+                }
+                var opal = new[] {
+                    new Point(card.X + 119, card.Y), new Point(card.X + 129, card.Y),
+                    new Point(card.X + 132, card.Y + 3), new Point(card.X + 124, card.Y + 8),
+                    new Point(card.X + 116, card.Y + 3)
+                };
+                using (var stone = new LinearGradientBrush(new Rectangle(card.X + 116, card.Y, 16, 8),
+                    Color.FromArgb(186, 232, 228), Color.FromArgb(226, 210, 233), LinearGradientMode.Horizontal))
+                using (var facet = new Pen(Color.FromArgb(243, 241, 227), 1f))
+                {
+                    graphics.FillPolygon(stone, opal);
+                    graphics.DrawPolygon(facet, opal);
+                }
+            }
+            finally { graphics.SmoothingMode = oldSmoothing; }
+        }
+
+        private static GraphicsPath Chamfer(Rectangle bounds, int cut)
+        {
+            int right = bounds.Right - 1;
+            int bottom = bounds.Bottom - 1;
+            var path = new GraphicsPath();
+            path.AddPolygon(new[] {
+                new Point(bounds.Left + cut, bounds.Top), new Point(right - cut, bounds.Top),
+                new Point(right, bounds.Top + cut), new Point(right, bottom - cut),
+                new Point(right - cut, bottom), new Point(bounds.Left + cut, bottom),
+                new Point(bounds.Left, bottom - cut), new Point(bounds.Left, bounds.Top + cut)
+            });
+            return path;
+        }
+
+        private static Point[] Diamond(int x, int y)
+        {
+            return new[] { new Point(x, y - 2), new Point(x + 2, y), new Point(x, y + 2), new Point(x - 2, y) };
+        }
+    }
+
     internal sealed class PetWindow : Form
     {
         private readonly string basePath = AppDomain.CurrentDomain.BaseDirectory;
@@ -521,18 +663,30 @@ namespace PokechiDesktop
         protected override void OnPaint(PaintEventArgs e)
         {
             base.OnPaint(e);
-            int theme = state.Stage == 0 ? 0 : catalog.Get(state.ActiveKey).Generation;
-            string name = state.Stage == 0 ? "알이 부화하는 중" : (state.ActiveShiny ? "★ " : "") + catalog.Get(state.ActiveKey).Name;
+            PokemonSpecies activeSpecies = state.Stage == 0 ? null : catalog.Get(state.ActiveKey);
+            int theme = activeSpecies == null ? 0 : activeSpecies.Generation;
+            string name = activeSpecies == null ? "알이 부화하는 중" : (state.ActiveShiny ? "★ " : "") + activeSpecies.Name;
             string stageText = state.Stage == 0 ? "알" : "성장 " + state.Stage + "단계";
             bool canEvolve = state.Stage == 0 || state.Stage < catalog.GetPath(state.ActivePath).Keys.Length;
             float ratio = state.CanGain == 0 || !canEvolve ? 1f : Math.Min(1f, state.Xp / (float)required[state.Stage]);
             string progressLabel = state.CanGain == 0 ? "감상 중" : (!canEvolve ? "성장 완료" : state.Xp + " / " + required[state.Stage]);
-            DrawInfoCard(e.Graphics, cardThemes[theme], name, state.ActiveShiny, stageText, state.Total, ratio, progressLabel);
+            DrawInfoCard(e.Graphics, cardThemes[theme], name, state.ActiveShiny, stageText, state.Total, ratio, progressLabel,
+                activeSpecies, LegendaryFrameRenderer.HasArceusReward(state.DiscoveredKeys));
             if (shinySparkles != null)
                 shinySparkles.Draw(e.Graphics, new Point(sprite.Left + sprite.Width / 2, sprite.Top + sprite.Height / 2), DateTime.UtcNow);
         }
 
         internal static void DrawInfoCard(Graphics graphics, Image theme, string name, bool shiny, string stageText, long total, float ratio, string progressLabel)
+        {
+            DrawInfoCard(graphics, theme, name, shiny, stageText, total, ratio, progressLabel, null);
+        }
+
+        internal static void DrawInfoCard(Graphics graphics, Image theme, string name, bool shiny, string stageText, long total, float ratio, string progressLabel, PokemonSpecies species)
+        {
+            DrawInfoCard(graphics, theme, name, shiny, stageText, total, ratio, progressLabel, species, false);
+        }
+
+        internal static void DrawInfoCard(Graphics graphics, Image theme, string name, bool shiny, string stageText, long total, float ratio, string progressLabel, PokemonSpecies species, bool arceusReward)
         {
             graphics.SmoothingMode = SmoothingMode.None;
             graphics.PixelOffsetMode = PixelOffsetMode.Half;
@@ -551,11 +705,14 @@ namespace PokechiDesktop
                 using (var pen = new Pen(Color.FromArgb(255, 83, 102, 135), 2)) graphics.DrawRectangle(pen, card);
                 using (var brush = new SolidBrush(Color.FromArgb(255, 239, 83))) graphics.FillRectangle(brush, 5, 5, 5, 74);
             }
-            using (var outerBorder = new Pen(Color.FromArgb(37, 49, 66)))
-            using (var innerBorder = new Pen(Color.FromArgb(130, 151, 174)))
+            if (!LegendaryFrameRenderer.TryDraw(graphics, card, species, arceusReward))
             {
-                graphics.DrawRectangle(outerBorder, card.X, card.Y, card.Width - 1, card.Height - 1);
-                graphics.DrawRectangle(innerBorder, card.X + 1, card.Y + 1, card.Width - 3, card.Height - 3);
+                using (var outerBorder = new Pen(Color.FromArgb(37, 49, 66)))
+                using (var innerBorder = new Pen(Color.FromArgb(130, 151, 174)))
+                {
+                    graphics.DrawRectangle(outerBorder, card.X, card.Y, card.Width - 1, card.Height - 1);
+                    graphics.DrawRectangle(innerBorder, card.X + 1, card.Y + 1, card.Width - 3, card.Height - 3);
+                }
             }
             using (var title = new Font("Malgun Gothic", name.Length > 11 ? 8f : 10.5f, FontStyle.Bold))
             using (var small = new Font("Malgun Gothic", 7.5f, FontStyle.Bold))
