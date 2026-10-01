@@ -12,8 +12,8 @@ using Microsoft.Win32;
 [assembly: AssemblyDescription("Installer for Pokechi Desktop")]
 [assembly: AssemblyCompany("Pokechi Desktop")]
 [assembly: AssemblyProduct("Pokechi Desktop")]
-[assembly: AssemblyVersion("2.1.0.0")]
-[assembly: AssemblyFileVersion("2.1.0.0")]
+[assembly: AssemblyVersion("2.2.0.0")]
+[assembly: AssemblyFileVersion("2.2.0.0")]
 
 namespace PokechiInstaller
 {
@@ -54,11 +54,20 @@ namespace PokechiInstaller
             {
                 try
                 {
+                    if (process.HasExited) continue;
                     if (!string.Equals(process.MainModule.FileName, AppPath, StringComparison.OrdinalIgnoreCase)) continue;
-                    process.CloseMainWindow();
-                    if (!process.WaitForExit(1500)) process.Kill();
+                    if (!process.CloseMainWindow() || !process.WaitForExit(5000))
+                        throw new InvalidOperationException("포켓치가 실행 중입니다. 트레이 아이콘에서 종료한 뒤 다시 설치해 주세요. 진행 기록을 보호하기 위해 강제로 종료하지 않습니다.");
                 }
-                catch { }
+                catch (InvalidOperationException)
+                {
+                    if (!process.HasExited) throw;
+                }
+                catch (System.ComponentModel.Win32Exception ex)
+                {
+                    throw new InvalidOperationException("실행 중인 포켓치를 확인하지 못했습니다. 직접 종료한 뒤 다시 설치해 주세요.", ex);
+                }
+                finally { process.Dispose(); }
             }
         }
 
@@ -84,10 +93,11 @@ namespace PokechiInstaller
             CreateShortcut(StartShortcut, AppPath);
             if (desktopShortcut) CreateShortcut(DesktopShortcut, AppPath);
             else if (File.Exists(DesktopShortcut)) File.Delete(DesktopShortcut);
+            SHChangeNotify(0x08000000, 0, IntPtr.Zero, IntPtr.Zero);
             using (var key = Registry.CurrentUser.CreateSubKey(@"Software\Microsoft\Windows\CurrentVersion\Uninstall\PokechiDesktop"))
             {
                 key.SetValue("DisplayName", "Pokechi Desktop");
-                key.SetValue("DisplayVersion", "2.1.0");
+                key.SetValue("DisplayVersion", "2.2.0");
                 key.SetValue("Publisher", "Pokechi Desktop");
                 key.SetValue("DisplayIcon", AppPath);
                 key.SetValue("InstallLocation", InstallDir);
@@ -106,7 +116,8 @@ namespace PokechiInstaller
             Type shortcutType = shortcut.GetType();
             shortcutType.InvokeMember("TargetPath", BindingFlags.SetProperty, null, shortcut, new object[] { targetPath });
             shortcutType.InvokeMember("WorkingDirectory", BindingFlags.SetProperty, null, shortcut, new object[] { InstallDir });
-            shortcutType.InvokeMember("IconLocation", BindingFlags.SetProperty, null, shortcut, new object[] { targetPath + ",0" });
+            shortcutType.InvokeMember("IconLocation", BindingFlags.SetProperty, null, shortcut,
+                new object[] { Path.Combine(InstallDir, "assets", "pokechi.ico") + ",0" });
             shortcutType.InvokeMember("Description", BindingFlags.SetProperty, null, shortcut, new object[] { "Pokechi Desktop" });
             shortcutType.InvokeMember("Save", BindingFlags.InvokeMethod, null, shortcut, null);
             Marshal.FinalReleaseComObject(shortcut);
@@ -124,7 +135,12 @@ namespace PokechiInstaller
         private static void UninstallClean(int parentId)
         {
             try { Process.GetProcessById(parentId).WaitForExit(5000); } catch { }
-            StopApp();
+            try { StopApp(); }
+            catch (InvalidOperationException ex)
+            {
+                MessageBox.Show(ex.Message, "Pokechi 제거 오류", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
             try { if (Directory.Exists(InstallDir)) Directory.Delete(InstallDir, true); }
             catch (Exception ex)
             {
@@ -150,6 +166,9 @@ namespace PokechiInstaller
 
         [DllImport("kernel32.dll", CharSet = CharSet.Unicode, SetLastError = true)]
         private static extern bool MoveFileEx(string existing, string destination, int flags);
+
+        [DllImport("shell32.dll")]
+        private static extern void SHChangeNotify(uint eventId, uint flags, IntPtr item1, IntPtr item2);
     }
 
     internal sealed class InstallerWindow : Form

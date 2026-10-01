@@ -1,0 +1,105 @@
+{
+  "identifier": "frillish-female",
+  "source": "Pokemon Showdown Gen 5 animated battle references",
+  "method": "nearest-neighbor sampling plus authored integer-pixel stride and direction; manual review pending",
+  "productionReady": false,
+  "approved": false,
+  "outputs": {
+    "normal_idle": {
+      "file": "authored/gen5/frillish-female/native-draft/normal_idle.gif",
+      "sha256": "f21a6dde9461b4b8740758dc3586cb678218790c588340126cc8678f54f06de3",
+      "size": [
+        50,
+        50
+      ],
+      "sourceFrames": 4,
+      "durationMs": 600,
+      "durationsMs": [
+        150,
+        150,
+        150,
+        150
+      ],
+      "referenceSha256": "d22a322d53d9dd265e5d37f409fad4ba536bae85897e48b07bd1ca2a9325507d",
+      "referenceFrames": [
+        0,
+        20,
+        40,
+        59
+      ],
+      "mirror": false
+    },
+    "normal_walk": {
+      "file": "authored/gen5/frillish-female/native-draft/normal_walk.gif",
+      "sha256": "340e4f04627697530cb8fef1fc299bbbb2414859d1f654bead4a8409cf5bb1e9",
+      "size": [
+        50,
+        50
+      ],
+      "sourceFrames": 4,
+      "durationMs": 600,
+      "durationsMs": [
+        150,
+        150,
+        150,
+        150
+      ],
+      "referenceSha256": "d22a322d53d9dd265e5d37f409fad4ba536bae85897e48b07bd1ca2a9325507d",
+      "referenceFrames": [
+        10,
+        30,
+        50,
+        69
+      ],
+      "mirror": false
+    },
+    "shiny_idle": {
+      "file": "authored/gen5/frillish-female/native-draft/shiny_idle.gif",
+      "sha256": "4ffdab6d533d5a2a9733263927a26ac9fd7f60c4e055f2e6fa337a992cdb841d",
+      "size": [
+        50,
+        50
+      ],
+      "sourceFrames": 4,
+      "durationMs": 600,
+      "durationsMs": [
+        150,
+        150,
+        150,
+        150
+      ],
+      "referenceSha256": "0c65c737fe86e2d0c7ad764b4225d203e94c6a52d361002889f9f4bae1af3f7c",
+      "referenceFrames": [
+        0,
+        20,
+        40,
+        59
+      ],
+      "mirror": false
+    },
+    "shiny_walk": {
+      "file": "authored/gen5/frillish-female/native-draft/shiny_walk.gif",
+      "sha256": "3d67db0a76556c53e5c9d4622812841e65b903840020b29bd6dbd52c3597c5ad",
+      "size": [
+        50,
+        50
+      ],
+      "sourceFrames": 4,
+      "durationMs": 600,
+      "durationsMs": [
+        150,
+        150,
+        150,
+        150
+      ],
+      "referenceSha256": "0c65c737fe86e2d0c7ad764b4225d203e94c6a52d361002889f9f4bae1af3f7c",
+      "referenceFrames": [
+        10,
+        30,
+        50,
+        69
+      ],
+      "mirror": false
+    }
+  }
+}

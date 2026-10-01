@@ -1,0 +1,19 @@
+{
+  "identifier": "zebstrika",
+  "status": "accepted-for-generation-integration",
+  "reviewer": "Codex",
+  "reviewedAt": "2026-10-01",
+  "files": {
+    "normal_idle": {"path": "authored/gen5/zebstrika/native-review/normal_idle.gif", "sha256": "f476b541ea7359e6221a791e10cad34ab4a61e4a4faf1500270aa2d7bd76cbdc"},
+    "normal_walk": {"path": "authored/gen5/zebstrika/native-review/normal_walk.gif", "sha256": "ee95a06f9aa02dfb8df9b10dda3f7821aeeb4199355545075007e0fd95df5a28"},
+    "shiny_idle": {"path": "authored/gen5/zebstrika/native-review/shiny_idle.gif", "sha256": "2ef2750127c6c4b53fc827673210eb8882998944214d3d8b71c2582fe7481562"},
+    "shiny_walk": {"path": "authored/gen5/zebstrika/native-review/shiny_walk.gif", "sha256": "99231cc6e0d4bb7ab54c2f67725e92e9d23727d901f8bacaf8aa46a3528874ce"}
+  },
+  "checks": [
+    "all 16 frames visually inspected inline at 50px and enlarged pixel scale",
+    "original left-facing walk mirrored to right and compared with archived normal and shiny reference",
+    "hand-selected limited palette and one-pixel outline applied to existing poses",
+    "50px canvas, binary alpha, margins, distinct poses, GIF timing and hashes verified headlessly"
+  ],
+  "scope": "Research prepared integration only. Original image-generated draft and each intermediate conversion are preserved. Redistribution rights, in-app loop viewing and final art approval remain unresolved."
+}

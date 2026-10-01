@@ -1,0 +1,114 @@
+{
+  "identifier": "zebstrika",
+  "source": "sheet-v1.png",
+  "sourceSha256": "5fc633006c94ef29b511cb3e275b95566c4ea97c7fa88a86e9194197fef4c092",
+  "size": [
+    50,
+    50
+  ],
+  "alphaThreshold": 200,
+  "paletteColorsPerVariant": 24,
+  "sourceContentRows": [
+    [
+      32,
+      299
+    ],
+    [
+      347,
+      604
+    ],
+    [
+      639,
+      905
+    ],
+    [
+      954,
+      1212
+    ]
+  ],
+  "sourceRowBoundaries": [
+    0,
+    323,
+    621,
+    929,
+    1254
+  ],
+  "footBaseline": 48,
+  "dither": false,
+  "productionReady": false,
+  "animations": {
+    "normal_idle": {
+      "file": "authored/gen5/zebstrika/native-review-v2/normal_idle.gif",
+      "sha256": "a784f2649cbf7abca88974081fc3ae96f4a182b131c2a0c02a426c6fccfaf4ee",
+      "frames": 4,
+      "durationMs": 1000,
+      "distinctFrames": 4,
+      "partialAlphaPixelsBeforeGif": [
+        749,
+        747,
+        752,
+        726
+      ],
+      "meanChannelQuantizationError": 3.623,
+      "maxChannelQuantizationError": 143,
+      "review": "pending"
+    },
+    "normal_walk": {
+      "file": "authored/gen5/zebstrika/native-review-v2/normal_walk.gif",
+      "sha256": "19f8df03c9743420304562edc55ae03167d2efa17c5c2438fe1f05995bcdb5ea",
+      "frames": 4,
+      "durationMs": 480,
+      "distinctFrames": 4,
+      "partialAlphaPixelsBeforeGif": [
+        1120,
+        1140,
+        1094,
+        1126
+      ],
+      "meanChannelQuantizationError": 3.326,
+      "maxChannelQuantizationError": 120,
+      "review": "pending"
+    },
+    "shiny_idle": {
+      "file": "authored/gen5/zebstrika/native-review-v2/shiny_idle.gif",
+      "sha256": "1b01d4c175489b95d253ca2c74a2993f205a6aa660164bc994156629e42cea66",
+      "frames": 4,
+      "durationMs": 1000,
+      "distinctFrames": 4,
+      "partialAlphaPixelsBeforeGif": [
+        774,
+        787,
+        796,
+        746
+      ],
+      "meanChannelQuantizationError": 4.743,
+      "maxChannelQuantizationError": 170,
+      "review": "pending"
+    },
+    "shiny_walk": {
+      "file": "authored/gen5/zebstrika/native-review-v2/shiny_walk.gif",
+      "sha256": "e172469626b9d5cede28b12dcb52ff653324dd29254e92d7255487451dbd143b",
+      "frames": 4,
+      "durationMs": 480,
+      "distinctFrames": 4,
+      "partialAlphaPixelsBeforeGif": [
+        1188,
+        1181,
+        1286,
+        1164
+      ],
+      "meanChannelQuantizationError": 4.34,
+      "maxChannelQuantizationError": 165,
+      "review": "pending"
+    }
+  },
+  "walkDirectionCorrection": "mirrored each original left-facing walking pose to face right; frame order preserved",
+  "sourceColumnBoundaries": [
+    0,
+    318,
+    630,
+    942,
+    1254
+  ],
+  "sampleCellSize": 333.90000000000003
+}

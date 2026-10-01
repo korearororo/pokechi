@@ -153,7 +153,8 @@ def main():
                 sheet.paste(scaled, (x + col * 105 + 10, y + 34), scaled)
         sheet.save(DIAGNOSTICS / ('page-' + str(page + 1).zfill(2) + '.png'))
     payload = {'note': 'Research exports only. Authored approvals are hash-bound; generation-wide review and app integration remain incomplete.',
-               'directions': {'idle': 'front (PMD row0)', 'walk': 'right (PMD row2), explicit readability overrides in gen5-direction-overrides.json'},
+               'directions': {'idle': 'PMD front (row0); authored appearances follow their REVIEW.md',
+                              'walk': 'PMD right (row2 or explicit override); authored appearances follow their REVIEW.md, with frontal floating for Frillish'},
                'exported': len(previews), 'authoredApproved': authored_count, 'incomplete': len(results) - len(previews), 'entries': results}
     (ROOT / 'gen5-prepared-manifest.json').write_text(json.dumps(payload, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     print('Exported for review:', len(previews), 'appearances;', len(results) - len(previews), 'incomplete')

@@ -1,0 +1,106 @@
+{
+  "identifier": "shelmet",
+  "source": "Pokemon Showdown Gen 5 animated battle references",
+  "method": "nearest-neighbor sampling plus authored integer-pixel stride and direction; manual review pending",
+  "productionReady": false,
+  "approved": true,
+  "outputs": {
+    "normal_idle": {
+      "file": "authored/gen5/shelmet/native-draft/normal_idle.gif",
+      "sha256": "e4209a419d03284ed4be9b4d918e6daa795b0ca101a04f06a52e9479254d20f4",
+      "size": [
+        50,
+        50
+      ],
+      "sourceFrames": 4,
+      "durationMs": 600,
+      "durationsMs": [
+        150,
+        150,
+        150,
+        150
+      ],
+      "referenceSha256": "64d2081f0eb2027d2fadda4882d974e55b18521f3814e0399fb1a850053a9f43",
+      "referenceFrames": [
+        0,
+        15,
+        30,
+        46
+      ],
+      "mirror": false
+    },
+    "normal_walk": {
+      "file": "authored/gen5/shelmet/native-draft/normal_walk.gif",
+      "sha256": "c6e5da6697e6a6b225144e80c2d2b3e81a15033de0a7659f7d0b29628d0591c4",
+      "size": [
+        50,
+        50
+      ],
+      "sourceFrames": 4,
+      "durationMs": 600,
+      "durationsMs": [
+        150,
+        150,
+        150,
+        150
+      ],
+      "referenceSha256": "64d2081f0eb2027d2fadda4882d974e55b18521f3814e0399fb1a850053a9f43",
+      "referenceFrames": [
+        8,
+        23,
+        38,
+        53
+      ],
+      "mirror": true
+    },
+    "shiny_idle": {
+      "file": "authored/gen5/shelmet/native-draft/shiny_idle.gif",
+      "sha256": "dc53d45d8b41ac011ef33c329a0e3ae57d2314e0828e985066b911a626c1b0d3",
+      "size": [
+        50,
+        50
+      ],
+      "sourceFrames": 4,
+      "durationMs": 600,
+      "durationsMs": [
+        150,
+        150,
+        150,
+        150
+      ],
+      "referenceSha256": "464898d3a7fbf850b5a43102bb943f8de8fd17b36cba1ffb5e84bb263ed9043a",
+      "referenceFrames": [
+        0,
+        15,
+        30,
+        46
+      ],
+      "mirror": false
+    },
+    "shiny_walk": {
+      "file": "authored/gen5/shelmet/native-draft/shiny_walk.gif",
+      "sha256": "16eb83c0f10dc338c6b1ddf3ba1544f3827afaca641ebfa050d703fecc5887a9",
+      "size": [
+        50,
+        50
+      ],
+      "sourceFrames": 4,
+      "durationMs": 600,
+      "durationsMs": [
+        150,
+        150,
+        150,
+        150
+      ],
+      "referenceSha256": "464898d3a7fbf850b5a43102bb943f8de8fd17b36cba1ffb5e84bb263ed9043a",
+      "referenceFrames": [
+        8,
+        23,
+        38,
+        53
+      ],
+      "mirror": true
+    }
+  },
+  "approvalScope": "research prepared only; app packaging forbidden pending rights and in-app review"
+}

@@ -8,7 +8,7 @@ import argparse
 import hashlib
 import json
 from pathlib import Path
-from PIL import Image, ImageDraw, ImageFont, ImageSequence
+from PIL import Image, ImageDraw, ImageFont, ImageOps, ImageSequence
 
 ROOT = Path(__file__).resolve().parents[1]
 RESEARCH = ROOT / 'research' / 'gen5-9-sprites'
@@ -21,11 +21,17 @@ def main():
     parser.add_argument('identifier')
     parser.add_argument('--sheet', default='sheet-v2.png')
     parser.add_argument('--adaptive-columns', action='store_true', help='Separate nonuniform generated columns using transparent gutters')
+    parser.add_argument('--flip-walk', action='store_true', help='Mirror each walking pose when the source sheet faces left')
+    parser.add_argument('--palette-colors', type=int, default=255, help='Visible colors per normal/shiny variant (1-255)')
+    parser.add_argument('--alpha-threshold', type=int, default=128, help='Minimum source alpha kept in the final pixel art (1-255)')
+    parser.add_argument('--output-dir', default='native-review', help='Sibling review directory; never overwrite the source sheet')
     args = parser.parse_args()
+    if not 1 <= args.palette_colors <= 255 or not 1 <= args.alpha_threshold <= 255:
+        raise ValueError('Palette colors and alpha threshold must be within 1..255')
     folder = RESEARCH / 'authored' / 'gen5' / args.identifier
     source = folder / args.sheet
     image = Image.open(source).convert('RGBA')
-    output = folder / 'native-review'
+    output = folder / args.output_dir
     output.mkdir(exist_ok=True)
     all_frames = []
     alpha = image.getchannel('A').tobytes()
@@ -71,42 +77,46 @@ def main():
                 cell = band
                 box = (column * cell_width, origin_y, (column + 1) * cell_width, origin_y + cell_width)
             frame = cell.transform((50, 50), Image.Transform.EXTENT, box, Image.Resampling.NEAREST)
+            if args.flip_walk and row in (1, 3):
+                frame = ImageOps.mirror(frame)
             frames.append(frame)
         all_frames.append(frames)
     report = {'identifier': args.identifier, 'source': args.sheet,
               'sourceSha256': hashlib.sha256(source.read_bytes()).hexdigest(),
-              'size': [50, 50], 'alphaThreshold': 128, 'paletteColorsPerVariant': 255,
+              'size': [50, 50], 'alphaThreshold': args.alpha_threshold, 'paletteColorsPerVariant': args.palette_colors,
               'sourceContentRows': spans, 'sourceRowBoundaries': boundaries, 'footBaseline': 48,
               'dither': False, 'productionReady': False, 'animations': {}}
+    if args.flip_walk:
+        report['walkDirectionCorrection'] = 'mirrored each original left-facing walking pose to face right; frame order preserved'
     if args.adaptive_columns:
         report['sourceColumnBoundaries'] = column_boundaries
         report['sampleCellSize'] = cell_width
     decoded_rows = []
     for variant, rows in [('normal', [0, 1]), ('shiny', [2, 3])]:
-        rgb_pixels = [p[:3] for row in rows for frame in all_frames[row] for p in pixels(frame) if p[3] >= 128]
+        rgb_pixels = [p[:3] for row in rows for frame in all_frames[row] for p in pixels(frame) if p[3] >= args.alpha_threshold]
         sample = Image.new('RGB', (len(rgb_pixels), 1))
         sample.putdata(rgb_pixels)
-        palette = sample.quantize(colors=255, method=Image.Quantize.MEDIANCUT, dither=Image.Dither.NONE)
-        colors = palette.getpalette()[:255*3]
+        palette = sample.quantize(colors=args.palette_colors, method=Image.Quantize.MEDIANCUT, dither=Image.Dither.NONE)
+        colors = palette.getpalette()[:args.palette_colors*3]
         palette_rgb = [tuple(colors[i:i+3]) for i in range(0, len(colors), 3)]
         # Pillow's fast fixed-palette mapper can reuse coarse RGB buckets.
         # Exact nearest-color lookup avoids large errors on tiny yellow eyes.
         lookup = {color: min(range(len(palette_rgb)), key=lambda i: sum((color[c] - palette_rgb[i][c]) ** 2 for c in range(3)))
                   for color in set(rgb_pixels)}
-        gif_palette = [0, 0, 0] + colors + [0] * (768 - 256*3)
+        gif_palette = [0, 0, 0] + colors + [0] * (768 - 3 - len(colors))
         for row, animation in zip(rows, ['idle', 'walk']):
             indexed_frames, alphas, errors = [], [], []
             for frame in all_frames[row]:
                 original = pixels(frame)
-                indices = [lookup[p[:3]] if p[3] >= 128 else 0 for p in original]
-                values = bytes(index + 1 if p[3] >= 128 else 0 for index, p in zip(indices, original))
+                indices = [lookup[p[:3]] if p[3] >= args.alpha_threshold else 0 for p in original]
+                values = bytes(index + 1 if p[3] >= args.alpha_threshold else 0 for index, p in zip(indices, original))
                 indexed = Image.frombytes('P', (50, 50), values)
                 indexed.putpalette(gif_palette)
                 indexed.info['transparency'] = 0
                 indexed_frames.append(indexed)
                 alphas.append(sum(0 < p[3] < 255 for p in original))
                 for index, p in zip(indices, original):
-                    if p[3] >= 128:
+                    if p[3] >= args.alpha_threshold:
                         errors.extend(abs(p[c] - colors[index*3+c]) for c in range(3))
             target = output / (variant + '_' + animation + '.gif')
             # GIF timing is expressed in10ms units. Use exactly120ms rather
@@ -137,7 +147,7 @@ def main():
             sheet.paste(large, (column*190+10, row*200+35), large)
     diagnostics = ROOT / 'diagnostics' / 'gen5-review'
     diagnostics.mkdir(parents=True, exist_ok=True)
-    sheet.save(diagnostics / (args.identifier + '-native-frames.png'))
+    sheet.save(diagnostics / (args.identifier + '-' + args.output_dir + '-frames.png'))
     print(json.dumps(report, indent=2))
 
 if __name__ == '__main__':

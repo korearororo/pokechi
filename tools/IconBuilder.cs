@@ -46,9 +46,12 @@ internal static class IconBuilder
         using (var memory = new MemoryStream())
         {
             graphics.Clear(Color.Transparent);
-            graphics.InterpolationMode = InterpolationMode.NearestNeighbor;
-            graphics.PixelOffsetMode = PixelOffsetMode.Half;
-            graphics.DrawImage(source, new Rectangle(0, 0, size, size), 0, 0, source.Width, source.Height, GraphicsUnit.Pixel);
+            graphics.InterpolationMode = InterpolationMode.HighQualityBicubic;
+            graphics.PixelOffsetMode = PixelOffsetMode.HighQuality;
+            int width = Math.Max(1, (int)Math.Round(source.Width * size / (double)Math.Max(source.Width, source.Height)));
+            int height = Math.Max(1, (int)Math.Round(source.Height * size / (double)Math.Max(source.Width, source.Height)));
+            graphics.DrawImage(source, new Rectangle((size - width) / 2, (size - height) / 2, width, height),
+                0, 0, source.Width, source.Height, GraphicsUnit.Pixel);
             bitmap.Save(memory, ImageFormat.Png);
             return memory.ToArray();
         }

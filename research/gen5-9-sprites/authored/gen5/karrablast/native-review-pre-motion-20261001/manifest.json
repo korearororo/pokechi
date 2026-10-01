@@ -1,0 +1,79 @@
+{
+  "identifier": "karrablast",
+  "number": 588,
+  "source": "completed-17/gen5/0588",
+  "method": "original PMD animation frames, common nearest-neighbor scale, 50px canvas",
+  "sourceFrameMaxDimension": 48,
+  "scale": 0.9166666666666666,
+  "productionReady": false,
+  "outputs": {
+    "normal_idle": {
+      "file": "authored/gen5/karrablast/native-review/normal_idle.gif",
+      "sha256": "a05eb1b4171c36c1233e96351cb88496efa0af0d0648b1acb11de5c922640f40",
+      "size": [
+        50,
+        50
+      ],
+      "sourceFrames": 6,
+      "durationMs": 820,
+      "durationsMs": [
+        670,
+        10,
+        20,
+        70,
+        30,
+        20
+      ]
+    },
+    "normal_walk": {
+      "file": "authored/gen5/karrablast/native-review/normal_walk.gif",
+      "sha256": "ba48522e26de76adfb571854429f0ab3ddbe578b27d118b7b616695602658fd4",
+      "size": [
+        50,
+        50
+      ],
+      "sourceFrames": 4,
+      "durationMs": 470,
+      "durationsMs": [
+        100,
+        130,
+        100,
+        140
+      ]
+    },
+    "shiny_idle": {
+      "file": "authored/gen5/karrablast/native-review/shiny_idle.gif",
+      "sha256": "64b66c828a47eb69306843b04a398d327fa09cf1296fcdfe8a4ea17176e1ca7e",
+      "size": [
+        50,
+        50
+      ],
+      "sourceFrames": 6,
+      "durationMs": 820,
+      "durationsMs": [
+        670,
+        10,
+        20,
+        70,
+        30,
+        20
+      ]
+    },
+    "shiny_walk": {
+      "file": "authored/gen5/karrablast/native-review/shiny_walk.gif",
+      "sha256": "3bd89fb96bc3803fa3c0592c014979ab12c5b1ad5c20d9586fc002fd8399f7ba",
+      "size": [
+        50,
+        50
+      ],
+      "sourceFrames": 4,
+      "durationMs": 470,
+      "durationsMs": [
+        100,
+        130,
+        100,
+        140
+      ]
+    }
+  }
+}

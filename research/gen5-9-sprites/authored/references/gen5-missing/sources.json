@@ -1,0 +1,181 @@
+{
+  "purpose": "research reference only; not a distribution license",
+  "files": {
+    "simisear": {
+      "normal": {
+        "url": "https://play.pokemonshowdown.com/sprites/gen5ani/simisear.gif",
+        "path": "research/gen5-9-sprites/authored/references/gen5-missing/simisear/normal.gif",
+        "sha256": "59a7f0af2dfdc879fa9f9084b898f16350c0f3d681e498ee056b37102f2ff9cb",
+        "size": [
+          69,
+          59
+        ],
+        "frames": 48
+      },
+      "shiny": {
+        "url": "https://play.pokemonshowdown.com/sprites/gen5ani-shiny/simisear.gif",
+        "path": "research/gen5-9-sprites/authored/references/gen5-missing/simisear/shiny.gif",
+        "sha256": "f396f508df67e8e039a744707d4167a5d225285098e92a9237c35e4c2822ff74",
+        "size": [
+          69,
+          59
+        ],
+        "frames": 48
+      }
+    },
+    "amoonguss": {
+      "normal": {
+        "url": "https://play.pokemonshowdown.com/sprites/gen5ani/amoonguss.gif",
+        "path": "research/gen5-9-sprites/authored/references/gen5-missing/amoonguss/normal.gif",
+        "sha256": "6403adbb7f3258c6ff275c48787b216ad076e7c343f79c18eb3b9e778f5c7c1c",
+        "size": [
+          62,
+          57
+        ],
+        "frames": 48
+      },
+      "shiny": {
+        "url": "https://play.pokemonshowdown.com/sprites/gen5ani-shiny/amoonguss.gif",
+        "path": "research/gen5-9-sprites/authored/references/gen5-missing/amoonguss/shiny.gif",
+        "sha256": "3c660023e9fd66a7ada07c1a6483c4aa4303b1c8274743f31a4ba3c455a71604",
+        "size": [
+          62,
+          57
+        ],
+        "frames": 48
+      }
+    },
+    "frillish": {
+      "normal": {
+        "url": "https://play.pokemonshowdown.com/sprites/gen5ani/frillish.gif",
+        "path": "research/gen5-9-sprites/authored/references/gen5-missing/frillish/normal.gif",
+        "sha256": "05859dca87bf988ea6441b03e8878bd1b023cb46843fd39acf7f92869908f295",
+        "size": [
+          65,
+          72
+        ],
+        "frames": 99
+      },
+      "shiny": {
+        "url": "https://play.pokemonshowdown.com/sprites/gen5ani-shiny/frillish.gif",
+        "path": "research/gen5-9-sprites/authored/references/gen5-missing/frillish/shiny.gif",
+        "sha256": "e7e33db45a447678ed33695868a90ecd6349249e9e988c3101746debe6e6f74a",
+        "size": [
+          65,
+          72
+        ],
+        "frames": 99
+      }
+    },
+    "frillish-f": {
+      "normal": {
+        "url": "https://play.pokemonshowdown.com/sprites/gen5ani/frillish-f.gif",
+        "path": "research/gen5-9-sprites/authored/references/gen5-missing/frillish-f/normal.gif",
+        "sha256": "d22a322d53d9dd265e5d37f409fad4ba536bae85897e48b07bd1ca2a9325507d",
+        "size": [
+          64,
+          70
+        ],
+        "frames": 99
+      },
+      "shiny": {
+        "url": "https://play.pokemonshowdown.com/sprites/gen5ani-shiny/frillish-f.gif",
+        "path": "research/gen5-9-sprites/authored/references/gen5-missing/frillish-f/shiny.gif",
+        "sha256": "0c65c737fe86e2d0c7ad764b4225d203e94c6a52d361002889f9f4bae1af3f7c",
+        "size": [
+          64,
+          70
+        ],
+        "frames": 99
+      }
+    },
+    "shelmet": {
+      "normal": {
+        "url": "https://play.pokemonshowdown.com/sprites/gen5ani/shelmet.gif",
+        "path": "research/gen5-9-sprites/authored/references/gen5-missing/shelmet/normal.gif",
+        "sha256": "64d2081f0eb2027d2fadda4882d974e55b18521f3814e0399fb1a850053a9f43",
+        "size": [
+          48,
+          40
+        ],
+        "frames": 76
+      },
+      "shiny": {
+        "url": "https://play.pokemonshowdown.com/sprites/gen5ani-shiny/shelmet.gif",
+        "path": "research/gen5-9-sprites/authored/references/gen5-missing/shelmet/shiny.gif",
+        "sha256": "464898d3a7fbf850b5a43102bb943f8de8fd17b36cba1ffb5e84bb263ed9043a",
+        "size": [
+          48,
+          40
+        ],
+        "frames": 76
+      }
+    },
+    "tornadus-therian": {
+      "normal": {
+        "url": "https://play.pokemonshowdown.com/sprites/gen5ani/tornadus-therian.gif",
+        "path": "research/gen5-9-sprites/authored/references/gen5-missing/tornadus-therian/normal.gif",
+        "sha256": "2a3d7f4ae79e687725c79b213893ebac18e55b28146b1143daccafe634ba436c",
+        "size": [
+          149,
+          91
+        ],
+        "frames": 154
+      },
+      "shiny": {
+        "url": "https://play.pokemonshowdown.com/sprites/gen5ani-shiny/tornadus-therian.gif",
+        "path": "research/gen5-9-sprites/authored/references/gen5-missing/tornadus-therian/shiny.gif",
+        "sha256": "89ebe79755b687f95dded36c17c14f2395c9c2d1687553269097e928cdb4692d",
+        "size": [
+          149,
+          91
+        ],
+        "frames": 154
+      }
+    },
+    "thundurus-therian": {
+      "normal": {
+        "url": "https://play.pokemonshowdown.com/sprites/gen5ani/thundurus-therian.gif",
+        "path": "research/gen5-9-sprites/authored/references/gen5-missing/thundurus-therian/normal.gif",
+        "sha256": "cf0c30b80a12ccdf891f9acc50ac4657d2eac9dc73b5208993fd75c4cb11bc15",
+        "size": [
+          129,
+          98
+        ],
+        "frames": 191
+      },
+      "shiny": {
+        "url": "https://play.pokemonshowdown.com/sprites/gen5ani-shiny/thundurus-therian.gif",
+        "path": "research/gen5-9-sprites/authored/references/gen5-missing/thundurus-therian/shiny.gif",
+        "sha256": "5e45be211d5e793b2c66c0e78e93c0d803761bf82d8d813846dff2304b127c20",
+        "size": [
+          129,
+          98
+        ],
+        "frames": 191
+      }
+    },
+    "keldeo-resolute": {
+      "normal": {
+        "url": "https://play.pokemonshowdown.com/sprites/gen5ani/keldeo-resolute.gif",
+        "path": "research/gen5-9-sprites/authored/references/gen5-missing/keldeo-resolute/normal.gif",
+        "sha256": "bdc5dbfe126ce4f992c6a80405a362bae31f9728a8c01ec80f79e0e11d94606f",
+        "size": [
+          76,
+          77
+        ],
+        "frames": 63
+      },
+      "shiny": {
+        "url": "https://play.pokemonshowdown.com/sprites/gen5ani-shiny/keldeo-resolute.gif",
+        "path": "research/gen5-9-sprites/authored/references/gen5-missing/keldeo-resolute/shiny.gif",
+        "sha256": "deadc4bda0513c5c4c06f6d0f4fbcb8196a9b127602f708003dae37d6d7f3b46",
+        "size": [
+          76,
+          77
+        ],
+        "frames": 63
+      }
+    }
+  }
+}

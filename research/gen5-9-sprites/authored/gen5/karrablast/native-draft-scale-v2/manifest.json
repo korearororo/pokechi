@@ -1,0 +1,80 @@
+{
+  "identifier": "karrablast",
+  "source": "authored/gen5/karrablast/native-review",
+  "method": "nearest-neighbor 1.5x scale of the shared original frame canvas; no pose edits",
+  "productionReady": false,
+  "outputs": {
+    "normal_idle": {
+      "file": "authored/gen5/karrablast/native-draft-scale-v2/normal_idle.gif",
+      "sha256": "cfbcc8869217e7ed9f36f455fbe7477248a2f4dc53848068e6e58bd20896071f",
+      "size": [
+        50,
+        50
+      ],
+      "sourceFrames": 6,
+      "durationMs": 820,
+      "durationsMs": [
+        670,
+        10,
+        20,
+        70,
+        30,
+        20
+      ],
+      "parentSha256": "a05eb1b4171c36c1233e96351cb88496efa0af0d0648b1acb11de5c922640f40"
+    },
+    "normal_walk": {
+      "file": "authored/gen5/karrablast/native-draft-scale-v2/normal_walk.gif",
+      "sha256": "deccf94410599c8e5631bc8cb1303b5f9c1a146241acb0ce36b6fd337cb35366",
+      "size": [
+        50,
+        50
+      ],
+      "sourceFrames": 4,
+      "durationMs": 470,
+      "durationsMs": [
+        100,
+        130,
+        100,
+        140
+      ],
+      "parentSha256": "ba48522e26de76adfb571854429f0ab3ddbe578b27d118b7b616695602658fd4"
+    },
+    "shiny_idle": {
+      "file": "authored/gen5/karrablast/native-draft-scale-v2/shiny_idle.gif",
+      "sha256": "f679418ac73ee22014bded08a34ea243fd35659be2165926d9c852bf6a560ba8",
+      "size": [
+        50,
+        50
+      ],
+      "sourceFrames": 6,
+      "durationMs": 820,
+      "durationsMs": [
+        670,
+        10,
+        20,
+        70,
+        30,
+        20
+      ],
+      "parentSha256": "64b66c828a47eb69306843b04a398d327fa09cf1296fcdfe8a4ea17176e1ca7e"
+    },
+    "shiny_walk": {
+      "file": "authored/gen5/karrablast/native-draft-scale-v2/shiny_walk.gif",
+      "sha256": "420044559d1546fd9331ed300a737cf427132ee1862cacf9fa9d9664a9dabe54",
+      "size": [
+        50,
+        50
+      ],
+      "sourceFrames": 4,
+      "durationMs": 470,
+      "durationsMs": [
+        100,
+        130,
+        100,
+        140
+      ],
+      "parentSha256": "3bd89fb96bc3803fa3c0592c014979ab12c5b1ad5c20d9586fc002fd8399f7ba"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "identifier": "tornadus-therian",
+  "status": "accepted-for-generation-integration",
+  "reviewer": "Codex",
+  "reviewedAt": "2026-10-01",
+  "files": {
+    "normal_idle": {
+      "path": "authored/gen5/tornadus-therian/native-review/normal_idle.gif",
+      "sha256": "218f8b9cb7f4fb062845bcd27404fe71c5b681ddd8bdefc61bd7011ee2445a33"
+    },
+    "normal_walk": {
+      "path": "authored/gen5/tornadus-therian/native-review/normal_walk.gif",
+      "sha256": "de2f31b841886bae1653c8958621051c8a645245fb5e720b3b5d76593ab377a3"
+    },
+    "shiny_idle": {
+      "path": "authored/gen5/tornadus-therian/native-review/shiny_idle.gif",
+      "sha256": "9161992fb2440922abfb84d900b00e8e2d46ed411c87d605999260767e062553"
+    },
+    "shiny_walk": {
+      "path": "authored/gen5/tornadus-therian/native-review/shiny_walk.gif",
+      "sha256": "1369d288074346ec3156a3800a880596f52b6e4ab7ae7305ab3632af3c9a9653"
+    }
+  },
+  "checks": [
+    "all 16 normal/shiny idle/walk frames inspected inline at 50px and enlarged pixel scale",
+    "headless 50px alpha, bounds, timing, loop and distinct motion checks passed",
+    "prior accepted sprites preserved under native-review-v1"
+  ],
+  "scope": "Research prepared input only. App playback, final art and redistribution review remain separate."
+}

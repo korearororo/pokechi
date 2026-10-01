@@ -1,4 +1,4 @@
-﻿# Pokechi Desktop 2.1.0
+﻿# Pokechi Desktop 2.2.0 (로컬 적용)
 
 VS Code용 Pokechi를 Windows 독립 데스크톱 펫으로 옮긴 버전입니다. VS Code가 꺼져 있어도 모든 앱에서 발생하는 **타이핑 횟수만** 세어 포켓몬을 성장시킵니다.
 
@@ -22,7 +22,7 @@ powershell -ExecutionPolicy Bypass -File .\run.ps1
 - 부화한 포켓몬은 좌우로 걷다가 가끔 멈춰 정면을 바라봅니다.
 - 카드의 `+` 버튼으로 새 포켓몬을 뽑고, 몬스터볼 버튼으로 도감을 열며, `−` 버튼으로 작업 표시줄에 최소화합니다.
 - 트레이 아이콘을 한 번 클릭하면 펫을 다시 표시합니다.
-- 도감은 1~4세대 전국도감 493종의 554개 모습을 스크롤 목록으로 보여주며, 모두 뽑기 또는 진화로 발견할 수 있습니다.
+- 도감은 1~5세대 전국도감 649종의 730개 모습을 스크롤 목록으로 보여주며, 모두 뽑기 또는 진화로 발견할 수 있습니다.
 - 아르세우스 18타입 모습을 모두 발견하면, 이후 아르세우스를 띄웠을 때 전 타입을 은은하게 표현한 보상 액자가 표시됩니다.
 - 포켓몬 이름은 한국어로 표시됩니다. 도감에서 세대를 선택하거나 `발견한 포켓몬만 보기`를 체크해 목록을 좁힐 수 있습니다.
 - 도감에서 발견한 포켓몬 카드를 누르면 메인 화면으로 다시 데려옵니다. 진화 경로별 성장 단계와 XP는 따로 보존됩니다.
@@ -32,7 +32,7 @@ powershell -ExecutionPolicy Bypass -File .\run.ps1
 - 일반 후보와 전설·준전설·환상 후보가 모두 남아 있는 동안 희귀 그룹 확률은 2%입니다. 희귀 그룹에서는 먼저 전국도감 번호를 뽑고 그다음 모습을 뽑으므로, 모습이 많은 포켓몬이 과도하게 자주 나오지 않습니다. 일반 후보가 모두 소진되면 남은 희귀 후보가 나옵니다.
 - 새 알은 1/128 확률로 이로치가 됩니다. 이로치는 진화 후에도 유지됩니다. 도감에서는 이로치를 발견한 카드에만 별 버튼이 나타납니다. 별을 누르면 일반색과 이로치 그림을 바꿔 볼 수 있고, 카드를 누르면 현재 보이는 색으로 포켓몬을 다시 데려옵니다. 이미 발견한 같은 모습은 일반색이어도 다시 뽑지 않습니다.
 - 이로치가 부화·진화하거나 도감에서 등장할 때 포켓몬 주변에 짧은 반짝임 효과가 재생됩니다.
-- 진행도는 `%APPDATA%\Pokechi\state.txt`에 저장됩니다.
+- 진행도는 `%APPDATA%\Pokechi\state.txt`에 저장됩니다. 5세대가 포함된 앱의 첫 실행 시 기존 파일을 `state.pre-gen5.bak`으로 한 번 복사해 둡니다.
 - 이전 버전의 3계열 저장 파일은 처음 저장할 때 새 형식으로 바뀌며, 원본은 `state.txt.legacy.bak`으로 한 번 백업됩니다.
 
 ## 개인정보 보호
@@ -43,7 +43,9 @@ powershell -ExecutionPolicy Bypass -File .\run.ps1
 
 추가된 페어리 아르세우스 스프라이트는 별도 [SpriteCollab CC BY-NC 4.0 출처·저작자 표시](assets/pokemon/gen4/arceus_fairy/SOURCE.txt)를 따릅니다. MIT 허가 대상에 포함되는 것으로 간주하지 마세요. 포켓몬 캐릭터 자체의 권리도 별개이므로 외부 배포 전에 검토해야 합니다.
 
-한국어 기본 이름 493종은 [PokeAPI 한국어 종 이름 데이터](https://github.com/PokeAPI/pokeapi/blob/master/data/v2/csv/pokemon_species_names.csv)를 사용하고 [별도 한국어 이름 목록](https://github.com/jayckaiser/korean-pokemon/blob/master/korean_pokemon/names/ko.txt)과 전수 대조했습니다. 모습 차이의 이름은 [PokeAPI 폼 이름 데이터](https://github.com/PokeAPI/pokeapi/blob/master/data/v2/csv/pokemon_form_names.csv)를 기준으로 표기했습니다. 해당 데이터에 한국어 폼 명칭이 없는 아르세우스 타입과 성별 모습은 한글 구분 표기를 별도로 붙였습니다.
+5세대 704개 GIF도 별도 출처의 연구·제작 자산을 로컬 앱에 반영한 것입니다. [SpriteCollab 이용 조건](assets/pokemon/gen5/SpriteCollab-LICENSE.md)과 종별 연구 기록을 확인해야 하며, 일부 보완본은 Pokémon Showdown 전투 스프라이트를 참조했습니다. 외부 재배포 권리와 실제 화면에서의 미술 검수가 완료되지 않았으므로 **현재 2.2.0 빌드·설치 파일은 다른 사람에게 공유하지 마세요.**
+
+한국어 1~4세대 기본 이름 493종은 [PokeAPI 한국어 종 이름 데이터](https://github.com/PokeAPI/pokeapi/blob/master/data/v2/csv/pokemon_species_names.csv)를 사용하고 [별도 한국어 이름 목록](https://github.com/jayckaiser/korean-pokemon/blob/master/korean_pokemon/names/ko.txt)과 전수 대조했습니다. 5세대 156종은 저장소에 고정된 PokeAPI 한국어 종·모습 이름 데이터에서 생성했습니다. 모습 차이의 이름은 [PokeAPI 폼 이름 데이터](https://github.com/PokeAPI/pokeapi/blob/master/data/v2/csv/pokemon_form_names.csv)를 기준으로 표기했습니다. 해당 데이터에 한국어 폼 명칭이 없는 아르세우스 타입과 성별 모습은 한글 구분 표기를 별도로 붙였습니다.
 
 ## 자동 리롤 (2.1.0)
 

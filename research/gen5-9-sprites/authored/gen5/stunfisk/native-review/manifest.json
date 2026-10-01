@@ -1,0 +1,70 @@
+{
+  "identifier": "stunfisk",
+  "source": "completed-17/gen5/0618",
+  "method": "manual per-frame fin pixel poses over preserved archived body animation",
+  "productionReady": false,
+  "outputs": {
+    "normal_idle": {
+      "file": "authored/gen5/stunfisk/native-review/normal_idle.gif",
+      "sha256": "f5f801a6321c47f067a74ccb03ad3f54f4d0a9d435c18d2de6dbfa71e9a87cfe",
+      "size": [
+        50,
+        50
+      ],
+      "sourceFrames": 1,
+      "durationMs": 1000,
+      "durationsMs": [
+        1000
+      ],
+      "parentSha256": "5ed454db598d8a5eff0989adb712c827b98e85b1accd91b259447709999196db"
+    },
+    "normal_walk": {
+      "file": "authored/gen5/stunfisk/native-review/normal_walk.gif",
+      "sha256": "35a0b17ddfd9d68423b391f3d497caeff8a940a7a4a8cc2975b27fe6273131e3",
+      "size": [
+        50,
+        50
+      ],
+      "sourceFrames": 4,
+      "durationMs": 480,
+      "durationsMs": [
+        120,
+        120,
+        120,
+        120
+      ],
+      "parentSha256": "1ee6f5b4c9c0bf6c541a174480b28fb85507ca9946b8318f49d3d44ab0e3a155"
+    },
+    "shiny_idle": {
+      "file": "authored/gen5/stunfisk/native-review/shiny_idle.gif",
+      "sha256": "f4f342ce4441b6e62d78eb70ca4e751b843f874fea0a9d11a202339aed9ce543",
+      "size": [
+        50,
+        50
+      ],
+      "sourceFrames": 1,
+      "durationMs": 1000,
+      "durationsMs": [
+        1000
+      ],
+      "parentSha256": "c1d18ba952860ff94262f8c6566ea5182c494de0a116225f81774198b9d2253b"
+    },
+    "shiny_walk": {
+      "file": "authored/gen5/stunfisk/native-review/shiny_walk.gif",
+      "sha256": "e985aeaad457ca4dd2e5a58b4d7c05dc05cfd5076e3be0dfff9e0d1f7c7c5d7d",
+      "size": [
+        50,
+        50
+      ],
+      "sourceFrames": 4,
+      "durationMs": 480,
+      "durationsMs": [
+        120,
+        120,
+        120,
+        120
+      ],
+      "parentSha256": "350242586dbb3fe0543dab1320f4ae997a27bc39988f1c4a7813ffd1e0416c5d"
+    }
+  }
+}

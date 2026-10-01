@@ -1,0 +1,118 @@
+{
+  "scope": "Existing drafts only; no approval or app changes",
+  "entries": [
+    {
+      "identifier": "karrablast",
+      "files": {
+        "completed-17/gen5/0588/normal/AnimData.xml": "3761e0ac6451583f024847c6f8197098d8fe6bbf5b1e51265eaaf43f38ba424a",
+        "completed-17/gen5/0588/normal/Idle-Anim.png": "eebfcdeab8926aee892dc62a83e74aad8047e983f79e9feea1742fb197f91ef5",
+        "completed-17/gen5/0588/normal/Walk-Anim.png": "b87d7a86c5aa29a40b17aa9a8d15f38be0e63a3d80080b7763baffb318445ed3",
+        "completed-17/gen5/0588/shiny/AnimData.xml": "3761e0ac6451583f024847c6f8197098d8fe6bbf5b1e51265eaaf43f38ba424a",
+        "completed-17/gen5/0588/shiny/Idle-Anim.png": "a2487f61aed85c6c1d9086707f8def813894f1480f03ce2c06ccd1fa31be43b0",
+        "completed-17/gen5/0588/shiny/Walk-Anim.png": "f56b5f887c04af5684e559d18918759b1d84168dde1305c46dcaf00add81e5f8"
+      },
+      "animations": {
+        "normal_idle": {
+          "frames": 6,
+          "durationsMs": [
+            670,
+            10,
+            20,
+            70,
+            30,
+            20
+          ],
+          "distinctTightCroppedFrames": 2
+        },
+        "normal_walk": {
+          "frames": 4,
+          "durationsMs": [
+            100,
+            130,
+            100,
+            140
+          ],
+          "distinctTightCroppedFrames": 3
+        },
+        "shiny_idle": {
+          "frames": 6,
+          "durationsMs": [
+            670,
+            10,
+            20,
+            70,
+            30,
+            20
+          ],
+          "distinctTightCroppedFrames": 2
+        },
+        "shiny_walk": {
+          "frames": 4,
+          "durationsMs": [
+            100,
+            130,
+            100,
+            140
+          ],
+          "distinctTightCroppedFrames": 3
+        }
+      }
+    },
+    {
+      "identifier": "stunfisk",
+      "files": {
+        "completed-17/gen5/0618/normal/AnimData.xml": "97fe0475672a83f27d66cffbd0dd8ec1710fe9a5d22398f6aa3c72c74e1826c3",
+        "completed-17/gen5/0618/normal/Idle-Anim.png": "cdfea64c1f3e6ced9aadddbfae1e8279a065d960b79ded45bf490a1f7fa3a587",
+        "completed-17/gen5/0618/normal/Walk-Anim.png": "bdc99ded1c5e09023402bf97e2981e98b7209b5f06f5b89196ce72a6a00da3c7",
+        "completed-17/gen5/0618/shiny/AnimData.xml": "97fe0475672a83f27d66cffbd0dd8ec1710fe9a5d22398f6aa3c72c74e1826c3",
+        "completed-17/gen5/0618/shiny/Idle-Anim.png": "ac54860c90e2df329bf4dedb2ce88e1142d3e118e53c67250a088b7eadf45ced",
+        "completed-17/gen5/0618/shiny/Walk-Anim.png": "1a68729175812db05a5c3539667cbcbbc2f95ace3d94b98d0c6a3457238a1f79"
+      },
+      "animations": {
+        "normal_idle": {
+          "frames": 1,
+          "durationsMs": [
+            130
+          ],
+          "distinctTightCroppedFrames": 1
+        },
+        "normal_walk": {
+          "frames": 4,
+          "durationsMs": [
+            70,
+            60,
+            70,
+            70
+          ],
+          "distinctTightCroppedFrames": 1
+        },
+        "shiny_idle": {
+          "frames": 1,
+          "durationsMs": [
+            130
+          ],
+          "distinctTightCroppedFrames": 1
+        },
+        "shiny_walk": {
+          "frames": 4,
+          "durationsMs": [
+            70,
+            60,
+            70,
+            70
+          ],
+          "distinctTightCroppedFrames": 1
+        }
+      }
+    }
+  ],
+  "zebstrika": {
+    "sha256": "5fc633006c94ef29b511cb3e275b95566c4ea97c7fa88a86e9194197fef4c092",
+    "size": [
+      1254,
+      1254
+    ],
+    "partialAlphaPixels": 687966,
+    "direction": "left; visually inspected; remains unapproved"
+  }
+}

@@ -4,6 +4,7 @@ using System.Drawing;
 using System.Drawing.Imaging;
 using System.IO;
 using System.Linq;
+using System.Reflection;
 using System.Windows.Forms;
 
 namespace PokechiDesktop
@@ -15,7 +16,7 @@ namespace PokechiDesktop
         [STAThread]
         private static int Main()
         {
-            var catalog = new PokemonCatalog(Directory.GetCurrentDirectory());
+            var catalog = new PokemonCatalog(Directory.GetCurrentDirectory(), false);
             Check(catalog.Species.Count == 554, "Expected 554 forms");
             Check(catalog.Species.Select(species => species.Number).Distinct().Count() == 493, "Expected all 493 National Dex numbers");
             Check(catalog.Species.All(species => species.Name.Any(ch => ch >= '가' && ch <= '힣')), "Every display name needs Korean text");
@@ -50,8 +51,8 @@ namespace PokechiDesktop
                 PetWindow.DrawInfoCard(framedGraphics, null, "프리져", false, "성장 1단계", 500, .5f, "250 / 500", catalog.Get("articuno"));
                 Check(ordinary.GetPixel(6, 40).ToArgb() != framed.GetPixel(6, 40).ToArgb(), "Articuno must receive a distinct metal frame");
                 Check(ordinary.GetPixel(80, 42).ToArgb() == framed.GetPixel(80, 42).ToArgb(), "The frame must preserve the card interior");
-                Check(!LegendaryFrameRenderer.TryDraw(framedGraphics, new Rectangle(5, 5, 248, 74), catalog.Get("mewtwo")),
-                    "The first rollout must not change other legendary cards");
+                Check(LegendaryFrameRenderer.TryDraw(framedGraphics, new Rectangle(5, 5, 248, 74), catalog.Get("mewtwo")),
+                    "Mewtwo must receive its own frame");
                 var arceusForms = new HashSet<string>(catalog.Species.Where(species => species.Number == 493).Select(species => species.Key), StringComparer.OrdinalIgnoreCase);
                 Check(arceusForms.Count == 18 && LegendaryFrameRenderer.HasArceusReward(arceusForms),
                     "All 18 Arceus types must unlock the reward");
@@ -60,11 +61,52 @@ namespace PokechiDesktop
                 Check(LegendaryFrameRenderer.TryDraw(rewardGraphics, new Rectangle(5, 5, 248, 74), catalog.Get("arceus_water"), true),
                     "The reward frame must apply to every Arceus form");
                 Check(reward.GetPixel(6, 40).ToArgb() != Color.Black.ToArgb(), "The reward must draw a visible frame");
-                Check(!LegendaryFrameRenderer.TryDraw(rewardGraphics, new Rectangle(5, 5, 248, 74), catalog.Get("arceus"), false),
-                    "Arceus must not show the reward before all 18 types are found");
-                Check(!LegendaryFrameRenderer.TryDraw(rewardGraphics, new Rectangle(5, 5, 248, 74), catalog.Get("mewtwo"), true),
-                    "The Arceus reward must not affect other Pokemon");
+                Check(LegendaryFrameRenderer.TryDraw(rewardGraphics, new Rectangle(5, 5, 248, 74), catalog.Get("arceus"), false),
+                    "Arceus must show its regular jeweled frame before the reward unlocks");
+                Check(LegendaryFrameRenderer.TryDraw(rewardGraphics, new Rectangle(5, 5, 248, 74), catalog.Get("mewtwo"), true),
+                    "Other Pokemon must keep their own frames when the Arceus reward is unlocked");
+                Check(!LegendaryFrameRenderer.TryDraw(rewardGraphics, new Rectangle(5, 5, 248, 74), catalog.Get("pikachu")),
+                    "Ordinary Pokemon must not receive a legendary frame");
             }
+            var rareForms = catalog.Species.Where(species => species.IsRare).ToArray();
+            Check(rareForms.Length == 57 && rareForms.Select(species => species.Number).Distinct().Count() == 35,
+                "The current catalog must contain 35 rare species across 57 forms");
+            foreach (var species in rareForms)
+                using (var frame = new Bitmap(260, 84))
+                using (var graphics = Graphics.FromImage(frame))
+                {
+                    Check(LegendaryFrameRenderer.TryDraw(graphics, new Rectangle(5, 5, 248, 74), species),
+                        "Missing frame: " + species.Key);
+                    Check(frame.GetPixel(6, 40).A > 0, "Frame must be visible: " + species.Key);
+                    Check(frame.GetPixel(80, 42).A == 0, "Frame must preserve the card interior: " + species.Key);
+                }
+            var particleStart = new DateTime(2026, 1, 1, 0, 0, 0, DateTimeKind.Utc);
+            foreach (var species in rareForms)
+                using (var effect = new Bitmap(260, 142))
+                using (var graphics = Graphics.FromImage(effect))
+                {
+                    graphics.Clear(Color.Fuchsia);
+                    var particles = new LegendaryEntranceParticles(species, particleStart);
+                    Check(particles.IsActive(particleStart.AddMilliseconds(600)) &&
+                          !particles.IsActive(particleStart.AddMilliseconds(1800)),
+                        "Legendary particles must be a brief entrance effect: " + species.Key);
+                    particles.Draw(graphics, new Point(130, 109), particleStart.AddMilliseconds(600), false);
+                    int pixels = 0;
+                    for (int y = 82; y < 140; y++)
+                        for (int x = 0; x < 260; x++)
+                            if (effect.GetPixel(x, y).ToArgb() != Color.Fuchsia.ToArgb()) pixels++;
+                    Check(pixels > 0, "Missing legendary particles: " + species.Key);
+                    graphics.Clear(Color.Fuchsia);
+                    particles.Draw(graphics, new Point(130, 109), particleStart.AddMilliseconds(600), true);
+                    bool shinyCombinationVisible = false;
+                    for (int y = 82; y < 140 && !shinyCombinationVisible; y++)
+                        for (int x = 0; x < 260 && !shinyCombinationVisible; x++)
+                            shinyCombinationVisible = effect.GetPixel(x, y).ToArgb() != Color.Fuchsia.ToArgb();
+                    Check(shinyCombinationVisible, "Rare shiny Pokemon must retain a reduced legendary effect: " + species.Key);
+                }
+            Color ordinaryBody, ordinarySignature;
+            Check(!LegendaryFrameRenderer.TryGetColors(catalog.Get("pikachu"), out ordinaryBody, out ordinarySignature),
+                "Ordinary Pokemon must not receive a legendary particle palette");
 
             string rewardSavePath = Path.Combine(Path.GetTempPath(), "pokechi-arceus-reward-" + Guid.NewGuid().ToString("N") + ".txt");
             try
@@ -142,6 +184,33 @@ namespace PokechiDesktop
             Check(string.Join("/", catalog.Get("rotom").Types) == "electric/ghost", "Base Rotom must retain Electric/Ghost types");
             Check(string.Join("/", catalog.Get("rotom_wash").Types) == "electric/water", "Wash Rotom must use its form types");
             Check(PokemonTypeDisplay.Name("grass") == "풀" && PokemonTypeDisplay.Name("fairy") == "페어리", "Type badges must use Korean names");
+
+            var drawDexButton = typeof(PokedexWindow).GetMethod("DrawDexButton", BindingFlags.NonPublic | BindingFlags.Static);
+            using (var minus = new Bitmap(27, 27))
+            using (var close = new Bitmap(27, 27))
+            using (var minusGraphics = Graphics.FromImage(minus))
+            using (var closeGraphics = Graphics.FromImage(close))
+            {
+                drawDexButton.Invoke(null, new object[] { minusGraphics, new Rectangle(0, 0, 27, 27), "−", false });
+                drawDexButton.Invoke(null, new object[] { closeGraphics, new Rectangle(0, 0, 27, 27), "×", true });
+                Check(minus.GetPixel(13, 13).R > 230 && close.GetPixel(13, 13).R > 230,
+                    "Dex minimize and close glyphs must share the button center");
+            }
+            var iconCache = (Dictionary<string, Image>)typeof(PokemonTypeDisplay)
+                .GetField("icons", BindingFlags.NonPublic | BindingFlags.Static).GetValue(null);
+            using (var typeIcon = new Bitmap(Path.Combine(Directory.GetCurrentDirectory(), "assets", "type-icons", "grass.png")))
+            using (var badge = new Bitmap(80, 35))
+            using (var badgeGraphics = Graphics.FromImage(badge))
+            {
+                iconCache["grass"] = typeIcon;
+                try
+                {
+                    PokemonTypeDisplay.DrawBadge(badgeGraphics, "grass", 0, 0);
+                    Check(badge.GetPixel(21, 11).A > 0 && badge.GetPixel(24, 11).A == 0,
+                        "Type orb should fit the smaller 22px footprint");
+                }
+                finally { iconCache.Remove("grass"); }
+            }
 
             var filterState = new PetState();
             filterState.DiscoveredKeys.Add("bulbasaur");

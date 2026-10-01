@@ -1,0 +1,30 @@
+{
+  "identifier": "tornadus-therian",
+  "status": "accepted-for-generation-integration",
+  "reviewer": "Codex",
+  "reviewedAt": "2026-10-01",
+  "files": {
+    "normal_idle": {
+      "path": "authored/gen5/tornadus-therian/native-review/normal_idle.gif",
+      "sha256": "531423460f6e18002a63a67292caef15ce04efc1dc16845ccd77b7ea9b8d3e77"
+    },
+    "normal_walk": {
+      "path": "authored/gen5/tornadus-therian/native-review/normal_walk.gif",
+      "sha256": "c3a70882b69ec50c6ab51634d0ddbf77f8d1e3f6184e8e3791b2e218988e738d"
+    },
+    "shiny_idle": {
+      "path": "authored/gen5/tornadus-therian/native-review/shiny_idle.gif",
+      "sha256": "92b33536a3880689980db29f0c5c1cafa40cb9635ff9fb8cd22373de117b7d76"
+    },
+    "shiny_walk": {
+      "path": "authored/gen5/tornadus-therian/native-review/shiny_walk.gif",
+      "sha256": "b4b306e79b38395014aed18b33074430ff504e8551f24d341b7d968e2beace7b"
+    }
+  },
+  "checks": [
+    "all 16 normal/shiny idle/walk frames inspected inline at 50px and enlarged nearest-neighbor scale",
+    "source form and shiny palette compared against archived form-correct animated reference",
+    "four states, distinct motion, binary transparency, common 50px canvas, bounds, timing and hashes checked without GUI"
+  ],
+  "scope": "Research prepared integration only. Existing battle animation is pixel-sampled and stride/direction edited in code, not a wholly hand-drawn sprite. Redistribution rights and actual app playback remain unresolved."
+}

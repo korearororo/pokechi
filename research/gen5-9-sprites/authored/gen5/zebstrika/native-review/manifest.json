@@ -1,0 +1,76 @@
+{
+  "identifier": "zebstrika",
+  "source": "authored/gen5/zebstrika/native-review-v2",
+  "method": "manual 7-color family palette and pixel contour over corrected original poses",
+  "productionReady": false,
+  "outputs": {
+    "normal_idle": {
+      "file": "authored/gen5/zebstrika/native-review/normal_idle.gif",
+      "sha256": "f476b541ea7359e6221a791e10cad34ab4a61e4a4faf1500270aa2d7bd76cbdc",
+      "size": [
+        50,
+        50
+      ],
+      "sourceFrames": 4,
+      "durationMs": 1000,
+      "durationsMs": [
+        250,
+        250,
+        250,
+        250
+      ],
+      "parentSha256": "a784f2649cbf7abca88974081fc3ae96f4a182b131c2a0c02a426c6fccfaf4ee"
+    },
+    "normal_walk": {
+      "file": "authored/gen5/zebstrika/native-review/normal_walk.gif",
+      "sha256": "ee95a06f9aa02dfb8df9b10dda3f7821aeeb4199355545075007e0fd95df5a28",
+      "size": [
+        50,
+        50
+      ],
+      "sourceFrames": 4,
+      "durationMs": 480,
+      "durationsMs": [
+        120,
+        120,
+        120,
+        120
+      ],
+      "parentSha256": "19f8df03c9743420304562edc55ae03167d2efa17c5c2438fe1f05995bcdb5ea"
+    },
+    "shiny_idle": {
+      "file": "authored/gen5/zebstrika/native-review/shiny_idle.gif",
+      "sha256": "2ef2750127c6c4b53fc827673210eb8882998944214d3d8b71c2582fe7481562",
+      "size": [
+        50,
+        50
+      ],
+      "sourceFrames": 4,
+      "durationMs": 1000,
+      "durationsMs": [
+        250,
+        250,
+        250,
+        250
+      ],
+      "parentSha256": "1b01d4c175489b95d253ca2c74a2993f205a6aa660164bc994156629e42cea66"
+    },
+    "shiny_walk": {
+      "file": "authored/gen5/zebstrika/native-review/shiny_walk.gif",
+      "sha256": "99231cc6e0d4bb7ab54c2f67725e92e9d23727d901f8bacaf8aa46a3528874ce",
+      "size": [
+        50,
+        50
+      ],
+      "sourceFrames": 4,
+      "durationMs": 480,
+      "durationsMs": [
+        120,
+        120,
+        120,
+        120
+      ],
+      "parentSha256": "e172469626b9d5cede28b12dcb52ff653324dd29254e92d7255487451dbd143b"
+    }
+  }
+}

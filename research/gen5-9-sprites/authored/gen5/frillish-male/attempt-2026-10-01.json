@@ -1,0 +1,34 @@
+{
+  "date": "2026-10-01",
+  "identifier": "frillish-male",
+  "tool": "built-in image_gen",
+  "promptFile": "prompt.txt",
+  "promptSha256": "e85ac570b5b3529ef22300b2f96ec43808910ad4444756bb0a5af399e8412351",
+  "references": [
+    {
+      "source": "battle/gen5/0592/normal.gif",
+      "sourceSha256": "86bb77c98970ff6896a6119a048bf23ef62cdb5fd6515960b8e0fff11eb13d5c",
+      "reference": "references/normal.png",
+      "referenceSha256": "6bd3b156ba5ebbca2dc4f393c8673c338a48ed1e9802148a85808da08b58e91b",
+      "conversion": "First GIF frame to RGBA PNG; no drawing or recoloring"
+    },
+    {
+      "source": "battle/gen5/0592/shiny.gif",
+      "sourceSha256": "3eeca168d281e42603b7bbebd6deb9ebcaaea0e7a833b6b44b24336d6761fedd",
+      "reference": "references/shiny.png",
+      "referenceSha256": "706960c44b4128a14fcfc5b4ff19be050f0bb77eb128d8006365c0c4b5ea198f",
+      "conversion": "First GIF frame to RGBA PNG; no drawing or recoloring"
+    }
+  ],
+  "status": "output-safety-rejected",
+  "errorCode": "moderation_blocked",
+  "moderationStage": "output",
+  "categories": [
+    "other"
+  ],
+  "requestId": "2d4abb53-41a8-40f8-aa8d-28b4f5797074",
+  "assetCreated": false,
+  "productionReady": false,
+  "fallbackUsed": false,
+  "retryPerformed": false
+}

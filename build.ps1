@@ -1,3 +1,4 @@
+param([switch]$LocalOnly)
 $ErrorActionPreference = 'Stop'
 $projectRoot = Split-Path -Parent $MyInvocation.MyCommand.Path
 $compiler = 'C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe'
@@ -24,9 +25,13 @@ if ($LASTEXITCODE -ne 0) { throw "Build failed with exit code $LASTEXITCODE" }
 Copy-Item -LiteralPath (Join-Path $projectRoot 'assets') -Destination $outputDir -Recurse -Force
 Copy-Item -LiteralPath (Join-Path $projectRoot 'LICENSE.txt') -Destination $outputDir -Force
 Copy-Item -LiteralPath (Join-Path $projectRoot 'README.md') -Destination $outputDir -Force
-Compress-Archive -Path (Join-Path $outputDir '*') -DestinationPath $packagePath -Force
-& $compiler /nologo /codepage:65001 /target:winexe /optimize+ /platform:anycpu /win32icon:"$iconPath" /out:"$setupPath" "/resource:$packagePath,PokechiPayload.zip" /reference:System.dll /reference:System.Drawing.dll /reference:System.Windows.Forms.dll /reference:System.IO.Compression.dll /reference:System.IO.Compression.FileSystem.dll "$projectRoot\Installer.cs"
-if ($LASTEXITCODE -ne 0) { throw "Installer build failed with exit code $LASTEXITCODE" }
 Write-Host "Built: $outputPath"
-Write-Host "Packaged: $packagePath"
-Write-Host "Installer: $setupPath"
+if (-not $LocalOnly) {
+    Compress-Archive -Path (Join-Path $outputDir '*') -DestinationPath $packagePath -Force
+    & $compiler /nologo /codepage:65001 /target:winexe /optimize+ /platform:anycpu /win32icon:"$iconPath" /out:"$setupPath" "/resource:$packagePath,PokechiPayload.zip" /reference:System.dll /reference:System.Drawing.dll /reference:System.Windows.Forms.dll /reference:System.IO.Compression.dll /reference:System.IO.Compression.FileSystem.dll "$projectRoot\Installer.cs"
+    if ($LASTEXITCODE -ne 0) { throw "Installer build failed with exit code $LASTEXITCODE" }
+    Write-Host "Packaged: $packagePath"
+    Write-Host "Installer: $setupPath"
+} else {
+    Write-Host 'Local-only build: ZIP and installer were not created.'
+}

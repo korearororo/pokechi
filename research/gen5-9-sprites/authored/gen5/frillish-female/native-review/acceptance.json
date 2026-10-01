@@ -1,0 +1,30 @@
+{
+  "identifier": "frillish-female",
+  "status": "accepted-for-generation-integration",
+  "reviewer": "Codex",
+  "reviewedAt": "2026-10-01",
+  "files": {
+    "normal_idle": {
+      "path": "authored/gen5/frillish-female/native-review/normal_idle.gif",
+      "sha256": "f21a6dde9461b4b8740758dc3586cb678218790c588340126cc8678f54f06de3"
+    },
+    "normal_walk": {
+      "path": "authored/gen5/frillish-female/native-review/normal_walk.gif",
+      "sha256": "340e4f04627697530cb8fef1fc299bbbb2414859d1f654bead4a8409cf5bb1e9"
+    },
+    "shiny_idle": {
+      "path": "authored/gen5/frillish-female/native-review/shiny_idle.gif",
+      "sha256": "4ffdab6d533d5a2a9733263927a26ac9fd7f60c4e055f2e6fa337a992cdb841d"
+    },
+    "shiny_walk": {
+      "path": "authored/gen5/frillish-female/native-review/shiny_walk.gif",
+      "sha256": "3d67db0a76556c53e5c9d4622812841e65b903840020b29bd6dbd52c3597c5ad"
+    }
+  },
+  "checks": [
+    "all 16 normal/shiny idle/walk frames inspected inline at 50px and enlarged nearest-neighbor scale",
+    "source form and shiny palette compared against archived form-correct animated reference",
+    "four states, distinct motion, binary transparency, common 50px canvas, bounds, timing and hashes checked without GUI"
+  ],
+  "scope": "Research prepared integration only. Existing battle animation is pixel-sampled and stride/direction edited in code, not a wholly hand-drawn sprite. Redistribution rights and actual app playback remain unresolved."
+}

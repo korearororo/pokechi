@@ -44,13 +44,32 @@ namespace PokechiDesktop
             folder = Path.Combine(Path.GetTempPath(), "pokechi-auto-" + Guid.NewGuid().ToString("N"));
             Directory.CreateDirectory(folder);
             catalog = new PokemonCatalog(root);
+            using (var off = new Bitmap(40, 20))
+            using (var on = new Bitmap(40, 20))
+            using (var offGraphics = Graphics.FromImage(off))
+            using (var onGraphics = Graphics.FromImage(on))
+            {
+                PetActionButton.Draw(offGraphics, new Rectangle(0, 0, 40, 20), "AUTO_OFF", false, false, true, false);
+                PetActionButton.Draw(onGraphics, new Rectangle(0, 0, 40, 20), "AUTO_ON", false, false, true, false);
+                Check(on.GetPixel(33, 8).G > off.GetPixel(33, 8).G + 100, "AUTO indicator must visibly light up when enabled");
+            }
             var later = DateTime.UtcNow.AddMinutes(1);
             WithWindow(Seed("venusaur", false), (window, file) => {
-                Check(window.Controls.OfType<PetActionButton>().Count() == 4, "All four accessible buttons must exist");
+                var buttons = window.Controls.OfType<PetActionButton>().ToArray();
+                Check(buttons.Length == 4, "All four accessible buttons must exist");
+                var auto = buttons.Single(button => button.AccessibleName.StartsWith("자동 리롤"));
+                var add = buttons.Single(button => button.AccessibleName == "새 포켓몬");
+                var dex = buttons.Single(button => button.AccessibleName == "도감 열기");
+                var minimize = buttons.Single(button => button.AccessibleName == "최소화");
+                Check(auto.Glyph == "AUTO_OFF" && minimize.Glyph == "chevron-down", "Compact AUTO and down-chevron controls must be present");
+                Check(auto.Right < add.Left && add.Right < dex.Left && dex.Right < minimize.Left, "Controls must have separate hit areas in the requested order");
+                Check(buttons.All(button => button.Top == add.Top && button.Height == 20) && add.Width == 20 && minimize.Width == 20, "Controls must keep their 20px boxes aligned on one row");
+                Check(buttons.All(button => button.Bottom < 38) && minimize.Right <= 243, "Controls must clear the second text row and leave right card padding");
                 window.ProcessAutoReroll(later);
                 Check(State(window).ActiveKey == "venusaur", "OFF retains completed Pokemon");
                 Call(window, "ToggleAutoReroll");
                 var state = State(window);
+                Check(auto.Glyph == "AUTO_ON" && auto.AccessibleName == "자동 리롤 켜짐", "AUTO light and accessible state must update together");
                 Check(state.AutoReroll && state.AutoRerollPending, "Turning ON schedules completed growth");
                 window.ProcessAutoReroll(DateTime.UtcNow);
                 Check(state.Stage > 0, "Wait the full display interval");

@@ -1,0 +1,30 @@
+{
+  "identifier": "karrablast",
+  "status": "accepted-for-generation-integration",
+  "reviewer": "Codex",
+  "reviewedAt": "2026-10-01",
+  "files": {
+    "normal_idle": {
+      "path": "authored/gen5/karrablast/native-review/normal_idle.gif",
+      "sha256": "cfbcc8869217e7ed9f36f455fbe7477248a2f4dc53848068e6e58bd20896071f"
+    },
+    "normal_walk": {
+      "path": "authored/gen5/karrablast/native-review/normal_walk.gif",
+      "sha256": "deccf94410599c8e5631bc8cb1303b5f9c1a146241acb0ce36b6fd337cb35366"
+    },
+    "shiny_idle": {
+      "path": "authored/gen5/karrablast/native-review/shiny_idle.gif",
+      "sha256": "f679418ac73ee22014bded08a34ea243fd35659be2165926d9c852bf6a560ba8"
+    },
+    "shiny_walk": {
+      "path": "authored/gen5/karrablast/native-review/shiny_walk.gif",
+      "sha256": "420044559d1546fd9331ed300a737cf427132ee1862cacf9fa9d9664a9dabe54"
+    }
+  },
+  "checks": [
+    "all normal/shiny idle/walk frames inspected at app size and enlarged size",
+    "50px transparency, margins, distinct poses, GIF timing and hashes verified",
+    "previous accepted art preserved under native-review-pre-motion-20261001"
+  ],
+  "scope": "Local app motion repair only; redistribution rights remain unverified."
+}

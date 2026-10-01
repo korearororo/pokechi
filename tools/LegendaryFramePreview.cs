@@ -19,6 +19,7 @@ namespace PokechiDesktop
             var species = catalog.Get(key);
             if (species == null) throw new ArgumentException("Unknown Pokemon: " + key);
             bool reward = args.Length > 1 && args[1] == "reward";
+            bool particles = Array.IndexOf(args, "particles") >= 0;
             if (reward && species.Number != 493) throw new ArgumentException("Reward preview requires an Arceus form.");
             string statePath = Path.Combine(Path.GetTempPath(), "pokechi-frame-preview-" + Guid.NewGuid().ToString("N") + ".txt");
             var path = catalog.PickPath(key, null);
@@ -43,6 +44,11 @@ namespace PokechiDesktop
                 {
                     window.Show();
                     Application.DoEvents();
+                    if (particles)
+                    {
+                        System.Threading.Thread.Sleep(600);
+                        Application.DoEvents();
+                    }
                     using (var bitmap = new Bitmap(window.Width, window.Height))
                     {
                         window.DrawToBitmap(bitmap, new Rectangle(Point.Empty, bitmap.Size));
@@ -50,7 +56,7 @@ namespace PokechiDesktop
                             for (int x = 0; x < bitmap.Width; x++)
                                 if (bitmap.GetPixel(x, y).ToArgb() == Color.Fuchsia.ToArgb())
                                     bitmap.SetPixel(x, y, Color.Transparent);
-                        string output = Path.Combine(root, "diagnostics", "legendary-frame-" + key + (reward ? "-reward" : "") + ".png");
+                        string output = Path.Combine(root, "diagnostics", "legendary-frame-" + key + (reward ? "-reward" : "") + (particles ? "-particles" : "") + ".png");
                         Directory.CreateDirectory(Path.GetDirectoryName(output));
                         bitmap.Save(output, ImageFormat.Png);
                         Console.WriteLine(output);

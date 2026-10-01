@@ -1,0 +1,154 @@
+{
+  "identifier": "karrablast",
+  "structuralChecksPassed": true,
+  "animations": {
+    "normal_idle": {
+      "sha256": "cfbcc8869217e7ed9f36f455fbe7477248a2f4dc53848068e6e58bd20896071f",
+      "frames": 6,
+      "distinctCroppedPoses": 5,
+      "bounds": [
+        [
+          15,
+          11,
+          34,
+          42
+        ],
+        [
+          15,
+          9,
+          34,
+          39
+        ],
+        [
+          15,
+          7,
+          34,
+          37
+        ],
+        [
+          15,
+          6,
+          34,
+          36
+        ],
+        [
+          15,
+          7,
+          34,
+          37
+        ],
+        [
+          15,
+          9,
+          34,
+          40
+        ]
+      ]
+    },
+    "normal_walk": {
+      "sha256": "deccf94410599c8e5631bc8cb1303b5f9c1a146241acb0ce36b6fd337cb35366",
+      "frames": 4,
+      "distinctCroppedPoses": 3,
+      "bounds": [
+        [
+          14,
+          15,
+          32,
+          48
+        ],
+        [
+          15,
+          16,
+          34,
+          48
+        ],
+        [
+          14,
+          15,
+          32,
+          48
+        ],
+        [
+          15,
+          16,
+          35,
+          48
+        ]
+      ]
+    },
+    "shiny_idle": {
+      "sha256": "f679418ac73ee22014bded08a34ea243fd35659be2165926d9c852bf6a560ba8",
+      "frames": 6,
+      "distinctCroppedPoses": 5,
+      "bounds": [
+        [
+          15,
+          11,
+          34,
+          42
+        ],
+        [
+          15,
+          9,
+          34,
+          39
+        ],
+        [
+          15,
+          7,
+          34,
+          37
+        ],
+        [
+          15,
+          6,
+          34,
+          36
+        ],
+        [
+          15,
+          7,
+          34,
+          37
+        ],
+        [
+          15,
+          9,
+          34,
+          40
+        ]
+      ]
+    },
+    "shiny_walk": {
+      "sha256": "420044559d1546fd9331ed300a737cf427132ee1862cacf9fa9d9664a9dabe54",
+      "frames": 4,
+      "distinctCroppedPoses": 3,
+      "bounds": [
+        [
+          14,
+          15,
+          32,
+          48
+        ],
+        [
+          15,
+          16,
+          34,
+          48
+        ],
+        [
+          14,
+          15,
+          32,
+          48
+        ],
+        [
+          15,
+          16,
+          35,
+          48
+        ]
+      ]
+    }
+  }
+}

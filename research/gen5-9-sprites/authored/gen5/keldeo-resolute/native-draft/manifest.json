@@ -1,0 +1,105 @@
+{
+  "identifier": "keldeo-resolute",
+  "source": "Pokemon Showdown Gen 5 animated battle references",
+  "method": "nearest-neighbor sampling plus authored integer-pixel stride and direction; manual review pending",
+  "productionReady": false,
+  "approved": false,
+  "outputs": {
+    "normal_idle": {
+      "file": "authored/gen5/keldeo-resolute/native-draft/normal_idle.gif",
+      "sha256": "ed8b98b818c2a8258f3a5a3adc27563d7eb2550f9e0e67633b4e6948e3ec9002",
+      "size": [
+        50,
+        50
+      ],
+      "sourceFrames": 4,
+      "durationMs": 600,
+      "durationsMs": [
+        150,
+        150,
+        150,
+        150
+      ],
+      "referenceSha256": "bdc5dbfe126ce4f992c6a80405a362bae31f9728a8c01ec80f79e0e11d94606f",
+      "referenceFrames": [
+        0,
+        13,
+        25,
+        38
+      ],
+      "mirror": false
+    },
+    "normal_walk": {
+      "file": "authored/gen5/keldeo-resolute/native-draft/normal_walk.gif",
+      "sha256": "9163c6bcf018573b3122e5f1892c45cbc275734cdc898353241ffe48c45e0a2d",
+      "size": [
+        50,
+        50
+      ],
+      "sourceFrames": 4,
+      "durationMs": 600,
+      "durationsMs": [
+        150,
+        150,
+        150,
+        150
+      ],
+      "referenceSha256": "bdc5dbfe126ce4f992c6a80405a362bae31f9728a8c01ec80f79e0e11d94606f",
+      "referenceFrames": [
+        6,
+        19,
+        32,
+        44
+      ],
+      "mirror": true
+    },
+    "shiny_idle": {
+      "file": "authored/gen5/keldeo-resolute/native-draft/shiny_idle.gif",
+      "sha256": "50b3cd9caa12498aced9a6e7938875f848a081d0a50fad7e40a838312bbd8585",
+      "size": [
+        50,
+        50
+      ],
+      "sourceFrames": 4,
+      "durationMs": 600,
+      "durationsMs": [
+        150,
+        150,
+        150,
+        150
+      ],
+      "referenceSha256": "deadc4bda0513c5c4c06f6d0f4fbcb8196a9b127602f708003dae37d6d7f3b46",
+      "referenceFrames": [
+        0,
+        13,
+        25,
+        38
+      ],
+      "mirror": false
+    },
+    "shiny_walk": {
+      "file": "authored/gen5/keldeo-resolute/native-draft/shiny_walk.gif",
+      "sha256": "a725a6d95f13f97625585c005749eae94658c6e51b67c890672e38793a7aadde",
+      "size": [
+        50,
+        50
+      ],
+      "sourceFrames": 4,
+      "durationMs": 600,
+      "durationsMs": [
+        150,
+        150,
+        150,
+        150
+      ],
+      "referenceSha256": "deadc4bda0513c5c4c06f6d0f4fbcb8196a9b127602f708003dae37d6d7f3b46",
+      "referenceFrames": [
+        6,
+        19,
+        32,
+        44
+      ],
+      "mirror": true
+    }
+  }
+}

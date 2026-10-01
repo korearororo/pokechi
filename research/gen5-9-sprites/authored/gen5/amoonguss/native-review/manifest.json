@@ -1,0 +1,79 @@
+{
+  "identifier": "amoonguss",
+  "source": {
+    "normal_idle": "5e4f1e44825f6aec53541e52927f57d7085fbf40f3694ce7249fe1f8b7b7f7e3",
+    "normal_walk": "original 50px pixel-primitives; battle normal/shiny used as color/anatomy reference",
+    "shiny_idle": "532869ee531ccf2a5d7c7b503d3ad0cce507f46ef4ffc246bd443b320615d54b",
+    "shiny_walk": "original 50px pixel-primitives; battle normal/shiny used as color/anatomy reference"
+  },
+  "method": "manual code-based right-facing side walk draft",
+  "productionReady": false,
+  "approved": true,
+  "outputs": {
+    "normal_idle": {
+      "file": "authored/gen5/amoonguss/native-draft-side-v2/normal_idle.gif",
+      "sha256": "5e4f1e44825f6aec53541e52927f57d7085fbf40f3694ce7249fe1f8b7b7f7e3",
+      "size": [
+        50,
+        50
+      ],
+      "sourceFrames": 4,
+      "durationMs": 600,
+      "durationsMs": [
+        150,
+        150,
+        150,
+        150
+      ]
+    },
+    "normal_walk": {
+      "file": "authored/gen5/amoonguss/native-draft-side-v2/normal_walk.gif",
+      "sha256": "fd4fad73a90669294ae619aa6fb41db633aac5c7aa11fcb65efdd1020e21bd16",
+      "size": [
+        50,
+        50
+      ],
+      "sourceFrames": 4,
+      "durationMs": 600,
+      "durationsMs": [
+        150,
+        150,
+        150,
+        150
+      ]
+    },
+    "shiny_idle": {
+      "file": "authored/gen5/amoonguss/native-draft-side-v2/shiny_idle.gif",
+      "sha256": "532869ee531ccf2a5d7c7b503d3ad0cce507f46ef4ffc246bd443b320615d54b",
+      "size": [
+        50,
+        50
+      ],
+      "sourceFrames": 4,
+      "durationMs": 600,
+      "durationsMs": [
+        150,
+        150,
+        150,
+        150
+      ]
+    },
+    "shiny_walk": {
+      "file": "authored/gen5/amoonguss/native-draft-side-v2/shiny_walk.gif",
+      "sha256": "0761c2317f4e18e95d4f93f00a9f171dd3df44522cffe1f0ab891a04f5e2ede3",
+      "size": [
+        50,
+        50
+      ],
+      "sourceFrames": 4,
+      "durationMs": 600,
+      "durationsMs": [
+        150,
+        150,
+        150,
+        150
+      ]
+    }
+  },
+  "approvalScope": "local app only; no redistribution-rights approval"
+}

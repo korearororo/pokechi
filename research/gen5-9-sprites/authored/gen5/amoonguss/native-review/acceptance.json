@@ -1,0 +1,30 @@
+{
+  "identifier": "amoonguss",
+  "status": "accepted-for-generation-integration",
+  "reviewer": "Codex",
+  "reviewedAt": "2026-10-01",
+  "files": {
+    "normal_idle": {
+      "path": "authored/gen5/amoonguss/native-review/normal_idle.gif",
+      "sha256": "5e4f1e44825f6aec53541e52927f57d7085fbf40f3694ce7249fe1f8b7b7f7e3"
+    },
+    "normal_walk": {
+      "path": "authored/gen5/amoonguss/native-review/normal_walk.gif",
+      "sha256": "fd4fad73a90669294ae619aa6fb41db633aac5c7aa11fcb65efdd1020e21bd16"
+    },
+    "shiny_idle": {
+      "path": "authored/gen5/amoonguss/native-review/shiny_idle.gif",
+      "sha256": "532869ee531ccf2a5d7c7b503d3ad0cce507f46ef4ffc246bd443b320615d54b"
+    },
+    "shiny_walk": {
+      "path": "authored/gen5/amoonguss/native-review/shiny_walk.gif",
+      "sha256": "0761c2317f4e18e95d4f93f00a9f171dd3df44522cffe1f0ab891a04f5e2ede3"
+    }
+  },
+  "checks": [
+    "all normal/shiny idle/walk frames inspected at app size and enlarged size",
+    "50px transparency, margins, distinct poses, GIF timing and hashes verified",
+    "previous accepted art preserved under native-review-pre-motion-20261001"
+  ],
+  "scope": "Local app motion repair only; redistribution rights remain unverified."
+}

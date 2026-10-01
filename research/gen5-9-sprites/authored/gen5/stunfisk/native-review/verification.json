@@ -1,0 +1,94 @@
+{
+  "identifier": "stunfisk",
+  "structuralChecksPassed": true,
+  "animations": {
+    "normal_idle": {
+      "sha256": "f5f801a6321c47f067a74ccb03ad3f54f4d0a9d435c18d2de6dbfa71e9a87cfe",
+      "frames": 1,
+      "distinctCroppedPoses": 1,
+      "bounds": [
+        [
+          14,
+          34,
+          35,
+          46
+        ]
+      ]
+    },
+    "normal_walk": {
+      "sha256": "35a0b17ddfd9d68423b391f3d497caeff8a940a7a4a8cc2975b27fe6273131e3",
+      "frames": 4,
+      "distinctCroppedPoses": 4,
+      "bounds": [
+        [
+          11,
+          35,
+          34,
+          47
+        ],
+        [
+          13,
+          34,
+          36,
+          46
+        ],
+        [
+          13,
+          35,
+          36,
+          47
+        ],
+        [
+          13,
+          35,
+          36,
+          47
+        ]
+      ]
+    },
+    "shiny_idle": {
+      "sha256": "f4f342ce4441b6e62d78eb70ca4e751b843f874fea0a9d11a202339aed9ce543",
+      "frames": 1,
+      "distinctCroppedPoses": 1,
+      "bounds": [
+        [
+          14,
+          34,
+          35,
+          46
+        ]
+      ]
+    },
+    "shiny_walk": {
+      "sha256": "e985aeaad457ca4dd2e5a58b4d7c05dc05cfd5076e3be0dfff9e0d1f7c7c5d7d",
+      "frames": 4,
+      "distinctCroppedPoses": 4,
+      "bounds": [
+        [
+          11,
+          35,
+          34,
+          47
+        ],
+        [
+          13,
+          34,
+          36,
+          46
+        ],
+        [
+          13,
+          35,
+          36,
+          47
+        ],
+        [
+          13,
+          35,
+          36,
+          47
+        ]
+      ]
+    }
+  }
+}

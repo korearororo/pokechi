@@ -1,0 +1,131 @@
+{
+  "identifier": "simisear",
+  "structuralChecksPassed": true,
+  "animations": {
+    "normal_idle": {
+      "sha256": "c07db724a40dec63848e6e7dea8707fefc0609daeb25f960b362766470d2838e",
+      "frames": 4,
+      "distinctCroppedPoses": 4,
+      "bounds": [
+        [
+          5,
+          10,
+          44,
+          48
+        ],
+        [
+          4,
+          10,
+          42,
+          48
+        ],
+        [
+          6,
+          11,
+          47,
+          48
+        ],
+        [
+          4,
+          11,
+          44,
+          48
+        ]
+      ]
+    },
+    "normal_walk": {
+      "sha256": "bebc9031031020c599555a8258f9d05eeb524a8270bd7e9e1b21445ae6162f63",
+      "frames": 4,
+      "distinctCroppedPoses": 3,
+      "bounds": [
+        [
+          9,
+          6,
+          39,
+          44
+        ],
+        [
+          10,
+          5,
+          40,
+          43
+        ],
+        [
+          11,
+          6,
+          41,
+          44
+        ],
+        [
+          10,
+          7,
+          40,
+          45
+        ]
+      ]
+    },
+    "shiny_idle": {
+      "sha256": "9cae60f5695b74c30a8fa7409a61802b58f5d2b7d049d044b3158319e93f0f87",
+      "frames": 4,
+      "distinctCroppedPoses": 4,
+      "bounds": [
+        [
+          5,
+          10,
+          44,
+          48
+        ],
+        [
+          4,
+          10,
+          42,
+          48
+        ],
+        [
+          6,
+          11,
+          47,
+          48
+        ],
+        [
+          4,
+          11,
+          44,
+          48
+        ]
+      ]
+    },
+    "shiny_walk": {
+      "sha256": "d368e826d390de71429dce3356cf7144442e3ae58ece62d4251fb01f7439d037",
+      "frames": 4,
+      "distinctCroppedPoses": 3,
+      "bounds": [
+        [
+          9,
+          6,
+          39,
+          44
+        ],
+        [
+          10,
+          5,
+          40,
+          43
+        ],
+        [
+          11,
+          6,
+          41,
+          44
+        ],
+        [
+          10,
+          7,
+          40,
+          45
+        ]
+      ]
+    }
+  },
+  "matchingReviewRecord": "accepted-for-generation-integration"
+}

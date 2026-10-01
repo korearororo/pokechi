@@ -1,0 +1,106 @@
+{
+  "identifier": "tornadus-therian",
+  "source": "Pokemon Showdown Gen 5 animated battle references",
+  "method": "nearest-neighbor sampling plus authored integer-pixel stride and direction; manual review pending",
+  "productionReady": false,
+  "approved": true,
+  "outputs": {
+    "normal_idle": {
+      "file": "authored/gen5/tornadus-therian/native-draft/normal_idle.gif",
+      "sha256": "531423460f6e18002a63a67292caef15ce04efc1dc16845ccd77b7ea9b8d3e77",
+      "size": [
+        50,
+        50
+      ],
+      "sourceFrames": 4,
+      "durationMs": 600,
+      "durationsMs": [
+        150,
+        150,
+        150,
+        150
+      ],
+      "referenceSha256": "2a3d7f4ae79e687725c79b213893ebac18e55b28146b1143daccafe634ba436c",
+      "referenceFrames": [
+        0,
+        31,
+        62,
+        92
+      ],
+      "mirror": false
+    },
+    "normal_walk": {
+      "file": "authored/gen5/tornadus-therian/native-draft/normal_walk.gif",
+      "sha256": "c3a70882b69ec50c6ab51634d0ddbf77f8d1e3f6184e8e3791b2e218988e738d",
+      "size": [
+        50,
+        50
+      ],
+      "sourceFrames": 4,
+      "durationMs": 600,
+      "durationsMs": [
+        150,
+        150,
+        150,
+        150
+      ],
+      "referenceSha256": "2a3d7f4ae79e687725c79b213893ebac18e55b28146b1143daccafe634ba436c",
+      "referenceFrames": [
+        15,
+        46,
+        77,
+        108
+      ],
+      "mirror": true
+    },
+    "shiny_idle": {
+      "file": "authored/gen5/tornadus-therian/native-draft/shiny_idle.gif",
+      "sha256": "92b33536a3880689980db29f0c5c1cafa40cb9635ff9fb8cd22373de117b7d76",
+      "size": [
+        50,
+        50
+      ],
+      "sourceFrames": 4,
+      "durationMs": 600,
+      "durationsMs": [
+        150,
+        150,
+        150,
+        150
+      ],
+      "referenceSha256": "89ebe79755b687f95dded36c17c14f2395c9c2d1687553269097e928cdb4692d",
+      "referenceFrames": [
+        0,
+        31,
+        62,
+        92
+      ],
+      "mirror": false
+    },
+    "shiny_walk": {
+      "file": "authored/gen5/tornadus-therian/native-draft/shiny_walk.gif",
+      "sha256": "b4b306e79b38395014aed18b33074430ff504e8551f24d341b7d968e2beace7b",
+      "size": [
+        50,
+        50
+      ],
+      "sourceFrames": 4,
+      "durationMs": 600,
+      "durationsMs": [
+        150,
+        150,
+        150,
+        150
+      ],
+      "referenceSha256": "89ebe79755b687f95dded36c17c14f2395c9c2d1687553269097e928cdb4692d",
+      "referenceFrames": [
+        15,
+        46,
+        77,
+        108
+      ],
+      "mirror": true
+    }
+  },
+  "approvalScope": "research prepared only; app packaging forbidden pending rights and in-app review"
+}

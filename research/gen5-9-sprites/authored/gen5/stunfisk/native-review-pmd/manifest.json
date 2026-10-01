@@ -1,0 +1,69 @@
+{
+  "identifier": "stunfisk",
+  "number": 618,
+  "source": "completed-17/gen5/0618",
+  "method": "original PMD animation frames, common nearest-neighbor scale, 50px canvas",
+  "sourceFrameMaxDimension": 24,
+  "scale": 1.0,
+  "productionReady": false,
+  "outputs": {
+    "normal_idle": {
+      "file": "authored/gen5/stunfisk/native-review-pmd/normal_idle.gif",
+      "sha256": "5ed454db598d8a5eff0989adb712c827b98e85b1accd91b259447709999196db",
+      "size": [
+        50,
+        50
+      ],
+      "sourceFrames": 1,
+      "durationMs": 130,
+      "durationsMs": [
+        130
+      ]
+    },
+    "normal_walk": {
+      "file": "authored/gen5/stunfisk/native-review-pmd/normal_walk.gif",
+      "sha256": "1ee6f5b4c9c0bf6c541a174480b28fb85507ca9946b8318f49d3d44ab0e3a155",
+      "size": [
+        50,
+        50
+      ],
+      "sourceFrames": 4,
+      "durationMs": 270,
+      "durationsMs": [
+        70,
+        60,
+        70,
+        70
+      ]
+    },
+    "shiny_idle": {
+      "file": "authored/gen5/stunfisk/native-review-pmd/shiny_idle.gif",
+      "sha256": "c1d18ba952860ff94262f8c6566ea5182c494de0a116225f81774198b9d2253b",
+      "size": [
+        50,
+        50
+      ],
+      "sourceFrames": 1,
+      "durationMs": 130,
+      "durationsMs": [
+        130
+      ]
+    },
+    "shiny_walk": {
+      "file": "authored/gen5/stunfisk/native-review-pmd/shiny_walk.gif",
+      "sha256": "350242586dbb3fe0543dab1320f4ae997a27bc39988f1c4a7813ffd1e0416c5d",
+      "size": [
+        50,
+        50
+      ],
+      "sourceFrames": 4,
+      "durationMs": 270,
+      "durationsMs": [
+        70,
+        60,
+        70,
+        70
+      ]
+    }
+  }
+}

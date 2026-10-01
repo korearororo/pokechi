@@ -1,0 +1,106 @@
+{
+  "identifier": "simisear",
+  "source": "Pokemon Showdown Gen 5 animated battle references",
+  "method": "nearest-neighbor sampling plus authored integer-pixel stride and direction; manual review pending",
+  "productionReady": false,
+  "approved": true,
+  "outputs": {
+    "normal_idle": {
+      "file": "authored/gen5/simisear/native-draft/normal_idle.gif",
+      "sha256": "c07db724a40dec63848e6e7dea8707fefc0609daeb25f960b362766470d2838e",
+      "size": [
+        50,
+        50
+      ],
+      "sourceFrames": 4,
+      "durationMs": 600,
+      "durationsMs": [
+        150,
+        150,
+        150,
+        150
+      ],
+      "referenceSha256": "59a7f0af2dfdc879fa9f9084b898f16350c0f3d681e498ee056b37102f2ff9cb",
+      "referenceFrames": [
+        0,
+        10,
+        19,
+        29
+      ],
+      "mirror": false
+    },
+    "normal_walk": {
+      "file": "authored/gen5/simisear/native-draft/normal_walk.gif",
+      "sha256": "160727c0a3774b7a8c8790430018c6595c8adbcf656c371691aed1ee87422300",
+      "size": [
+        50,
+        50
+      ],
+      "sourceFrames": 4,
+      "durationMs": 600,
+      "durationsMs": [
+        150,
+        150,
+        150,
+        150
+      ],
+      "referenceSha256": "59a7f0af2dfdc879fa9f9084b898f16350c0f3d681e498ee056b37102f2ff9cb",
+      "referenceFrames": [
+        5,
+        14,
+        24,
+        34
+      ],
+      "mirror": true
+    },
+    "shiny_idle": {
+      "file": "authored/gen5/simisear/native-draft/shiny_idle.gif",
+      "sha256": "9cae60f5695b74c30a8fa7409a61802b58f5d2b7d049d044b3158319e93f0f87",
+      "size": [
+        50,
+        50
+      ],
+      "sourceFrames": 4,
+      "durationMs": 600,
+      "durationsMs": [
+        150,
+        150,
+        150,
+        150
+      ],
+      "referenceSha256": "f396f508df67e8e039a744707d4167a5d225285098e92a9237c35e4c2822ff74",
+      "referenceFrames": [
+        0,
+        10,
+        19,
+        29
+      ],
+      "mirror": false
+    },
+    "shiny_walk": {
+      "file": "authored/gen5/simisear/native-draft/shiny_walk.gif",
+      "sha256": "4c8e421eeec0115158efe6cf2a0fcb58b07bdc96b4b64ff88056339a9bfe798b",
+      "size": [
+        50,
+        50
+      ],
+      "sourceFrames": 4,
+      "durationMs": 600,
+      "durationsMs": [
+        150,
+        150,
+        150,
+        150
+      ],
+      "referenceSha256": "f396f508df67e8e039a744707d4167a5d225285098e92a9237c35e4c2822ff74",
+      "referenceFrames": [
+        5,
+        14,
+        24,
+        34
+      ],
+      "mirror": true
+    }
+  },
+  "approvalScope": "research prepared only; app packaging forbidden pending rights and in-app review"
+}

@@ -1,0 +1,155 @@
+{
+  "identifier": "karrablast",
+  "structuralChecksPassed": true,
+  "animations": {
+    "normal_idle": {
+      "sha256": "a05eb1b4171c36c1233e96351cb88496efa0af0d0648b1acb11de5c922640f40",
+      "frames": 6,
+      "distinctCroppedPoses": 5,
+      "bounds": [
+        [
+          20,
+          11,
+          32,
+          32
+        ],
+        [
+          20,
+          10,
+          32,
+          30
+        ],
+        [
+          20,
+          9,
+          32,
+          29
+        ],
+        [
+          20,
+          8,
+          32,
+          28
+        ],
+        [
+          20,
+          9,
+          32,
+          29
+        ],
+        [
+          20,
+          10,
+          32,
+          31
+        ]
+      ]
+    },
+    "normal_walk": {
+      "sha256": "ba48522e26de76adfb571854429f0ab3ddbe578b27d118b7b616695602658fd4",
+      "frames": 4,
+      "distinctCroppedPoses": 3,
+      "bounds": [
+        [
+          19,
+          14,
+          31,
+          36
+        ],
+        [
+          20,
+          15,
+          32,
+          36
+        ],
+        [
+          19,
+          14,
+          31,
+          36
+        ],
+        [
+          20,
+          15,
+          33,
+          36
+        ]
+      ]
+    },
+    "shiny_idle": {
+      "sha256": "64b66c828a47eb69306843b04a398d327fa09cf1296fcdfe8a4ea17176e1ca7e",
+      "frames": 6,
+      "distinctCroppedPoses": 5,
+      "bounds": [
+        [
+          20,
+          11,
+          32,
+          32
+        ],
+        [
+          20,
+          10,
+          32,
+          30
+        ],
+        [
+          20,
+          9,
+          32,
+          29
+        ],
+        [
+          20,
+          8,
+          32,
+          28
+        ],
+        [
+          20,
+          9,
+          32,
+          29
+        ],
+        [
+          20,
+          10,
+          32,
+          31
+        ]
+      ]
+    },
+    "shiny_walk": {
+      "sha256": "3bd89fb96bc3803fa3c0592c014979ab12c5b1ad5c20d9586fc002fd8399f7ba",
+      "frames": 4,
+      "distinctCroppedPoses": 3,
+      "bounds": [
+        [
+          19,
+          14,
+          31,
+          36
+        ],
+        [
+          20,
+          15,
+          32,
+          36
+        ],
+        [
+          19,
+          14,
+          31,
+          36
+        ],
+        [
+          20,
+          15,
+          33,
+          36
+        ]
+      ]
+    }
+  },
+  "matchingReviewRecord": "accepted-for-generation-integration"
+}

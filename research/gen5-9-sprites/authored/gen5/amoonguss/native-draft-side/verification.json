@@ -1,0 +1,130 @@
+{
+  "identifier": "amoonguss",
+  "structuralChecksPassed": true,
+  "animations": {
+    "normal_idle": {
+      "sha256": "5e4f1e44825f6aec53541e52927f57d7085fbf40f3694ce7249fe1f8b7b7f7e3",
+      "frames": 4,
+      "distinctCroppedPoses": 4,
+      "bounds": [
+        [
+          3,
+          8,
+          46,
+          47
+        ],
+        [
+          3,
+          8,
+          45,
+          48
+        ],
+        [
+          6,
+          7,
+          47,
+          48
+        ],
+        [
+          3,
+          7,
+          43,
+          48
+        ]
+      ]
+    },
+    "normal_walk": {
+      "sha256": "f0bd1b764c905abd512000c6cc5f3d5146538e218254d4e270363cafe0aea36b",
+      "frames": 4,
+      "distinctCroppedPoses": 4,
+      "bounds": [
+        [
+          7,
+          9,
+          46,
+          47
+        ],
+        [
+          8,
+          8,
+          47,
+          46
+        ],
+        [
+          9,
+          9,
+          48,
+          47
+        ],
+        [
+          8,
+          10,
+          47,
+          48
+        ]
+      ]
+    },
+    "shiny_idle": {
+      "sha256": "532869ee531ccf2a5d7c7b503d3ad0cce507f46ef4ffc246bd443b320615d54b",
+      "frames": 4,
+      "distinctCroppedPoses": 4,
+      "bounds": [
+        [
+          3,
+          8,
+          46,
+          47
+        ],
+        [
+          3,
+          8,
+          45,
+          48
+        ],
+        [
+          6,
+          7,
+          47,
+          48
+        ],
+        [
+          3,
+          7,
+          43,
+          48
+        ]
+      ]
+    },
+    "shiny_walk": {
+      "sha256": "f67b16563ad9af6e441ad62ba4c104bfc93d0bd2bcbb33646bd72f6ae3b6673a",
+      "frames": 4,
+      "distinctCroppedPoses": 4,
+      "bounds": [
+        [
+          7,
+          9,
+          46,
+          47
+        ],
+        [
+          8,
+          8,
+          47,
+          46
+        ],
+        [
+          9,
+          9,
+          48,
+          47
+        ],
+        [
+          8,
+          10,
+          47,
+          48
+        ]
+      ]
+    }
+  }
+}

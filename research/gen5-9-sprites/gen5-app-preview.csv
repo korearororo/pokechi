@@ -1,0 +1,177 @@
+﻿key,number,name,type1,type2,rarity,sprite
+victini,494,비크티니,psychic,fire,mythical,victini
+snivy,495,주리비얀,grass,,normal,snivy
+servine,496,샤비,grass,,normal,servine
+serperior,497,샤로다,grass,,normal,serperior
+tepig,498,뚜꾸리,fire,,normal,tepig
+pignite,499,차오꿀,fire,fighting,normal,pignite
+emboar,500,염무왕,fire,fighting,normal,emboar
+oshawott,501,수댕이,water,,normal,oshawott
+dewott,502,쌍검자비,water,,normal,dewott
+samurott,503,대검귀,water,,normal,samurott
+patrat,504,보르쥐,normal,,normal,patrat
+watchog,505,보르그,normal,,normal,watchog
+lillipup,506,요테리,normal,,normal,lillipup
+herdier,507,하데리어,normal,,normal,herdier
+stoutland,508,바랜드,normal,,normal,stoutland
+purrloin,509,쌔비냥,dark,,normal,purrloin
+liepard,510,레파르다스,dark,,normal,liepard
+pansage,511,야나프,grass,,normal,pansage
+simisage,512,야나키,grass,,normal,simisage
+pansear,513,바오프,fire,,normal,pansear
+simisear,514,바오키,fire,,normal,simisear
+panpour,515,앗차프,water,,normal,panpour
+simipour,516,앗차키,water,,normal,simipour
+munna,517,몽나,psychic,,normal,munna
+musharna,518,몽얌나,psychic,,normal,musharna
+pidove,519,콩둘기,normal,flying,normal,pidove
+tranquill,520,유토브,normal,flying,normal,tranquill
+unfezant_female,521,켄호로우 (암컷의 모습),normal,flying,normal,unfezant-female
+unfezant,521,켄호로우 (수컷의 모습),normal,flying,normal,unfezant
+blitzle,522,줄뮤마,electric,,normal,blitzle
+zebstrika,523,제브라이카,electric,,normal,zebstrika
+roggenrola,524,단굴,rock,,normal,roggenrola
+boldore,525,암트르,rock,,normal,boldore
+gigalith,526,기가이어스,rock,,normal,gigalith
+woobat,527,또르박쥐,psychic,flying,normal,woobat
+swoobat,528,맘박쥐,psychic,flying,normal,swoobat
+drilbur,529,두더류,ground,,normal,drilbur
+excadrill,530,몰드류,ground,steel,normal,excadrill
+audino,531,다부니,normal,,normal,audino
+timburr,532,으랏차,fighting,,normal,timburr
+gurdurr,533,토쇠골,fighting,,normal,gurdurr
+conkeldurr,534,노보청,fighting,,normal,conkeldurr
+tympole,535,동챙이,water,,normal,tympole
+palpitoad,536,두까비,water,ground,normal,palpitoad
+seismitoad,537,두빅굴,water,ground,normal,seismitoad
+throh,538,던지미,fighting,,normal,throh
+sawk,539,타격귀,fighting,,normal,sawk
+sewaddle,540,두르보,bug,grass,normal,sewaddle
+swadloon,541,두르쿤,bug,grass,normal,swadloon
+leavanny,542,모아머,bug,grass,normal,leavanny
+venipede,543,마디네,bug,poison,normal,venipede
+whirlipede,544,휠구,bug,poison,normal,whirlipede
+scolipede,545,펜드라,bug,poison,normal,scolipede
+cottonee,546,소미안,grass,fairy,normal,cottonee
+whimsicott,547,엘풍,grass,fairy,normal,whimsicott
+petilil,548,치릴리,grass,,normal,petilil
+lilligant,549,드레디어,grass,,normal,lilligant
+basculin_red_striped,550,배쓰나이 (적색근의 모습),water,,normal,basculin-red-striped
+basculin_blue_striped,550,배쓰나이 (청색근의 모습),water,,normal,basculin-blue-striped
+sandile,551,깜눈크,ground,dark,normal,sandile
+krokorok,552,악비르,ground,dark,normal,krokorok
+krookodile,553,악비아르,ground,dark,normal,krookodile
+darumaka,554,달막화,fire,,normal,darumaka
+darmanitan_standard,555,불비달마 (노말모드),fire,,normal,darmanitan-standard
+maractus,556,마라카치,grass,,normal,maractus
+dwebble,557,돌살이,bug,rock,normal,dwebble
+crustle,558,암팰리스,bug,rock,normal,crustle
+scraggy,559,곤율랭,dark,fighting,normal,scraggy
+scrafty,560,곤율거니,dark,fighting,normal,scrafty
+sigilyph,561,심보러,psychic,flying,normal,sigilyph
+yamask,562,데스마스,ghost,,normal,yamask
+cofagrigus,563,데스니칸,ghost,,normal,cofagrigus
+tirtouga,564,프로토가,water,rock,normal,tirtouga
+carracosta,565,늑골라,water,rock,normal,carracosta
+archen,566,아켄,rock,flying,normal,archen
+archeops,567,아케오스,rock,flying,normal,archeops
+trubbish,568,깨봉이,poison,,normal,trubbish
+garbodor,569,더스트나,poison,,normal,garbodor
+zorua,570,조로아,dark,,normal,zorua
+zoroark,571,조로아크,dark,,normal,zoroark
+minccino,572,치라미,normal,,normal,minccino
+cinccino,573,치라치노,normal,,normal,cinccino
+gothita,574,고디탱,psychic,,normal,gothita
+gothorita,575,고디보미,psychic,,normal,gothorita
+gothitelle,576,고디모아젤,psychic,,normal,gothitelle
+solosis,577,유니란,psychic,,normal,solosis
+duosion,578,듀란,psychic,,normal,duosion
+reuniclus,579,란쿨루스,psychic,,normal,reuniclus
+ducklett,580,꼬지보리,water,flying,normal,ducklett
+swanna,581,스완나,water,flying,normal,swanna
+vanillite,582,바닐프티,ice,,normal,vanillite
+vanillish,583,바닐리치,ice,,normal,vanillish
+vanilluxe,584,배바닐라,ice,,normal,vanilluxe
+deerling_spring,585,사철록 (봄의 모습),normal,grass,normal,deerling-spring
+deerling_summer,585,사철록 (여름의 모습),normal,grass,normal,deerling-summer
+deerling_autumn,585,사철록 (가을의 모습),normal,grass,normal,deerling-autumn
+deerling_winter,585,사철록 (겨울의 모습),normal,grass,normal,deerling-winter
+sawsbuck_spring,586,바라철록 (봄의 모습),normal,grass,normal,sawsbuck-spring
+sawsbuck_summer,586,바라철록 (여름의 모습),normal,grass,normal,sawsbuck-summer
+sawsbuck_autumn,586,바라철록 (가을의 모습),normal,grass,normal,sawsbuck-autumn
+sawsbuck_winter,586,바라철록 (겨울의 모습),normal,grass,normal,sawsbuck-winter
+emolga,587,에몽가,electric,flying,normal,emolga
+karrablast,588,딱정곤,bug,,normal,karrablast
+escavalier,589,슈바르고,bug,steel,normal,escavalier
+foongus,590,깜놀버슬,grass,poison,normal,foongus
+amoonguss,591,뽀록나,grass,poison,normal,amoonguss
+frillish_male,592,탱그릴 (수컷의 모습),water,ghost,normal,frillish-male
+frillish_female,592,탱그릴 (암컷의 모습),water,ghost,normal,frillish-female
+jellicent_male,593,탱탱겔 (수컷의 모습),water,ghost,normal,jellicent-male
+jellicent_female,593,탱탱겔 (암컷의 모습),water,ghost,normal,jellicent-female
+alomomola,594,맘복치,water,,normal,alomomola
+joltik,595,파쪼옥,bug,electric,normal,joltik
+galvantula,596,전툴라,bug,electric,normal,galvantula
+ferroseed,597,철시드,grass,steel,normal,ferroseed
+ferrothorn,598,너트령,grass,steel,normal,ferrothorn
+klink,599,기어르,steel,,normal,klink
+klang,600,기기어르,steel,,normal,klang
+klinklang,601,기기기어르,steel,,normal,klinklang
+tynamo,602,저리어,electric,,normal,tynamo
+eelektrik,603,저리릴,electric,,normal,eelektrik
+eelektross,604,저리더프,electric,,normal,eelektross
+elgyem,605,리그레,psychic,,normal,elgyem
+beheeyem,606,벰크,psychic,,normal,beheeyem
+litwick,607,불켜미,ghost,fire,normal,litwick
+lampent,608,램프라,ghost,fire,normal,lampent
+chandelure,609,샹델라,ghost,fire,normal,chandelure
+axew,610,터검니,dragon,,normal,axew
+fraxure,611,액슨도,dragon,,normal,fraxure
+haxorus,612,액스라이즈,dragon,,normal,haxorus
+cubchoo,613,코고미,ice,,normal,cubchoo
+beartic,614,툰베어,ice,,normal,beartic
+cryogonal,615,프리지오,ice,,normal,cryogonal
+shelmet,616,쪼마리,bug,,normal,shelmet
+accelgor,617,어지리더,bug,,normal,accelgor
+stunfisk,618,메더,ground,electric,normal,stunfisk
+mienfoo,619,비조푸,fighting,,normal,mienfoo
+mienshao,620,비조도,fighting,,normal,mienshao
+druddigon,621,크리만,dragon,,normal,druddigon
+golett,622,골비람,ground,ghost,normal,golett
+golurk,623,골루그,ground,ghost,normal,golurk
+pawniard,624,자망칼,dark,steel,normal,pawniard
+bisharp,625,절각참,dark,steel,normal,bisharp
+bouffalant,626,버프론,normal,,normal,bouffalant
+rufflet,627,수리둥보,normal,flying,normal,rufflet
+braviary,628,워글,normal,flying,normal,braviary
+vullaby,629,벌차이,dark,flying,normal,vullaby
+mandibuzz,630,버랜지나,dark,flying,normal,mandibuzz
+heatmor,631,앤티골,fire,,normal,heatmor
+durant,632,아이앤트,bug,steel,normal,durant
+deino,633,모노두,dark,dragon,normal,deino
+zweilous,634,디헤드,dark,dragon,normal,zweilous
+hydreigon,635,삼삼드래,dark,dragon,normal,hydreigon
+larvesta,636,활화르바,bug,fire,normal,larvesta
+volcarona,637,불카모스,bug,fire,normal,volcarona
+cobalion,638,코바르온,steel,fighting,sub-legendary,cobalion
+terrakion,639,테라키온,rock,fighting,sub-legendary,terrakion
+virizion,640,비리디온,grass,fighting,sub-legendary,virizion
+tornadus_incarnate,641,토네로스 (화신폼),flying,,sub-legendary,tornadus-incarnate
+tornadus_therian,641,토네로스 (영물폼),flying,,sub-legendary,tornadus-therian
+thundurus_incarnate,642,볼트로스 (화신폼),electric,flying,sub-legendary,thundurus-incarnate
+thundurus_therian,642,볼트로스 (영물폼),electric,flying,sub-legendary,thundurus-therian
+reshiram,643,레시라무,dragon,fire,legendary,reshiram
+zekrom,644,제크로무,dragon,electric,legendary,zekrom
+landorus_incarnate,645,랜드로스 (화신폼),ground,flying,sub-legendary,landorus-incarnate
+landorus_therian,645,랜드로스 (영물폼),ground,flying,sub-legendary,landorus-therian
+kyurem,646,큐레무 (큐레무의 모습),dragon,ice,legendary,kyurem
+kyurem_black,646,큐레무 (블랙큐레무),dragon,ice,legendary,kyurem-black
+kyurem_white,646,큐레무 (화이트큐레무),dragon,ice,legendary,kyurem-white
+keldeo_ordinary,647,케르디오 (평상시 모습),water,fighting,mythical,keldeo-ordinary
+keldeo_resolute,647,케르디오 (각오의 모습),water,fighting,mythical,keldeo-resolute
+meloetta_aria,648,메로엣타 (보이스폼),normal,psychic,mythical,meloetta-aria
+genesect,649,게노세크트,bug,steel,mythical,genesect
+genesect_douse,649,게노세크트 (아쿠아카세트),bug,steel,mythical,genesect-douse
+genesect_shock,649,게노세크트 (번개카세트),bug,steel,mythical,genesect-shock
+genesect_burn,649,게노세크트 (블레이즈카세트),bug,steel,mythical,genesect-burn
+genesect_chill,649,게노세크트 (프리즈카세트),bug,steel,mythical,genesect-chill

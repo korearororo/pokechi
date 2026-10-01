@@ -1,0 +1,118 @@
+{
+  "identifier": "keldeo-resolute",
+  "structuralChecksPassed": true,
+  "animations": {
+    "normal_idle": {
+      "sha256": "ed8b98b818c2a8258f3a5a3adc27563d7eb2550f9e0e67633b4e6948e3ec9002",
+      "frames": 3,
+      "distinctCroppedPoses": 3,
+      "bounds": [
+        [
+          6,
+          4,
+          45,
+          48
+        ],
+        [
+          6,
+          5,
+          46,
+          48
+        ],
+        [
+          4,
+          4,
+          45,
+          48
+        ]
+      ]
+    },
+    "normal_walk": {
+      "sha256": "9163c6bcf018573b3122e5f1892c45cbc275734cdc898353241ffe48c45e0a2d",
+      "frames": 4,
+      "distinctCroppedPoses": 4,
+      "bounds": [
+        [
+          3,
+          6,
+          47,
+          48
+        ],
+        [
+          7,
+          6,
+          45,
+          47
+        ],
+        [
+          8,
+          7,
+          44,
+          48
+        ],
+        [
+          4,
+          10,
+          48,
+          49
+        ]
+      ]
+    },
+    "shiny_idle": {
+      "sha256": "50b3cd9caa12498aced9a6e7938875f848a081d0a50fad7e40a838312bbd8585",
+      "frames": 3,
+      "distinctCroppedPoses": 3,
+      "bounds": [
+        [
+          6,
+          4,
+          45,
+          48
+        ],
+        [
+          6,
+          5,
+          46,
+          48
+        ],
+        [
+          4,
+          4,
+          45,
+          48
+        ]
+      ]
+    },
+    "shiny_walk": {
+      "sha256": "a725a6d95f13f97625585c005749eae94658c6e51b67c890672e38793a7aadde",
+      "frames": 4,
+      "distinctCroppedPoses": 4,
+      "bounds": [
+        [
+          3,
+          6,
+          47,
+          48
+        ],
+        [
+          7,
+          6,
+          45,
+          47
+        ],
+        [
+          8,
+          7,
+          44,
+          48
+        ],
+        [
+          4,
+          10,
+          48,
+          49
+        ]
+      ]
+    }
+  }
+}

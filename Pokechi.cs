@@ -15,8 +15,8 @@ using Microsoft.Win32;
 [assembly: System.Reflection.AssemblyDescription("A desktop Pokemon companion that grows while you type")]
 [assembly: System.Reflection.AssemblyCompany("Pokechi Desktop")]
 [assembly: System.Reflection.AssemblyProduct("Pokechi Desktop")]
-[assembly: System.Reflection.AssemblyVersion("2.1.0.0")]
-[assembly: System.Reflection.AssemblyFileVersion("2.1.0.0")]
+[assembly: System.Reflection.AssemblyVersion("2.2.0.0")]
+[assembly: System.Reflection.AssemblyFileVersion("2.2.0.0")]
 
 namespace PokechiDesktop
 {
@@ -66,7 +66,9 @@ namespace PokechiDesktop
             var state = new PetState();
             if (!File.Exists(path))
             {
-                string[] starters = { "bulbasaur", "charmander", "squirtle", "chikorita", "cyndaquil", "totodile", "treecko", "torchic", "mudkip", "turtwig", "chimchar", "piplup" };
+                string[] starters = catalog.HasGen5
+                    ? new[] { "bulbasaur", "charmander", "squirtle", "chikorita", "cyndaquil", "totodile", "treecko", "torchic", "mudkip", "turtwig", "chimchar", "piplup", "snivy", "tepig", "oshawott" }
+                    : new[] { "bulbasaur", "charmander", "squirtle", "chikorita", "cyndaquil", "totodile", "treecko", "torchic", "mudkip", "turtwig", "chimchar", "piplup" };
                 state.HatchKey = starters[new Random().Next(starters.Length)];
                 state.HatchShiny = catalog.RollShiny();
                 state.ActivePath = catalog.PickPath(state.HatchKey, null).Id;
@@ -252,11 +254,20 @@ namespace PokechiDesktop
             e.Graphics.InterpolationMode = InterpolationMode.NearestNeighbor;
             e.Graphics.PixelOffsetMode = PixelOffsetMode.Half;
             if (!FlipHorizontal) { base.OnPaint(e); return; }
-            var saved = e.Graphics.Save();
-            e.Graphics.TranslateTransform(Width, 0);
-            e.Graphics.ScaleTransform(-1, 1);
-            base.OnPaint(e);
-            e.Graphics.Restore(saved);
+            // PictureBox's GIF frame updates stall when its painter receives a
+            // mirrored Graphics transform. Paint normally, then mirror the result.
+            using (var frame = new Bitmap(Math.Max(1, Width), Math.Max(1, Height)))
+            using (var frameGraphics = Graphics.FromImage(frame))
+            {
+                frameGraphics.InterpolationMode = InterpolationMode.NearestNeighbor;
+                frameGraphics.PixelOffsetMode = PixelOffsetMode.Half;
+                base.OnPaint(new PaintEventArgs(frameGraphics, new Rectangle(Point.Empty, frame.Size)));
+                var saved = e.Graphics.Save();
+                e.Graphics.TranslateTransform(Width, 0);
+                e.Graphics.ScaleTransform(-1, 1);
+                e.Graphics.DrawImageUnscaled(frame, Point.Empty);
+                e.Graphics.Restore(saved);
+            }
         }
     }
 
@@ -343,7 +354,7 @@ namespace PokechiDesktop
             FlatStyle = FlatStyle.Flat;
             FlatAppearance.BorderSize = 0;
             Cursor = Cursors.Hand;
-            Size = new Size(24, 24);
+            Size = new Size(20, 20);
         }
 
         protected override void OnMouseEnter(EventArgs e) { hovered = true; Invalidate(); base.OnMouseEnter(e); }
@@ -360,58 +371,139 @@ namespace PokechiDesktop
         {
             var saved = graphics.Save();
             graphics.TranslateTransform(bounds.X, bounds.Y);
-            if (glyph.StartsWith("자동"))
+            if (glyph == "AUTO_ON" || glyph == "AUTO_OFF")
             {
-                bool on = glyph == "자동 ON";
-                using (var fill = new SolidBrush(!enabled ? Color.FromArgb(42, 49, 59) : on ? Color.FromArgb(33, 88, 87) : Color.FromArgb(34, 46, 63))) graphics.FillRectangle(fill, 0, 0, bounds.Width, bounds.Height);
-                using (var border = new Pen(hovered || on ? Color.FromArgb(143, 225, 201) : Color.FromArgb(113, 137, 160))) graphics.DrawRectangle(border, 0, 0, bounds.Width - 1, bounds.Height - 1);
-                using (var font = new Font("Malgun Gothic", 7f, FontStyle.Bold))
-                using (var autoInk = new SolidBrush(Color.White))
+                bool on = enabled && glyph == "AUTO_ON";
+                using (var fill = new SolidBrush(!enabled ? Color.FromArgb(42, 49, 59) : on ? Color.FromArgb(29, 74, 73) : Color.FromArgb(32, 43, 58)))
+                    graphics.FillRectangle(fill, 0, 0, bounds.Width, bounds.Height);
+                using (var border = new Pen(on ? Color.FromArgb(114, 204, 178) : hovered ? Color.FromArgb(159, 184, 206) : Color.FromArgb(100, 122, 145)))
+                    graphics.DrawRectangle(border, 0, 0, bounds.Width - 1, bounds.Height - 1);
+                using (var shine = new Pen(Color.FromArgb(on ? 105 : 55, 213, 241, 232)))
+                    graphics.DrawLine(shine, 2, 2, bounds.Width - 3, 2);
+                using (var font = new Font("Consolas", 7f, FontStyle.Bold))
+                using (var autoInk = new SolidBrush(on ? Color.FromArgb(234, 255, 248) : Color.FromArgb(183, 197, 209)))
                 using (var format = new StringFormat { Alignment = StringAlignment.Center, LineAlignment = StringAlignment.Center })
-                    graphics.DrawString(glyph, font, autoInk, new RectangleF(1, pressed ? 1 : 0, bounds.Width - 2, bounds.Height - 1), format);
+                    graphics.DrawString("AUTO", font, autoInk, new RectangleF(2, pressed ? 2 : 1, bounds.Width - 14, bounds.Height - 2), format);
+                if (on)
+                {
+                    using (var glow = new SolidBrush(Color.FromArgb(73, 96, 237, 194))) graphics.FillEllipse(glow, bounds.Width - 12, 4, 10, 10);
+                    using (var light = new SolidBrush(Color.FromArgb(183, 255, 214))) graphics.FillEllipse(light, bounds.Width - 9, 7, 4, 4);
+                }
+                else
+                {
+                    using (var socket = new SolidBrush(Color.FromArgb(49, 65, 77))) graphics.FillEllipse(socket, bounds.Width - 9, 7, 4, 4);
+                    using (var rim = new Pen(Color.FromArgb(91, 112, 123))) graphics.DrawEllipse(rim, bounds.Width - 9, 7, 4, 4);
+                }
                 if (focused) ControlPaint.DrawFocusRectangle(graphics, new Rectangle(2, 2, bounds.Width - 4, bounds.Height - 4));
                 graphics.Restore(saved);
                 return;
             }
-            graphics.ScaleTransform(bounds.Width / 24f, bounds.Height / 24f);
             graphics.SmoothingMode = SmoothingMode.None;
             Color top = !enabled ? Color.FromArgb(48, 55, 65) : pressed ? Color.FromArgb(32, 53, 72) : hovered ? Color.FromArgb(89, 128, 154) : Color.FromArgb(65, 87, 112);
-            using (var background = new SolidBrush(Color.FromArgb(20, 29, 42))) graphics.FillRectangle(background, 0, 0, 24, 24);
-            using (var fill = new LinearGradientBrush(new Rectangle(1, 1, 22, 22), top, Color.FromArgb(27, 38, 54), 90f)) graphics.FillRectangle(fill, 1, 1, 22, 22);
-            using (var border = new Pen(enabled && hovered ? Color.FromArgb(178, 222, 236) : Color.FromArgb(113, 137, 160))) graphics.DrawRectangle(border, 1, 1, 21, 21);
-            using (var shine = new Pen(Color.FromArgb(pressed ? 45 : 115, 220, 239, 255))) graphics.DrawLine(shine, 3, 3, 20, 3);
+            using (var background = new SolidBrush(Color.FromArgb(20, 29, 42))) graphics.FillRectangle(background, 0, 0, bounds.Width, bounds.Height);
+            using (var fill = new LinearGradientBrush(new Rectangle(1, 1, bounds.Width - 2, bounds.Height - 2), top, Color.FromArgb(27, 38, 54), 90f)) graphics.FillRectangle(fill, 1, 1, bounds.Width - 2, bounds.Height - 2);
+            using (var border = new Pen(enabled && hovered ? Color.FromArgb(178, 222, 236) : Color.FromArgb(113, 137, 160))) graphics.DrawRectangle(border, 0, 0, bounds.Width - 1, bounds.Height - 1);
+            using (var shine = new Pen(Color.FromArgb(pressed ? 45 : 115, 220, 239, 255))) graphics.DrawLine(shine, 2, 2, bounds.Width - 3, 2);
             if (pressed) graphics.TranslateTransform(0, 1);
             Color ink = enabled ? Color.FromArgb(240, 248, 255) : Color.FromArgb(118, 128, 139);
             if (glyph == "ball")
             {
                 graphics.SmoothingMode = SmoothingMode.AntiAlias;
+                int diameter = Math.Min(bounds.Width, bounds.Height) - 8;
+                int ballX = (bounds.Width - diameter) / 2;
+                int ballY = (bounds.Height - diameter) / 2;
+                int centerY = ballY + diameter / 2;
                 using (var red = new SolidBrush(enabled ? Color.FromArgb(239, 91, 97) : Color.FromArgb(124, 106, 111)))
                 using (var white = new SolidBrush(ink))
-                using (var dark = new Pen(Color.FromArgb(22, 30, 42), 1.5f))
+                using (var dark = new Pen(Color.FromArgb(22, 30, 42), 1.25f))
                 {
-                    graphics.FillPie(red, 5, 5, 14, 14, 180, 180);
-                    graphics.FillPie(white, 5, 5, 14, 14, 0, 180);
-                    graphics.DrawEllipse(dark, 5, 5, 14, 14);
-                    graphics.DrawLine(dark, 5, 12, 19, 12);
-                    graphics.FillEllipse(white, 10, 10, 4, 4);
-                    graphics.DrawEllipse(dark, 10, 10, 4, 4);
+                    graphics.FillPie(red, ballX, ballY, diameter, diameter, 180, 180);
+                    graphics.FillPie(white, ballX, ballY, diameter, diameter, 0, 180);
+                    graphics.DrawEllipse(dark, ballX, ballY, diameter, diameter);
+                    graphics.DrawLine(dark, ballX, centerY, ballX + diameter, centerY);
+                    graphics.FillEllipse(white, bounds.Width / 2 - 2, bounds.Height / 2 - 2, 4, 4);
+                    graphics.DrawEllipse(dark, bounds.Width / 2 - 2, bounds.Height / 2 - 2, 4, 4);
+                }
+            }
+            else if (glyph == "chevron-down")
+            {
+                graphics.SmoothingMode = SmoothingMode.AntiAlias;
+                using (var pen = new Pen(ink, 2f))
+                {
+                    pen.StartCap = LineCap.Square;
+                    pen.EndCap = LineCap.Square;
+                    pen.LineJoin = LineJoin.Miter;
+                    graphics.DrawLines(pen, new[] { new Point(bounds.Width / 2 - 4, bounds.Height / 2 - 2), new Point(bounds.Width / 2, bounds.Height / 2 + 2), new Point(bounds.Width / 2 + 4, bounds.Height / 2 - 2) });
                 }
             }
             else
             {
                 using (var brush = new SolidBrush(ink))
                 {
-                    graphics.FillRectangle(brush, 7, 11, 10, 2);
-                    if (glyph == "+") graphics.FillRectangle(brush, 11, 7, 2, 10);
+                    graphics.FillRectangle(brush, bounds.Width / 2 - 4, bounds.Height / 2 - 1, 8, 2);
+                    if (glyph == "+") graphics.FillRectangle(brush, bounds.Width / 2 - 1, bounds.Height / 2 - 4, 2, 8);
                 }
             }
-            if (focused) ControlPaint.DrawFocusRectangle(graphics, new Rectangle(3, 3, 18, 18), ink, Color.FromArgb(27, 38, 54));
+            if (focused) ControlPaint.DrawFocusRectangle(graphics, new Rectangle(2, 2, bounds.Width - 4, bounds.Height - 4), ink, Color.FromArgb(27, 38, 54));
             graphics.Restore(saved);
         }
     }
 
     internal static class LegendaryFrameRenderer
     {
+        private sealed class FramePalette
+        {
+            public readonly Color Body;
+            public readonly Color Signature;
+            public FramePalette(int body, int signature) { Body = Rgb(body); Signature = Rgb(signature); }
+        }
+
+        // Species colours are the approved 1–4 generation portion of the archived palette board.
+        private static readonly Dictionary<int, FramePalette> palettes = new Dictionary<int, FramePalette> {
+            { 144, new FramePalette(0xA7DDEB, 0xF1F7F8) }, { 145, new FramePalette(0xF1C944, 0x282B3A) },
+            { 146, new FramePalette(0xEA6B42, 0xF8C45D) }, { 150, new FramePalette(0xA99BBC, 0x644887) },
+            { 151, new FramePalette(0xEFBACF, 0x81BEDC) }, { 243, new FramePalette(0xD9B451, 0x76569A) },
+            { 244, new FramePalette(0xB5503C, 0xE6D2A2) }, { 245, new FramePalette(0x71B9BF, 0x7966AA) },
+            { 249, new FramePalette(0xE4E8E8, 0x305B85) }, { 250, new FramePalette(0xD44F43, 0xE8BC59) },
+            { 251, new FramePalette(0x89C896, 0xE8A3BC) }, { 377, new FramePalette(0xB69A7E, 0xE18B5A) },
+            { 378, new FramePalette(0xBFEFF3, 0x5BA7C3) }, { 379, new FramePalette(0xAAB9BF, 0xE7A255) },
+            { 380, new FramePalette(0xE4D9D8, 0xD74658) }, { 381, new FramePalette(0xDDE4EC, 0x3E71BC) },
+            { 382, new FramePalette(0x3962A6, 0xE74B5B) }, { 383, new FramePalette(0xC54E3F, 0x2A3034) },
+            { 384, new FramePalette(0x4AA66B, 0xD6BC5D) }, { 385, new FramePalette(0xE6E5D8, 0xE5C854) },
+            { 386, new FramePalette(0xDF6A45, 0x60C7C8) }, { 480, new FramePalette(0xE5D16A, 0x928179) },
+            { 481, new FramePalette(0xE89CA9, 0xD5C06C) }, { 482, new FramePalette(0x7CB7D8, 0xE5C86B) },
+            { 483, new FramePalette(0x386AA8, 0xB8D2D9) }, { 484, new FramePalette(0xD7A8C8, 0xE8E7E4) },
+            { 485, new FramePalette(0x9C5846, 0xE9A142) }, { 486, new FramePalette(0xE8DEBD, 0x394753) },
+            { 487, new FramePalette(0x36333B, 0xD8AF56) }, { 488, new FramePalette(0xD9C5E8, 0xE8D779) },
+            { 489, new FramePalette(0x78C8D5, 0xF1E6D7) }, { 490, new FramePalette(0x4E9CC5, 0xE8C96E) },
+            { 491, new FramePalette(0x242936, 0xB24350) }, { 492, new FramePalette(0xA6D883, 0xE8A5B8) },
+            { 493, new FramePalette(0xF4F1E3, 0xD4B45F) }
+        };
+        private static readonly HashSet<int> superLegendaries = new HashSet<int> { 150, 249, 250, 382, 383, 384, 483, 484, 487 };
+        private static readonly Dictionary<string, Color> typeInlays = new Dictionary<string, Color>(StringComparer.Ordinal) {
+            { "normal", Rgb(0xB4B2A6) }, { "fighting", Rgb(0xB45E48) }, { "flying", Rgb(0x8FA9CC) },
+            { "poison", Rgb(0xA56BBB) }, { "ground", Rgb(0xB99465) }, { "rock", Rgb(0xA9976F) },
+            { "bug", Rgb(0x84A85C) }, { "ghost", Rgb(0x7765AC) }, { "steel", Rgb(0x97ABB5) },
+            { "fire", Rgb(0xE4774A) }, { "water", Rgb(0x5C9FD1) }, { "grass", Rgb(0x70B478) },
+            { "electric", Rgb(0xE3C749) }, { "psychic", Rgb(0xC779AF) }, { "ice", Rgb(0x80CFDA) },
+            { "dragon", Rgb(0x7765C5) }, { "dark", Rgb(0x656574) }, { "fairy", Rgb(0xE1A9C5) }
+        };
+        private static Color Rgb(int rgb) { return Color.FromArgb((rgb >> 16) & 255, (rgb >> 8) & 255, rgb & 255); }
+
+        internal static bool TryGetColors(PokemonSpecies species, out Color body, out Color signature)
+        {
+            FramePalette palette;
+            if (species != null && species.IsRare && palettes.TryGetValue(species.Number, out palette))
+            {
+                body = palette.Body;
+                signature = palette.Signature;
+                return true;
+            }
+            body = Color.Empty;
+            signature = Color.Empty;
+            return false;
+        }
+
         private static readonly string[] arceusForms = {
             "arceus", "arceus_bug", "arceus_dark", "arceus_dragon", "arceus_electric",
             "arceus_fairy", "arceus_fighting", "arceus_fire", "arceus_flying",
@@ -431,12 +523,24 @@ namespace PokechiDesktop
 
         internal static bool TryDraw(Graphics graphics, Rectangle card, PokemonSpecies species, bool arceusReward)
         {
-            if (species != null && species.Number == 493 && arceusReward)
+            if (species == null || !species.IsRare) return false;
+            if (species.Number == 493 && arceusReward)
             {
                 DrawArceusReward(graphics, card);
                 return true;
             }
-            if (species == null || !string.Equals(species.Key, "articuno", StringComparison.OrdinalIgnoreCase)) return false;
+            if (species.Number != 144)
+            {
+                FramePalette palette;
+                if (!palettes.TryGetValue(species.Number, out palette)) return false;
+                DrawMaterialFrame(graphics, card, species, palette);
+                return true;
+            }
+            return DrawArticunoFrame(graphics, card);
+        }
+
+        private static bool DrawArticunoFrame(Graphics graphics, Rectangle card)
+        {
             var oldSmoothing = graphics.SmoothingMode;
             graphics.SmoothingMode = SmoothingMode.AntiAlias;
             try
@@ -475,6 +579,78 @@ namespace PokechiDesktop
                     graphics.FillPolygon(rivet, Diamond(card.Right - 10, card.Bottom - 10));
                 }
                 return true;
+            }
+            finally { graphics.SmoothingMode = oldSmoothing; }
+        }
+
+        private static void DrawMaterialFrame(Graphics graphics, Rectangle card, PokemonSpecies species, FramePalette palette)
+        {
+            bool jewel = species.Rarity == "mythical";
+            bool faceted = !jewel && superLegendaries.Contains(species.Number);
+            int width = faceted ? 6 : jewel ? 5 : 4;
+            Color light = ControlPaint.LightLight(palette.Body);
+            Color shade = ControlPaint.Dark(palette.Body, .55f);
+            Color accent = palette.Signature;
+            var oldSmoothing = graphics.SmoothingMode;
+            graphics.SmoothingMode = SmoothingMode.AntiAlias;
+            try
+            {
+                using (var outer = Chamfer(card, 6))
+                using (var inner = Chamfer(Rectangle.Inflate(card, -width, -width), Math.Max(2, 6 - width)))
+                using (var ring = new GraphicsPath(FillMode.Alternate))
+                using (var metal = new LinearGradientBrush(card, light, shade, LinearGradientMode.ForwardDiagonal))
+                using (var outerEdge = new Pen(Color.FromArgb(210, light), 1f))
+                using (var innerEdge = new Pen(Color.FromArgb(200, shade), 1f))
+                {
+                    ring.AddPath(outer, false);
+                    ring.AddPath(inner, false);
+                    metal.InterpolationColors = new ColorBlend {
+                        Colors = faceted
+                            ? new[] { light, palette.Body, shade, accent, shade, light }
+                            : jewel
+                                ? new[] { light, palette.Body, shade, palette.Body, accent, light }
+                                : new[] { light, palette.Body, shade, palette.Body, light, light },
+                        Positions = new[] { 0f, .18f, .38f, .59f, .82f, 1f }
+                    };
+                    graphics.FillPath(metal, ring);
+                    graphics.DrawPath(outerEdge, outer);
+                    graphics.DrawPath(innerEdge, inner);
+                }
+
+                // The small inset on the top edge carries the Pokemon's type colour.
+                Color firstType;
+                Color lastType;
+                if (species.Types.Length == 0 || !typeInlays.TryGetValue(species.Types[0], out firstType)) firstType = palette.Body;
+                if (species.Types.Length < 2 || !typeInlays.TryGetValue(species.Types[species.Types.Length - 1], out lastType)) lastType = firstType;
+                var inlay = new[] {
+                    new Point(card.X + 115, card.Y), new Point(card.X + 133, card.Y),
+                    new Point(card.X + 129, card.Y + 6), new Point(card.X + 119, card.Y + 6)
+                };
+                using (var typeBrush = new LinearGradientBrush(new Rectangle(card.X + 115, card.Y, 18, 6), firstType, lastType, LinearGradientMode.Horizontal))
+                using (var inlayEdge = new Pen(Color.FromArgb(215, light), 1f))
+                {
+                    graphics.FillPolygon(typeBrush, inlay);
+                    graphics.DrawPolygon(inlayEdge, inlay);
+                }
+
+                if (faceted)
+                {
+                    using (var facetPen = new Pen(Color.FromArgb(135, accent), 1f))
+                    {
+                        graphics.DrawLine(facetPen, card.X + 7, card.Y + 1, card.X + 2, card.Y + 7);
+                        graphics.DrawLine(facetPen, card.Right - 8, card.Bottom - 2, card.Right - 3, card.Bottom - 8);
+                    }
+                }
+                else if (jewel)
+                {
+                    using (var gem = new SolidBrush(Color.FromArgb(230, accent)))
+                    using (var glint = new Pen(Color.FromArgb(190, light), 1f))
+                    {
+                        graphics.FillPolygon(gem, Diamond(card.X + 9, card.Y + 9));
+                        graphics.FillPolygon(gem, Diamond(card.Right - 10, card.Bottom - 10));
+                        graphics.DrawLine(glint, card.X + 9, card.Y + 7, card.X + 9, card.Y + 9);
+                    }
+                }
             }
             finally { graphics.SmoothingMode = oldSmoothing; }
         }
@@ -552,6 +728,114 @@ namespace PokechiDesktop
         }
     }
 
+    internal sealed class LegendaryEntranceParticles
+    {
+        private const int LifetimeMs = 1750;
+        private readonly DateTime startedAt;
+        private readonly PokemonSpecies species;
+        private readonly Color body;
+        private readonly Color signature;
+        private readonly int count;
+
+        internal LegendaryEntranceParticles(PokemonSpecies species, DateTime now)
+        {
+            if (species == null || !species.IsRare) throw new ArgumentException("A rare Pokemon is required.", "species");
+            this.species = species;
+            startedAt = now;
+            LegendaryFrameRenderer.TryGetColors(species, out body, out signature);
+            count = species.Rarity == "legendary" ? 12 : species.Rarity == "mythical" ? 10 : 8;
+        }
+
+        internal bool IsActive(DateTime now) { return (now - startedAt).TotalMilliseconds < LifetimeMs; }
+
+        internal void Draw(Graphics graphics, Point center, DateTime now, bool shinyActive)
+        {
+            int elapsed = (int)(now - startedAt).TotalMilliseconds;
+            if (elapsed < 0 || elapsed >= LifetimeMs) return;
+            int visibleCount = shinyActive ? count / 2 : count;
+            var saved = graphics.Save();
+            graphics.SmoothingMode = SmoothingMode.None;
+            // Keep the effect below the card and inside the 142px-high pet window.
+            graphics.SetClip(new Rectangle(0, 82, 260, 58), CombineMode.Intersect);
+            try
+            {
+                for (int i = 0; i < visibleCount; i++)
+                {
+                    float progress = (elapsed - i * 47) / 1250f;
+                    if (progress < 0 || progress >= 1) continue;
+                    double angle = (i + .28 + (species.Number % 11) * .07) * Math.PI * 2 / visibleCount;
+                    float radius = 13f + progress * (23 + (species.Number + i * 7) % 12);
+                    int x = (int)Math.Round(center.X + Math.Cos(angle) * radius);
+                    int y = (int)Math.Round(center.Y + Math.Sin(angle) * radius * .53 - progress * 8);
+                    Color baseColor = i % 3 == 0 ? signature : body;
+                    Color tint = ControlPaint.Light(baseColor, i % 3 == 1 ? .55f : .25f);
+                    DrawMark(graphics, x, y, tint, Motif(species));
+                }
+            }
+            finally { graphics.Restore(saved); }
+        }
+
+        private static int Motif(PokemonSpecies pokemon)
+        {
+            switch (pokemon.Number)
+            {
+                case 144: case 378: return 0; // ice crystal
+                case 145: case 243: return 1; // lightning
+                case 146: case 244: case 250: case 383: case 485: return 2; // ember
+                case 150: return 3; // angular psychic cut
+                case 151: case 251: return 4; // round aura
+            }
+            string type = pokemon.Types.Length == 0 ? "" : pokemon.Types[0];
+            switch (type)
+            {
+                case "electric": return 1;
+                case "fire": return 2;
+                case "psychic": case "fairy": case "water": return 4;
+                case "ice": return 0;
+                default: return 5; // small gem shard
+            }
+        }
+
+        private static void DrawMark(Graphics graphics, int x, int y, Color color, int motif)
+        {
+            using (var brush = new SolidBrush(color))
+            {
+                switch (motif)
+                {
+                    case 0: // six-point ice pixel crystal
+                        graphics.FillRectangle(brush, x, y - 3, 1, 7);
+                        graphics.FillRectangle(brush, x - 3, y, 7, 1);
+                        graphics.FillRectangle(brush, x - 2, y - 2, 1, 1);
+                        graphics.FillRectangle(brush, x + 2, y + 2, 1, 1);
+                        break;
+                    case 1: // small lightning kink
+                        graphics.FillPolygon(brush, new[] { new Point(x + 1, y - 4), new Point(x - 2, y),
+                            new Point(x, y), new Point(x - 1, y + 4), new Point(x + 3, y - 1), new Point(x + 1, y - 1) });
+                        break;
+                    case 2: // rising ember
+                        graphics.FillPolygon(brush, new[] { new Point(x, y - 4), new Point(x + 2, y),
+                            new Point(x + 1, y + 3), new Point(x - 2, y + 2), new Point(x - 1, y - 1) });
+                        break;
+                    case 3: // psychic cut
+                        graphics.FillRectangle(brush, x - 2, y + 2, 2, 1);
+                        graphics.FillRectangle(brush, x, y, 2, 1);
+                        graphics.FillRectangle(brush, x + 2, y - 2, 2, 1);
+                        break;
+                    case 4: // small round aura
+                        graphics.FillRectangle(brush, x - 1, y - 2, 3, 1);
+                        graphics.FillRectangle(brush, x - 2, y - 1, 1, 3);
+                        graphics.FillRectangle(brush, x + 2, y - 1, 1, 3);
+                        graphics.FillRectangle(brush, x - 1, y + 2, 3, 1);
+                        break;
+                    default: // faceted mote
+                        graphics.FillPolygon(brush, new[] { new Point(x, y - 3), new Point(x + 2, y),
+                            new Point(x, y + 3), new Point(x - 2, y) });
+                        break;
+                }
+            }
+        }
+    }
+
     internal sealed class PetWindow : Form
     {
         private readonly string basePath = AppDomain.CurrentDomain.BaseDirectory;
@@ -560,7 +844,7 @@ namespace PokechiDesktop
         private readonly int[] required = { 500, 1000, 2000, 0 };
         private readonly PixelPictureBox sprite = new PixelPictureBox();
         private readonly NotifyIcon tray = new NotifyIcon();
-        private readonly Image[] cardThemes = new Image[5];
+        private readonly Image[] cardThemes = new Image[6];
         private readonly System.Windows.Forms.Timer saveTimer = new System.Windows.Forms.Timer();
         private readonly System.Windows.Forms.Timer walkTimer = new System.Windows.Forms.Timer();
         private KeyboardHook keyboard;
@@ -575,9 +859,11 @@ namespace PokechiDesktop
         private DateTime walkAgainAt;
         private bool isIdle;
         private ShinySparkles shinySparkles;
-        private static readonly Rectangle newPokemonButtonBounds = new Rectangle(178, 10, 24, 24);
-        private static readonly Rectangle dexButtonBounds = new Rectangle(203, 10, 24, 24);
-        private static readonly Rectangle minimizeButtonBounds = new Rectangle(228, 10, 24, 24);
+        private LegendaryEntranceParticles legendaryParticles;
+        private static readonly Rectangle autoRerollButtonBounds = new Rectangle(133, 11, 40, 20);
+        private static readonly Rectangle newPokemonButtonBounds = new Rectangle(176, 11, 20, 20);
+        private static readonly Rectangle dexButtonBounds = new Rectangle(199, 11, 20, 20);
+        private static readonly Rectangle minimizeButtonBounds = new Rectangle(222, 11, 20, 20);
         private readonly ToolTip actionToolTip = new ToolTip();
         private PetActionButton autoRerollButton;
         private DateTime? autoRerollAt;
@@ -591,6 +877,14 @@ namespace PokechiDesktop
             basePath = assetRoot;
             statePath = savePath;
             catalog = new PokemonCatalog(basePath);
+            if (catalog.HasGen5 && enableKeyboard && File.Exists(statePath) &&
+                string.Equals(Path.GetFullPath(statePath), Path.GetFullPath(Path.Combine(
+                    Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData), "Pokechi", "state.txt")),
+                    StringComparison.OrdinalIgnoreCase))
+            {
+                string backup = Path.Combine(Path.GetDirectoryName(statePath), "state.pre-gen5.bak");
+                if (!File.Exists(backup)) File.Copy(statePath, backup);
+            }
             state = PetState.Load(statePath, catalog);
             LoadCardThemes();
             Text = "Pokechi";
@@ -612,8 +906,8 @@ namespace PokechiDesktop
             Controls.Add(sprite);
             AddActionButton(newPokemonButtonBounds, "+", "새 포켓몬", ResetPokemon);
             AddActionButton(dexButtonBounds, "ball", "도감 열기", ShowPokedex);
-            AddActionButton(minimizeButtonBounds, "−", "최소화", HideToTray);
-            autoRerollButton = new PetActionButton("자동 OFF") { Bounds = new Rectangle(182, 36, 66, 17), TabIndex = 4 };
+            AddActionButton(minimizeButtonBounds, "chevron-down", "최소화", HideToTray);
+            autoRerollButton = new PetActionButton("AUTO_OFF") { Bounds = autoRerollButtonBounds, TabIndex = 4 };
             autoRerollButton.Click += delegate { ToggleAutoReroll(); };
             Controls.Add(autoRerollButton);
             UpdateAutoRerollButton();
@@ -672,6 +966,9 @@ namespace PokechiDesktop
             string progressLabel = state.CanGain == 0 ? "감상 중" : (!canEvolve ? "성장 완료" : state.Xp + " / " + required[state.Stage]);
             DrawInfoCard(e.Graphics, cardThemes[theme], name, state.ActiveShiny, stageText, state.Total, ratio, progressLabel,
                 activeSpecies, LegendaryFrameRenderer.HasArceusReward(state.DiscoveredKeys));
+            if (legendaryParticles != null)
+                legendaryParticles.Draw(e.Graphics, new Point(sprite.Left + sprite.Width / 2, sprite.Top + sprite.Height / 2),
+                    DateTime.UtcNow, shinySparkles != null);
             if (shinySparkles != null)
                 shinySparkles.Draw(e.Graphics, new Point(sprite.Left + sprite.Width / 2, sprite.Top + sprite.Height / 2), DateTime.UtcNow);
         }
@@ -714,21 +1011,21 @@ namespace PokechiDesktop
                     graphics.DrawRectangle(innerBorder, card.X + 1, card.Y + 1, card.Width - 3, card.Height - 3);
                 }
             }
-            using (var title = new Font("Malgun Gothic", name.Length > 11 ? 8f : 10.5f, FontStyle.Bold))
+            using (var title = new Font("Malgun Gothic", name.Length > 6 ? 8f : 10.5f, FontStyle.Bold))
             using (var small = new Font("Malgun Gothic", 7.5f, FontStyle.Bold))
             using (var white = new SolidBrush(Color.White))
             using (var shinyGold = new SolidBrush(Color.FromArgb(255, 219, 93)))
             using (var gray = new SolidBrush(Color.FromArgb(174, 188, 211)))
             {
                 using (var format = new StringFormat { FormatFlags = StringFormatFlags.NoWrap, Trimming = StringTrimming.EllipsisCharacter })
-                    graphics.DrawString(name, title, shiny ? shinyGold : white, new RectangleF(19, 11, 156, 25), format);
+                    graphics.DrawString(name, title, shiny ? shinyGold : white, new RectangleF(19, 11, 104, 25), format);
                 using (var format = new StringFormat { FormatFlags = StringFormatFlags.NoWrap, Trimming = StringTrimming.EllipsisCharacter })
                     graphics.DrawString(stageText + " · 누적 " + total.ToString("N0"), small, gray, new RectangleF(20, 38, 159, 16), format);
             }
             DrawPixelButton(graphics, newPokemonButtonBounds, "+");
             DrawPokedexButton(graphics, dexButtonBounds);
-            DrawPixelButton(graphics, minimizeButtonBounds, "−");
-            PetActionButton.Draw(graphics, new Rectangle(182, 36, 66, 17), "자동 OFF", false, false, true, false);
+            DrawPixelButton(graphics, minimizeButtonBounds, "chevron-down");
+            PetActionButton.Draw(graphics, autoRerollButtonBounds, "AUTO_OFF", false, false, true, false);
             var bar = new Rectangle(20, 55, 218, 9);
             using (var track = new SolidBrush(Color.FromArgb(255, 8, 11, 19))) graphics.FillRectangle(track, bar);
             using (var pen = new Pen(Color.FromArgb(255, 69, 80, 105))) graphics.DrawRectangle(pen, bar);
@@ -757,7 +1054,7 @@ namespace PokechiDesktop
 
         private void LoadCardThemes()
         {
-            string[] names = { "egg-center-v2.png", "gen1-version-v2.png", "gen2-version-v2.png", "gen3-oras-v3.png", "gen4-version-v2.png" };
+            string[] names = { "egg-center-v2.png", "gen1-version-v2.png", "gen2-version-v2.png", "gen3-oras-v3.png", "gen4-version-v2.png", "gen5-black-white.png" };
             for (int i = 0; i < names.Length; i++)
             {
                 string path = Path.Combine(basePath, "assets", "generation-themes", names[i]);
@@ -815,6 +1112,9 @@ namespace PokechiDesktop
             sprite.FlipHorizontal = false;
             walkDirection = 1;
             shinySparkles = state.Stage > 0 && state.ActiveShiny ? new ShinySparkles(motionRandom, DateTime.UtcNow) : null;
+            PokemonSpecies activeSpecies = state.Stage > 0 ? catalog.Get(state.ActiveKey) : null;
+            legendaryParticles = activeSpecies != null && activeSpecies.IsRare
+                ? new LegendaryEntranceParticles(activeSpecies, DateTime.UtcNow) : null;
             Invalidate();
         }
 
@@ -832,6 +1132,8 @@ namespace PokechiDesktop
         {
             if (state.Stage == 0 || dragging || !Visible || WindowState == FormWindowState.Minimized) return;
             DateTime now = DateTime.UtcNow;
+            if (legendaryParticles != null && !legendaryParticles.IsActive(now)) legendaryParticles = null;
+            if (legendaryParticles != null) Invalidate();
             if (shinySparkles != null)
             {
                 if (shinySparkles.IsActive(now)) { Invalidate(); return; }
@@ -932,7 +1234,7 @@ namespace PokechiDesktop
 
         private void UpdateAutoRerollButton()
         {
-            autoRerollButton.Glyph = state.AutoReroll ? "자동 ON" : "자동 OFF";
+            autoRerollButton.Glyph = state.AutoReroll ? "AUTO_ON" : "AUTO_OFF";
             autoRerollButton.AccessibleName = "자동 리롤 " + (state.AutoReroll ? "켜짐" : "꺼짐");
             autoRerollButton.AccessibleDescription = "성장 완료 후 5초 뒤 새 알 받기. 도감에서 다시 꺼낸 포켓몬은 유지합니다.";
             actionToolTip.SetToolTip(autoRerollButton, autoRerollButton.AccessibleName + " · 성장 완료 후 5초 뒤 새 알");
@@ -966,6 +1268,15 @@ namespace PokechiDesktop
                 shinySparkles = new ShinySparkles(motionRandom, DateTime.UtcNow);
                 Invalidate();
             }
+            if (wasHidden && state.Stage > 0)
+            {
+                PokemonSpecies activeSpecies = catalog.Get(state.ActiveKey);
+                if (activeSpecies != null && activeSpecies.IsRare)
+                {
+                    legendaryParticles = new LegendaryEntranceParticles(activeSpecies, DateTime.UtcNow);
+                    Invalidate();
+                }
+            }
         }
         private void HideToTray()
         {
@@ -978,6 +1289,7 @@ namespace PokechiDesktop
             if (pokedex == null || pokedex.IsDisposed)
                 pokedex = new PokedexWindow(catalog, state, SelectPokemonFromPokedex);
             pokedex.RefreshDiscoveries();
+            pokedex.TopMost = true;
             if (!pokedex.Visible) pokedex.Show();
             if (pokedex.WindowState == FormWindowState.Minimized) pokedex.WindowState = FormWindowState.Normal;
             pokedex.Activate();
@@ -1045,10 +1357,16 @@ namespace PokechiDesktop
 
         protected override void OnFormClosing(FormClosingEventArgs e)
         {
+            if (!TrySaveState())
+            {
+                e.Cancel = true;
+                MessageBox.Show("진행 기록을 저장하지 못했습니다. 저장 경로를 확인한 뒤 다시 종료해 주세요.",
+                    "Pokechi 저장 오류", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
             saveTimer.Stop();
             walkTimer.Stop();
             actionToolTip.Dispose();
-            SaveState();
             if (keyboard != null) keyboard.Dispose();
             if (pokedex != null && !pokedex.IsDisposed) pokedex.Close();
             foreach (Image theme in cardThemes) if (theme != null) theme.Dispose();
@@ -1081,7 +1399,7 @@ namespace PokechiDesktop
         private readonly List<PokedexRegionButton> regionButtons = new List<PokedexRegionButton>();
         private readonly FlowLayoutPanel grid = new FlowLayoutPanel();
         private readonly CheckBox discoveredOnly = new CheckBox();
-        private readonly Image[] themes = new Image[5];
+        private readonly Image[] themes = new Image[6];
         private readonly Rectangle minimizeBounds = new Rectangle(716, 22, 27, 27);
         private readonly Rectangle closeBounds = new Rectangle(749, 22, 27, 27);
         private int selectedGeneration;
@@ -1104,12 +1422,14 @@ namespace PokechiDesktop
             DoubleBuffered = true;
 
             LoadThemes();
-            string[] labels = { "전체 도감", "1세대 · 관동", "2세대 · 성도", "3세대 · 호연", "4세대 · 신오" };
+            string[] labels = catalog.HasGen5
+                ? new[] { "전체 도감", "1세대 · 관동", "2세대 · 성도", "3세대 · 호연", "4세대 · 신오", "5세대 · 하나" }
+                : new[] { "전체 도감", "1세대 · 관동", "2세대 · 성도", "3세대 · 호연", "4세대 · 신오" };
             for (int i = 0; i < labels.Length; i++)
             {
                 int generation = i;
                 var button = new PokedexRegionButton(i, labels[i])
-                { Location = new Point(19, 186 + i * 38), Size = new Size(151, 32), Selected = i == 0 };
+                { Location = new Point(19, 186 + i * (catalog.HasGen5 ? 34 : 38)), Size = new Size(151, 32), Selected = i == 0 };
                 button.Click += delegate { SelectGeneration(generation); };
                 regionButtons.Add(button);
                 Controls.Add(button);
@@ -1117,7 +1437,7 @@ namespace PokechiDesktop
 
             discoveredOnly.Name = "DiscoveredOnly";
             discoveredOnly.Text = "발견한 포켓몬만 보기";
-            discoveredOnly.Location = new Point(19, 390);
+            discoveredOnly.Location = new Point(19, catalog.HasGen5 ? 408 : 390);
             discoveredOnly.Size = new Size(160, 30);
             discoveredOnly.Font = new Font("Malgun Gothic", 8.5f, FontStyle.Bold);
             discoveredOnly.ForeColor = Color.FromArgb(248, 237, 225);
@@ -1195,7 +1515,7 @@ namespace PokechiDesktop
 
         private void LoadThemes()
         {
-            string[] names = { null, "gen1-version-v2.png", "gen2-version-v2.png", "gen3-oras-v3.png", "gen4-version-v2.png" };
+            string[] names = { null, "gen1-version-v2.png", "gen2-version-v2.png", "gen3-oras-v3.png", "gen4-version-v2.png", "gen5-black-white.png" };
             for (int i = 1; i < names.Length; i++)
             {
                 string path = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "assets", "generation-themes", names[i]);
@@ -1224,7 +1544,7 @@ namespace PokechiDesktop
                 for (int i = 0; i < 4; i++) g.FillRectangle(vent, 637 + i * 13, 27, 6, 19);
         }
 
-        private static void DrawDexSidebar(Graphics g)
+        private void DrawDexSidebar(Graphics g)
         {
             using (var display = new SolidBrush(Color.FromArgb(18, 43, 50))) g.FillRectangle(display, 18, 103, 153, 66);
             using (var border = new Pen(Color.FromArgb(212, 151, 131), 2)) g.DrawRectangle(border, 18, 103, 153, 66);
@@ -1239,7 +1559,8 @@ namespace PokechiDesktop
             }
             using (var scan = new SolidBrush(Color.FromArgb(78, 142, 131))) g.FillRectangle(scan, 29, 156, 82, 3);
             using (var scan = new SolidBrush(Color.FromArgb(146, 197, 165))) g.FillRectangle(scan, 111, 156, 17, 3);
-            using (var line = new Pen(Color.FromArgb(178, 105, 105), 2)) g.DrawLine(line, 19, 384, 169, 384);
+            int dividerY = catalog.HasGen5 ? 400 : 384;
+            using (var line = new Pen(Color.FromArgb(178, 105, 105), 2)) g.DrawLine(line, 19, dividerY, 169, dividerY);
             using (var pad = new SolidBrush(Color.FromArgb(38, 30, 42)))
             {
                 g.FillRectangle(pad, 29, 453, 14, 44);
@@ -1260,13 +1581,24 @@ namespace PokechiDesktop
         private static void DrawDexButton(Graphics graphics, Rectangle bounds, string text, bool danger)
         {
             using (var fill = new SolidBrush(Color.FromArgb(79, 38, 49))) graphics.FillRectangle(fill, bounds);
-            using (var pen = new Pen(Color.FromArgb(216, 138, 123))) graphics.DrawRectangle(pen, bounds);
-            using (var font = new Font("Malgun Gothic", 10, FontStyle.Bold))
-            using (var brush = new SolidBrush(Color.White))
+            using (var pen = new Pen(Color.FromArgb(216, 138, 123)))
+                graphics.DrawRectangle(pen, bounds.X, bounds.Y, bounds.Width - 1, bounds.Height - 1);
+            int centerX = bounds.X + bounds.Width / 2;
+            int centerY = bounds.Y + bounds.Height / 2;
+            var smoothing = graphics.SmoothingMode;
+            graphics.SmoothingMode = SmoothingMode.AntiAlias;
+            using (var glyph = new Pen(Color.White, 2f))
             {
-                var format = new StringFormat { Alignment = StringAlignment.Center, LineAlignment = StringAlignment.Center };
-                graphics.DrawString(text, font, brush, bounds, format);
+                glyph.StartCap = LineCap.Square;
+                glyph.EndCap = LineCap.Square;
+                if (text == "×")
+                {
+                    graphics.DrawLine(glyph, centerX - 4, centerY - 4, centerX + 4, centerY + 4);
+                    graphics.DrawLine(glyph, centerX + 4, centerY - 4, centerX - 4, centerY + 4);
+                }
+                else graphics.DrawLine(glyph, centerX - 4, centerY, centerX + 4, centerY);
             }
+            graphics.SmoothingMode = smoothing;
         }
 
         public void RefreshDiscoveries()
@@ -1401,9 +1733,9 @@ namespace PokechiDesktop
             Image icon = GetIcon(type);
             if (icon == null)
             {
-                var fallback = new Rectangle(x, y + 2, 56, 17);
+                var fallback = new Rectangle(x, y + 3, 50, 15);
                 using (var fill = new SolidBrush(badge.Fill)) graphics.FillRectangle(fill, fallback);
-                using (var font = new Font("Malgun Gothic", 7f, FontStyle.Bold))
+                using (var font = new Font("Malgun Gothic", 6.5f, FontStyle.Bold))
                 using (var brush = new SolidBrush(badge.Text))
                 using (var format = new StringFormat { Alignment = StringAlignment.Center, LineAlignment = StringAlignment.Center })
                     graphics.DrawString(badge.Name, font, brush, fallback, format);
@@ -1416,40 +1748,40 @@ namespace PokechiDesktop
             graphics.InterpolationMode = InterpolationMode.HighQualityBicubic;
             Color light = ControlPaint.Light(badge.Fill, 0.5f);
             Color dark = ControlPaint.Dark(badge.Fill, 0.45f);
-            using (var shadow = new SolidBrush(Color.FromArgb(88, 0, 0, 0))) graphics.FillEllipse(shadow, x + 2, y + 2, 24, 24);
-            using (var stone = new LinearGradientBrush(new Rectangle(x, y, 26, 26), light, dark, 48f))
-                graphics.FillEllipse(stone, x, y, 26, 26);
+            using (var shadow = new SolidBrush(Color.FromArgb(88, 0, 0, 0))) graphics.FillEllipse(shadow, x + 2, y + 2, 20, 20);
+            using (var stone = new LinearGradientBrush(new Rectangle(x, y, 22, 22), light, dark, 48f))
+                graphics.FillEllipse(stone, x, y, 22, 22);
             using (var lens = new GraphicsPath())
             {
-                lens.AddEllipse(x + 2, y + 2, 22, 22);
+                lens.AddEllipse(x + 2, y + 2, 18, 18);
                 var clip = graphics.Save();
                 graphics.SetClip(lens);
-                using (var ribbon = new Pen(Color.FromArgb(180, light), 5f))
-                    graphics.DrawBezier(ribbon, x + 1, y + 20, x + 3, y + 7, x + 11, y + 1, x + 25, y + 7);
-                using (var innerColor = new Pen(Color.FromArgb(145, 217, 242, 255), 3f))
-                    graphics.DrawBezier(innerColor, x + 4, y + 26, x + 9, y + 17, x + 18, y + 14, x + 22, y + 2);
-                using (var lowerRibbon = new Pen(Color.FromArgb(100, dark), 4f))
-                    graphics.DrawBezier(lowerRibbon, x + 2, y + 17, x + 11, y + 12, x + 17, y + 20, x + 25, y + 18);
-                using (var depth = new LinearGradientBrush(new Rectangle(x, y, 26, 26), Color.FromArgb(6, 255, 255, 255), Color.FromArgb(85, 5, 12, 23), 90f))
-                    graphics.FillEllipse(depth, x + 2, y + 2, 22, 22);
+                using (var ribbon = new Pen(Color.FromArgb(180, light), 4f))
+                    graphics.DrawBezier(ribbon, x + 1, y + 17, x + 3, y + 6, x + 9, y + 1, x + 21, y + 6);
+                using (var innerColor = new Pen(Color.FromArgb(145, 217, 242, 255), 2.5f))
+                    graphics.DrawBezier(innerColor, x + 3, y + 22, x + 7, y + 14, x + 15, y + 12, x + 19, y + 2);
+                using (var lowerRibbon = new Pen(Color.FromArgb(100, dark), 3f))
+                    graphics.DrawBezier(lowerRibbon, x + 2, y + 15, x + 9, y + 10, x + 15, y + 17, x + 21, y + 15);
+                using (var depth = new LinearGradientBrush(new Rectangle(x, y, 22, 22), Color.FromArgb(6, 255, 255, 255), Color.FromArgb(85, 5, 12, 23), 90f))
+                    graphics.FillEllipse(depth, x + 2, y + 2, 18, 18);
                 graphics.Restore(clip);
             }
-            using (var rim = new Pen(Color.FromArgb(145, 228, 239, 246), 1f)) graphics.DrawEllipse(rim, x + 1, y + 1, 23, 23);
-            graphics.DrawImage(icon, new Rectangle(x + 6, y + 6, 14, 14));
-            using (var glint = new LinearGradientBrush(new Rectangle(x + 4, y + 3, 13, 7), Color.FromArgb(130, 255, 255, 255), Color.FromArgb(0, 255, 255, 255), 90f))
-                graphics.FillEllipse(glint, x + 4, y + 3, 13, 7);
-            using (var reflection = new Pen(Color.FromArgb(72, 245, 252, 255), 1f)) graphics.DrawArc(reflection, x + 5, y + 6, 17, 17, 35, 55);
+            using (var rim = new Pen(Color.FromArgb(145, 228, 239, 246), 1f)) graphics.DrawEllipse(rim, x + 1, y + 1, 19, 19);
+            graphics.DrawImage(icon, new Rectangle(x + 5, y + 5, 12, 12));
+            using (var glint = new LinearGradientBrush(new Rectangle(x + 3, y + 2, 11, 6), Color.FromArgb(130, 255, 255, 255), Color.FromArgb(0, 255, 255, 255), 90f))
+                graphics.FillEllipse(glint, x + 3, y + 2, 11, 6);
+            using (var reflection = new Pen(Color.FromArgb(72, 245, 252, 255), 1f)) graphics.DrawArc(reflection, x + 4, y + 5, 14, 14, 35, 55);
             graphics.SmoothingMode = smoothing;
             graphics.InterpolationMode = interpolation;
             using (var font = new Font("Malgun Gothic", 7f, FontStyle.Bold))
             using (var brush = new SolidBrush(Color.FromArgb(237, 244, 247)))
-                graphics.DrawString(badge.Name, font, brush, x + 30, y + 5);
+                graphics.DrawString(badge.Name, font, brush, x + 26, y + 3);
         }
     }
 
     internal sealed class PokedexCard : Control
     {
-        private static readonly string[] regionNames = { "", "관동", "성도", "호연", "신오" };
+        private static readonly string[] regionNames = { "", "관동", "성도", "호연", "신오", "하나" };
         public readonly string Key;
         private readonly int number;
         private readonly string pokemonName;
@@ -1593,7 +1925,7 @@ namespace PokechiDesktop
                 e.Graphics.DrawString(discovered ? pokemonName : "미발견", nameFont, nameBrush, new RectangleF(88, 39, Width - 102, 25),
                     nameFormat);
             if (discovered)
-                for (int i = 0; i < types.Length; i++) PokemonTypeDisplay.DrawBadge(e.Graphics, types[i], 88 + i * 76, 60);
+                for (int i = 0; i < types.Length; i++) PokemonTypeDisplay.DrawBadge(e.Graphics, types[i], 88 + i * 70, 60);
             using (var stageFont = new Font("Malgun Gothic", 7.5f, FontStyle.Bold))
             using (var stageBrush = new SolidBrush(discovered ? Color.FromArgb(255, 213, 69) : Color.FromArgb(66, 76, 98)))
                 e.Graphics.DrawString(shiny ? (showingShiny ? "이로치 모습" : "일반 모습") : discovered ? "등록 완료" : "미등록", stageFont, stageBrush, 89, 89);

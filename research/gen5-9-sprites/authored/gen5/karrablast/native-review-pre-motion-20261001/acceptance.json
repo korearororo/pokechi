@@ -1,0 +1,31 @@
+{
+  "identifier": "karrablast",
+  "status": "accepted-for-generation-integration",
+  "reviewer": "Codex",
+  "reviewedAt": "2026-10-01",
+  "files": {
+    "normal_idle": {
+      "path": "authored/gen5/karrablast/native-review/normal_idle.gif",
+      "sha256": "a05eb1b4171c36c1233e96351cb88496efa0af0d0648b1acb11de5c922640f40"
+    },
+    "normal_walk": {
+      "path": "authored/gen5/karrablast/native-review/normal_walk.gif",
+      "sha256": "ba48522e26de76adfb571854429f0ab3ddbe578b27d118b7b616695602658fd4"
+    },
+    "shiny_idle": {
+      "path": "authored/gen5/karrablast/native-review/shiny_idle.gif",
+      "sha256": "64b66c828a47eb69306843b04a398d327fa09cf1296fcdfe8a4ea17176e1ca7e"
+    },
+    "shiny_walk": {
+      "path": "authored/gen5/karrablast/native-review/shiny_walk.gif",
+      "sha256": "3bd89fb96bc3803fa3c0592c014979ab12c5b1ad5c20d9586fc002fd8399f7ba"
+    }
+  },
+  "checks": [
+    "all 20 decoded frames inspected in chat at 50px and 140px enlargement",
+    "normal and shiny first-frame palette compared with archived battle reference",
+    "front idle and right-facing walk with distinct source poses",
+    "50px canvas, alpha, bounds, timing and loop verified without opening an app window"
+  ],
+  "scope": "Research prepared integration only. Shiny colors are an archived approximate recolor; redistribution rights and final in-app review remain unresolved."
+}

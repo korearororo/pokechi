@@ -6,8 +6,8 @@
 
 ## 현재 제품 범위
 
-- Pokechi Desktop 2.1.0은 Windows용 독립 WinForms 앱이다. VS Code 확장이나 Electron 프로젝트가 아니다.
-- 현재 앱에 연결된 도감은 1~4세대, 554개 모습(전국도감 번호 493종)이다. 페어리 아르세우스 모습이 추가되었다. 5~9세대 자료는 `research/gen5-9-sprites/`에 수집했지만 앱과 설치 파일에는 아직 연결되지 않았다.
+- Pokechi Desktop 2.2.0은 Windows용 독립 WinForms 앱이다. VS Code 확장이나 Electron 프로젝트가 아니다.
+- 현재 로컬 앱에 연결된 도감은 1~5세대, 730개 모습(전국도감 번호 649종)이다. 5세대 176모습/704GIF가 `assets/pokemon/gen5/`에 연결되어 있다. 6~9세대 자료는 `research/gen5-9-sprites/`에 수집했지만 앱에는 아직 연결되지 않았다. 5세대 자산의 외부 재배포 권리는 미확인이다.
 - 전역 키보드 훅은 타이핑 키의 횟수만 센다. 문자 내용·키 이름·입력 대상 앱을 기록하거나 전송하는 기능을 추가하지 않는다.
 - 포켓몬 선택은 미발견 모습 우선, 미진화체/단일 진화 포켓몬 → 1차 진화체 → 최종 진화체 순서다. 일반 후보와 희귀 후보가 함께 남아 있을 때 희귀 그룹 확률은 2%, 새 알의 이로치 확률은 1/128이다. 변경 요청이 없다면 이 규칙을 유지한다.
 
@@ -16,7 +16,7 @@
 - `Pokechi.cs`: 앱 진입점, 저장 상태, 키보드 훅, 펫 창, 도감 창, 파티클과 UI.
 - `PokemonCatalog.cs`: 종·진화 데이터 로딩, 스프라이트 경로, 뽑기와 이로치 확률.
 - `assets/pokemon-data.js`, `assets/pokemon-evolutions.js`, `assets/pokemon-names-ko.csv`: 현재 도감 데이터. 데이터 형식은 `PokemonCatalog`의 파서에 의존한다.
-- `assets/pokemon/`: 실제 앱에서 사용하는 1~4세대 일반/이로치 대기·걷기 GIF. `assets/generation-themes/`는 카드 테마 이미지.
+- `assets/pokemon/`: 실제 앱에서 사용하는 1~5세대 일반/이로치 대기·걷기 GIF. 5세대 카탈로그는 `assets/pokemon-gen5-data.csv`와 `assets/pokemon-gen5-paths.csv`를 읽는다. `assets/generation-themes/`는 카드 테마 이미지.
 - `Installer.cs`: 사용자별 Windows 설치/제거 프로그램.
 - `build.ps1`, `run.ps1`: 빌드·실행 진입점. `run.ps1`은 `dist/Pokechi.exe`가 이미 있으면 다시 빌드하지 않는다.
 - `tests/CatalogTests.cs`: 도감, 확률, 저장 호환성, 도감 UI 등의 회귀 테스트.
@@ -52,6 +52,6 @@ WinForms UI 테스트가 포함되어 있으므로 Windows 데스크톱 세션�
 ## 2026-09-29 진행 상태
 
 - 로컬 위치 D:\Projects\pokechi, 브랜치 codex/roadmap-ui-first. ROADMAP.md의 최신 순서를 따른다: 아이콘 → 자동 리롤 → 5~9세대 자산 → 앱 연결. 전설·환상 전용 연출 제외.
-- 2.1.0 조작 버튼 및 자동 리롤 구현. tests/run.ps1로 기존 회귀 및 자동 리롤19검사를 실행한다. 새 저장 필드 autoReroll/autoRerollPending, 구버전 기본 OFF.
+- 2.2.0 조작 버튼·자동 리롤·5세대 로컬 앱 연결 구현. tests/run.ps1로 기존 회귀, 자동 리롤 및 5세대 카탈로그 검사를 실행한다. 새 저장 필드 autoReroll/autoRerollPending, 구버전 기본 OFF.
 - 실제 격리 UI 검증 완료 범위와 남은 배율 검증은 ROADMAP.md 기록 참조. tools/PetUiPreview.cs는 별도 diagnostics 저장과 키보드 훅 없는 검증 창이다.
-- 추가 모습은 사용자 확정으로 지속되는 성별·지역·계절 등 포함, 전투 일시 변신 제외. research/gen5-9-sprites/FORM_SCOPE.md 우선. 5세대176모습은 제작 목록이며 완성된 앱 자산이 아니다.
+- 추가 모습은 사용자 확정으로 지속되는 성별·지역·계절 등 포함, 전투 일시 변신 제외. research/gen5-9-sprites/FORM_SCOPE.md 우선. 5세대176모습은 로컬 앱 자산으로 반영됐지만 전체 미술 검수·외부 배포 권리 승인은 남아 있다.

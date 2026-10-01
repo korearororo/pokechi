@@ -1,0 +1,105 @@
+{
+  "identifier": "amoonguss",
+  "source": "Pokemon Showdown Gen 5 animated battle references",
+  "method": "nearest-neighbor sampling plus authored integer-pixel stride and direction; manual review pending",
+  "productionReady": false,
+  "approved": false,
+  "outputs": {
+    "normal_idle": {
+      "file": "authored/gen5/amoonguss/native-draft/normal_idle.gif",
+      "sha256": "5e4f1e44825f6aec53541e52927f57d7085fbf40f3694ce7249fe1f8b7b7f7e3",
+      "size": [
+        50,
+        50
+      ],
+      "sourceFrames": 4,
+      "durationMs": 600,
+      "durationsMs": [
+        150,
+        150,
+        150,
+        150
+      ],
+      "referenceSha256": "6403adbb7f3258c6ff275c48787b216ad076e7c343f79c18eb3b9e778f5c7c1c",
+      "referenceFrames": [
+        0,
+        10,
+        19,
+        29
+      ],
+      "mirror": false
+    },
+    "normal_walk": {
+      "file": "authored/gen5/amoonguss/native-draft/normal_walk.gif",
+      "sha256": "4bddfa83cd4242bd9128785e6c4ad51087788957a5b34cd7d8fd5d6ec74d6a65",
+      "size": [
+        50,
+        50
+      ],
+      "sourceFrames": 4,
+      "durationMs": 600,
+      "durationsMs": [
+        150,
+        150,
+        150,
+        150
+      ],
+      "referenceSha256": "6403adbb7f3258c6ff275c48787b216ad076e7c343f79c18eb3b9e778f5c7c1c",
+      "referenceFrames": [
+        5,
+        14,
+        24,
+        34
+      ],
+      "mirror": false
+    },
+    "shiny_idle": {
+      "file": "authored/gen5/amoonguss/native-draft/shiny_idle.gif",
+      "sha256": "532869ee531ccf2a5d7c7b503d3ad0cce507f46ef4ffc246bd443b320615d54b",
+      "size": [
+        50,
+        50
+      ],
+      "sourceFrames": 4,
+      "durationMs": 600,
+      "durationsMs": [
+        150,
+        150,
+        150,
+        150
+      ],
+      "referenceSha256": "3c660023e9fd66a7ada07c1a6483c4aa4303b1c8274743f31a4ba3c455a71604",
+      "referenceFrames": [
+        0,
+        10,
+        19,
+        29
+      ],
+      "mirror": false
+    },
+    "shiny_walk": {
+      "file": "authored/gen5/amoonguss/native-draft/shiny_walk.gif",
+      "sha256": "687d4f9b6287da758a11a5f3d5d6f731e47878dc4840a210acf0cc194587a1df",
+      "size": [
+        50,
+        50
+      ],
+      "sourceFrames": 4,
+      "durationMs": 600,
+      "durationsMs": [
+        150,
+        150,
+        150,
+        150
+      ],
+      "referenceSha256": "3c660023e9fd66a7ada07c1a6483c4aa4303b1c8274743f31a4ba3c455a71604",
+      "referenceFrames": [
+        5,
+        14,
+        24,
+        34
+      ],
+      "mirror": false
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "identifier": "simisear",
+  "status": "accepted-for-generation-integration",
+  "reviewer": "Codex",
+  "reviewedAt": "2026-10-01",
+  "files": {
+    "normal_idle": {
+      "path": "authored/gen5/simisear/native-review/normal_idle.gif",
+      "sha256": "c07db724a40dec63848e6e7dea8707fefc0609daeb25f960b362766470d2838e"
+    },
+    "normal_walk": {
+      "path": "authored/gen5/simisear/native-review/normal_walk.gif",
+      "sha256": "160727c0a3774b7a8c8790430018c6595c8adbcf656c371691aed1ee87422300"
+    },
+    "shiny_idle": {
+      "path": "authored/gen5/simisear/native-review/shiny_idle.gif",
+      "sha256": "9cae60f5695b74c30a8fa7409a61802b58f5d2b7d049d044b3158319e93f0f87"
+    },
+    "shiny_walk": {
+      "path": "authored/gen5/simisear/native-review/shiny_walk.gif",
+      "sha256": "4c8e421eeec0115158efe6cf2a0fcb58b07bdc96b4b64ff88056339a9bfe798b"
+    }
+  },
+  "checks": [
+    "all 16 normal/shiny idle/walk frames inspected inline at 50px and enlarged nearest-neighbor scale",
+    "source form and shiny palette compared against archived form-correct animated reference",
+    "four states, distinct motion, binary transparency, common 50px canvas, bounds, timing and hashes checked without GUI"
+  ],
+  "scope": "Research prepared integration only. Existing battle animation is pixel-sampled and stride/direction edited in code, not a wholly hand-drawn sprite. Redistribution rights and actual app playback remain unresolved."
+}

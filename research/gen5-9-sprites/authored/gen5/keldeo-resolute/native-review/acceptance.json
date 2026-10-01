@@ -1,0 +1,30 @@
+{
+  "identifier": "keldeo-resolute",
+  "status": "accepted-for-generation-integration",
+  "reviewer": "Codex",
+  "reviewedAt": "2026-10-01",
+  "files": {
+    "normal_idle": {
+      "path": "authored/gen5/keldeo-resolute/native-review/normal_idle.gif",
+      "sha256": "ed8b98b818c2a8258f3a5a3adc27563d7eb2550f9e0e67633b4e6948e3ec9002"
+    },
+    "normal_walk": {
+      "path": "authored/gen5/keldeo-resolute/native-review/normal_walk.gif",
+      "sha256": "9163c6bcf018573b3122e5f1892c45cbc275734cdc898353241ffe48c45e0a2d"
+    },
+    "shiny_idle": {
+      "path": "authored/gen5/keldeo-resolute/native-review/shiny_idle.gif",
+      "sha256": "50b3cd9caa12498aced9a6e7938875f848a081d0a50fad7e40a838312bbd8585"
+    },
+    "shiny_walk": {
+      "path": "authored/gen5/keldeo-resolute/native-review/shiny_walk.gif",
+      "sha256": "a725a6d95f13f97625585c005749eae94658c6e51b67c890672e38793a7aadde"
+    }
+  },
+  "checks": [
+    "all 16 normal/shiny idle/walk frames inspected inline at 50px and enlarged nearest-neighbor scale",
+    "source form and shiny palette compared against archived form-correct animated reference",
+    "four states, distinct motion, binary transparency, common 50px canvas, bounds, timing and hashes checked without GUI"
+  ],
+  "scope": "Research prepared integration only. Existing battle animation is pixel-sampled and stride/direction edited in code, not a wholly hand-drawn sprite. Redistribution rights and actual app playback remain unresolved."
+}

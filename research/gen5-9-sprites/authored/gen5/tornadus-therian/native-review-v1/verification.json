@@ -1,0 +1,119 @@
+{
+  "identifier": "tornadus-therian",
+  "structuralChecksPassed": true,
+  "animations": {
+    "normal_idle": {
+      "sha256": "531423460f6e18002a63a67292caef15ce04efc1dc16845ccd77b7ea9b8d3e77",
+      "frames": 3,
+      "distinctCroppedPoses": 2,
+      "bounds": [
+        [
+          8,
+          4,
+          42,
+          48
+        ],
+        [
+          8,
+          4,
+          42,
+          48
+        ],
+        [
+          8,
+          4,
+          42,
+          48
+        ]
+      ]
+    },
+    "normal_walk": {
+      "sha256": "c3a70882b69ec50c6ab51634d0ddbf77f8d1e3f6184e8e3791b2e218988e738d",
+      "frames": 4,
+      "distinctCroppedPoses": 3,
+      "bounds": [
+        [
+          14,
+          22,
+          33,
+          48
+        ],
+        [
+          5,
+          20,
+          48,
+          47
+        ],
+        [
+          16,
+          22,
+          35,
+          48
+        ],
+        [
+          14,
+          23,
+          34,
+          49
+        ]
+      ]
+    },
+    "shiny_idle": {
+      "sha256": "92b33536a3880689980db29f0c5c1cafa40cb9635ff9fb8cd22373de117b7d76",
+      "frames": 3,
+      "distinctCroppedPoses": 2,
+      "bounds": [
+        [
+          8,
+          4,
+          42,
+          48
+        ],
+        [
+          8,
+          4,
+          42,
+          48
+        ],
+        [
+          8,
+          4,
+          42,
+          48
+        ]
+      ]
+    },
+    "shiny_walk": {
+      "sha256": "b4b306e79b38395014aed18b33074430ff504e8551f24d341b7d968e2beace7b",
+      "frames": 4,
+      "distinctCroppedPoses": 3,
+      "bounds": [
+        [
+          14,
+          22,
+          33,
+          48
+        ],
+        [
+          5,
+          20,
+          48,
+          47
+        ],
+        [
+          16,
+          22,
+          35,
+          48
+        ],
+        [
+          14,
+          23,
+          34,
+          49
+        ]
+      ]
+    }
+  },
+  "matchingReviewRecord": "accepted-for-generation-integration"
+}

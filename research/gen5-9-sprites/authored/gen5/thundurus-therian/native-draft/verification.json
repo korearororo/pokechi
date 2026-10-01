@@ -1,0 +1,130 @@
+{
+  "identifier": "thundurus-therian",
+  "structuralChecksPassed": true,
+  "animations": {
+    "normal_idle": {
+      "sha256": "4feec37177380725a15c7b04bc7dd4e0fc0e931e7e085c8945ed4c87ea7954ca",
+      "frames": 4,
+      "distinctCroppedPoses": 4,
+      "bounds": [
+        [
+          5,
+          15,
+          46,
+          48
+        ],
+        [
+          4,
+          12,
+          46,
+          46
+        ],
+        [
+          3,
+          14,
+          45,
+          47
+        ],
+        [
+          5,
+          14,
+          47,
+          47
+        ]
+      ]
+    },
+    "normal_walk": {
+      "sha256": "c28cb5a03ddd070b516848b3e5e6db199ca639662ecd7fa7bc273384b463fefa",
+      "frames": 4,
+      "distinctCroppedPoses": 4,
+      "bounds": [
+        [
+          6,
+          8,
+          47,
+          41
+        ],
+        [
+          6,
+          10,
+          47,
+          42
+        ],
+        [
+          8,
+          10,
+          49,
+          42
+        ],
+        [
+          4,
+          10,
+          48,
+          49
+        ]
+      ]
+    },
+    "shiny_idle": {
+      "sha256": "62f7b5b13b361e172b4a9ac274a98af555c03a02df5245268ba7716cca534546",
+      "frames": 4,
+      "distinctCroppedPoses": 4,
+      "bounds": [
+        [
+          5,
+          15,
+          46,
+          48
+        ],
+        [
+          4,
+          12,
+          46,
+          46
+        ],
+        [
+          3,
+          14,
+          45,
+          47
+        ],
+        [
+          5,
+          14,
+          47,
+          47
+        ]
+      ]
+    },
+    "shiny_walk": {
+      "sha256": "3f33fd06a4090e2c2020f52a0823c5ede39ebf97b55b162f279adde9e60fd339",
+      "frames": 4,
+      "distinctCroppedPoses": 4,
+      "bounds": [
+        [
+          6,
+          8,
+          47,
+          41
+        ],
+        [
+          6,
+          10,
+          47,
+          42
+        ],
+        [
+          8,
+          10,
+          49,
+          42
+        ],
+        [
+          4,
+          10,
+          48,
+          49
+        ]
+      ]
+    }
+  }
+}

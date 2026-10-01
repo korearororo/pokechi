@@ -1,0 +1,30 @@
+{
+  "identifier": "shelmet",
+  "status": "accepted-for-generation-integration",
+  "reviewer": "Codex",
+  "reviewedAt": "2026-10-01",
+  "files": {
+    "normal_idle": {
+      "path": "authored/gen5/shelmet/native-review/normal_idle.gif",
+      "sha256": "e4209a419d03284ed4be9b4d918e6daa795b0ca101a04f06a52e9479254d20f4"
+    },
+    "normal_walk": {
+      "path": "authored/gen5/shelmet/native-review/normal_walk.gif",
+      "sha256": "c6e5da6697e6a6b225144e80c2d2b3e81a15033de0a7659f7d0b29628d0591c4"
+    },
+    "shiny_idle": {
+      "path": "authored/gen5/shelmet/native-review/shiny_idle.gif",
+      "sha256": "dc53d45d8b41ac011ef33c329a0e3ae57d2314e0828e985066b911a626c1b0d3"
+    },
+    "shiny_walk": {
+      "path": "authored/gen5/shelmet/native-review/shiny_walk.gif",
+      "sha256": "16eb83c0f10dc338c6b1ddf3ba1544f3827afaca641ebfa050d703fecc5887a9"
+    }
+  },
+  "checks": [
+    "all 16 normal/shiny idle/walk frames inspected inline at 50px and enlarged nearest-neighbor scale",
+    "source form and shiny palette compared against archived form-correct animated reference",
+    "four states, distinct motion, binary transparency, common 50px canvas, bounds, timing and hashes checked without GUI"
+  ],
+  "scope": "Research prepared integration only. Existing battle animation is pixel-sampled and stride/direction edited in code, not a wholly hand-drawn sprite. Redistribution rights and actual app playback remain unresolved."
+}

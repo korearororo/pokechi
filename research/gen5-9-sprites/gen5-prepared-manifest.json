@@ -1,12 +1,12 @@
 {
   "note": "Research exports only. Authored approvals are hash-bound; generation-wide review and app integration remain incomplete.",
   "directions": {
-    "idle": "front (PMD row0)",
-    "walk": "right (PMD row2), explicit readability overrides in gen5-direction-overrides.json"
+    "idle": "PMD front (row0); authored appearances follow their REVIEW.md",
+    "walk": "PMD right (row2 or explicit override); authored appearances follow their REVIEW.md, with frontal floating for Frillish"
   },
-  "exported": 165,
-  "authoredApproved": 8,
-  "incomplete": 11,
+  "exported": 176,
+  "authoredApproved": 19,
+  "incomplete": 0,
   "entries": [
     {
       "identifier": "victini",
@@ -1558,7 +1558,77 @@
     },
     {
       "identifier": "simisear",
-      "status": "incomplete-source",
+      "number": 514,
+      "status": "exported-for-review",
+      "sourceType": "authored-approved",
+      "acceptance": "authored/gen5/simisear/native-review/acceptance.json",
+      "outputs": {
+        "normal_idle": {
+          "file": "prepared/gen5/simisear/normal_idle.gif",
+          "sha256": "c07db724a40dec63848e6e7dea8707fefc0609daeb25f960b362766470d2838e",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 600,
+          "durationsMs": [
+            150,
+            150,
+            150,
+            150
+          ]
+        },
+        "normal_walk": {
+          "file": "prepared/gen5/simisear/normal_walk.gif",
+          "sha256": "bebc9031031020c599555a8258f9d05eeb524a8270bd7e9e1b21445ae6162f63",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 600,
+          "durationsMs": [
+            150,
+            150,
+            150,
+            150
+          ]
+        },
+        "shiny_idle": {
+          "file": "prepared/gen5/simisear/shiny_idle.gif",
+          "sha256": "9cae60f5695b74c30a8fa7409a61802b58f5d2b7d049d044b3158319e93f0f87",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 600,
+          "durationsMs": [
+            150,
+            150,
+            150,
+            150
+          ]
+        },
+        "shiny_walk": {
+          "file": "prepared/gen5/simisear/shiny_walk.gif",
+          "sha256": "d368e826d390de71429dce3356cf7144442e3ae58ece62d4251fb01f7439d037",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 600,
+          "durationsMs": [
+            150,
+            150,
+            150,
+            150
+          ]
+        }
+      },
+      "visualReview": "approved-authored-hashes",
       "productionReady": false
     },
     {
@@ -2270,7 +2340,77 @@
     },
     {
       "identifier": "zebstrika",
-      "status": "incomplete-source",
+      "number": 523,
+      "status": "exported-for-review",
+      "sourceType": "authored-approved",
+      "acceptance": "authored/gen5/zebstrika/native-review/acceptance.json",
+      "outputs": {
+        "normal_idle": {
+          "file": "prepared/gen5/zebstrika/normal_idle.gif",
+          "sha256": "f476b541ea7359e6221a791e10cad34ab4a61e4a4faf1500270aa2d7bd76cbdc",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 1000,
+          "durationsMs": [
+            250,
+            250,
+            250,
+            250
+          ]
+        },
+        "normal_walk": {
+          "file": "prepared/gen5/zebstrika/normal_walk.gif",
+          "sha256": "ee95a06f9aa02dfb8df9b10dda3f7821aeeb4199355545075007e0fd95df5a28",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 480,
+          "durationsMs": [
+            120,
+            120,
+            120,
+            120
+          ]
+        },
+        "shiny_idle": {
+          "file": "prepared/gen5/zebstrika/shiny_idle.gif",
+          "sha256": "2ef2750127c6c4b53fc827673210eb8882998944214d3d8b71c2582fe7481562",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 1000,
+          "durationsMs": [
+            250,
+            250,
+            250,
+            250
+          ]
+        },
+        "shiny_walk": {
+          "file": "prepared/gen5/zebstrika/shiny_walk.gif",
+          "sha256": "99231cc6e0d4bb7ab54c2f67725e92e9d23727d901f8bacaf8aa46a3528874ce",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 480,
+          "durationsMs": [
+            120,
+            120,
+            120,
+            120
+          ]
+        }
+      },
+      "visualReview": "approved-authored-hashes",
       "productionReady": false
     },
     {
@@ -8023,7 +8163,85 @@
     },
     {
       "identifier": "karrablast",
-      "status": "incomplete-source",
+      "number": 588,
+      "status": "exported-for-review",
+      "sourceType": "authored-approved",
+      "acceptance": "authored/gen5/karrablast/native-review/acceptance.json",
+      "outputs": {
+        "normal_idle": {
+          "file": "prepared/gen5/karrablast/normal_idle.gif",
+          "sha256": "cfbcc8869217e7ed9f36f455fbe7477248a2f4dc53848068e6e58bd20896071f",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 6,
+          "durationMs": 820,
+          "durationsMs": [
+            670,
+            10,
+            20,
+            70,
+            30,
+            20
+          ],
+          "parentSha256": "a05eb1b4171c36c1233e96351cb88496efa0af0d0648b1acb11de5c922640f40"
+        },
+        "normal_walk": {
+          "file": "prepared/gen5/karrablast/normal_walk.gif",
+          "sha256": "deccf94410599c8e5631bc8cb1303b5f9c1a146241acb0ce36b6fd337cb35366",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 470,
+          "durationsMs": [
+            100,
+            130,
+            100,
+            140
+          ],
+          "parentSha256": "ba48522e26de76adfb571854429f0ab3ddbe578b27d118b7b616695602658fd4"
+        },
+        "shiny_idle": {
+          "file": "prepared/gen5/karrablast/shiny_idle.gif",
+          "sha256": "f679418ac73ee22014bded08a34ea243fd35659be2165926d9c852bf6a560ba8",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 6,
+          "durationMs": 820,
+          "durationsMs": [
+            670,
+            10,
+            20,
+            70,
+            30,
+            20
+          ],
+          "parentSha256": "64b66c828a47eb69306843b04a398d327fa09cf1296fcdfe8a4ea17176e1ca7e"
+        },
+        "shiny_walk": {
+          "file": "prepared/gen5/karrablast/shiny_walk.gif",
+          "sha256": "420044559d1546fd9331ed300a737cf427132ee1862cacf9fa9d9664a9dabe54",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 470,
+          "durationsMs": [
+            100,
+            130,
+            100,
+            140
+          ],
+          "parentSha256": "3bd89fb96bc3803fa3c0592c014979ab12c5b1ad5c20d9586fc002fd8399f7ba"
+        }
+      },
+      "visualReview": "reviewed-local-motion-repair-2026-10-01",
       "productionReady": false
     },
     {
@@ -8178,17 +8396,227 @@
     },
     {
       "identifier": "amoonguss",
-      "status": "incomplete-source",
+      "number": 591,
+      "status": "exported-for-review",
+      "sourceType": "authored-approved",
+      "acceptance": "authored/gen5/amoonguss/native-review/acceptance.json",
+      "outputs": {
+        "normal_idle": {
+          "file": "prepared/gen5/amoonguss/normal_idle.gif",
+          "sha256": "5e4f1e44825f6aec53541e52927f57d7085fbf40f3694ce7249fe1f8b7b7f7e3",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 600,
+          "durationsMs": [
+            150,
+            150,
+            150,
+            150
+          ]
+        },
+        "normal_walk": {
+          "file": "prepared/gen5/amoonguss/normal_walk.gif",
+          "sha256": "fd4fad73a90669294ae619aa6fb41db633aac5c7aa11fcb65efdd1020e21bd16",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 600,
+          "durationsMs": [
+            150,
+            150,
+            150,
+            150
+          ]
+        },
+        "shiny_idle": {
+          "file": "prepared/gen5/amoonguss/shiny_idle.gif",
+          "sha256": "532869ee531ccf2a5d7c7b503d3ad0cce507f46ef4ffc246bd443b320615d54b",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 600,
+          "durationsMs": [
+            150,
+            150,
+            150,
+            150
+          ]
+        },
+        "shiny_walk": {
+          "file": "prepared/gen5/amoonguss/shiny_walk.gif",
+          "sha256": "0761c2317f4e18e95d4f93f00a9f171dd3df44522cffe1f0ab891a04f5e2ede3",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 600,
+          "durationsMs": [
+            150,
+            150,
+            150,
+            150
+          ]
+        }
+      },
+      "visualReview": "reviewed-local-motion-repair-2026-10-01",
       "productionReady": false
     },
     {
       "identifier": "frillish-male",
-      "status": "incomplete-source",
+      "number": 592,
+      "status": "exported-for-review",
+      "sourceType": "authored-approved",
+      "acceptance": "authored/gen5/frillish-male/native-review/acceptance.json",
+      "outputs": {
+        "normal_idle": {
+          "file": "prepared/gen5/frillish-male/normal_idle.gif",
+          "sha256": "b8b73f1708b3bc6f5416de9e61742a64b2601cbd6fdf6025d7b2d171f461ef45",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 600,
+          "durationsMs": [
+            150,
+            150,
+            150,
+            150
+          ]
+        },
+        "normal_walk": {
+          "file": "prepared/gen5/frillish-male/normal_walk.gif",
+          "sha256": "f445057a33890360fa417fc4a14601fc3b4545a2dfe469a07bca6e8fa42f9af7",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 600,
+          "durationsMs": [
+            150,
+            150,
+            150,
+            150
+          ]
+        },
+        "shiny_idle": {
+          "file": "prepared/gen5/frillish-male/shiny_idle.gif",
+          "sha256": "651e0005b39aee63b9136a5a4c83d9f68fc4fd36185d8da6ae374b3775c480c0",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 600,
+          "durationsMs": [
+            150,
+            150,
+            150,
+            150
+          ]
+        },
+        "shiny_walk": {
+          "file": "prepared/gen5/frillish-male/shiny_walk.gif",
+          "sha256": "ff91aa3da58586b1d1b8ce32ff6f72792c029ebbda5ad241033ed6cb46e8e25c",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 600,
+          "durationsMs": [
+            150,
+            150,
+            150,
+            150
+          ]
+        }
+      },
+      "visualReview": "approved-authored-hashes",
       "productionReady": false
     },
     {
       "identifier": "frillish-female",
-      "status": "incomplete-source",
+      "number": 592,
+      "status": "exported-for-review",
+      "sourceType": "authored-approved",
+      "acceptance": "authored/gen5/frillish-female/native-review/acceptance.json",
+      "outputs": {
+        "normal_idle": {
+          "file": "prepared/gen5/frillish-female/normal_idle.gif",
+          "sha256": "f21a6dde9461b4b8740758dc3586cb678218790c588340126cc8678f54f06de3",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 600,
+          "durationsMs": [
+            150,
+            150,
+            150,
+            150
+          ]
+        },
+        "normal_walk": {
+          "file": "prepared/gen5/frillish-female/normal_walk.gif",
+          "sha256": "340e4f04627697530cb8fef1fc299bbbb2414859d1f654bead4a8409cf5bb1e9",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 600,
+          "durationsMs": [
+            150,
+            150,
+            150,
+            150
+          ]
+        },
+        "shiny_idle": {
+          "file": "prepared/gen5/frillish-female/shiny_idle.gif",
+          "sha256": "4ffdab6d533d5a2a9733263927a26ac9fd7f60c4e055f2e6fa337a992cdb841d",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 600,
+          "durationsMs": [
+            150,
+            150,
+            150,
+            150
+          ]
+        },
+        "shiny_walk": {
+          "file": "prepared/gen5/frillish-female/shiny_walk.gif",
+          "sha256": "3d67db0a76556c53e5c9d4622812841e65b903840020b29bd6dbd52c3597c5ad",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 600,
+          "durationsMs": [
+            150,
+            150,
+            150,
+            150
+          ]
+        }
+      },
+      "visualReview": "approved-authored-hashes",
       "productionReady": false
     },
     {
@@ -10257,7 +10685,77 @@
     },
     {
       "identifier": "shelmet",
-      "status": "incomplete-source",
+      "number": 616,
+      "status": "exported-for-review",
+      "sourceType": "authored-approved",
+      "acceptance": "authored/gen5/shelmet/native-review/acceptance.json",
+      "outputs": {
+        "normal_idle": {
+          "file": "prepared/gen5/shelmet/normal_idle.gif",
+          "sha256": "9db87aa91508dbb91560afbffa68555b96e994d97b78dd98fc5dbfa51d90e4b0",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 600,
+          "durationsMs": [
+            150,
+            150,
+            150,
+            150
+          ]
+        },
+        "normal_walk": {
+          "file": "prepared/gen5/shelmet/normal_walk.gif",
+          "sha256": "f313458ccf193db84fa384ed8c8a0c568f0a08e9a3b58b25510826dff5f1c9bc",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 600,
+          "durationsMs": [
+            150,
+            150,
+            150,
+            150
+          ]
+        },
+        "shiny_idle": {
+          "file": "prepared/gen5/shelmet/shiny_idle.gif",
+          "sha256": "c4a279f61689e20bbdc10b0a49ec7dde3c0b572da455a72d50e3aedc468ed098",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 600,
+          "durationsMs": [
+            150,
+            150,
+            150,
+            150
+          ]
+        },
+        "shiny_walk": {
+          "file": "prepared/gen5/shelmet/shiny_walk.gif",
+          "sha256": "3fbf2ddcad7a7219aa6dd04a014efc1e93663ab704a4e69153cb58278f7f9b75",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 600,
+          "durationsMs": [
+            150,
+            150,
+            150,
+            150
+          ]
+        }
+      },
+      "visualReview": "approved-authored-hashes",
       "productionReady": false
     },
     {
@@ -10336,7 +10834,71 @@
     },
     {
       "identifier": "stunfisk",
-      "status": "incomplete-source",
+      "number": 618,
+      "status": "exported-for-review",
+      "sourceType": "authored-approved",
+      "acceptance": "authored/gen5/stunfisk/native-review/acceptance.json",
+      "outputs": {
+        "normal_idle": {
+          "file": "prepared/gen5/stunfisk/normal_idle.gif",
+          "sha256": "f5f801a6321c47f067a74ccb03ad3f54f4d0a9d435c18d2de6dbfa71e9a87cfe",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "durationsMs": [
+            1000
+          ]
+        },
+        "normal_walk": {
+          "file": "prepared/gen5/stunfisk/normal_walk.gif",
+          "sha256": "35a0b17ddfd9d68423b391f3d497caeff8a940a7a4a8cc2975b27fe6273131e3",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 480,
+          "durationsMs": [
+            120,
+            120,
+            120,
+            120
+          ]
+        },
+        "shiny_idle": {
+          "file": "prepared/gen5/stunfisk/shiny_idle.gif",
+          "sha256": "f4f342ce4441b6e62d78eb70ca4e751b843f874fea0a9d11a202339aed9ce543",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "durationsMs": [
+            1000
+          ]
+        },
+        "shiny_walk": {
+          "file": "prepared/gen5/stunfisk/shiny_walk.gif",
+          "sha256": "e985aeaad457ca4dd2e5a58b4d7c05dc05cfd5076e3be0dfff9e0d1f7c7c5d7d",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 480,
+          "durationsMs": [
+            120,
+            120,
+            120,
+            120
+          ]
+        }
+      },
+      "visualReview": "approved-authored-hashes",
       "productionReady": false
     },
     {
@@ -12172,7 +12734,77 @@
     },
     {
       "identifier": "tornadus-therian",
-      "status": "incomplete-source",
+      "number": 641,
+      "status": "exported-for-review",
+      "sourceType": "authored-approved",
+      "acceptance": "authored/gen5/tornadus-therian/native-review/acceptance.json",
+      "outputs": {
+        "normal_idle": {
+          "file": "prepared/gen5/tornadus-therian/normal_idle.gif",
+          "sha256": "218f8b9cb7f4fb062845bcd27404fe71c5b681ddd8bdefc61bd7011ee2445a33",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 600,
+          "durationsMs": [
+            150,
+            150,
+            150,
+            150
+          ]
+        },
+        "normal_walk": {
+          "file": "prepared/gen5/tornadus-therian/normal_walk.gif",
+          "sha256": "de2f31b841886bae1653c8958621051c8a645245fb5e720b3b5d76593ab377a3",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 600,
+          "durationsMs": [
+            150,
+            150,
+            150,
+            150
+          ]
+        },
+        "shiny_idle": {
+          "file": "prepared/gen5/tornadus-therian/shiny_idle.gif",
+          "sha256": "9161992fb2440922abfb84d900b00e8e2d46ed411c87d605999260767e062553",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 600,
+          "durationsMs": [
+            150,
+            150,
+            150,
+            150
+          ]
+        },
+        "shiny_walk": {
+          "file": "prepared/gen5/tornadus-therian/shiny_walk.gif",
+          "sha256": "1369d288074346ec3156a3800a880596f52b6e4ab7ae7305ab3632af3c9a9653",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 600,
+          "durationsMs": [
+            150,
+            150,
+            150,
+            150
+          ]
+        }
+      },
+      "visualReview": "approved-authored-hashes",
       "productionReady": false
     },
     {
@@ -12271,7 +12903,77 @@
     },
     {
       "identifier": "thundurus-therian",
-      "status": "incomplete-source",
+      "number": 642,
+      "status": "exported-for-review",
+      "sourceType": "authored-approved",
+      "acceptance": "authored/gen5/thundurus-therian/native-review/acceptance.json",
+      "outputs": {
+        "normal_idle": {
+          "file": "prepared/gen5/thundurus-therian/normal_idle.gif",
+          "sha256": "4feec37177380725a15c7b04bc7dd4e0fc0e931e7e085c8945ed4c87ea7954ca",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 600,
+          "durationsMs": [
+            150,
+            150,
+            150,
+            150
+          ]
+        },
+        "normal_walk": {
+          "file": "prepared/gen5/thundurus-therian/normal_walk.gif",
+          "sha256": "c28cb5a03ddd070b516848b3e5e6db199ca639662ecd7fa7bc273384b463fefa",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 600,
+          "durationsMs": [
+            150,
+            150,
+            150,
+            150
+          ]
+        },
+        "shiny_idle": {
+          "file": "prepared/gen5/thundurus-therian/shiny_idle.gif",
+          "sha256": "62f7b5b13b361e172b4a9ac274a98af555c03a02df5245268ba7716cca534546",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 600,
+          "durationsMs": [
+            150,
+            150,
+            150,
+            150
+          ]
+        },
+        "shiny_walk": {
+          "file": "prepared/gen5/thundurus-therian/shiny_walk.gif",
+          "sha256": "3f33fd06a4090e2c2020f52a0823c5ede39ebf97b55b162f279adde9e60fd339",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 600,
+          "durationsMs": [
+            150,
+            150,
+            150,
+            150
+          ]
+        }
+      },
+      "visualReview": "approved-authored-hashes",
       "productionReady": false
     },
     {
@@ -12954,7 +13656,75 @@
     },
     {
       "identifier": "keldeo-resolute",
-      "status": "incomplete-source",
+      "number": 647,
+      "status": "exported-for-review",
+      "sourceType": "authored-approved",
+      "acceptance": "authored/gen5/keldeo-resolute/native-review/acceptance.json",
+      "outputs": {
+        "normal_idle": {
+          "file": "prepared/gen5/keldeo-resolute/normal_idle.gif",
+          "sha256": "ed8b98b818c2a8258f3a5a3adc27563d7eb2550f9e0e67633b4e6948e3ec9002",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 3,
+          "durationMs": 600,
+          "durationsMs": [
+            150,
+            300,
+            150
+          ]
+        },
+        "normal_walk": {
+          "file": "prepared/gen5/keldeo-resolute/normal_walk.gif",
+          "sha256": "9163c6bcf018573b3122e5f1892c45cbc275734cdc898353241ffe48c45e0a2d",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 600,
+          "durationsMs": [
+            150,
+            150,
+            150,
+            150
+          ]
+        },
+        "shiny_idle": {
+          "file": "prepared/gen5/keldeo-resolute/shiny_idle.gif",
+          "sha256": "50b3cd9caa12498aced9a6e7938875f848a081d0a50fad7e40a838312bbd8585",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 3,
+          "durationMs": 600,
+          "durationsMs": [
+            150,
+            300,
+            150
+          ]
+        },
+        "shiny_walk": {
+          "file": "prepared/gen5/keldeo-resolute/shiny_walk.gif",
+          "sha256": "a725a6d95f13f97625585c005749eae94658c6e51b67c890672e38793a7aadde",
+          "size": [
+            50,
+            50
+          ],
+          "sourceFrames": 4,
+          "durationMs": 600,
+          "durationsMs": [
+            150,
+            150,
+            150,
+            150
+          ]
+        }
+      },
+      "visualReview": "approved-authored-hashes",
       "productionReady": false
     },
     {

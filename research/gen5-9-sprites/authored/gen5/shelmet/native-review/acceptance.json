@@ -1,0 +1,30 @@
+{
+  "identifier": "shelmet",
+  "status": "accepted-for-generation-integration",
+  "reviewer": "Codex",
+  "reviewedAt": "2026-10-01",
+  "files": {
+    "normal_idle": {
+      "path": "authored/gen5/shelmet/native-review/normal_idle.gif",
+      "sha256": "9db87aa91508dbb91560afbffa68555b96e994d97b78dd98fc5dbfa51d90e4b0"
+    },
+    "normal_walk": {
+      "path": "authored/gen5/shelmet/native-review/normal_walk.gif",
+      "sha256": "f313458ccf193db84fa384ed8c8a0c568f0a08e9a3b58b25510826dff5f1c9bc"
+    },
+    "shiny_idle": {
+      "path": "authored/gen5/shelmet/native-review/shiny_idle.gif",
+      "sha256": "c4a279f61689e20bbdc10b0a49ec7dde3c0b572da455a72d50e3aedc468ed098"
+    },
+    "shiny_walk": {
+      "path": "authored/gen5/shelmet/native-review/shiny_walk.gif",
+      "sha256": "3fbf2ddcad7a7219aa6dd04a014efc1e93663ab704a4e69153cb58278f7f9b75"
+    }
+  },
+  "checks": [
+    "all 16 normal/shiny idle/walk frames inspected inline at 50px and enlarged pixel scale",
+    "headless 50px alpha, bounds, timing, loop and distinct motion checks passed",
+    "prior accepted sprites preserved under native-review-v1"
+  ],
+  "scope": "Research prepared input only. App playback, final art and redistribution review remain separate."
+}
