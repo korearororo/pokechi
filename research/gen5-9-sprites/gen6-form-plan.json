@@ -1,0 +1,4920 @@
+{
+  "source": {
+    "commit": "53e446556fbe5b63b503da41b38db1ae7a795a5a",
+    "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/tracker.json",
+    "sha256": "60a317fa0fd5bd00d83affa27c2681bb912a05501b46a7411bf65f4b49070e04"
+  },
+  "scope": "Persistent appearances introduced in Gen6; battle-only forms excluded.",
+  "forms": 129,
+  "newAppearances": 128,
+  "sourceMissingAnimations": 62,
+  "excludedTemporary": [
+    {
+      "identifier": "venusaur-mega",
+      "reason": "PokeAPI battle-only/mega or Gigantamax"
+    },
+    {
+      "identifier": "charizard-mega-x",
+      "reason": "PokeAPI battle-only/mega or Gigantamax"
+    },
+    {
+      "identifier": "charizard-mega-y",
+      "reason": "PokeAPI battle-only/mega or Gigantamax"
+    },
+    {
+      "identifier": "blastoise-mega",
+      "reason": "PokeAPI battle-only/mega or Gigantamax"
+    },
+    {
+      "identifier": "beedrill-mega",
+      "reason": "PokeAPI battle-only/mega or Gigantamax"
+    },
+    {
+      "identifier": "pidgeot-mega",
+      "reason": "PokeAPI battle-only/mega or Gigantamax"
+    },
+    {
+      "identifier": "alakazam-mega",
+      "reason": "PokeAPI battle-only/mega or Gigantamax"
+    },
+    {
+      "identifier": "slowbro-mega",
+      "reason": "PokeAPI battle-only/mega or Gigantamax"
+    },
+    {
+      "identifier": "gengar-mega",
+      "reason": "PokeAPI battle-only/mega or Gigantamax"
+    },
+    {
+      "identifier": "kangaskhan-mega",
+      "reason": "PokeAPI battle-only/mega or Gigantamax"
+    },
+    {
+      "identifier": "pinsir-mega",
+      "reason": "PokeAPI battle-only/mega or Gigantamax"
+    },
+    {
+      "identifier": "gyarados-mega",
+      "reason": "PokeAPI battle-only/mega or Gigantamax"
+    },
+    {
+      "identifier": "aerodactyl-mega",
+      "reason": "PokeAPI battle-only/mega or Gigantamax"
+    },
+    {
+      "identifier": "mewtwo-mega-x",
+      "reason": "PokeAPI battle-only/mega or Gigantamax"
+    },
+    {
+      "identifier": "mewtwo-mega-y",
+      "reason": "PokeAPI battle-only/mega or Gigantamax"
+    },
+    {
+      "identifier": "ampharos-mega",
+      "reason": "PokeAPI battle-only/mega or Gigantamax"
+    },
+    {
+      "identifier": "steelix-mega",
+      "reason": "PokeAPI battle-only/mega or Gigantamax"
+    },
+    {
+      "identifier": "scizor-mega",
+      "reason": "PokeAPI battle-only/mega or Gigantamax"
+    },
+    {
+      "identifier": "heracross-mega",
+      "reason": "PokeAPI battle-only/mega or Gigantamax"
+    },
+    {
+      "identifier": "houndoom-mega",
+      "reason": "PokeAPI battle-only/mega or Gigantamax"
+    },
+    {
+      "identifier": "tyranitar-mega",
+      "reason": "PokeAPI battle-only/mega or Gigantamax"
+    },
+    {
+      "identifier": "sceptile-mega",
+      "reason": "PokeAPI battle-only/mega or Gigantamax"
+    },
+    {
+      "identifier": "blaziken-mega",
+      "reason": "PokeAPI battle-only/mega or Gigantamax"
+    },
+    {
+      "identifier": "swampert-mega",
+      "reason": "PokeAPI battle-only/mega or Gigantamax"
+    },
+    {
+      "identifier": "gardevoir-mega",
+      "reason": "PokeAPI battle-only/mega or Gigantamax"
+    },
+    {
+      "identifier": "sableye-mega",
+      "reason": "PokeAPI battle-only/mega or Gigantamax"
+    },
+    {
+      "identifier": "mawile-mega",
+      "reason": "PokeAPI battle-only/mega or Gigantamax"
+    },
+    {
+      "identifier": "aggron-mega",
+      "reason": "PokeAPI battle-only/mega or Gigantamax"
+    },
+    {
+      "identifier": "medicham-mega",
+      "reason": "PokeAPI battle-only/mega or Gigantamax"
+    },
+    {
+      "identifier": "manectric-mega",
+      "reason": "PokeAPI battle-only/mega or Gigantamax"
+    },
+    {
+      "identifier": "sharpedo-mega",
+      "reason": "PokeAPI battle-only/mega or Gigantamax"
+    },
+    {
+      "identifier": "camerupt-mega",
+      "reason": "PokeAPI battle-only/mega or Gigantamax"
+    },
+    {
+      "identifier": "altaria-mega",
+      "reason": "PokeAPI battle-only/mega or Gigantamax"
+    },
+    {
+      "identifier": "banette-mega",
+      "reason": "PokeAPI battle-only/mega or Gigantamax"
+    },
+    {
+      "identifier": "absol-mega",
+      "reason": "PokeAPI battle-only/mega or Gigantamax"
+    },
+    {
+      "identifier": "glalie-mega",
+      "reason": "PokeAPI battle-only/mega or Gigantamax"
+    },
+    {
+      "identifier": "salamence-mega",
+      "reason": "PokeAPI battle-only/mega or Gigantamax"
+    },
+    {
+      "identifier": "metagross-mega",
+      "reason": "PokeAPI battle-only/mega or Gigantamax"
+    },
+    {
+      "identifier": "latias-mega",
+      "reason": "PokeAPI battle-only/mega or Gigantamax"
+    },
+    {
+      "identifier": "latios-mega",
+      "reason": "PokeAPI battle-only/mega or Gigantamax"
+    },
+    {
+      "identifier": "kyogre-primal",
+      "reason": "PokeAPI battle-only/mega or Gigantamax"
+    },
+    {
+      "identifier": "groudon-primal",
+      "reason": "PokeAPI battle-only/mega or Gigantamax"
+    },
+    {
+      "identifier": "rayquaza-mega",
+      "reason": "PokeAPI battle-only/mega or Gigantamax"
+    },
+    {
+      "identifier": "lopunny-mega",
+      "reason": "PokeAPI battle-only/mega or Gigantamax"
+    },
+    {
+      "identifier": "garchomp-mega",
+      "reason": "PokeAPI battle-only/mega or Gigantamax"
+    },
+    {
+      "identifier": "lucario-mega",
+      "reason": "PokeAPI battle-only/mega or Gigantamax"
+    },
+    {
+      "identifier": "abomasnow-mega",
+      "reason": "PokeAPI battle-only/mega or Gigantamax"
+    },
+    {
+      "identifier": "gallade-mega",
+      "reason": "PokeAPI battle-only/mega or Gigantamax"
+    },
+    {
+      "identifier": "audino-mega",
+      "reason": "PokeAPI battle-only/mega or Gigantamax"
+    },
+    {
+      "identifier": "aegislash-blade",
+      "reason": "PokeAPI battle-only/mega or Gigantamax"
+    },
+    {
+      "identifier": "xerneas-active",
+      "reason": "PokeAPI battle-only/mega or Gigantamax"
+    },
+    {
+      "identifier": "diancie-mega",
+      "reason": "PokeAPI battle-only/mega or Gigantamax"
+    }
+  ],
+  "missing": [
+    {
+      "identifier": "pikachu-rock-star",
+      "variant": "normal",
+      "animation": "idle"
+    },
+    {
+      "identifier": "pikachu-rock-star",
+      "variant": "normal",
+      "animation": "walk"
+    },
+    {
+      "identifier": "pikachu-rock-star",
+      "variant": "shiny",
+      "animation": "idle"
+    },
+    {
+      "identifier": "pikachu-rock-star",
+      "variant": "shiny",
+      "animation": "walk"
+    },
+    {
+      "identifier": "pikachu-belle",
+      "variant": "normal",
+      "animation": "idle"
+    },
+    {
+      "identifier": "pikachu-belle",
+      "variant": "normal",
+      "animation": "walk"
+    },
+    {
+      "identifier": "pikachu-belle",
+      "variant": "shiny",
+      "animation": "idle"
+    },
+    {
+      "identifier": "pikachu-belle",
+      "variant": "shiny",
+      "animation": "walk"
+    },
+    {
+      "identifier": "pikachu-pop-star",
+      "variant": "normal",
+      "animation": "idle"
+    },
+    {
+      "identifier": "pikachu-pop-star",
+      "variant": "normal",
+      "animation": "walk"
+    },
+    {
+      "identifier": "pikachu-pop-star",
+      "variant": "shiny",
+      "animation": "idle"
+    },
+    {
+      "identifier": "pikachu-pop-star",
+      "variant": "shiny",
+      "animation": "walk"
+    },
+    {
+      "identifier": "pikachu-phd",
+      "variant": "normal",
+      "animation": "idle"
+    },
+    {
+      "identifier": "pikachu-phd",
+      "variant": "normal",
+      "animation": "walk"
+    },
+    {
+      "identifier": "pikachu-phd",
+      "variant": "shiny",
+      "animation": "idle"
+    },
+    {
+      "identifier": "pikachu-phd",
+      "variant": "shiny",
+      "animation": "walk"
+    },
+    {
+      "identifier": "pyroar-male",
+      "variant": "normal",
+      "animation": "idle"
+    },
+    {
+      "identifier": "pyroar-male",
+      "variant": "normal",
+      "animation": "walk"
+    },
+    {
+      "identifier": "pyroar-male",
+      "variant": "shiny",
+      "animation": "idle"
+    },
+    {
+      "identifier": "pyroar-male",
+      "variant": "shiny",
+      "animation": "walk"
+    },
+    {
+      "identifier": "furfrou-heart",
+      "variant": "normal",
+      "animation": "idle"
+    },
+    {
+      "identifier": "furfrou-heart",
+      "variant": "normal",
+      "animation": "walk"
+    },
+    {
+      "identifier": "furfrou-heart",
+      "variant": "shiny",
+      "animation": "idle"
+    },
+    {
+      "identifier": "furfrou-heart",
+      "variant": "shiny",
+      "animation": "walk"
+    },
+    {
+      "identifier": "furfrou-star",
+      "variant": "normal",
+      "animation": "idle"
+    },
+    {
+      "identifier": "furfrou-star",
+      "variant": "normal",
+      "animation": "walk"
+    },
+    {
+      "identifier": "furfrou-star",
+      "variant": "shiny",
+      "animation": "idle"
+    },
+    {
+      "identifier": "furfrou-star",
+      "variant": "shiny",
+      "animation": "walk"
+    },
+    {
+      "identifier": "furfrou-diamond",
+      "variant": "normal",
+      "animation": "idle"
+    },
+    {
+      "identifier": "furfrou-diamond",
+      "variant": "normal",
+      "animation": "walk"
+    },
+    {
+      "identifier": "furfrou-diamond",
+      "variant": "shiny",
+      "animation": "idle"
+    },
+    {
+      "identifier": "furfrou-diamond",
+      "variant": "shiny",
+      "animation": "walk"
+    },
+    {
+      "identifier": "furfrou-debutante",
+      "variant": "normal",
+      "animation": "idle"
+    },
+    {
+      "identifier": "furfrou-debutante",
+      "variant": "normal",
+      "animation": "walk"
+    },
+    {
+      "identifier": "furfrou-debutante",
+      "variant": "shiny",
+      "animation": "idle"
+    },
+    {
+      "identifier": "furfrou-debutante",
+      "variant": "shiny",
+      "animation": "walk"
+    },
+    {
+      "identifier": "furfrou-matron",
+      "variant": "normal",
+      "animation": "idle"
+    },
+    {
+      "identifier": "furfrou-matron",
+      "variant": "normal",
+      "animation": "walk"
+    },
+    {
+      "identifier": "furfrou-matron",
+      "variant": "shiny",
+      "animation": "idle"
+    },
+    {
+      "identifier": "furfrou-matron",
+      "variant": "shiny",
+      "animation": "walk"
+    },
+    {
+      "identifier": "furfrou-dandy",
+      "variant": "normal",
+      "animation": "idle"
+    },
+    {
+      "identifier": "furfrou-dandy",
+      "variant": "normal",
+      "animation": "walk"
+    },
+    {
+      "identifier": "furfrou-dandy",
+      "variant": "shiny",
+      "animation": "idle"
+    },
+    {
+      "identifier": "furfrou-dandy",
+      "variant": "shiny",
+      "animation": "walk"
+    },
+    {
+      "identifier": "furfrou-la-reine",
+      "variant": "normal",
+      "animation": "idle"
+    },
+    {
+      "identifier": "furfrou-la-reine",
+      "variant": "normal",
+      "animation": "walk"
+    },
+    {
+      "identifier": "furfrou-la-reine",
+      "variant": "shiny",
+      "animation": "idle"
+    },
+    {
+      "identifier": "furfrou-la-reine",
+      "variant": "shiny",
+      "animation": "walk"
+    },
+    {
+      "identifier": "furfrou-pharaoh",
+      "variant": "normal",
+      "animation": "idle"
+    },
+    {
+      "identifier": "furfrou-pharaoh",
+      "variant": "normal",
+      "animation": "walk"
+    },
+    {
+      "identifier": "furfrou-pharaoh",
+      "variant": "shiny",
+      "animation": "idle"
+    },
+    {
+      "identifier": "furfrou-pharaoh",
+      "variant": "shiny",
+      "animation": "walk"
+    },
+    {
+      "identifier": "aromatisse",
+      "variant": "normal",
+      "animation": "walk"
+    },
+    {
+      "identifier": "aromatisse",
+      "variant": "shiny",
+      "animation": "walk"
+    },
+    {
+      "identifier": "gourgeist-small",
+      "variant": "normal",
+      "animation": "idle"
+    },
+    {
+      "identifier": "gourgeist-small",
+      "variant": "normal",
+      "animation": "walk"
+    },
+    {
+      "identifier": "gourgeist-small",
+      "variant": "shiny",
+      "animation": "idle"
+    },
+    {
+      "identifier": "gourgeist-small",
+      "variant": "shiny",
+      "animation": "walk"
+    },
+    {
+      "identifier": "gourgeist-large",
+      "variant": "normal",
+      "animation": "idle"
+    },
+    {
+      "identifier": "gourgeist-large",
+      "variant": "normal",
+      "animation": "walk"
+    },
+    {
+      "identifier": "gourgeist-large",
+      "variant": "shiny",
+      "animation": "idle"
+    },
+    {
+      "identifier": "gourgeist-large",
+      "variant": "shiny",
+      "animation": "walk"
+    }
+  ],
+  "entries": [
+    {
+      "number": 25,
+      "identifier": "pikachu-rock-star",
+      "pokemonFormId": 10182,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0025/0002",
+          "idleListed": false,
+          "walkListed": false,
+          "credits": {
+            "primary": "",
+            "secondary": [],
+            "total": 0
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0025/0002/0001",
+          "idleListed": false,
+          "walkListed": false,
+          "credits": {
+            "primary": "",
+            "secondary": [],
+            "total": 0
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [
+        "Costume appearance: verify normal and shiny references separately; missing art is not permission to recolor."
+      ],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 25,
+      "identifier": "pikachu-belle",
+      "pokemonFormId": 10183,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0025/0003",
+          "idleListed": false,
+          "walkListed": false,
+          "credits": {
+            "primary": "",
+            "secondary": [],
+            "total": 0
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0025/0003/0001",
+          "idleListed": false,
+          "walkListed": false,
+          "credits": {
+            "primary": "",
+            "secondary": [],
+            "total": 0
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [
+        "Costume appearance: verify normal and shiny references separately; missing art is not permission to recolor."
+      ],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 25,
+      "identifier": "pikachu-pop-star",
+      "pokemonFormId": 10184,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0025/0004",
+          "idleListed": false,
+          "walkListed": false,
+          "credits": {
+            "primary": "",
+            "secondary": [],
+            "total": 0
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0025/0004/0001",
+          "idleListed": false,
+          "walkListed": false,
+          "credits": {
+            "primary": "",
+            "secondary": [],
+            "total": 0
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [
+        "Costume appearance: verify normal and shiny references separately; missing art is not permission to recolor."
+      ],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 25,
+      "identifier": "pikachu-phd",
+      "pokemonFormId": 10185,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0025/0005",
+          "idleListed": false,
+          "walkListed": false,
+          "credits": {
+            "primary": "",
+            "secondary": [],
+            "total": 0
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0025/0005/0001",
+          "idleListed": false,
+          "walkListed": false,
+          "credits": {
+            "primary": "",
+            "secondary": [],
+            "total": 0
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [
+        "Costume appearance: verify normal and shiny references separately; missing art is not permission to recolor."
+      ],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 25,
+      "identifier": "pikachu-libre",
+      "pokemonFormId": 10186,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0025/0006",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0025/0006/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!576876006636519434>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [
+        "Costume appearance: verify normal and shiny references separately; missing art is not permission to recolor."
+      ],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 25,
+      "identifier": "pikachu-cosplay",
+      "pokemonFormId": 10187,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0025/0007",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!215638650434617345>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0025/0007/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!215638650434617345>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [
+        "Costume appearance: verify normal and shiny references separately; missing art is not permission to recolor."
+      ],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 493,
+      "identifier": "arceus-fairy",
+      "pokemonFormId": 10085,
+      "alreadyInApp": true,
+      "variants": {
+        "normal": {
+          "sourcePath": "0493/0017",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!237286997645983744>",
+            "secondary": [
+              "<@!544245909639397378>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0493/0017/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 650,
+      "identifier": "chespin",
+      "pokemonFormId": 650,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0650",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [
+              "<@!350050109741858829>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0650/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [
+              "<@!215638650434617345>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 651,
+      "identifier": "quilladin",
+      "pokemonFormId": 651,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0651",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!215638650434617345>",
+            "secondary": [
+              "<@!544245909639397378>",
+              "<@!229131140903075840>"
+            ],
+            "total": 3
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0651/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 652,
+      "identifier": "chesnaught",
+      "pokemonFormId": 652,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0652",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!229131140903075840>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0652/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 653,
+      "identifier": "fennekin",
+      "pokemonFormId": 653,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0653",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!177074597315870720>",
+            "secondary": [
+              "<@!356635814668664832>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0653/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 654,
+      "identifier": "braixen",
+      "pokemonFormId": 654,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0654",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [
+              "<@!544245909639397378>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0654/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 655,
+      "identifier": "delphox",
+      "pokemonFormId": 655,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0655",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "JHONY_REX",
+            "secondary": [
+              "<@!356635814668664832>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0655/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 656,
+      "identifier": "froakie",
+      "pokemonFormId": 656,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0656",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0656/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 657,
+      "identifier": "frogadier",
+      "pokemonFormId": 657,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0657",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!330751862590406656>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0657/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!330751862590406656>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 658,
+      "identifier": "greninja",
+      "pokemonFormId": 658,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0658",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "JHONY_REX",
+            "secondary": [
+              "<@!229131140903075840>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0658/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 659,
+      "identifier": "bunnelby",
+      "pokemonFormId": 659,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0659",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!608107243329814529>",
+            "secondary": [
+              "<@!544245909639397378>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0659/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 660,
+      "identifier": "diggersby",
+      "pokemonFormId": 660,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0660",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!608107243329814529>",
+            "secondary": [
+              "<@!229131140903075840>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0660/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 661,
+      "identifier": "fletchling",
+      "pokemonFormId": 661,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0661",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!662304890143375391>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0661/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!215638650434617345>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 662,
+      "identifier": "fletchinder",
+      "pokemonFormId": 662,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0662",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [
+              "<@!229131140903075840>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0662/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 663,
+      "identifier": "talonflame",
+      "pokemonFormId": 663,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0663",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!229131140903075840>",
+            "secondary": [
+              "<@!653416391201783856>",
+              "<@!356635814668664832>"
+            ],
+            "total": 3
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0663/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 664,
+      "identifier": "scatterbug-icy-snow",
+      "pokemonFormId": 664,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0664",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!311963515563016193>",
+            "secondary": [
+              "<@!544245909639397378>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0664/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [
+        "Pre-evolution pattern label: retain evolution mapping, do not invent a visible pattern."
+      ],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 665,
+      "identifier": "spewpa-icy-snow",
+      "pokemonFormId": 665,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0665",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [
+              "<@!544245909639397378>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0665/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [
+        "Pre-evolution pattern label: retain evolution mapping, do not invent a visible pattern."
+      ],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 666,
+      "identifier": "vivillon-meadow",
+      "pokemonFormId": 666,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0666",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0666/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 666,
+      "identifier": "vivillon-icy-snow",
+      "pokemonFormId": 10086,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0666/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0666/0001/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 666,
+      "identifier": "vivillon-polar",
+      "pokemonFormId": 10087,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0666/0002",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [
+              "<@!356635814668664832>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0666/0002/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 666,
+      "identifier": "vivillon-tundra",
+      "pokemonFormId": 10088,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0666/0003",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0666/0003/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 666,
+      "identifier": "vivillon-continental",
+      "pokemonFormId": 10089,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0666/0004",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0666/0004/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 666,
+      "identifier": "vivillon-garden",
+      "pokemonFormId": 10090,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0666/0005",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0666/0005/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 666,
+      "identifier": "vivillon-elegant",
+      "pokemonFormId": 10091,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0666/0006",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0666/0006/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 666,
+      "identifier": "vivillon-modern",
+      "pokemonFormId": 10092,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0666/0007",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0666/0007/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 666,
+      "identifier": "vivillon-marine",
+      "pokemonFormId": 10093,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0666/0008",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0666/0008/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 666,
+      "identifier": "vivillon-archipelago",
+      "pokemonFormId": 10094,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0666/0009",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0666/0009/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 666,
+      "identifier": "vivillon-high-plains",
+      "pokemonFormId": 10095,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0666/0010",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!215638650434617345>",
+            "secondary": [
+              "<@!356635814668664832>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0666/0010/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 666,
+      "identifier": "vivillon-sandstorm",
+      "pokemonFormId": 10096,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0666/0011",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0666/0011/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 666,
+      "identifier": "vivillon-river",
+      "pokemonFormId": 10097,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0666/0012",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0666/0012/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 666,
+      "identifier": "vivillon-monsoon",
+      "pokemonFormId": 10098,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0666/0013",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0666/0013/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 666,
+      "identifier": "vivillon-savanna",
+      "pokemonFormId": 10099,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0666/0014",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0666/0014/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 666,
+      "identifier": "vivillon-sun",
+      "pokemonFormId": 10100,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0666/0015",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0666/0015/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 666,
+      "identifier": "vivillon-ocean",
+      "pokemonFormId": 10101,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0666/0016",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0666/0016/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 666,
+      "identifier": "vivillon-jungle",
+      "pokemonFormId": 10102,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0666/0017",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0666/0017/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 666,
+      "identifier": "vivillon-fancy",
+      "pokemonFormId": 10161,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0666/0018",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0666/0018/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 666,
+      "identifier": "vivillon-poke-ball",
+      "pokemonFormId": 10162,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0666/0019",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0666/0019/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 667,
+      "identifier": "litleo",
+      "pokemonFormId": 667,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0667",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!330751862590406656>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0667/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!330751862590406656>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 668,
+      "identifier": "pyroar-male",
+      "pokemonFormId": 668,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0668",
+          "idleListed": false,
+          "walkListed": false,
+          "credits": {
+            "primary": "",
+            "secondary": [],
+            "total": 0
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0668/0000/0001",
+          "idleListed": false,
+          "walkListed": false,
+          "credits": {
+            "primary": "",
+            "secondary": [],
+            "total": 0
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 668,
+      "identifier": "pyroar-female",
+      "pokemonFormId": 10551,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0668/0000/0000/0002",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!219123860417675265>",
+            "secondary": [
+              "<@!544245909639397378>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0668/0000/0001/0002",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 669,
+      "identifier": "flabebe-red",
+      "pokemonFormId": 669,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0669",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0669/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!593113130213572610>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 669,
+      "identifier": "flabebe-yellow",
+      "pokemonFormId": 10103,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0669/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!593113130213572610>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0669/0001/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!593113130213572610>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 669,
+      "identifier": "flabebe-orange",
+      "pokemonFormId": 10104,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0669/0002",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!593113130213572610>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0669/0002/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!593113130213572610>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 669,
+      "identifier": "flabebe-blue",
+      "pokemonFormId": 10105,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0669/0003",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!593113130213572610>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0669/0003/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!593113130213572610>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 669,
+      "identifier": "flabebe-white",
+      "pokemonFormId": 10106,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0669/0004",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!593113130213572610>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0669/0004/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!593113130213572610>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 670,
+      "identifier": "floette-red",
+      "pokemonFormId": 670,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0670",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0670/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!593113130213572610>",
+            "secondary": [
+              "<@!544245909639397378>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 670,
+      "identifier": "floette-yellow",
+      "pokemonFormId": 10107,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0670/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0670/0001/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!593113130213572610>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 670,
+      "identifier": "floette-orange",
+      "pokemonFormId": 10108,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0670/0002",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0670/0002/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!593113130213572610>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 670,
+      "identifier": "floette-blue",
+      "pokemonFormId": 10109,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0670/0003",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0670/0003/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!593113130213572610>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 670,
+      "identifier": "floette-white",
+      "pokemonFormId": 10110,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0670/0004",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0670/0004/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!593113130213572610>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 670,
+      "identifier": "floette-eternal",
+      "pokemonFormId": 10163,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0670/0005",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0670/0005/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 671,
+      "identifier": "florges-red",
+      "pokemonFormId": 671,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0671",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0671/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!593113130213572610>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 671,
+      "identifier": "florges-yellow",
+      "pokemonFormId": 10111,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0671/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!593113130213572610>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0671/0001/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!593113130213572610>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 671,
+      "identifier": "florges-orange",
+      "pokemonFormId": 10112,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0671/0002",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!593113130213572610>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0671/0002/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!593113130213572610>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 671,
+      "identifier": "florges-blue",
+      "pokemonFormId": 10113,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0671/0003",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!593113130213572610>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0671/0003/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!593113130213572610>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 671,
+      "identifier": "florges-white",
+      "pokemonFormId": 10114,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0671/0004",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!593113130213572610>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0671/0004/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!593113130213572610>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 672,
+      "identifier": "skiddo",
+      "pokemonFormId": 672,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0672",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!216640380408430592>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0672/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 673,
+      "identifier": "gogoat",
+      "pokemonFormId": 673,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0673",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!702275233125630042>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0673/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 674,
+      "identifier": "pancham",
+      "pokemonFormId": 674,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0674",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0674/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!350050109741858829>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 675,
+      "identifier": "pangoro",
+      "pokemonFormId": 675,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0675",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!229131140903075840>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0675/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 676,
+      "identifier": "furfrou-natural",
+      "pokemonFormId": 676,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0676",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0676/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!576876006636519434>",
+            "secondary": [
+              "<@!215638650434617345>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 676,
+      "identifier": "furfrou-heart",
+      "pokemonFormId": 10115,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0676/0001",
+          "idleListed": false,
+          "walkListed": false,
+          "credits": {
+            "primary": "",
+            "secondary": [],
+            "total": 0
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0676/0001/0001",
+          "idleListed": false,
+          "walkListed": false,
+          "credits": {
+            "primary": "",
+            "secondary": [],
+            "total": 0
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 676,
+      "identifier": "furfrou-star",
+      "pokemonFormId": 10116,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0676/0002",
+          "idleListed": false,
+          "walkListed": false,
+          "credits": {
+            "primary": "",
+            "secondary": [],
+            "total": 0
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0676/0002/0001",
+          "idleListed": false,
+          "walkListed": false,
+          "credits": {
+            "primary": "",
+            "secondary": [],
+            "total": 0
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 676,
+      "identifier": "furfrou-diamond",
+      "pokemonFormId": 10117,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0676/0003",
+          "idleListed": false,
+          "walkListed": false,
+          "credits": {
+            "primary": "",
+            "secondary": [],
+            "total": 0
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0676/0003/0001",
+          "idleListed": false,
+          "walkListed": false,
+          "credits": {
+            "primary": "",
+            "secondary": [],
+            "total": 0
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 676,
+      "identifier": "furfrou-debutante",
+      "pokemonFormId": 10118,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0676/0004",
+          "idleListed": false,
+          "walkListed": false,
+          "credits": {
+            "primary": "",
+            "secondary": [],
+            "total": 0
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0676/0004/0001",
+          "idleListed": false,
+          "walkListed": false,
+          "credits": {
+            "primary": "",
+            "secondary": [],
+            "total": 0
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 676,
+      "identifier": "furfrou-matron",
+      "pokemonFormId": 10119,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0676/0005",
+          "idleListed": false,
+          "walkListed": false,
+          "credits": {
+            "primary": "",
+            "secondary": [],
+            "total": 0
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0676/0005/0001",
+          "idleListed": false,
+          "walkListed": false,
+          "credits": {
+            "primary": "",
+            "secondary": [],
+            "total": 0
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 676,
+      "identifier": "furfrou-dandy",
+      "pokemonFormId": 10120,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0676/0006",
+          "idleListed": false,
+          "walkListed": false,
+          "credits": {
+            "primary": "",
+            "secondary": [],
+            "total": 0
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0676/0006/0001",
+          "idleListed": false,
+          "walkListed": false,
+          "credits": {
+            "primary": "",
+            "secondary": [],
+            "total": 0
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 676,
+      "identifier": "furfrou-la-reine",
+      "pokemonFormId": 10121,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0676/0007",
+          "idleListed": false,
+          "walkListed": false,
+          "credits": {
+            "primary": "",
+            "secondary": [],
+            "total": 0
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0676/0007/0001",
+          "idleListed": false,
+          "walkListed": false,
+          "credits": {
+            "primary": "",
+            "secondary": [],
+            "total": 0
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 676,
+      "identifier": "furfrou-kabuki",
+      "pokemonFormId": 10122,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0676/0008",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0676/0008/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!215638650434617345>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 676,
+      "identifier": "furfrou-pharaoh",
+      "pokemonFormId": 10123,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0676/0009",
+          "idleListed": false,
+          "walkListed": false,
+          "credits": {
+            "primary": "",
+            "secondary": [],
+            "total": 0
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0676/0009/0001",
+          "idleListed": false,
+          "walkListed": false,
+          "credits": {
+            "primary": "",
+            "secondary": [],
+            "total": 0
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 677,
+      "identifier": "espurr",
+      "pokemonFormId": 677,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0677",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!319945906600411179>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0677/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!217899432652308480>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 678,
+      "identifier": "meowstic-male",
+      "pokemonFormId": 678,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0678",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!319945906600411179>",
+            "secondary": [
+              "<@!356635814668664832>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0678/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 678,
+      "identifier": "meowstic-female",
+      "pokemonFormId": 10124,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0678/0000/0000/0002",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!319945906600411179>",
+            "secondary": [
+              "<@!350050109741858829>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0678/0000/0001/0002",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!350050109741858829>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 679,
+      "identifier": "honedge",
+      "pokemonFormId": 679,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0679",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0679/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 680,
+      "identifier": "doublade",
+      "pokemonFormId": 680,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0680",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0680/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 681,
+      "identifier": "aegislash-shield",
+      "pokemonFormId": 681,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0681",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!276369635304275968>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0681/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!276369635304275968>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 682,
+      "identifier": "spritzee",
+      "pokemonFormId": 682,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0682",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0682/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!330751862590406656>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 683,
+      "identifier": "aromatisse",
+      "pokemonFormId": 683,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0683",
+          "idleListed": true,
+          "walkListed": false,
+          "credits": {
+            "primary": "<@!416340821617541141>",
+            "secondary": [
+              "<@!544245909639397378>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0683/0000/0001",
+          "idleListed": true,
+          "walkListed": false,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 684,
+      "identifier": "swirlix",
+      "pokemonFormId": 684,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0684",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!1113856747564695633>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0684/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!215638650434617345>",
+            "secondary": [
+              "<@!1113856747564695633>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 685,
+      "identifier": "slurpuff",
+      "pokemonFormId": 685,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0685",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!1113856747564695633>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0685/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 686,
+      "identifier": "inkay",
+      "pokemonFormId": 686,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0686",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0686/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 687,
+      "identifier": "malamar",
+      "pokemonFormId": 687,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0687",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!229131140903075840>",
+            "secondary": [
+              "<@!608107243329814529>",
+              "<@!702275233125630042>"
+            ],
+            "total": 3
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0687/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 688,
+      "identifier": "binacle",
+      "pokemonFormId": 688,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0688",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!229131140903075840>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0688/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 689,
+      "identifier": "barbaracle",
+      "pokemonFormId": 689,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0689",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!229131140903075840>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0689/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [
+              "<@!229131140903075840>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 690,
+      "identifier": "skrelp",
+      "pokemonFormId": 690,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0690",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!276369635304275968>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0690/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!276369635304275968>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 691,
+      "identifier": "dragalge",
+      "pokemonFormId": 691,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0691",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0691/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!576876006636519434>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 692,
+      "identifier": "clauncher",
+      "pokemonFormId": 692,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0692",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "JHONY_REX",
+            "secondary": [
+              "<@!544245909639397378>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0692/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!350050109741858829>",
+            "secondary": [
+              "<@!544245909639397378>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 693,
+      "identifier": "clawitzer",
+      "pokemonFormId": 693,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0693",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!872983950732165181>",
+            "secondary": [
+              "<@!544245909639397378>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0693/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 694,
+      "identifier": "helioptile",
+      "pokemonFormId": 694,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0694",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [
+              "<@!883792430720225350>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0694/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [
+              "<@!883792430720225350>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 695,
+      "identifier": "heliolisk",
+      "pokemonFormId": 695,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0695",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0695/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 696,
+      "identifier": "tyrunt",
+      "pokemonFormId": 696,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0696",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!319945906600411179>",
+            "secondary": [
+              "<@!544245909639397378>",
+              "<@!283571466891427841>"
+            ],
+            "total": 3
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0696/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 697,
+      "identifier": "tyrantrum",
+      "pokemonFormId": 697,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0697",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "JHONY_REX",
+            "secondary": [
+              "<@!229131140903075840>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0697/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 698,
+      "identifier": "amaura",
+      "pokemonFormId": 698,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0698",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0698/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 699,
+      "identifier": "aurorus",
+      "pokemonFormId": 699,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0699",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0699/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 700,
+      "identifier": "sylveon",
+      "pokemonFormId": 700,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0700",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0700/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!799737881538723891>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 701,
+      "identifier": "hawlucha",
+      "pokemonFormId": 701,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0701",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0701/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 702,
+      "identifier": "dedenne",
+      "pokemonFormId": 702,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0702",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!656696412087648257>",
+            "secondary": [
+              "<@!544245909639397378>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0702/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!1327394227922931878>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 703,
+      "identifier": "carbink",
+      "pokemonFormId": 703,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0703",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!330751862590406656>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0703/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!576876006636519434>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 704,
+      "identifier": "goomy",
+      "pokemonFormId": 704,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0704",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0704/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 705,
+      "identifier": "sliggoo",
+      "pokemonFormId": 705,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0705",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!319945906600411179>",
+            "secondary": [
+              "<@!356635814668664832>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0705/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!330751862590406656>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 706,
+      "identifier": "goodra",
+      "pokemonFormId": 706,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0706",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0706/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 707,
+      "identifier": "klefki",
+      "pokemonFormId": 707,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0707",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!215638650434617345>",
+            "secondary": [
+              "<@!356635814668664832>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0707/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!215638650434617345>",
+            "secondary": [
+              "<@!356635814668664832>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 708,
+      "identifier": "phantump",
+      "pokemonFormId": 708,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0708",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [
+              "<@!576876006636519434>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0708/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 709,
+      "identifier": "trevenant",
+      "pokemonFormId": 709,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0709",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0709/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!178935491867967490>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 710,
+      "identifier": "pumpkaboo-average",
+      "pokemonFormId": 710,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0710",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0710/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!237286997645983744>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [
+        "Persistent size variant: verify displayed size and matching evolution; do not normalize all sizes to one silhouette."
+      ],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 710,
+      "identifier": "pumpkaboo-small",
+      "pokemonFormId": 10126,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0710/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0710/0001/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!237286997645983744>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [
+        "Persistent size variant: verify displayed size and matching evolution; do not normalize all sizes to one silhouette."
+      ],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 710,
+      "identifier": "pumpkaboo-large",
+      "pokemonFormId": 10127,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0710/0002",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0710/0002/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!237286997645983744>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [
+        "Persistent size variant: verify displayed size and matching evolution; do not normalize all sizes to one silhouette."
+      ],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 710,
+      "identifier": "pumpkaboo-super",
+      "pokemonFormId": 10128,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0710/0003",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0710/0003/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!237286997645983744>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [
+        "Persistent size variant: verify displayed size and matching evolution; do not normalize all sizes to one silhouette."
+      ],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 711,
+      "identifier": "gourgeist-average",
+      "pokemonFormId": 711,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0711",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!702275233125630042>",
+            "secondary": [
+              "<@!544245909639397378>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0711/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [
+        "Persistent size variant: verify displayed size and matching evolution; do not normalize all sizes to one silhouette."
+      ],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 711,
+      "identifier": "gourgeist-small",
+      "pokemonFormId": 10129,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0711/0001",
+          "idleListed": false,
+          "walkListed": false,
+          "credits": {
+            "primary": "",
+            "secondary": [],
+            "total": 0
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0711/0001/0001",
+          "idleListed": false,
+          "walkListed": false,
+          "credits": {
+            "primary": "",
+            "secondary": [],
+            "total": 0
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [
+        "Persistent size variant: verify displayed size and matching evolution; do not normalize all sizes to one silhouette."
+      ],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 711,
+      "identifier": "gourgeist-large",
+      "pokemonFormId": 10130,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0711/0002",
+          "idleListed": false,
+          "walkListed": false,
+          "credits": {
+            "primary": "",
+            "secondary": [],
+            "total": 0
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0711/0002/0001",
+          "idleListed": false,
+          "walkListed": false,
+          "credits": {
+            "primary": "",
+            "secondary": [],
+            "total": 0
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [
+        "Persistent size variant: verify displayed size and matching evolution; do not normalize all sizes to one silhouette."
+      ],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 711,
+      "identifier": "gourgeist-super",
+      "pokemonFormId": 10131,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0711/0003",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0711/0003/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [
+        "Persistent size variant: verify displayed size and matching evolution; do not normalize all sizes to one silhouette."
+      ],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 712,
+      "identifier": "bergmite",
+      "pokemonFormId": 712,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0712",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0712/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 713,
+      "identifier": "avalugg",
+      "pokemonFormId": 713,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0713",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0713/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 714,
+      "identifier": "noibat",
+      "pokemonFormId": 714,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0714",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!702275233125630042>",
+            "secondary": [
+              "<@!350050109741858829>",
+              "<@!544245909639397378>"
+            ],
+            "total": 4
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0714/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!217899432652308480>",
+            "secondary": [
+              "<@!330751862590406656>",
+              "<@!544245909639397378>"
+            ],
+            "total": 4
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 715,
+      "identifier": "noivern",
+      "pokemonFormId": 715,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0715",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!229131140903075840>",
+            "secondary": [
+              "<@!276369635304275968>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0715/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!276369635304275968>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 716,
+      "identifier": "xerneas-neutral",
+      "pokemonFormId": 10132,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0716/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!544245909639397378>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0716/0001/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!576876006636519434>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 717,
+      "identifier": "yveltal",
+      "pokemonFormId": 717,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0717",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!276369635304275968>",
+            "secondary": [
+              "<@!273958644788363265>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0717/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!276369635304275968>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 718,
+      "identifier": "zygarde-50",
+      "pokemonFormId": 718,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0718",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!229131140903075840>",
+            "secondary": [
+              "<@!157796074457661440>",
+              "<@!272761782269902848>"
+            ],
+            "total": 5
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0718/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [
+              "<@!272761782269902848>"
+            ],
+            "total": 2
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 719,
+      "identifier": "diancie",
+      "pokemonFormId": 719,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0719",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0719/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!356635814668664832>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 720,
+      "identifier": "hoopa",
+      "pokemonFormId": 720,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0720",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!224476380790915072>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0720/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!593113130213572610>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 720,
+      "identifier": "hoopa-unbound",
+      "pokemonFormId": 10188,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0720/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!237286997645983744>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0720/0001/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!237286997645983744>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    },
+    {
+      "number": 721,
+      "identifier": "volcanion",
+      "pokemonFormId": 721,
+      "alreadyInApp": false,
+      "variants": {
+        "normal": {
+          "sourcePath": "0721",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!375676609283358722>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        },
+        "shiny": {
+          "sourcePath": "0721/0000/0001",
+          "idleListed": true,
+          "walkListed": true,
+          "credits": {
+            "primary": "<@!576876006636519434>",
+            "secondary": [],
+            "total": 1
+          },
+          "verifiedLocal": false
+        }
+      },
+      "reviewNotes": [],
+      "visualReview": "pending",
+      "productionReady": false
+    }
+  ],
+  "note": "Source inventory, not art approval or catalog integration. Fairy Arceus is already shipped; do not add it twice."
+}

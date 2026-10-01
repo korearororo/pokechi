@@ -1,0 +1,129 @@
+{
+  "normal_idle": {
+    "canvas": [
+      50,
+      50
+    ],
+    "bounds": [
+      [
+        14,
+        34,
+        35,
+        46
+      ]
+    ]
+  },
+  "normal_walk": {
+    "canvas": [
+      50,
+      50
+    ],
+    "bounds": [
+      [
+        11,
+        35,
+        34,
+        47
+      ],
+      [
+        13,
+        34,
+        36,
+        46
+      ],
+      [
+        13,
+        35,
+        36,
+        47
+      ],
+      [
+        13,
+        35,
+        36,
+        47
+      ]
+    ]
+  },
+  "shiny_idle": {
+    "canvas": [
+      50,
+      50
+    ],
+    "bounds": [
+      [
+        14,
+        34,
+        35,
+        46
+      ]
+    ]
+  },
+  "shiny_walk": {
+    "canvas": [
+      50,
+      50
+    ],
+    "bounds": [
+      [
+        11,
+        35,
+        34,
+        47
+      ],
+      [
+        13,
+        34,
+        36,
+        46
+      ],
+      [
+        13,
+        35,
+        36,
+        47
+      ],
+      [
+        13,
+        35,
+        36,
+        47
+      ]
+    ]
+  },
+  "source_normal": {
+    "frameCanvas": [
+      24,
+      16
+    ],
+    "frameBounds": [
+      1,
+      2,
+      22,
+      14
+    ],
+    "visibleSize": [
+      21,
+      12
+    ],
+    "matchesAppIdlePixels": true
+  },
+  "source_shiny": {
+    "frameCanvas": [
+      24,
+      16
+    ],
+    "frameBounds": [
+      1,
+      2,
+      22,
+      14
+    ],
+    "visibleSize": [
+      21,
+      12
+    ],
+    "matchesAppIdlePixels": true
+  },
+  "conclusion": "Idle retains original 21x12 visible pixels without downscaling. Walk has 23x12 bounds; all four fin poses inspected at 1x/4x. Small flat body is inherited geometry, not a missing image or crop. Assets unchanged."
+}

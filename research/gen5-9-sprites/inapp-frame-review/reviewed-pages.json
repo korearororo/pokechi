@@ -1,0 +1,211 @@
+{
+  "date": "2026-10-01",
+  "method": "Manual inspection of decoded frame sheets in chat, separately from runtime playback.",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "a5869f8de7a78c5ac449680c9660e5b46118ccf62961d0fa2298dbd20d878160",
+      "finding": "All displayed frames inspected: no missing body, clipping, foreign pixels or abrupt style changes found. Static inspection cannot establish runtime timing."
+    },
+    {
+      "page": 2,
+      "sha256": "6742244711d65cefc2231cb6c0e0e6bd4c3bcecc53321a20b77008f12eac2937",
+      "finding": "All displayed frames inspected: no missing body, clipping, foreign pixels or abrupt style changes found. Static inspection cannot establish runtime timing."
+    },
+    {
+      "page": 3,
+      "sha256": "0d761715d18641bdd8035a0daaafa095fbb13c29c35956d80e7601e06251e3ea",
+      "finding": "All displayed frames inspected: no missing body, clipping, foreign pixels or abrupt style changes found. Static inspection cannot establish runtime timing."
+    },
+    {
+      "page": 4,
+      "sha256": "16c32f59bb009f8724dc29c9a2ca2cf53de2a42828fb65f5671cd39089634af3",
+      "finding": "All displayed frames inspected: no missing body, clipping, foreign pixels or abrupt style changes found. Static inspection cannot establish runtime timing."
+    },
+    {
+      "page": 5,
+      "sha256": "59cbac2d54a01d243b4d7a2c1213b6e6eeab486bcccf1c69b9554b1d7caf2977",
+      "finding": "All displayed frames manually inspected in chat: no new clipping, missing body, foreign pixels or abrupt style changes found. Static inspection does not establish runtime timing."
+    },
+    {
+      "page": 6,
+      "sha256": "09224b9920019ba0946afd08e88323a4df58407a70fb6d1f42f5f0b217c079ca",
+      "finding": "All displayed frames manually inspected in chat: no new clipping, missing body, foreign pixels or abrupt style changes found. Static inspection does not establish runtime timing."
+    },
+    {
+      "page": 7,
+      "sha256": "0089a1d6f52da662c8edc2d025735418bd312d93b215f15aea068e30096cca38",
+      "finding": "All displayed frames manually inspected in chat: no new clipping, missing body, foreign pixels or abrupt style changes found. Static inspection does not establish runtime timing."
+    },
+    {
+      "page": 8,
+      "sha256": "cf82af3906a23ef74fc1fb7bac0e366da4ec639bdb7c9ac0c7153584fa1f1428",
+      "finding": "All displayed frames manually inspected in chat: no new clipping, missing body, foreign pixels or abrupt style changes found. Static inspection does not establish runtime timing."
+    },
+    {
+      "page": 9,
+      "sha256": "23b519cb9cc82619fa97d5587440afa99437ab28355936acc5cb4be3ae3e0ff3",
+      "finding": "All displayed frames manually inspected in chat: no new clipping, missing body, foreign pixels or abrupt style changes found. Static inspection does not establish runtime timing."
+    },
+    {
+      "page": 10,
+      "sha256": "af20c9f5457a99f693e4badd9281c6942f5bb6813d76879d5658ca54e7415c4c",
+      "finding": "All displayed frames manually inspected in chat: no new clipping, missing body, foreign pixels or abrupt style changes found. Static inspection does not establish runtime timing."
+    },
+    {
+      "page": 11,
+      "sha256": "b212203eda2ca9b117d02ce234539e41505c88fa2d5e2497c5cea030f0f2e65e",
+      "finding": "All displayed frames manually inspected in chat: no new clipping, missing body, foreign pixels or abrupt style changes found. Static inspection does not establish runtime timing."
+    },
+    {
+      "page": 12,
+      "sha256": "6bd4031f88b05bc6daedb7e088e4be9d108a2fdd759242a5c5f854bec27f169a",
+      "finding": "All displayed frames manually inspected in chat: no new clipping, missing body, foreign pixels or abrupt style changes found. Static inspection does not establish runtime timing."
+    },
+    {
+      "page": 13,
+      "sha256": "e617641d181ca778aab36b8bf964d80c811821d15fd0208a8cf7f98ffc28d3a8",
+      "finding": "All displayed frames manually inspected in chat: no new clipping, missing body, foreign pixels or abrupt style changes found. Static inspection does not establish runtime timing."
+    },
+    {
+      "page": 14,
+      "sha256": "e722c51ebab8fc30c0e093cdbcd2879bd46bb2becd7fdfcf725bbaea5a0635e6",
+      "finding": "All displayed frames manually inspected in chat: no new clipping, missing body, foreign pixels or abrupt style changes found. Static inspection does not establish runtime timing."
+    },
+    {
+      "page": 15,
+      "sha256": "32f581901396b6e076bd90d505d953c7011099f9a3c336d74bc6db0deea5346e",
+      "finding": "All displayed frames manually inspected in chat: no new clipping, missing body, foreign pixels or abrupt style changes found. Static inspection does not establish runtime timing."
+    },
+    {
+      "page": 16,
+      "sha256": "4ab5ca052eddcbf658e60ea6bfb3cbaaf815b1666c7927c14db0b028dc8fe5d9",
+      "finding": "All displayed frames manually inspected in chat: no new clipping, missing body, foreign pixels or abrupt style changes found. Static inspection does not establish runtime timing. Archen normal/shiny source frame counts and rhythm differ; retained as the previously documented source exception."
+    },
+    {
+      "page": 17,
+      "sha256": "a2bae6e062473c88ae496cc805fa8afb859613f5048af13d6b175872ba2808bc",
+      "finding": "All displayed frames manually inspected in chat: no new clipping, missing body, foreign pixels or abrupt style changes found. Static inspection does not establish runtime timing."
+    },
+    {
+      "page": 18,
+      "sha256": "ca7005a2ed7f15dadc26e6569f9da1e042e284deec75f868dd779e7e257cf7cc",
+      "finding": "All displayed frames manually inspected in chat: no new clipping, missing body, foreign pixels or abrupt style changes found. Static inspection does not establish runtime timing."
+    },
+    {
+      "page": 19,
+      "sha256": "fefc7437120216d4779c1f95052819ac965399799d15a94e4b2e42288ccdeac9",
+      "finding": "All displayed frames manually inspected in chat: no new clipping, missing body, foreign pixels or abrupt style changes found. Static inspection does not establish runtime timing."
+    },
+    {
+      "page": 20,
+      "sha256": "61816a972df69fd9dc0b01101c8455e065efe91f8b5e01c6279ef984b871ca01",
+      "finding": "All displayed frames manually inspected in chat: no new clipping, missing body, foreign pixels or abrupt style changes found. Static inspection does not establish runtime timing."
+    },
+    {
+      "page": 21,
+      "sha256": "b0d29d3c4d5072811b02b429771f3008c5229bf83c31c454d329e0500be58c74",
+      "finding": "All displayed frames manually inspected in chat: no new clipping, missing body, foreign pixels or abrupt style changes found. Static inspection does not establish runtime timing."
+    },
+    {
+      "page": 22,
+      "sha256": "2ff6dc3daaf9ffa79b26865b35d10ce2bec7971f9b10bfaa3f32e98dfc52f42f",
+      "finding": "All displayed frames manually inspected in chat: no new clipping, missing body, foreign pixels or abrupt style changes found. Static inspection does not establish runtime timing."
+    },
+    {
+      "page": 23,
+      "sha256": "e59d3bdf93702dea029a77469ba5c0009426f3406f0f8e61cfc309ac4f3fc19e",
+      "finding": "All displayed frames manually inspected in chat: no new clipping, missing body, foreign pixels or abrupt style changes found. Static inspection does not establish runtime timing."
+    },
+    {
+      "page": 24,
+      "sha256": "8e3d23eed47857e196348e663f03cea69e0006a032dc848ba18755a62796d26e",
+      "finding": "All displayed frames manually inspected in chat: no new clipping, missing body, foreign pixels or abrupt style changes found. Static inspection does not establish runtime timing."
+    },
+    {
+      "page": 25,
+      "sha256": "2a811575d65475de6dca0818897134a2cb193b6692a89595d7c54d7f32273c3e",
+      "finding": "All displayed frames manually inspected in chat: no new clipping, missing body, foreign pixels or abrupt style changes found. Static inspection does not establish runtime timing."
+    },
+    {
+      "page": 26,
+      "sha256": "6167af97539ba57799c0ca488e7c75a12d5bab0e176a799a789e03f9d65b34ee",
+      "finding": "All displayed frames manually inspected in chat: no new clipping, missing body, foreign pixels or abrupt style changes found. Static inspection does not establish runtime timing."
+    },
+    {
+      "page": 27,
+      "sha256": "0afa04b75a9fd869cd03b1d54cbbaa0fe5c722bab37030e124290aec25e12759",
+      "finding": "All displayed frames manually inspected in chat: no new clipping, missing body, foreign pixels or abrupt style changes found. Static inspection does not establish runtime timing."
+    },
+    {
+      "page": 28,
+      "sha256": "29f7acb39745d073bb7a41cf2ea929547a936e799043569c846a65a4fd61bbd6",
+      "finding": "All displayed frames manually inspected in chat: no new clipping, missing body, foreign pixels or abrupt style changes found. Static inspection does not establish runtime timing."
+    },
+    {
+      "page": 29,
+      "sha256": "bc036043219d8314a9e7e7fba1db9eb7bb2e1ec01334a8e1d7613ca4c4513516",
+      "finding": "All displayed frames manually inspected in chat: no new clipping, missing body, foreign pixels or abrupt style changes found. Static inspection does not establish runtime timing."
+    },
+    {
+      "page": 30,
+      "sha256": "2cfa3750ea7d2ec60be0cb79d68df02d6752c96d569f564f46f1768c30ed65e1",
+      "finding": "All displayed frames manually inspected in chat: no new clipping, missing body, foreign pixels or abrupt style changes found. Static inspection does not establish runtime timing."
+    },
+    {
+      "page": 31,
+      "sha256": "47916fad52b3419e822310e58e6c5e3d759c2cd72e1498e07fac4f033db333a7",
+      "finding": "All displayed frames manually inspected in chat: no new clipping, missing body, foreign pixels or abrupt style changes found. Static inspection does not establish runtime timing."
+    },
+    {
+      "page": 32,
+      "sha256": "92a00cfead1162e906670c6cea4d3e6f3f66a9f8bb33ce1fc68428631eac7824",
+      "finding": "All displayed frames manually inspected in chat. No new clipping, missing body or foreign pixels found. Static review does not establish runtime timing. Stunfisk retains documented source geometry."
+    },
+    {
+      "page": 33,
+      "sha256": "77f39a1264e029b3883c75baa3cee894e19b1ce462cac85f5837e33538ed36bc",
+      "finding": "All displayed frames manually inspected in chat. No new clipping, missing body or foreign pixels found. Static review does not establish runtime timing."
+    },
+    {
+      "page": 34,
+      "sha256": "5b16d0ecc8c8f006a4b203fa5783b645b31da07c1c4fe51f986206ece873aab2",
+      "finding": "All displayed frames manually inspected in chat. No new clipping, missing body or foreign pixels found. Static review does not establish runtime timing."
+    },
+    {
+      "page": 35,
+      "sha256": "e98913f5d13c59b745cd3c7e0e3aa2bfdb99f9334311dc15b0ff876d203207e0",
+      "finding": "All displayed frames manually inspected in chat. No new clipping, missing body or foreign pixels found. Static review does not establish runtime timing."
+    },
+    {
+      "page": 36,
+      "sha256": "1ad46a14cf6e3fe6391a90935c483e870cbea4291eb38907d0a8b226497e4e71",
+      "finding": "All displayed frames manually inspected in chat. No new clipping, missing body or foreign pixels found. Static review does not establish runtime timing."
+    },
+    {
+      "page": 37,
+      "sha256": "d69c6da99ab7682f8c8ed50bb8c03e4d48cd5cd4a3575ed4f894b4d127dfc043",
+      "finding": "All displayed frames manually inspected in chat. No new clipping, missing body or foreign pixels found. Static review does not establish runtime timing."
+    },
+    {
+      "page": 38,
+      "sha256": "97fbf37441d5e70734d546e057f7503ed1693a889e76fa924fd433dd4f968f00",
+      "finding": "All displayed frames manually inspected in chat. No new clipping, missing body or foreign pixels found. Static review does not establish runtime timing."
+    },
+    {
+      "page": 39,
+      "sha256": "d675a32c68f6468b47045adf7765ce1b29eac65a948f702412ae44d43a79d262",
+      "finding": "All displayed frames manually inspected in chat. No new clipping, missing body or foreign pixels found. Static review does not establish runtime timing."
+    },
+    {
+      "page": 40,
+      "sha256": "d79125c5d30d1d907646ffff71acc027b87a9769decdd74243fa23021103ebc5",
+      "finding": "All displayed frames manually inspected in chat. No new clipping, missing body or foreign pixels found. Static review does not establish runtime timing."
+    },
+    {
+      "page": 41,
+      "sha256": "c798ab4cfdfde36354c2e753226d7cb40a8afa73762b159e5f3fd2927f6420fd",
+      "finding": "All displayed frames manually inspected in chat. No new clipping, missing body or foreign pixels found. Static review does not establish runtime timing."
+    }
+  ]
+}

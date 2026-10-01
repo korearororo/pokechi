@@ -220,14 +220,14 @@ namespace PokechiDesktop
             bool selectedShiny = false;
             using (var dex = new PokedexWindow(catalog, filterState, delegate(string key, bool shiny) { selectedKey = key; selectedShiny = shiny; }))
             {
-                var grid = dex.Controls.OfType<FlowLayoutPanel>().Single();
+                var grid = dex.Controls.OfType<PokedexGrid>().Single();
                 Check(grid.Controls.Count == 554 && grid.AutoScroll, "Dex must contain 554 scrollable cards");
                 Check(dex.Icon != null, "Dex window needs the app icon");
                 var generations = dex.Controls.OfType<PokedexRegionButton>().OrderBy(button => button.GenerationIndex).ToArray();
                 Check(generations.Length == 5 && generations[0].Selected, "Dex should show five generation buttons with all selected");
                 var discoveredOnly = dex.Controls.OfType<CheckBox>().Single();
                 dex.Show();
-                Check(grid.Controls.Cast<Control>().Count(card => card.Visible) == 554, "All generations should be visible by default");
+                Check(grid.FilteredCount == 554, "All generations should be visible by default");
                 var shinyCard = grid.Controls.OfType<PokedexCard>().Single(card => card.Key == "bulbasaur");
                 var normalCard = grid.Controls.OfType<PokedexCard>().Single(card => card.Key == "chikorita");
                 var hiddenCard = grid.Controls.OfType<PokedexCard>().Single(card => card.Key == "clefairy");
@@ -249,14 +249,14 @@ namespace PokechiDesktop
                 cardClick.Invoke(shinyCard, new object[] { new MouseEventArgs(MouseButtons.Left, 1, 90, 50, 0) });
                 Check(selectedKey == "bulbasaur" && !selectedShiny, "Selecting after toggling off must use normal color");
                 discoveredOnly.Checked = true;
-                Check(grid.Controls.Cast<Control>().Count(card => card.Visible) == 2, "Discovered-only filter should show two entries");
+                Check(grid.FilteredCount == 2, "Discovered-only filter should show two entries");
                 generations[1].PerformClick();
                 Check(generations[1].Selected && !generations[0].Selected, "First generation button should become selected");
-                Check(grid.Controls.Cast<Control>().Count(card => card.Visible) == 1, "First generation discovered filter should show one entry");
+                Check(grid.FilteredCount == 1, "First generation discovered filter should show one entry");
                 generations[2].PerformClick();
-                Check(grid.Controls.Cast<Control>().Count(card => card.Visible) == 1, "Second generation discovered filter should show one entry");
+                Check(grid.FilteredCount == 1, "Second generation discovered filter should show one entry");
                 discoveredOnly.Checked = false;
-                Check(grid.Controls.Cast<Control>().Count(card => card.Visible) == catalog.Species.Count(species => species.Generation == 2), "Second generation should include every form");
+                Check(grid.FilteredCount == catalog.Species.Count(species => species.Generation == 2), "Second generation should include every form");
                 dex.Close();
             }
 

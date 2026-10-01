@@ -4,27 +4,28 @@
   "reviewer": "Codex",
   "reviewedAt": "2026-10-01",
   "files": {
+    "normal_walk": {
+      "path": "authored/gen5/amoonguss/native-review/normal_walk.gif",
+      "sha256": "cb966c5ed29970aad1f2b87c5d92b768b72394ceb09fabebcde427826e3f18cd"
+    },
     "normal_idle": {
       "path": "authored/gen5/amoonguss/native-review/normal_idle.gif",
       "sha256": "5e4f1e44825f6aec53541e52927f57d7085fbf40f3694ce7249fe1f8b7b7f7e3"
     },
-    "normal_walk": {
-      "path": "authored/gen5/amoonguss/native-review/normal_walk.gif",
-      "sha256": "fd4fad73a90669294ae619aa6fb41db633aac5c7aa11fcb65efdd1020e21bd16"
+    "shiny_walk": {
+      "path": "authored/gen5/amoonguss/native-review/shiny_walk.gif",
+      "sha256": "5cb6b245e19f89829f0f496d22896176fb8a2a802aac0c1fa8761f08eff8ff4e"
     },
     "shiny_idle": {
       "path": "authored/gen5/amoonguss/native-review/shiny_idle.gif",
       "sha256": "532869ee531ccf2a5d7c7b503d3ad0cce507f46ef4ffc246bd443b320615d54b"
-    },
-    "shiny_walk": {
-      "path": "authored/gen5/amoonguss/native-review/shiny_walk.gif",
-      "sha256": "0761c2317f4e18e95d4f93f00a9f171dd3df44522cffe1f0ab891a04f5e2ede3"
     }
   },
   "checks": [
-    "all normal/shiny idle/walk frames inspected at app size and enlarged size",
-    "50px transparency, margins, distinct poses, GIF timing and hashes verified",
-    "previous accepted art preserved under native-review-pre-motion-20261001"
+    "All 48 source frames per color inspected as contact sheets at 50px",
+    "Existing idle files unchanged; matching source poses have identical displayed pixels",
+    "48-frame original timing, loop, binary transparency and margins verified",
+    "Previous app walks preserved in native-review-before-front-motion"
   ],
-  "scope": "Local app motion repair only; redistribution rights remain unverified."
+  "scope": "User permits front-facing motion. Local replacement; actual app playback review still pending. Not a side walking animation or redistribution approval."
 }

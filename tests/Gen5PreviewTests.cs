@@ -67,7 +67,7 @@ namespace PokechiDesktop
                     Check(dex.Controls.OfType<PokedexRegionButton>().Count() == 6, "Gen5 region filter missing");
                     Check(dex.Controls.OfType<PokedexRegionButton>().Max(button => button.Bottom) <
                           dex.Controls.OfType<CheckBox>().Single().Top, "Gen5 sidebar controls overlap");
-                    var grid = dex.Controls.OfType<FlowLayoutPanel>().Single();
+                    var grid = dex.Controls.OfType<PokedexGrid>().Single();
                     Check(grid.Controls.Count == 730, "Gen5 dex cards missing");
                     typeof(PokedexWindow).GetMethod("SelectGeneration", BindingFlags.NonPublic | BindingFlags.Instance)
                         .Invoke(dex, new object[] { 5 });
@@ -79,6 +79,38 @@ namespace PokechiDesktop
                 restored.ActivePath = catalog.PickPath("pikachu", null).Id;
                 restored.Save(statePath);
                 Check(PetState.Load(statePath, catalog).DiscoveredKeys.Contains("snivy"), "Gen5 discovery must survive saving another Pokemon");
+                var lateState = new PetState();
+                foreach (var item in catalog.Species.Where(item => item.Generation == 5))
+                { lateState.DiscoveredKeys.Add(item.Key); lateState.ShinyKeys.Add(item.Key); }
+                using (var dex = new PokedexWindow(catalog, lateState, null))
+                {
+                    dex.StartPosition = FormStartPosition.Manual;
+                    dex.Location = new Point(10000, 100);
+                    dex.Show();
+                    Application.DoEvents();
+                    var grid = dex.Controls.OfType<PokedexGrid>().Single();
+                    var cards = grid.Controls.OfType<PokedexCard>().ToArray();
+                    for (int i = 0; i < cards.Length; i++)
+                    {
+                        if (catalog.Get(cards[i].Key).Generation != 5) continue;
+                        grid.AutoScrollPosition = new Point(0, (i / 2) * 121);
+                        Application.DoEvents();
+                        var card = cards[i];
+                        var star = card.Controls.OfType<Button>().Single();
+                        Check(card.Visible && card.Bottom > 0 && card.Top < grid.ClientSize.Height,
+                            "Late catalog card unreachable: " + card.Key);
+                        Check(star.Visible && card.ClientRectangle.Contains(star.Bounds) &&
+                            star.PointToScreen(Point.Empty).Y - card.PointToScreen(Point.Empty).Y == 6,
+                            "Shiny toggle escaped late card: " + card.Key);
+                    }
+                    dex.Controls.OfType<CheckBox>().Single().Checked = true;
+                    Application.DoEvents();
+                    Check(grid.FilteredCount == 176 && cards.Single(c => c.Key == "victini").Visible,
+                        "Filtering after scrolling must return to first Gen5 card");
+                    Check(cards.Where(c => c.Visible).All(c => c.Controls.OfType<Button>().Single().Top == 6),
+                        "Filtering must not corrupt child button coordinates");
+                    dex.Close();
+                }
                 var oldState = new PetState { ActiveKey = "pikachu", HatchKey = "pikachu", ActivePath = oldCatalog.PickPath("pikachu", null).Id };
                 oldState.DiscoveredKeys.Add("bulbasaur");
                 oldState.Save(statePath);

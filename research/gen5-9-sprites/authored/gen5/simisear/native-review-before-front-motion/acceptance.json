@@ -1,0 +1,30 @@
+{
+  "identifier": "simisear",
+  "status": "accepted-for-generation-integration",
+  "reviewer": "Codex",
+  "reviewedAt": "2026-10-01",
+  "files": {
+    "normal_idle": {
+      "path": "authored/gen5/simisear/native-review/normal_idle.gif",
+      "sha256": "c07db724a40dec63848e6e7dea8707fefc0609daeb25f960b362766470d2838e"
+    },
+    "normal_walk": {
+      "path": "authored/gen5/simisear/native-review/normal_walk.gif",
+      "sha256": "bebc9031031020c599555a8258f9d05eeb524a8270bd7e9e1b21445ae6162f63"
+    },
+    "shiny_idle": {
+      "path": "authored/gen5/simisear/native-review/shiny_idle.gif",
+      "sha256": "9cae60f5695b74c30a8fa7409a61802b58f5d2b7d049d044b3158319e93f0f87"
+    },
+    "shiny_walk": {
+      "path": "authored/gen5/simisear/native-review/shiny_walk.gif",
+      "sha256": "d368e826d390de71429dce3356cf7144442e3ae58ece62d4251fb01f7439d037"
+    }
+  },
+  "checks": [
+    "all 16 normal/shiny idle/walk frames inspected inline at 50px and enlarged pixel scale",
+    "headless 50px alpha, bounds, timing, loop and distinct motion checks passed",
+    "prior accepted sprites preserved under native-review-v1"
+  ],
+  "scope": "Research prepared input only. App playback, final art and redistribution review remain separate."
+}

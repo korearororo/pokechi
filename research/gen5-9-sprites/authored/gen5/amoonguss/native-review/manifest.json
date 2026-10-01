@@ -1,17 +1,114 @@
 {
   "identifier": "amoonguss",
   "source": {
-    "normal_idle": "5e4f1e44825f6aec53541e52927f57d7085fbf40f3694ce7249fe1f8b7b7f7e3",
-    "normal_walk": "original 50px pixel-primitives; battle normal/shiny used as color/anatomy reference",
-    "shiny_idle": "532869ee531ccf2a5d7c7b503d3ad0cce507f46ef4ffc246bd443b320615d54b",
-    "shiny_walk": "original 50px pixel-primitives; battle normal/shiny used as color/anatomy reference"
+    "normal": {
+      "source": "authored/references/gen5-missing/amoonguss/normal.gif",
+      "sha256": "6403adbb7f3258c6ff275c48787b216ad076e7c343f79c18eb3b9e778f5c7c1c",
+      "crop": [
+        1,
+        1,
+        61,
+        57
+      ],
+      "size": [
+        44,
+        41
+      ],
+      "idleSourceFrames": [
+        0,
+        10,
+        19,
+        29
+      ],
+      "idlePixelsMatch": true
+    },
+    "shiny": {
+      "source": "authored/references/gen5-missing/amoonguss/shiny.gif",
+      "sha256": "3c660023e9fd66a7ada07c1a6483c4aa4303b1c8274743f31a4ba3c455a71604",
+      "crop": [
+        1,
+        1,
+        61,
+        57
+      ],
+      "size": [
+        44,
+        41
+      ],
+      "idleSourceFrames": [
+        0,
+        10,
+        19,
+        29
+      ],
+      "idlePixelsMatch": true
+    }
   },
-  "method": "manual code-based right-facing side walk draft",
+  "method": "Original 48-frame front-facing motion; nearest-neighbor transform identical to existing idle; source frame timing preserved.",
   "productionReady": false,
-  "approved": true,
   "outputs": {
+    "normal_walk": {
+      "file": "authored/gen5/amoonguss/native-review/normal_walk.gif",
+      "sha256": "cb966c5ed29970aad1f2b87c5d92b768b72394ceb09fabebcde427826e3f18cd",
+      "size": [
+        50,
+        50
+      ],
+      "sourceFrames": 48,
+      "durationMs": 4800,
+      "durationsMs": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ]
+    },
     "normal_idle": {
-      "file": "authored/gen5/amoonguss/native-draft-side-v2/normal_idle.gif",
+      "file": "authored/gen5/amoonguss/native-review/normal_idle.gif",
       "sha256": "5e4f1e44825f6aec53541e52927f57d7085fbf40f3694ce7249fe1f8b7b7f7e3",
       "size": [
         50,
@@ -26,24 +123,68 @@
         150
       ]
     },
-    "normal_walk": {
-      "file": "authored/gen5/amoonguss/native-draft-side-v2/normal_walk.gif",
-      "sha256": "fd4fad73a90669294ae619aa6fb41db633aac5c7aa11fcb65efdd1020e21bd16",
+    "shiny_walk": {
+      "file": "authored/gen5/amoonguss/native-review/shiny_walk.gif",
+      "sha256": "5cb6b245e19f89829f0f496d22896176fb8a2a802aac0c1fa8761f08eff8ff4e",
       "size": [
         50,
         50
       ],
-      "sourceFrames": 4,
-      "durationMs": 600,
+      "sourceFrames": 48,
+      "durationMs": 4800,
       "durationsMs": [
-        150,
-        150,
-        150,
-        150
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
       ]
     },
     "shiny_idle": {
-      "file": "authored/gen5/amoonguss/native-draft-side-v2/shiny_idle.gif",
+      "file": "authored/gen5/amoonguss/native-review/shiny_idle.gif",
       "sha256": "532869ee531ccf2a5d7c7b503d3ad0cce507f46ef4ffc246bd443b320615d54b",
       "size": [
         50,
@@ -57,23 +198,6 @@
         150,
         150
       ]
-    },
-    "shiny_walk": {
-      "file": "authored/gen5/amoonguss/native-draft-side-v2/shiny_walk.gif",
-      "sha256": "0761c2317f4e18e95d4f93f00a9f171dd3df44522cffe1f0ab891a04f5e2ede3",
-      "size": [
-        50,
-        50
-      ],
-      "sourceFrames": 4,
-      "durationMs": 600,
-      "durationsMs": [
-        150,
-        150,
-        150,
-        150
-      ]
     }
-  },
-  "approvalScope": "local app only; no redistribution-rights approval"
+  }
 }

@@ -1397,7 +1397,7 @@ namespace PokechiDesktop
         private readonly Action<string, bool> selectPokemon;
         private readonly List<PokedexCard> cards = new List<PokedexCard>();
         private readonly List<PokedexRegionButton> regionButtons = new List<PokedexRegionButton>();
-        private readonly FlowLayoutPanel grid = new FlowLayoutPanel();
+        private readonly PokedexGrid grid = new PokedexGrid();
         private readonly CheckBox discoveredOnly = new CheckBox();
         private readonly Image[] themes = new Image[6];
         private readonly Rectangle minimizeBounds = new Rectangle(716, 22, 27, 27);
@@ -1450,8 +1450,6 @@ namespace PokechiDesktop
             grid.Size = new Size(ClientSize.Width - 190, ClientSize.Height - 145);
             grid.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             grid.AutoScroll = true;
-            grid.WrapContents = true;
-            grid.FlowDirection = FlowDirection.LeftToRight;
             grid.Padding = new Padding(10, 8, 8, 14);
             grid.BackColor = Color.FromArgb(13, 21, 32);
             Controls.Add(grid);
@@ -1507,7 +1505,7 @@ namespace PokechiDesktop
                 var card = new PokedexCard(species.Key, species.Number, species.Name,
                     species.Generation, species.Types, themes[species.Generation], catalog.Sprite(species.Key, false),
                     catalog.Sprite(species.Key, false, true), selectPokemon)
-                { Size = new Size(260, 109), Margin = new Padding(4, 4, 4, 8) };
+                { Size = new Size(260, 109), Margin = new Padding(4, 4, 4, 8), Visible = false };
                 cards.Add(card);
                 grid.Controls.Add(card);
             }
@@ -1611,14 +1609,8 @@ namespace PokechiDesktop
 
         private void ApplyFilters()
         {
-            grid.SuspendLayout();
-            foreach (var card in cards)
-            {
-                PokemonSpecies species = catalog.Get(card.Key);
-                card.Visible = (selectedGeneration == 0 || species.Generation == selectedGeneration) && (!discoveredOnly.Checked || card.IsDiscovered);
-            }
-            grid.ResumeLayout(true);
-            grid.AutoScrollPosition = Point.Empty;
+            grid.SetCards(cards.Where(card => (selectedGeneration == 0 || catalog.Get(card.Key).Generation == selectedGeneration)
+                && (!discoveredOnly.Checked || card.IsDiscovered)));
         }
 
         protected override void OnMouseClick(MouseEventArgs e)
@@ -1776,6 +1768,77 @@ namespace PokechiDesktop
             using (var font = new Font("Malgun Gothic", 7f, FontStyle.Bold))
             using (var brush = new SolidBrush(Color.FromArgb(237, 244, 247)))
                 graphics.DrawString(badge.Name, font, brush, x + 26, y + 3);
+        }
+    }
+
+    internal sealed class PokedexGrid : Panel
+    {
+        private PokedexCard[] filtered = new PokedexCard[0];
+        private bool arranging;
+        public int FilteredCount { get { return filtered.Length; } }
+        public new Point AutoScrollPosition
+        {
+            get { return base.AutoScrollPosition; }
+            set { base.AutoScrollPosition = value; ArrangeCards(); }
+        }
+
+        public void SetCards(IEnumerable<PokedexCard> cards)
+        {
+            filtered = cards.ToArray();
+            AutoScrollPosition = Point.Empty;
+            ArrangeCards();
+        }
+
+        protected override void OnLayout(LayoutEventArgs e)
+        {
+            base.OnLayout(e);
+            ArrangeCards();
+        }
+
+        protected override void OnScroll(ScrollEventArgs e)
+        {
+            base.OnScroll(e);
+            ArrangeCards();
+        }
+
+        protected override void OnMouseWheel(MouseEventArgs e)
+        {
+            base.OnMouseWheel(e);
+            ArrangeCards();
+        }
+
+        private void ArrangeCards()
+        {
+            if (arranging || IsDisposed) return;
+            arranging = true;
+            try
+            {
+                int columns = Math.Max(1, (ClientSize.Width - Padding.Horizontal) / 268);
+                int height = Padding.Vertical + ((filtered.Length + columns - 1) / columns) * 121;
+                AutoScrollMinSize = new Size(0, height);
+                // Scrollbar visibility may have changed the available width.
+                columns = Math.Max(1, (ClientSize.Width - Padding.Horizontal) / 268);
+                AutoScrollMinSize = new Size(0, Padding.Vertical + ((filtered.Length + columns - 1) / columns) * 121);
+                var visible = new HashSet<PokedexCard>();
+                for (int i = 0; i < filtered.Length; i++)
+                {
+                    int y = Padding.Top + 4 + (i / columns) * 121 + AutoScrollPosition.Y;
+                    if (y + 109 <= 0 || y >= ClientSize.Height) continue;
+                    var card = filtered[i];
+                    visible.Add(card);
+                    card.Bounds = new Rectangle(Padding.Left + 4 + (i % columns) * 268, y, 260, 109);
+                    card.Visible = true;
+                }
+                foreach (PokedexCard card in Controls)
+                    if (!visible.Contains(card))
+                    {
+                        card.Visible = false;
+                        // Native child controls cannot safely live at y > 32767.
+                        // Keep offscreen cards local; scroll extent is independent.
+                        card.Location = Point.Empty;
+                    }
+            }
+            finally { arranging = false; }
         }
     }
 

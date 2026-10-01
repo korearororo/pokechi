@@ -1,17 +1,114 @@
 {
   "identifier": "simisear",
   "source": {
-    "normal_idle": "c07db724a40dec63848e6e7dea8707fefc0609daeb25f960b362766470d2838e",
-    "normal_walk": "d19470e432257a25470235da000d23aa624a61b06ddaa4c0b2920ca7e06b7086",
-    "shiny_idle": "9cae60f5695b74c30a8fa7409a61802b58f5d2b7d049d044b3158319e93f0f87",
-    "shiny_walk": "d19470e432257a25470235da000d23aa624a61b06ddaa4c0b2920ca7e06b7086"
+    "normal": {
+      "source": "authored/references/gen5-missing/simisear/normal.gif",
+      "sha256": "59a7f0af2dfdc879fa9f9084b898f16350c0f3d681e498ee056b37102f2ff9cb",
+      "crop": [
+        1,
+        0,
+        69,
+        59
+      ],
+      "size": [
+        44,
+        38
+      ],
+      "idleSourceFrames": [
+        0,
+        10,
+        19,
+        29
+      ],
+      "idlePixelsMatch": true
+    },
+    "shiny": {
+      "source": "authored/references/gen5-missing/simisear/shiny.gif",
+      "sha256": "f396f508df67e8e039a744707d4167a5d225285098e92a9237c35e4c2822ff74",
+      "crop": [
+        1,
+        0,
+        69,
+        59
+      ],
+      "size": [
+        44,
+        38
+      ],
+      "idleSourceFrames": [
+        0,
+        10,
+        19,
+        29
+      ],
+      "idlePixelsMatch": true
+    }
   },
-  "method": "manual code-based right-facing side walk draft",
+  "method": "Original full front-facing motion; nearest-neighbor transform identical to existing idle; source frame timing preserved.",
   "productionReady": false,
-  "approved": true,
   "outputs": {
+    "normal_walk": {
+      "file": "authored/gen5/simisear/native-review/normal_walk.gif",
+      "sha256": "68b0e01427778685a0ebe520f84e74737ce72ec28775769965f4cd109897196f",
+      "size": [
+        50,
+        50
+      ],
+      "sourceFrames": 48,
+      "durationMs": 4800,
+      "durationsMs": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ]
+    },
     "normal_idle": {
-      "file": "authored/gen5/simisear/native-draft-side/normal_idle.gif",
+      "file": "authored/gen5/simisear/native-review/normal_idle.gif",
       "sha256": "c07db724a40dec63848e6e7dea8707fefc0609daeb25f960b362766470d2838e",
       "size": [
         50,
@@ -26,41 +123,69 @@
         150
       ]
     },
-    "normal_walk": {
-      "file": "authored/gen5/simisear/native-draft-side/normal_walk.gif",
-      "sha256": "bebc9031031020c599555a8258f9d05eeb524a8270bd7e9e1b21445ae6162f63",
+    "shiny_walk": {
+      "file": "authored/gen5/simisear/native-review/shiny_walk.gif",
+      "sha256": "acc266dee3ff09b232dd3a80ffc8d7397142727171e93e5f9c830f1d4ee2413f",
       "size": [
         50,
         50
       ],
-      "sourceFrames": 4,
-      "durationMs": 600,
+      "sourceFrames": 48,
+      "durationMs": 4800,
       "durationsMs": [
-        150,
-        150,
-        150,
-        150
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
       ]
     },
     "shiny_idle": {
-      "file": "authored/gen5/simisear/native-draft-side/shiny_idle.gif",
+      "file": "authored/gen5/simisear/native-review/shiny_idle.gif",
       "sha256": "9cae60f5695b74c30a8fa7409a61802b58f5d2b7d049d044b3158319e93f0f87",
-      "size": [
-        50,
-        50
-      ],
-      "sourceFrames": 4,
-      "durationMs": 600,
-      "durationsMs": [
-        150,
-        150,
-        150,
-        150
-      ]
-    },
-    "shiny_walk": {
-      "file": "authored/gen5/simisear/native-draft-side/shiny_walk.gif",
-      "sha256": "d368e826d390de71429dce3356cf7144442e3ae58ece62d4251fb01f7439d037",
       "size": [
         50,
         50
@@ -75,6 +200,5 @@
       ]
     }
   },
-  "approvalScope": "research prepared only; no app integration or redistribution approval",
-  "previousReviewFolder": "authored/gen5/simisear/native-review-v1"
+  "approved": true
 }

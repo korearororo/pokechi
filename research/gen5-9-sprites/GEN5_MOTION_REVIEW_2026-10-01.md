@@ -1,5 +1,7 @@
 # 5세대 애니메이션·이로치 1차 검수 (2026-10-01)
 
+> 최신 상태: 이후 사용자 요청으로 5세대 176모습/704GIF가 기본 앱 2.2.0에 연결됐다. 아래 미연결 설명은 당시 기록이다. 전체 미술 검수와 외부 재배포 권리 확인은 계속 남아 있다. 현재 상태는 ../../WORK_SUMMARY.md 및 ../../ROADMAP.md 참조.
+
 ## 범위와 방법
 
 - 앱·검수 창·키보드 훅을 실행하지 않았다. `prepared/gen5/`의 176모습 × 일반/이로치 대기·이동 4상태, 총 704GIF를 헤드리스로 디코딩했다.
@@ -40,3 +42,27 @@
 - **아켄:** 일반/이로치의 프레임 수·재생 시간이 다른 것은 원본 모션 차이다. 각 버전의 프레임·루프를 확인했고 빈 프레임·깨진 프레임은 없어, 임의로 프레임을 복제·동기화하지 않았다. 시간차는 기록된 예외로 남긴다.
 - 최신 `prepared/gen5/`는 176모습/704GIF, 미준비0이다. `VerifyPreparedSprites.py`는 원본628GIF/3638프레임과 제작·변환76GIF/300프레임을 통과했고 `tests/PreparedSpriteTests.py`의4검사도 통과했다. 새 8모습 동시 반복 비교는 `diagnostics/gen5-motion-review/new-eight-playback.gif`에 있다.
 - 이 결과는 **연구용 도트·모션 보정**이다. 뽀록나 측면의 그림체와 탱그릴 부유 방향은 실제 앱 크기에서 최종 미술 판단이 남는다. 앱·설치 파일은 아직1~4세대이며, 외부 원본 재배포 권리도 해결되지 않았다.
+
+
+## 최신 PC 실제 화면 표본 검수 (2.2.0)
+
+- `tools/PetUiPreview.cs amoonguss`: 별도 임시 저장, 키보드 훅 없이 실제 펫 창에서 뽀록나 표시, 도감 열기, 5세대 필터, 발견 목록 필터, 뽀록나 카드 선택 및 펫 복귀를 확인했다. 검수 창 종료 확인. 실제 사용자 저장은 사용하지 않았다.
+- `tools/Gen5ReviewGrid.cs`를 추가했다. 실제 앱의 `PixelPictureBox`에서 50px 일반/이로치 대기·오른쪽·왼쪽 GIF를 함께 재생한다. 8모습씩 탐색하며 인수로 폴더명을 지정하면 표본을 비교한다. 생산 자산/사용자 저장/키보드 훅을 변경하지 않는다. 검수 합격을 자동으로 기록하지 않는다.
+- 첫 표본: amoonguss, frillish-male, frillish-female, cryogonal, klink, klang, klinklang, beheeyem. 서로 다른 시점의 실제 창에서 자세 변화·좌우 위치 이동을 확인했다. 모든 프레임 또는 전체 176모습의 검수로 확대하지 않는다.
+- **뽀록나 수정 필요:** 걷기 그림의 몸통·갓 명암과 외곽선이 대기 그림보다 단순해, 상태 전환 시 그림체 차이가 눈에 띈다. 일반/이로치 걷기 모두 같은 문제다. 수정본을 만든 뒤 대기와 함께 재검수한다.
+- **탱그릴:** 수컷/암컷 및 일반/이로치 구분 가능, 실제 GIF의 촉수 자세 변화 확인. 정면 부유 예외는 유지하되 이번 표본만으로 전체 루프 최종 승인을 내리지 않는다.
+- **프리지오·기어르·기기어르·기기기어르:** 50px 비교에서 얼음 결정/톱니 윤곽은 식별 가능하고 양쪽 방향 렌더링에 빈 화면은 관찰되지 않았다. 미세 디테일과 전체 프레임 이음새는 후속 검수한다.
+- 이번 표본은 현재 모니터 배율에서만 확인했다. Windows 100/125/150% 배율 변경 검수는 아직 수행하지 않았다.
+
+재현(저장소 루트):
+
+```powershell
+& 'C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe' /nologo /codepage:65001 /target:winexe /main:PokechiDesktop.Gen5ReviewGrid /out:tools\Gen5ReviewGrid.exe /reference:System.dll /reference:System.Core.dll /reference:System.Drawing.dll /reference:System.Windows.Forms.dll Pokechi.cs PokemonCatalog.cs tools\Gen5ReviewGrid.cs
+.\tools\Gen5ReviewGrid.exe amoonguss frillish-male frillish-female cryogonal klink klang klinklang beheeyem
+```
+
+인수를 생략하면 실제 앱 176개 모습 폴더를 이름순 8개씩 확인한다. 검수 창은 사용자 저장을 읽거나 쓰지 않는다.
+
+## 뽀록나 최신 수정
+
+사용자 허용에 따라 정면 원본 48프레임을 이동 동작으로 적용했다. 일반/이로치 걷기만 교체, 기존 대기 파일 유지 및 동일 자세 픽셀 일치 검증. 프레임 시트 검수/구조 검증/로컬 빌드 통과, 인앱 실제 재생은 미검증이다. 상세 authored/gen5/amoonguss/REVIEW.md.

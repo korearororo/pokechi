@@ -1,0 +1,73 @@
+{
+  "identifier": "amoonguss",
+  "method": "Built-in image_gen walk art; 2x4 sheet uniformly sampled to 50px, alpha >=128, 63-color undithered palette per variant; original idle copied unchanged.",
+  "source": "authored/gen5/amoonguss/walk-sheet-20261001.png",
+  "sourceSha256": "a7090a7cf7c469202421836d28fd2fa77b596f9dd53abcc6185f5661b8897b5e",
+  "productionReady": false,
+  "outputs": {
+    "normal_walk": {
+      "file": "authored/gen5/amoonguss/native-draft-shaded-walk/normal_walk.gif",
+      "sha256": "669bb5b1e1c4d42f493836106b4e3c9e8171e0e5034e41159f63fb3bace9388c",
+      "size": [
+        50,
+        50
+      ],
+      "sourceFrames": 4,
+      "durationMs": 600,
+      "durationsMs": [
+        150,
+        150,
+        150,
+        150
+      ]
+    },
+    "normal_idle": {
+      "file": "authored/gen5/amoonguss/native-draft-shaded-walk/normal_idle.gif",
+      "sha256": "5e4f1e44825f6aec53541e52927f57d7085fbf40f3694ce7249fe1f8b7b7f7e3",
+      "size": [
+        50,
+        50
+      ],
+      "sourceFrames": 4,
+      "durationMs": 600,
+      "durationsMs": [
+        150,
+        150,
+        150,
+        150
+      ]
+    },
+    "shiny_walk": {
+      "file": "authored/gen5/amoonguss/native-draft-shaded-walk/shiny_walk.gif",
+      "sha256": "b3de3512de454aff45f955f5be0152f82557927f910f668ce3bbb27d56d096b2",
+      "size": [
+        50,
+        50
+      ],
+      "sourceFrames": 4,
+      "durationMs": 600,
+      "durationsMs": [
+        150,
+        150,
+        150,
+        150
+      ]
+    },
+    "shiny_idle": {
+      "file": "authored/gen5/amoonguss/native-draft-shaded-walk/shiny_idle.gif",
+      "sha256": "532869ee531ccf2a5d7c7b503d3ad0cce507f46ef4ffc246bd443b320615d54b",
+      "size": [
+        50,
+        50
+      ],
+      "sourceFrames": 4,
+      "durationMs": 600,
+      "durationsMs": [
+        150,
+        150,
+        150,
+        150
+      ]
+    }
+  }
+}
