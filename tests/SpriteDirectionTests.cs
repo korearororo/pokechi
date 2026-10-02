@@ -29,6 +29,11 @@ namespace PokechiDesktop
             string root = Path.Combine(Directory.GetCurrentDirectory(), "assets", "pokemon", "gen5");
             string[] folders = Directory.GetDirectories(root);
             Check(folders.Length == 176, "Expected all 176 Gen 5 forms");
+            Check(PetWindow.FlipWalkSpriteForDirection("snivy", 1) == false &&
+                  PetWindow.FlipWalkSpriteForDirection("snivy", -1) == true &&
+                  PetWindow.FlipWalkSpriteForDirection("amoonguss", 1) == true &&
+                  PetWindow.FlipWalkSpriteForDirection("amoonguss", -1) == false,
+                  "Walking sprite must face its travel direction");
             int framesChecked = 0;
             foreach (string folder in folders)
             {

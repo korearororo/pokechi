@@ -1,4 +1,4 @@
-﻿# Pokechi Desktop 2.2.0 (로컬 적용)
+﻿# Pokechi Desktop 3.0.0 (로컬 검수용)
 
 VS Code용 Pokechi를 Windows 독립 데스크톱 펫으로 옮긴 버전입니다. VS Code가 꺼져 있어도 모든 앱에서 발생하는 **타이핑 횟수만** 세어 포켓몬을 성장시킵니다.
 
@@ -43,9 +43,16 @@ powershell -ExecutionPolicy Bypass -File .\run.ps1
 
 추가된 페어리 아르세우스 스프라이트는 별도 [SpriteCollab CC BY-NC 4.0 출처·저작자 표시](assets/pokemon/gen4/arceus_fairy/SOURCE.txt)를 따릅니다. MIT 허가 대상에 포함되는 것으로 간주하지 마세요. 포켓몬 캐릭터 자체의 권리도 별개이므로 외부 배포 전에 검토해야 합니다.
 
-5세대 704개 GIF도 별도 출처의 연구·제작 자산을 로컬 앱에 반영한 것입니다. [SpriteCollab 이용 조건](assets/pokemon/gen5/SpriteCollab-LICENSE.md)과 종별 연구 기록을 확인해야 하며, 일부 보완본은 Pokémon Showdown 전투 스프라이트를 참조했습니다. 외부 재배포 권리와 실제 화면에서의 미술 검수가 완료되지 않았으므로 **현재 2.2.0 빌드·설치 파일은 다른 사람에게 공유하지 마세요.**
+5세대 704개 GIF도 별도 출처의 연구·제작 자산을 로컬 앱에 반영한 것입니다. [SpriteCollab 이용 조건](assets/pokemon/gen5/SpriteCollab-LICENSE.md)과 종별 연구 기록을 확인해야 하며, 일부 보완본은 Pokémon Showdown 전투 스프라이트를 참조했습니다. 외부 재배포 권리와 실제 화면에서의 미술 검수가 완료되지 않았으므로 **현재 3.0.0 빌드·설치 파일은 다른 사람에게 공유하지 마세요.**
 
 한국어 1~4세대 기본 이름 493종은 [PokeAPI 한국어 종 이름 데이터](https://github.com/PokeAPI/pokeapi/blob/master/data/v2/csv/pokemon_species_names.csv)를 사용하고 [별도 한국어 이름 목록](https://github.com/jayckaiser/korean-pokemon/blob/master/korean_pokemon/names/ko.txt)과 전수 대조했습니다. 5세대 156종은 저장소에 고정된 PokeAPI 한국어 종·모습 이름 데이터에서 생성했습니다. 모습 차이의 이름은 [PokeAPI 폼 이름 데이터](https://github.com/PokeAPI/pokeapi/blob/master/data/v2/csv/pokemon_form_names.csv)를 기준으로 표기했습니다. 해당 데이터에 한국어 폼 명칭이 없는 아르세우스 타입과 성별 모습은 한글 구분 표기를 별도로 붙였습니다.
+
+## 3.0.0 변경 사항 (2.0.1 대비)
+
+- 5세대 156종/176모습과 일반·이로치 대기·걷기 704개 GIF를 앱에 연결했습니다.
+- 1~5세대 전설·환상에 종별 액자와 등장 파티클을 적용하고, 아르세우스 18타입 수집 보상 액자를 추가했습니다.
+- 자동 리롤 옵션을 추가하고 조작부를 정리했습니다. 도감 스크롤과 보이지 않는 GIF의 처리도 개선했습니다.
+- 첫 실행에 변경 안내를 표시합니다. `다시 열지 않기`를 선택하면 `%APPDATA%\Pokechi\update-notice-3.0.dismissed`에 선택을 저장해 이후 자동 표시하지 않습니다. 성장 기록인 `state.txt`는 건드리지 않습니다.
 
 ## 자동 리롤 (2.1.0)
 

@@ -15,8 +15,8 @@ using Microsoft.Win32;
 [assembly: System.Reflection.AssemblyDescription("A desktop Pokemon companion that grows while you type")]
 [assembly: System.Reflection.AssemblyCompany("Pokechi Desktop")]
 [assembly: System.Reflection.AssemblyProduct("Pokechi Desktop")]
-[assembly: System.Reflection.AssemblyVersion("2.2.0.0")]
-[assembly: System.Reflection.AssemblyFileVersion("2.2.0.0")]
+[assembly: System.Reflection.AssemblyVersion("3.0.0.0")]
+[assembly: System.Reflection.AssemblyFileVersion("3.0.0.0")]
 
 namespace PokechiDesktop
 {
@@ -190,6 +190,90 @@ namespace PokechiDesktop
         public string Key;
         public int Xp;
         public bool IsShiny;
+    }
+
+    internal static class UpdateNoticePreferences
+    {
+        private const string MarkerName = "update-notice-3.0.dismissed";
+
+        internal static string MarkerPath(string statePath)
+        {
+            return Path.Combine(Path.GetDirectoryName(Path.GetFullPath(statePath)), MarkerName);
+        }
+
+        internal static bool ShouldShow(string statePath) { return !File.Exists(MarkerPath(statePath)); }
+
+        internal static void Dismiss(string statePath)
+        {
+            string marker = MarkerPath(statePath);
+            Directory.CreateDirectory(Path.GetDirectoryName(marker));
+            File.WriteAllText(marker, "3.0.0");
+        }
+    }
+
+    internal sealed class UpdateNoticeWindow : Form
+    {
+        internal const string SummaryText =
+            "• 5세대 추가: 156종, 176가지 모습과 일반·이로치 대기/걷기 도트 704개\n\n" +
+            "• 전설·환상 연출: 1~5세대 종별 액자와 등장 파티클, 아르세우스 18타입 수집 보상 액자\n\n" +
+            "• 자동 리롤: 최종 진화하거나 더 진화하지 않는 포켓몬을 잠시 보여준 뒤 새 알로 전환\n\n" +
+            "• 사용성 개선: 조작 버튼 정리, 도감 스크롤 및 GIF 표시 성능 개선";
+
+        private readonly string statePath;
+        private readonly CheckBox dismissCheck;
+
+        internal UpdateNoticeWindow(string statePath)
+        {
+            this.statePath = statePath;
+            Text = "Pokechi 3.0 업데이트";
+            Icon = Icon.ExtractAssociatedIcon(Application.ExecutablePath);
+            ClientSize = new Size(500, 370);
+            MinimumSize = Size;
+            MaximumSize = Size;
+            FormBorderStyle = FormBorderStyle.FixedDialog;
+            MaximizeBox = false;
+            MinimizeBox = false;
+            StartPosition = FormStartPosition.CenterScreen;
+            AutoScaleMode = AutoScaleMode.Font;
+            BackColor = Color.FromArgb(22, 29, 43);
+            ForeColor = Color.FromArgb(235, 242, 249);
+
+            var title = new Label { Text = "Pokechi 3.0", Font = new Font("Malgun Gothic", 18f, FontStyle.Bold),
+                ForeColor = Color.FromArgb(246, 226, 142), Location = new Point(24, 20), Size = new Size(450, 42) };
+            var subtitle = new Label { Text = "2.0 이후 달라진 점", Font = new Font("Malgun Gothic", 9.5f),
+                ForeColor = Color.FromArgb(176, 198, 219), Location = new Point(26, 66), Size = new Size(440, 25) };
+            var divider = new Panel { BackColor = Color.FromArgb(84, 105, 134), Location = new Point(24, 98), Size = new Size(452, 1) };
+            var summary = new RichTextBox { Text = SummaryText, ReadOnly = true, BorderStyle = BorderStyle.None,
+                TabStop = false, BackColor = BackColor, ForeColor = ForeColor, Font = new Font("Malgun Gothic", 9.3f),
+                Location = new Point(28, 115), Size = new Size(444, 197), ScrollBars = RichTextBoxScrollBars.Vertical };
+            dismissCheck = new CheckBox { Text = "다시 열지 않기", AutoSize = true, Font = new Font("Malgun Gothic", 9f),
+                Location = new Point(28, 327), ForeColor = ForeColor };
+            var close = new Button { Text = "확인", Location = new Point(381, 320), Size = new Size(94, 32),
+                BackColor = Color.FromArgb(61, 94, 134), ForeColor = Color.White, FlatStyle = FlatStyle.Flat };
+            close.FlatAppearance.BorderColor = Color.FromArgb(137, 167, 198);
+            close.Click += delegate { Close(); };
+            AcceptButton = close;
+            Controls.AddRange(new Control[] { title, subtitle, divider, summary, dismissCheck, close });
+        }
+
+        protected override void OnFormClosing(FormClosingEventArgs e)
+        {
+            if (dismissCheck.Checked)
+            {
+                try { UpdateNoticePreferences.Dismiss(statePath); }
+                catch (IOException ex)
+                {
+                    MessageBox.Show(this, "선택을 저장하지 못했습니다. 다음 실행 때 안내문이 다시 표시됩니다.\n" + ex.Message,
+                        "Pokechi", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                }
+                catch (UnauthorizedAccessException ex)
+                {
+                    MessageBox.Show(this, "선택을 저장하지 못했습니다. 다음 실행 때 안내문이 다시 표시됩니다.\n" + ex.Message,
+                        "Pokechi", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                }
+            }
+            base.OnFormClosing(e);
+        }
     }
 
     internal sealed class KeyboardHook : IDisposable
@@ -458,7 +542,7 @@ namespace PokechiDesktop
             public FramePalette(int body, int signature) { Body = Rgb(body); Signature = Rgb(signature); }
         }
 
-        // Species colours are the approved 1–4 generation portion of the archived palette board.
+        // Species colours are the approved 1–5 generation portion of the archived palette board.
         private static readonly Dictionary<int, FramePalette> palettes = new Dictionary<int, FramePalette> {
             { 144, new FramePalette(0xA7DDEB, 0xF1F7F8) }, { 145, new FramePalette(0xF1C944, 0x282B3A) },
             { 146, new FramePalette(0xEA6B42, 0xF8C45D) }, { 150, new FramePalette(0xA99BBC, 0x644887) },
@@ -477,9 +561,15 @@ namespace PokechiDesktop
             { 487, new FramePalette(0x36333B, 0xD8AF56) }, { 488, new FramePalette(0xD9C5E8, 0xE8D779) },
             { 489, new FramePalette(0x78C8D5, 0xF1E6D7) }, { 490, new FramePalette(0x4E9CC5, 0xE8C96E) },
             { 491, new FramePalette(0x242936, 0xB24350) }, { 492, new FramePalette(0xA6D883, 0xE8A5B8) },
-            { 493, new FramePalette(0xF4F1E3, 0xD4B45F) }
+            { 493, new FramePalette(0xF4F1E3, 0xD4B45F) }, { 494, new FramePalette(0xECA765, 0xEDE1C7) },
+            { 638, new FramePalette(0x6395B4, 0xD6CBA9) }, { 639, new FramePalette(0xBAA07E, 0x5F4B3D) },
+            { 640, new FramePalette(0x6AB283, 0xD8C87D) }, { 641, new FramePalette(0x90AE9E, 0xD7D3CA) },
+            { 642, new FramePalette(0x687CAD, 0xE4C55F) }, { 643, new FramePalette(0xF2EDE5, 0xEBC172) },
+            { 644, new FramePalette(0x2D3745, 0x527BAF) }, { 645, new FramePalette(0xC78B5D, 0xECE3D2) },
+            { 646, new FramePalette(0xA7C5D9, 0x656987) }, { 647, new FramePalette(0x64AFBE, 0xD75F62) },
+            { 648, new FramePalette(0xD7C3B1, 0x69ABC5) }, { 649, new FramePalette(0x92789B, 0xC55E79) }
         };
-        private static readonly HashSet<int> superLegendaries = new HashSet<int> { 150, 249, 250, 382, 383, 384, 483, 484, 487 };
+        private static readonly HashSet<int> superLegendaries = new HashSet<int> { 150, 249, 250, 382, 383, 384, 483, 484, 487, 643, 644, 646 };
         private static readonly Dictionary<string, Color> typeInlays = new Dictionary<string, Color>(StringComparer.Ordinal) {
             { "normal", Rgb(0xB4B2A6) }, { "fighting", Rgb(0xB45E48) }, { "flying", Rgb(0x8FA9CC) },
             { "poison", Rgb(0xA56BBB) }, { "ground", Rgb(0xB99465) }, { "rock", Rgb(0xA9976F) },
@@ -951,6 +1041,13 @@ namespace PokechiDesktop
             {
                 keyboard = new KeyboardHook();
                 keyboard.Typed += OnTyped;
+                Shown += delegate {
+                    if (!UpdateNoticePreferences.ShouldShow(statePath)) return;
+                    BeginInvoke((MethodInvoker)delegate {
+                        if (IsDisposed || !Visible) return;
+                        using (var notice = new UpdateNoticeWindow(statePath)) notice.ShowDialog(this);
+                    });
+                };
             }
         }
 
@@ -1165,9 +1262,17 @@ namespace PokechiDesktop
             if (next <= minX) { next = minX; walkDirection = 1; }
             else if (next >= maxX) { next = maxX; walkDirection = -1; }
             sprite.Left = next;
-            sprite.FlipHorizontal = walkDirection < 0;
+            sprite.FlipHorizontal = FlipWalkSpriteForDirection(state.ActiveKey, walkDirection);
             sprite.Invalidate();
             Invalidate();
+        }
+
+        internal static bool FlipWalkSpriteForDirection(string key, int direction)
+        {
+            // Amoonguss's BW front-motion source has the opposite horizontal
+            // orientation from the other walking sprites.
+            bool sourceFacesLeft = string.Equals(key, "amoonguss", StringComparison.OrdinalIgnoreCase);
+            return (direction < 0) != sourceFacesLeft;
         }
 
         private void ResetPokemon()
@@ -1774,8 +1879,10 @@ namespace PokechiDesktop
     internal sealed class PokedexGrid : Panel
     {
         private PokedexCard[] filtered = new PokedexCard[0];
+        private PokedexCard[] visibleCards = new PokedexCard[0];
         private bool arranging;
         public int FilteredCount { get { return filtered.Length; } }
+        internal int VisibleCardCount { get { return visibleCards.Length; } }
         public new Point AutoScrollPosition
         {
             get { return base.AutoScrollPosition; }
@@ -1785,7 +1892,7 @@ namespace PokechiDesktop
         public void SetCards(IEnumerable<PokedexCard> cards)
         {
             filtered = cards.ToArray();
-            AutoScrollPosition = Point.Empty;
+            base.AutoScrollPosition = Point.Empty;
             ArrangeCards();
         }
 
@@ -1804,6 +1911,8 @@ namespace PokechiDesktop
         protected override void OnMouseWheel(MouseEventArgs e)
         {
             base.OnMouseWheel(e);
+            // WinForms moves child controls after raising Scroll. Reposition the
+            // virtualized cards once the wheel operation has finished.
             ArrangeCards();
         }
 
@@ -1815,28 +1924,50 @@ namespace PokechiDesktop
             {
                 int columns = Math.Max(1, (ClientSize.Width - Padding.Horizontal) / 268);
                 int height = Padding.Vertical + ((filtered.Length + columns - 1) / columns) * 121;
-                AutoScrollMinSize = new Size(0, height);
+                if (AutoScrollMinSize.Height != height) AutoScrollMinSize = new Size(0, height);
                 // Scrollbar visibility may have changed the available width.
                 columns = Math.Max(1, (ClientSize.Width - Padding.Horizontal) / 268);
-                AutoScrollMinSize = new Size(0, Padding.Vertical + ((filtered.Length + columns - 1) / columns) * 121);
-                var visible = new HashSet<PokedexCard>();
-                for (int i = 0; i < filtered.Length; i++)
+                height = Padding.Vertical + ((filtered.Length + columns - 1) / columns) * 121;
+                if (AutoScrollMinSize.Height != height) AutoScrollMinSize = new Size(0, height);
+                int scrollY = -base.AutoScrollPosition.Y;
+                int rowCount = (filtered.Length + columns - 1) / columns;
+                int firstRow = Math.Max(0, scrollY / 121 - 1);
+                int lastRow = Math.Min(rowCount - 1, (scrollY + ClientSize.Height) / 121 + 1);
+                var visible = new List<PokedexCard>();
+                var visibleIndices = new List<int>();
+                for (int row = firstRow; row <= lastRow; row++)
                 {
-                    int y = Padding.Top + 4 + (i / columns) * 121 + AutoScrollPosition.Y;
+                    int y = Padding.Top + 4 + row * 121 - scrollY;
                     if (y + 109 <= 0 || y >= ClientSize.Height) continue;
-                    var card = filtered[i];
-                    visible.Add(card);
-                    card.Bounds = new Rectangle(Padding.Left + 4 + (i % columns) * 268, y, 260, 109);
-                    card.Visible = true;
-                }
-                foreach (PokedexCard card in Controls)
-                    if (!visible.Contains(card))
+                    for (int column = 0; column < columns; column++)
                     {
-                        card.Visible = false;
-                        // Native child controls cannot safely live at y > 32767.
-                        // Keep offscreen cards local; scroll extent is independent.
-                        card.Location = Point.Empty;
+                        int index = row * columns + column;
+                        if (index >= filtered.Length) break;
+                        visible.Add(filtered[index]);
+                        visibleIndices.Add(index);
                     }
+                }
+                SuspendLayout();
+                try
+                {
+                    foreach (PokedexCard card in visibleCards)
+                        if (!visible.Contains(card))
+                        {
+                            card.Visible = false;
+                            card.Location = Point.Empty;
+                        }
+                    for (int i = 0; i < visible.Count; i++)
+                    {
+                        PokedexCard card = visible[i];
+                        int index = visibleIndices[i];
+                        int y = Padding.Top + 4 + (index / columns) * 121 - scrollY;
+                        var bounds = new Rectangle(Padding.Left + 4 + (index % columns) * 268, y, 260, 109);
+                        if (card.Bounds != bounds) card.Bounds = bounds;
+                        if (!card.Visible) card.Visible = true;
+                    }
+                    visibleCards = visible.ToArray();
+                }
+                finally { ResumeLayout(false); }
             }
             finally { arranging = false; }
         }
@@ -1855,7 +1986,10 @@ namespace PokechiDesktop
         private readonly string shinyImagePath;
         private readonly Action<string, bool> selectPokemon;
         private readonly Button shinyToggle = new Button();
+        private readonly EventHandler spriteFrameChanged;
         private Image sprite;
+        private bool animating;
+        private int frameInvalidateQueued;
         private bool discovered;
         private bool shiny;
         private bool showingShiny;
@@ -1864,6 +1998,8 @@ namespace PokechiDesktop
         public bool IsDiscovered { get { return discovered; } }
         public bool IsShiny { get { return shiny; } }
         public bool IsShowingShiny { get { return showingShiny; } }
+        internal bool HasLoadedSprite { get { return sprite != null; } }
+        internal bool IsAnimating { get { return animating; } }
 
         public PokedexCard(string key, int number, string pokemonName, int generation, string[] types, Image theme, string imagePath, string shinyImagePath, Action<string, bool> selectPokemon)
         {
@@ -1876,6 +2012,7 @@ namespace PokechiDesktop
             this.imagePath = imagePath;
             this.shinyImagePath = shinyImagePath;
             this.selectPokemon = selectPokemon;
+            spriteFrameChanged = OnSpriteFrameChanged;
             DoubleBuffered = true;
             AccessibleName = "도감 번호 " + number + " 미발견";
             shinyToggle.Text = "★";
@@ -1906,8 +2043,17 @@ namespace PokechiDesktop
             initialized = true;
             Cursor = discovered ? Cursors.Hand : Cursors.Default;
             UpdateShinyButton();
-            if (wasDiscovered != discovered || previousPreview != showingShiny || (discovered && sprite == null)) LoadSprite();
+            if (wasDiscovered != discovered || previousPreview != showingShiny) LoadSprite();
             Invalidate();
+        }
+
+        protected override void OnVisibleChanged(EventArgs e)
+        {
+            base.OnVisibleChanged(e);
+            if (!initialized) return;
+            if (!Visible) StopSpriteAnimation();
+            else if (discovered && sprite == null) LoadSprite();
+            else StartSpriteAnimation();
         }
 
         private void ToggleShinyPreview()
@@ -1930,18 +2076,46 @@ namespace PokechiDesktop
 
         private void LoadSprite()
         {
+            StopSpriteAnimation();
             if (sprite != null)
             {
-                ImageAnimator.StopAnimate(sprite, null);
                 sprite.Dispose();
                 sprite = null;
             }
             string path = showingShiny ? shinyImagePath : imagePath;
-            if (discovered && File.Exists(path))
+            if (discovered && Visible && File.Exists(path))
             {
                 sprite = Image.FromFile(path);
-                ImageAnimator.Animate(sprite, delegate { if (!IsDisposed && IsHandleCreated) BeginInvoke(new Action(Invalidate)); });
+                StartSpriteAnimation();
             }
+        }
+
+        private void StartSpriteAnimation()
+        {
+            if (animating || sprite == null || !Visible || !ImageAnimator.CanAnimate(sprite)) return;
+            ImageAnimator.Animate(sprite, spriteFrameChanged);
+            animating = true;
+        }
+
+        private void StopSpriteAnimation()
+        {
+            if (!animating) return;
+            ImageAnimator.StopAnimate(sprite, spriteFrameChanged);
+            animating = false;
+        }
+
+        private void OnSpriteFrameChanged(object sender, EventArgs e)
+        {
+            if (!Visible || IsDisposed || !IsHandleCreated || Interlocked.Exchange(ref frameInvalidateQueued, 1) != 0) return;
+            try
+            {
+                BeginInvoke(new Action(delegate
+                {
+                    Interlocked.Exchange(ref frameInvalidateQueued, 0);
+                    if (!IsDisposed && Visible) Invalidate();
+                }));
+            }
+            catch (InvalidOperationException) { Interlocked.Exchange(ref frameInvalidateQueued, 0); }
         }
 
         protected override void OnMouseClick(MouseEventArgs e)
@@ -1955,6 +2129,7 @@ namespace PokechiDesktop
         protected override void OnPaint(PaintEventArgs e)
         {
             base.OnPaint(e);
+            if (discovered && sprite == null) LoadSprite();
             e.Graphics.SmoothingMode = SmoothingMode.None;
             e.Graphics.InterpolationMode = InterpolationMode.NearestNeighbor;
             e.Graphics.PixelOffsetMode = PixelOffsetMode.Half;
@@ -1996,7 +2171,7 @@ namespace PokechiDesktop
 
         protected override void Dispose(bool disposing)
         {
-            if (disposing && sprite != null) { ImageAnimator.StopAnimate(sprite, null); sprite.Dispose(); sprite = null; }
+            if (disposing && sprite != null) { StopSpriteAnimation(); sprite.Dispose(); sprite = null; }
             base.Dispose(disposing);
         }
     }

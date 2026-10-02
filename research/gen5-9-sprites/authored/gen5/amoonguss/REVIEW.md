@@ -21,3 +21,5 @@
 - 출처: https://play.pokemonshowdown.com/sprites/gen5ani/amoonguss.gif 및 https://play.pokemonshowdown.com/sprites/gen5ani-shiny/amoonguss.gif. 원본 URL·해시는 authored/references/gen5-missing/sources.json에 보존한다.
 
 - 2026-10-01 후속: Gen5PetReview18페이지의 실제 PetWindow에서 수정 후 일반/이로치 대기·이동 화면을 확인했다. 기존 비율·팔레트·명암 유지. 전체 루프 및 도감 직접 선택 검수는 별도 진행한다.
+
+- 2026-10-02 사용자 피드백: 이동 중 뽀록나만 진행 방향과 보이는 좌우 방향이 반대였다. 48프레임 원본과 일반/이로치 GIF의 해시는 보존하고, 앱의 뽀록나 보행 표시에서만 일반 포켓몬과 반대 반전 기준을 적용한다. 방향 매핑 자동 검사는 추가했으며 최종 실제 화면 판정은 사용자 검수 대기다.

@@ -4,12 +4,15 @@ using System.Drawing;
 using System.IO;
 using System.Linq;
 using System.Reflection;
+using System.Runtime.InteropServices;
 using System.Windows.Forms;
 
 namespace PokechiDesktop
 {
     internal static class Gen5PreviewTests
     {
+        [DllImport("user32.dll")]
+        private static extern IntPtr SendMessage(IntPtr window, uint message, IntPtr wParam, IntPtr lParam);
         private static void Check(bool value, string message) { if (!value) { Console.WriteLine("FAIL: " + message); throw new Exception(message); } }
 
         [STAThread]
@@ -29,6 +32,54 @@ namespace PokechiDesktop
             Check(catalog.Get("snivy").Name == "주리비얀" && catalog.Get("tornadus_therian").Name.Contains("영물폼"),
                 "Representative Korean names");
             Check(catalog.Get("kyurem_black").IsRare && catalog.Get("genesect_chill").IsRare, "Rare form classification");
+            var rareGen5 = catalog.Species.Where(item => item.Generation == 5 && item.IsRare).ToArray();
+            Check(rareGen5.Select(item => item.Number).Distinct().Count() == 13, "Gen5 rare species count");
+            foreach (var item in rareGen5)
+            {
+                Color body, signature;
+                Check(LegendaryFrameRenderer.TryGetColors(item, out body, out signature) &&
+                      body != Color.Empty && signature != Color.Empty, "Missing Gen5 palette: " + item.Key);
+                using (var frame = new Bitmap(260, 84))
+                using (var graphics = Graphics.FromImage(frame))
+                    Check(LegendaryFrameRenderer.TryDraw(graphics, new Rectangle(5, 5, 248, 74), item) &&
+                          frame.GetPixel(6, 40).A > 0 && frame.GetPixel(80, 42).A == 0,
+                          "Missing Gen5 frame: " + item.Key);
+                using (var effect = new Bitmap(260, 142))
+                using (var graphics = Graphics.FromImage(effect))
+                {
+                    graphics.Clear(Color.Fuchsia);
+                    new LegendaryEntranceParticles(item, DateTime.UtcNow.AddMilliseconds(-600))
+                        .Draw(graphics, new Point(130, 109), DateTime.UtcNow, false);
+                    Check(Enumerable.Range(82, 58).Any(y => Enumerable.Range(0, 260)
+                        .Any(x => effect.GetPixel(x, y).ToArgb() != Color.Fuchsia.ToArgb())),
+                        "Missing Gen5 particles: " + item.Key);
+                }
+            }
+            Color victiniBody, victiniSignature;
+            LegendaryFrameRenderer.TryGetColors(catalog.Get("victini"), out victiniBody, out victiniSignature);
+            Check(victiniBody.ToArgb() == Color.FromArgb(0xEC, 0xA7, 0x65).ToArgb(), "Gen5 palette board not applied");
+            Check(UpdateNoticeWindow.SummaryText.Contains("5세대") &&
+                  UpdateNoticeWindow.SummaryText.Contains("자동 리롤") &&
+                  UpdateNoticeWindow.SummaryText.Contains("전설·환상"), "3.0 notice must summarize changes since 2.0");
+            string noticeFolder = Path.Combine(Path.GetTempPath(), "pokechi-notice-" + Guid.NewGuid().ToString("N"));
+            string noticeStatePath = Path.Combine(noticeFolder, "state.txt");
+            try
+            {
+                Check(UpdateNoticePreferences.ShouldShow(noticeStatePath), "3.0 notice should appear before dismissal");
+                using (var notice = new UpdateNoticeWindow(noticeStatePath))
+                {
+                    var optOut = notice.Controls.OfType<CheckBox>().Single();
+                    Check(optOut.Text == "다시 열지 않기", "Notice opt-out missing");
+                    Check(!notice.Controls.OfType<Label>().Any(label => label.Text.Contains("외부 공유 권리")),
+                        "The clipped Gen5 footer must not appear in the notice");
+                    optOut.Checked = true;
+                    typeof(UpdateNoticeWindow).GetMethod("OnFormClosing", BindingFlags.NonPublic | BindingFlags.Instance)
+                        .Invoke(notice, new object[] { new FormClosingEventArgs(CloseReason.UserClosing, false) });
+                }
+                Check(!UpdateNoticePreferences.ShouldShow(noticeStatePath) && File.Exists(UpdateNoticePreferences.MarkerPath(noticeStatePath)),
+                    "3.0 notice dismissal must persist");
+            }
+            finally { if (Directory.Exists(noticeFolder)) Directory.Delete(noticeFolder, true); }
             foreach (var item in catalog.Species.Where(item => item.Generation == 5))
             {
                 Check(item.Tier >= 0 && item.Tier <= 2, "Missing evolution tier: " + item.Key);
@@ -90,6 +141,22 @@ namespace PokechiDesktop
                     Application.DoEvents();
                     var grid = dex.Controls.OfType<PokedexGrid>().Single();
                     var cards = grid.Controls.OfType<PokedexCard>().ToArray();
+                    Check(cards.Count(card => card.Visible) <= 8 && cards.Count(card => card.IsAnimating) <= cards.Count(card => card.Visible),
+                        "Offscreen Pokedex GIFs should not animate");
+                    Check(cards.Count(card => card.HasLoadedSprite) <= cards.Count(card => card.Visible),
+                        "Pokedex should load only initially visible sprites");
+                    var wheel = typeof(PokedexGrid).GetMethod("OnMouseWheel", BindingFlags.NonPublic | BindingFlags.Instance);
+                    for (int step = 0; step < 4; step++)
+                    {
+                        wheel.Invoke(grid, new object[] { new MouseEventArgs(MouseButtons.None, 0, 20, 20, -120) });
+                        Application.DoEvents();
+                        Check(cards.Any(card => card.Visible && card.Bottom > 0 && card.Top < grid.ClientSize.Height),
+                            "Mouse wheel left the catalog viewport blank");
+                    }
+                    SendMessage(grid.Handle, 0x115, new IntPtr(1), IntPtr.Zero);
+                    Application.DoEvents();
+                    Check(cards.Any(card => card.Visible && card.Bottom > 0 && card.Top < grid.ClientSize.Height),
+                        "Scrollbar left the catalog viewport blank");
                     for (int i = 0; i < cards.Length; i++)
                     {
                         if (catalog.Get(cards[i].Key).Generation != 5) continue;
@@ -99,9 +166,13 @@ namespace PokechiDesktop
                         var star = card.Controls.OfType<Button>().Single();
                         Check(card.Visible && card.Bottom > 0 && card.Top < grid.ClientSize.Height,
                             "Late catalog card unreachable: " + card.Key);
+                        Check(card.HasLoadedSprite, "Visible discovered card should load: " + card.Key);
+                        if (card.Key == "victini") Check(card.IsAnimating, "Animated visible card should run its GIF");
                         Check(star.Visible && card.ClientRectangle.Contains(star.Bounds) &&
                             star.PointToScreen(Point.Empty).Y - card.PointToScreen(Point.Empty).Y == 6,
                             "Shiny toggle escaped late card: " + card.Key);
+                        Check(cards.Count(item => item.Visible) <= 8 && cards.Where(item => item.IsAnimating).All(item => item.Visible),
+                            "Offscreen Pokedex GIF kept animating after scroll");
                     }
                     dex.Controls.OfType<CheckBox>().Single().Checked = true;
                     Application.DoEvents();

@@ -12,8 +12,8 @@ using Microsoft.Win32;
 [assembly: AssemblyDescription("Installer for Pokechi Desktop")]
 [assembly: AssemblyCompany("Pokechi Desktop")]
 [assembly: AssemblyProduct("Pokechi Desktop")]
-[assembly: AssemblyVersion("2.2.0.0")]
-[assembly: AssemblyFileVersion("2.2.0.0")]
+[assembly: AssemblyVersion("3.0.0.0")]
+[assembly: AssemblyFileVersion("3.0.0.0")]
 
 namespace PokechiInstaller
 {
@@ -97,7 +97,7 @@ namespace PokechiInstaller
             using (var key = Registry.CurrentUser.CreateSubKey(@"Software\Microsoft\Windows\CurrentVersion\Uninstall\PokechiDesktop"))
             {
                 key.SetValue("DisplayName", "Pokechi Desktop");
-                key.SetValue("DisplayVersion", "2.2.0");
+                key.SetValue("DisplayVersion", "3.0.0");
                 key.SetValue("Publisher", "Pokechi Desktop");
                 key.SetValue("DisplayIcon", AppPath);
                 key.SetValue("InstallLocation", InstallDir);
