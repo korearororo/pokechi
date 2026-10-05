@@ -66,7 +66,7 @@ namespace PokechiDesktop
             var state = new PetState();
             if (!File.Exists(path))
             {
-                string[] starters = catalog.HasGen5
+                string[] starters = catalog.Gen5Only ? new[] { "snivy", "tepig", "oshawott" } : catalog.HasGen5
                     ? new[] { "bulbasaur", "charmander", "squirtle", "chikorita", "cyndaquil", "totodile", "treecko", "torchic", "mudkip", "turtwig", "chimchar", "piplup", "snivy", "tepig", "oshawott" }
                     : new[] { "bulbasaur", "charmander", "squirtle", "chikorita", "cyndaquil", "totodile", "treecko", "torchic", "mudkip", "turtwig", "chimchar", "piplup" };
                 state.HatchKey = starters[new Random().Next(starters.Length)];
@@ -926,10 +926,14 @@ namespace PokechiDesktop
         }
     }
 
-    internal sealed class PetWindow : Form
+    internal sealed partial class PetWindow : Form
     {
         private readonly string basePath = AppDomain.CurrentDomain.BaseDirectory;
-        private readonly string statePath = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData), "Pokechi", "state.txt");
+        private string statePath = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData), "Pokechi", "state.txt");
+        partial void InitializeCloud(bool enabled);
+        partial void SaveCloudProgress();
+        partial void RestoreCloudSelection();
+        partial void StopCloud();
         private readonly PokemonCatalog catalog;
         private readonly int[] required = { 500, 1000, 2000, 0 };
         private readonly PixelPictureBox sprite = new PixelPictureBox();
@@ -960,7 +964,7 @@ namespace PokechiDesktop
         private bool choosingNewPokemon;
         internal const int AutoRerollDelaySeconds = 5;
 
-        public PetWindow() : this(AppDomain.CurrentDomain.BaseDirectory, Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData), "Pokechi", "state.txt"), true) { }
+        public PetWindow() : this(AppDomain.CurrentDomain.BaseDirectory, PokemonCatalog.SavePath(AppDomain.CurrentDomain.BaseDirectory, Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData), "Pokechi")), true) { }
 
         internal PetWindow(string assetRoot, string savePath, bool enableKeyboard)
         {
@@ -977,7 +981,7 @@ namespace PokechiDesktop
             }
             state = PetState.Load(statePath, catalog);
             LoadCardThemes();
-            Text = "Pokechi";
+            Text = catalog.Gen5Only ? "Pokechi — 5세대 테스트" : "Pokechi";
             Icon = Icon.ExtractAssociatedIcon(Application.ExecutablePath);
             ClientSize = new Size(260, 142);
             FormBorderStyle = FormBorderStyle.None;
@@ -1029,6 +1033,7 @@ namespace PokechiDesktop
             ContextMenuStrip = menu;
             tray.Visible = true;
             tray.MouseClick += delegate(object sender, MouseEventArgs e) { if (e.Button == MouseButtons.Left) RestoreWindow(); };
+            InitializeCloud(enableKeyboard);
 
             saveTimer.Interval = 1000;
             saveTimer.Tick += delegate { ProcessAutoReroll(DateTime.UtcNow); if (dirty) SaveState(); };
@@ -1408,9 +1413,11 @@ namespace PokechiDesktop
 
         private void SelectPokemonFromPokedex(string key, bool shiny)
         {
+            if (catalog.Gen5Only && (catalog.Get(key) == null || catalog.Get(key).Generation != 5)) return;
             if (!state.DiscoveredKeys.Contains(key)) return;
             CancelAutoReroll();
             RememberProgress();
+            if (!TrySaveState()) return;
             EvolutionPath path = null;
             PokemonProgress progress = null;
             foreach (EvolutionPath candidate in catalog.Paths)
@@ -1438,6 +1445,7 @@ namespace PokechiDesktop
                 state.Xp = 0;
                 state.CanGain = 0;
             }
+            RestoreCloudSelection();
             dirty = true;
             UpdateSprite();
             SaveState();
@@ -1457,7 +1465,7 @@ namespace PokechiDesktop
         private bool TrySaveState()
         {
             state.Left = Left; state.Top = Top;
-            try { state.Save(statePath); dirty = false; return true; } catch { return false; }
+            try { SaveCloudProgress(); state.Save(statePath); dirty = false; return true; } catch { return false; }
         }
 
         protected override void OnFormClosing(FormClosingEventArgs e)
@@ -1470,6 +1478,7 @@ namespace PokechiDesktop
                 return;
             }
             saveTimer.Stop();
+            StopCloud();
             walkTimer.Stop();
             actionToolTip.Dispose();
             if (keyboard != null) keyboard.Dispose();
@@ -1532,9 +1541,11 @@ namespace PokechiDesktop
                 : new[] { "전체 도감", "1세대 · 관동", "2세대 · 성도", "3세대 · 호연", "4세대 · 신오" };
             for (int i = 0; i < labels.Length; i++)
             {
+                if (catalog.Gen5Only && i != 5) continue;
+                if (catalog.Gen5Only) selectedGeneration = 5;
                 int generation = i;
                 var button = new PokedexRegionButton(i, labels[i])
-                { Location = new Point(19, 186 + i * (catalog.HasGen5 ? 34 : 38)), Size = new Size(151, 32), Selected = i == 0 };
+                { Location = new Point(19, 186 + (catalog.Gen5Only ? 0 : i * (catalog.HasGen5 ? 34 : 38))), Size = new Size(151, 32), Selected = catalog.Gen5Only || i == 0 };
                 button.Click += delegate { SelectGeneration(generation); };
                 regionButtons.Add(button);
                 Controls.Add(button);
@@ -1605,7 +1616,7 @@ namespace PokechiDesktop
 
         private void LoadPokemonCards()
         {
-            foreach (PokemonSpecies species in catalog.Species)
+            foreach (PokemonSpecies species in catalog.AvailableSpecies)
             {
                 var card = new PokedexCard(species.Key, species.Number, species.Name,
                     species.Generation, species.Types, themes[species.Generation], catalog.Sprite(species.Key, false),

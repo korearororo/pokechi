@@ -1,5 +1,97 @@
 # Pokechi 후속 작업 로드맵
 
+## 2026-10-05 로컬 기록 합치기 기본 체크 (사용자 확정)
+
+- 검증: tests/cloud.ps1 전체 통과(격리 저장·모의 서버), build.ps1 설치기/ZIP 재빌드 통과. 실제 다른 PC 검증은 계속 남아 있다.
+- 로그인 창의 로컬 기록 합치기를 기본 ON으로 변경. 사용자가 체크를 해제할 수 있으며 기존 합집합/최대 XP 병합과 모드 분리는 유지한다. 아래 기본 OFF 기록은 변경 전 검증 이력이다.
+- 동기화 주기는 변경하지 않았다: 로컬 저장 1초, 전송 필요 여부 검사 1초, 실시간 알림 수신 및 30초 보완 확인, 실패 후 최소 10초 재시도. 통신·UI 상태에 따라 지연될 수 있다.
+
+## 2026-10-04 Google 로그인으로 전환 (사용자 확정)
+
+- 2026-10-04 일반 공개 완료: 별도 공개 저장소 korearororo/pokechi-info와 https://korearororo.github.io/pokechi-info/ 생성. 소개·개인정보·이용 안내 및 CSS/.nojekyll만 포함(앱 코드·그래픽·비밀정보 제외). 로컬 경로 D:\Projects\pokechi-info. Google Branding에 세 URL과 korearororo.github.io 도메인을 저장한 뒤 Audience In production 확인. 이는 로고/브랜드 심사 완료를 의미하지 않는다. 기존 비공개 pokechi 저장소의 공개 범위는 변경하지 않았다.
+- 앱 로그인창에 공개 안내 링크 추가, README의 Google 일반 공개 사용법 갱신. tests/cloud.ps1 전체 및 설치기/ZIP 재빌드 통과. 새 로그인 UI 캡처에서 버튼·안내 링크 겹침 없음 확인. Google 공개 상태 캡처 diagnostics/google-production.jpg.
+- 남은 최종 사용자 검증: 실제 다른 PC에서 최신 설치기로 같은 모드 설치→같은 Google 계정 로그인→기존 PC 로컬 기록 가져오기 선택→도감/성장 수신 확인. 실제 다른 PC에 접근할 수 있는 도구는 현재 없으며 독립 로컬 클라이언트 검사로 대신 완료 선언하지 않는다.
+
+
+- Google 세션 연동 검증 추가 통과: tools/CloudLiveResume.cs에 별도 Google 세션 폴더 입력을 추가했다. 기존 이메일 테스트 세션과 Google 세션의 동일 계정 UUID 확인, 실제 토큰 갱신, Google 세션의 gen5-test XP 쓰기→WSS 알림→다른 클라이언트 복원, 오프라인 캐시 재시작·역방향 병합·normal 서버 기록 불변 통과. 같은 PC 독립 캐시 검사이며 다른 물리 PC 증거는 아니다.
+- 공개 설정 확인: Google Audience의 Publish app은 Branding 미완성 안내로 비활성. 소개·개인정보·이용 안내의 공개 URL 준비가 필요하다. 공식 근거 https://support.google.com/cloud/answer/15549049 . 기존 korearororo/pokechi는 PRIVATE이며 공개 전환하지 않는다. korearororo.github.io 저장소는 조회 시 존재하지 않았다. 홈페이지가 있다고 가정하거나 비공개 코드 주소를 공개 안내 URL로 넣지 않는다.
+
+
+- 최신 서버 연결(2026-10-04): 사용자 승인 후 Google OAuth 클라이언트 생성, Supabase Google Enabled 저장 확인. nonce 검사 생략/이메일 없는 사용자 허용은 OFF 유지. 콜백 https://example.invalid/auth/v1/callback 및 앱 복귀 허용 http://127.0.0.1:*/pokechi-auth/*/ 등록. OAuth 비밀키는 Supabase에만 입력했으며 로컬 파일/Git/앱에 저장하지 않았다.
+- 실제 Google 로그인 검사 통과: tools/CloudGoogleCheck.cs를 격리 실행하여 기본 브라우저용 PKCE 흐름으로 계정 선택/동의/코드 교환 후 normal과 gen5-test 서버 읽기 성공. 서버 진행은 쓰지 않았다. 세션은 diagnostics/google-login-fddd105b8d244a308fbbaaad908addde에 DPAPI 저장. 브라우저 페이지는 로드 중 표시가 남았으므로 완료 화면 UX는 추가 확인 필요하다.
+- 현재 Google Audience는 External/Testing, 사용자 본인 계정 1개만 테스트 목록에 있다. Publish app은 Branding 설정을 완료하라는 안내로 비활성. 일반 사용자 공개 조건과 Google 계정 기반 두 클라이언트/별도 물리 PC 검증은 남았다. 이전의 이메일 공개·정책·클라이언트 생성 승인 대기는 해소됐다.
+
+
+- Google 로그인 앱 구현: CloudApi의 S256 PKCE 요청/코드 교환, CloudOAuth의 127.0.0.1 임시 포트·무작위 경로·Host/중복 파라미터 검사·3분 제한·취소, CloudLoginWindow 버튼 및 계정 캐시 연결 추가. 기본 브라우저로 인증하며 비밀키를 앱에 넣지 않는다.
+- tests/cloud.ps1 통과: RFC7636 검증값, 실제 로컬 TCP 콜백과 모의 토큰 교환, 경로/Host/중복/거절/취소 검사, OAuth 세션 저장 복원 및 기존 회귀. Google 서버에 로그인한 검사는 아니다. 로그인 화면 캡처 확인 및 실제 서버 검사 도구 재빌드 완료.
+- Google 프로젝트 Pokechi(sigma-task-510612-n7) 생성 완료. 앱 이름 입력 후 지원 이메일 공개 여부의 사용자 답변 대기. Google 공급자 활성화/클라이언트 등록 및 Supabase 루프백 리디렉션 허용 목록은 아직 미설정이다. 현재 앱의 Google 버튼은 서버 설정 완료 전 사용 불가다.
+
+- 사용자가 주소 수집에 우려를 표하고 Google 로그인 방향에 동의했다. Brevo 가입/SMTP 설정은 중단한다. 이전의 Brevo 가입 대기는 더 이상 다음 작업이 아니다.
+- 기존 Supabase 진행 저장·RLS·병합·Realtime 구현은 유지하고 Google OAuth 인증을 추가한다. Google 로그인 버튼/콜백 처리는 아래 최신 구현 기록을 따른다.
+- 구현 방향: 기본 브라우저 로그인, PKCE 코드 교환, 루프백 콜백의 요청 검증과 취소/시간 제한. Google 클라이언트 비밀키는 Supabase 서버 설정에만 두고 앱·공개 JSON·Git에 넣지 않는다.
+- Google Auth Platform 등록 및 Supabase Google 공급자/리디렉션 설정이 필요하다. 권한은 계정 식별용 openid/email/profile 범위로 제한한다. 메일/드라이브/연락처 접근은 요청하지 않는다.
+- 완료 검증: 실제 Google 로그인→계정별 저장 복원→두 클라이언트 실시간/오프라인 병합, 기존 이메일 계정과의 동일 계정 연결 여부, 다른 실제 PC 실행. 앞선 이메일 로그인 성공을 Google 로그인 성공으로 간주하지 않는다.
+- 근거: https://supabase.com/docs/guides/auth/social-login/auth-google 및 https://supabase.com/docs/guides/auth/sessions/pkce-flow
+
+
+## 2026-10-04 계정 간 PC 동기화 구현 중
+
+- 실제 Auth 로그인 두 세션 성공 후 첫 WSS 검사가 시간 초과됐다. 저장된 DPAPI 테스트 세션을 `tools/CloudLiveResume.cs`로 재사용해 구독 준비 신호를 기다린 뒤 쓰도록 한 수정판을 검증했다. 실제 토큰 갱신 → Postgres 구독 준비 → A의 XP 변경 → WSS 알림 → B의 새 XP 복원 통과. B의 미전송 발견을 로컬에 저장하고 세션 복원 후 서버를 거쳐 A로 병합하는 역방향 검사와 일반 모드 서버 기록 불변도 통과했다. 같은 Windows PC의 독립 캐시 클라이언트 2개 검사이며 서로 다른 물리 PC 검사로 표현하지 않는다.
+- 일반 사용자 가입 배포에는 별도 SMTP 설정이 남아 있다. Supabase 기본 발송은 프로젝트 팀 주소로 제한됨을 공식 문서 https://supabase.com/docs/guides/auth/auth-smtp 에서 확인했다. 이미 인증한 같은 계정의 타 PC 로그인/동기화와는 구분한다. 이 제한을 없애기 위해 이메일 인증을 임의로 끄지 않는다.
+- 동기화 포함 Pokechi-Setup.exe/ZIP 생성 완료. tests/run.ps1, tests/gen5-mode.ps1, tests/installer-paths.ps1 통과. ZIP의 앱 자산 3,047개를 원본 SHA-256과 전수 비교해 일치, 공개 서버 설정 포함, .env/diagnostics 제외 확인. 설치기 /verify 통과(내장 ZIP 존재 검사이며 실제 새 PC 설치 증거는 아님). 사용자 실제 설치는 자동 변경하지 않았다.
+
+### 구현 과정 기록 (아래의 ‘아직’·‘미완료’는 당시 상태)
+
+현재 상태는 위 최신 검증 결과와 WORK_SUMMARY.md를 따른다. 아래 단계별 대기 기록을 현재 남은 작업으로 해석하지 않는다.
+
+- 최신 서버 상태: 사용자 프로젝트 생성 완료. Supabase `pokechi-sync`, 프로젝트 `isrnmaonfdoqkoplqafy`, Singapore(ap-southeast-1), 무료 Pokechi 조직. 001_progress.sql 실행 성공을 SQL Editor에서 확인했다. RLS ON, anon 읽기/RPC OFF, authenticated 읽기/RPC ON·직접 UPDATE OFF, Realtime publication 포함을 조회로 검증했다. 공개키를 사용한 실제 익명 읽기/RPC는 모두 HTTP401로 차단됐다. 로그인한 서로 다른 계정의 행 격리와 실제 두 클라이언트 동기화는 아직 미검증이다.
+- 실제 PostgreSQL에서 `server/supabase/verify_isolation.sql` 통과. 비밀번호 없는 임시 auth UUID 2개를 한 트랜잭션 안에서 만들고 authenticated 역할/계정 claim을 전환해 행 격리, 모드 격리, 오래된 버전 거부, 동일 저장 재시도 시 버전 유지, 직접 UPDATE 거부를 확인했다. ROLLBACK 후 별도 조회로 auth.users=0, pokechi_progress=0 확인. 실제 이메일 인증/로그인 및 HTTP·WSS를 거친 계정 검증을 대신하지 않는다. 캡처 diagnostics/supabase-isolation-pass.jpg.
+- `tools/CloudLiveCheck.cs`, `tests/build-cloud-live.ps1`: 실제 HTTP/WSS 검사 도구를 빌드하고 사용자 로그인 창을 열었다. 별도 diagnostics/client-a·client-b 저장과 gen5-test 서버 행만 사용하며 기존 gen5-test 진행이 있으면 중단한다. 일반 모드 서버 스냅샷 불변도 검사한다. 사용자가 직접 앱 회원가입/이메일 인증/로그인해야 실행된다. 관리자 계정과 앱 계정은 다르다. 현재 검증 결과는 아직 없으며 대기 창을 성공으로 취급하지 않는다.
+- 최초 실제 연결에서 HttpRequestException 발생. 같은 .NET Framework csc 환경의 격리 진단으로 기본 프로토콜 Ssl3/Tls와 SSL/TLS 채널 생성 실패를 확인했다. CloudApi는 OS 기본 선택(0)이면 유지하고 구형 기본값이면 프로세스 내부에서 TLS1.2를 사용하도록 수정했다. 인증서 검증과 Windows 설정은 유지했다. 실제 서버가 HTTP400 인증 응답을 반환하는 것까지 확인했으며 로그인 성공 증거는 아니다. 인증 실패/메일 미인증/요청 제한 오류는 허용 목록의 한국어 안내로 표시하고 원본 응답은 노출하지 않는다. 기존 실패 검사 창을 수정판으로 교체했다.
+- 수정된 검사 실행 결과는 현재 이메일 미인증 안내다. 실제 검사는 사용자의 이메일 인증 후 재로그인이 필요하다. 후속 소스에서 WSS 채널 join 승인과 실제 Postgres 구독 준비 신호를 구분해, 구독 준비 전에 테스트 쓰기가 실행되는 경합을 방지했다. 실행 중인 검사 프로세스는 직전 빌드이므로 다음 실행 시 다시 빌드해야 한다. build.ps1은 배포 허용 파일을 명시해 dist의 임의 파일이나 관리용 .env가 ZIP에 들어가지 않도록 수정했다. README의 동기화 사용법/전송 데이터/진행 중 한계를 갱신했다.
+- `pokechi-cloud.json`에 프로젝트 URL과 공개 publishable 키를 저장했다. 앱/빌드에서 관리자 키 및 추가 설정 필드를 거부한다. DB 비밀번호는 사용자가 지정한 값을 Git 제외 `.env.local`에만 보관하며 앱 설정·설치 파일에 포함하지 않는다. 앞선 프로젝트 생성 대기 기록은 이 최신 상태로 대체한다.
+
+- 최신 사용자 목표: 같은 계정으로 로그인한 다른 PC에서도 발견·이로치·성장 진행을 실시간 동기화한다. 서버가 없어 Supabase 프로젝트 설정도 에이전트가 주도한다. 현재 관리 계정 로그인은 사용자 본인 인증 진행 중이다.
+- `CloudProgress.cs`: 발견·이로치 합집합, 경로/모습/색/알 여부별 XP 최댓값 병합. 동일 진행에서 두 PC가 얻은 XP를 합산하는 정책은 아니다. 앱 상태로 적용하는 처리는 아직 없다.
+- `CloudApi.cs`: 인증 및 저장 RPC 전송. `CloudSyncProtocol.cs`: 버전/도감/모드/응답 검증과 충돌 시 최신 서버 기록을 병합해 재시도. 잘못된 기록은 업로드를 중단하며 원래 입력 객체를 변경하지 않는다.
+- `server/supabase/001_progress.sql`: 계정·모드별 데이터와 RLS, 원자적 버전 비교 저장 초안. 실제 서버에 적용하거나 보안 정책을 검증한 상태는 아니다.
+- `tests/cloud.ps1` 통과: HTTP 모의 서버의 인증 헤더·오류 정보 제한·취소, 병합 순서/반복 안전성, JSON 왕복, 모드 오염 거부, 동시 저장 충돌 병합 및 재시도 상한. 실제 두 PC 동기화 검증과 구분한다.
+- `CloudLocalStore.cs`: Windows DPAPI CurrentUser로 갱신 토큰과 오프라인 진행을 암호화한다. 서버 주소 해시/계정 UUID/모드로 경로를 분리하고 원자적 교체와 직전 백업을 사용한다. 비밀번호·액세스 토큰은 저장하지 않는다. 별도 한글 경로에서 재시작·격리·평문 미포함·백업 복원·양쪽 손상 시 원본 보존·로그아웃 시 진행 보존 검사 통과. 아직 런타임 연결 전이다.
+- `CloudAccount.cs`: 오프라인 세션 복원, 갱신 토큰 교체, 401 시 한 번 재인증, 네트워크 요청 직렬화, 업로드 중 추가 진행 보존, 계정이 바뀐 이전 콜백 거부를 구현했다. 두 모의 클라이언트로 오프라인 재시작/충돌 병합/전송 중 추가 진행/다른 계정 로그인/로그아웃 보존을 검증했다. 실제 서버와 앱 UI 연결은 별도다.
+- `CloudStateBridge.cs`: 발견/이로치와 같은 경로·색의 부화·진화·XP를 PetState에 반영한다. 이전 기록으로 진화를 되돌리지 않고, 도감 관람 선택과 창 위치·로컬 설정을 유지한다. 색별 선택 복원/알 진행/진화/회귀 방지 검사가 통과했다. 호출부 연결은 아직 없다.
+- `CloudRealtime.cs`: WSS 구독·20초 heartbeat·수신 분할/크기 제한·연결 종료 감지 구현 및 컴파일 통과. 알림 수신 시 인증된 병합 요청을 유발하는 용도이며 이벤트 본문을 저장으로 직접 적용하지 않는다. 실제 연결/재연결 실행 및 검증은 미완료다. 프로토콜 근거: https://supabase.com/docs/guides/realtime/protocol
+- `CloudWindow.cs`와 PetWindow의 partial 연결: 트레이 계정 메뉴, 이메일 로그인/회원가입/로그아웃, 로컬 기록 가져오기 선택, 계정별 상태 파일 전환, 1초 타이머의 변경 업로드와 30초 보완 확인, WSS 알림 및 재연결을 연결했다. `pokechi-cloud.json`의 url/publicKey가 없으면 서버 준비 중으로 표시하고 기존 로컬 저장을 사용한다. 계정별 펫 선택/설정 파일은 기존 평문 형식이며 DPAPI 암호화 진행 캐시와 별개다.
+- 동기화 포함 로컬 앱 빌드 통과. 기존 tests/run.ps1 및 tests/cloud.ps1 통과. 기존 테스트는 선택적 partial 연결을 제외한 회귀 검사로, 실제 로그인 UI/서버 연동을 검증한 것은 아니다. 새 UI의 격리 실행 검증, HTTP·WSS 실패 시 실행 흐름과 계정 전환 검증을 이어서 해야 한다. 설치 패키지는 아직 갱신하지 않았다.
+- `CloudRuntimeTests` 추가 후 tests/cloud.ps1 전체 통과. 실제 PetWindow에 모의 HTTP 계정을 연결해 계정별 파일/원래 로컬 파일 바이트 불변/도감 색별 XP/선택 직전 입력 보존/타 계정 전환을 검증했다. 네트워크 실패 대기가 새 입력으로 무시되던 오류를 수정하고 10초 대기를 검사했다. 로그인 폼 표시·비밀번호 가림·가져오기 기본 OFF·화면 캡처 확인 완료. WSS는 이 검사에서 차단했으므로 실시간 서버 통신 증거는 아니다.
+- 관리 계정 로그인 완료. Supabase 무료 조직 Pokechi를 생성했다. `pokechi-sync` 프로젝트 생성 화면에서 Asia-Pacific, 새 테이블 자동 노출 OFF, 자동 RLS ON으로 설정했다. 데이터베이스 비밀번호 입력과 생성 제출은 브라우저의 새 인증정보 사용자 인계 규칙에 따라 사용자에게 요청한 상태다. 프로젝트 생성과 SQL 적용은 아직 미완료다.
+- 남은 작업: Supabase 생성/SQL 적용, 앱 로그인 UI와 계정별 저장 상태 연결, Realtime 재연결, 실제 서버의 계정 격리 및 두 클라이언트 동시/오프라인 복귀 검증, 빌드. 현재 설치 패키지에는 동기화 코드가 연결되지 않았다. 기존 사용자 저장은 변경하지 않았다.
+
+## 2026-10-03 설치 시 5세대 전용 테스트 토글
+
+- 설치 화면의 '5세대만 나오게 하기 (임시 테스트 / 별도 저장)' 체크로 선택한다. 기본 OFF, 기존 설치 모드는 다시 열 때 읽는다. 설치 위치의 pokechi-mode.txt에 gen5-only/all을 기록한다.
+- ON: 첫 알은 주리비얀/뚜꾸리/수댕이 중 하나, 이후 뽑기·자동 리롤·도감은 5세대176모습만 대상. 기존 미발견/진화순서/희귀/이로치 규칙 유지. 176모습을 처음부터 모두 해금하는 기능은 아니다.
+- 테스트 저장은 %APPDATA%\Pokechi\state.gen5-test.txt. 기존 state.txt는 수정하지 않는다. OFF 재설치 시 원래 저장으로 돌아가며, 테스트 기록은 다음 ON 때 이어진다. 모드 간 발견 기록은 자동 병합하지 않는다.
+- 재현 검사: tests/gen5-mode.ps1. 176개 뽑기 소진·5세대 도감만 표시·첫 알20회·별도 저장·OFF 원본 바이트 불변·테스트 재진입 검사 통과. 설치기 토글 ON/OFF 기록 검사도 통과. 기존 tests/run.ps1 전체 통과, 앱·ZIP·설치기 빌드 및 /verify 통과. 실제 설치 화면에서 체크 동작을 확인하고 설치 없이 종료했다. 실제 사용자 저장/설치에 적용하지 않았다.
+
+
+## 2026-10-03 설치 폴더 직접 지정
+
+- 사용자 요청: 설치할 때 위치를 지정할 수 있도록 변경. 설치 화면에 경로 입력과 찾아보기를 추가했다. 빈 전용 폴더 또는 기존 포켓치 설치 폴더를 선택하며 C:\Pokechi 등 영문 경로를 직접 지정할 수 있다.
+- 성공한 설치 위치를 기존 InstallLocation에 기록하고 다음 설치의 기본값으로 사용한다. 바로가기·실행·자동 시작 갱신·제거가 같은 경로를 따른다. 위치 변경 시 기존 폴더 파일은 자동 삭제하지 않는다.
+- 제거기는 임시 프로세스에 정확한 설치 경로를 넘기고, 해당 패키지 파일만 삭제한다. 사용자 추가 파일을 보존하고 루트/상대/혼합 폴더 및 패키지 경로 이탈을 검사한다. 이전 위치 제거기가 새 위치의 레지스트리·바로가기를 지우지 않도록 등록 경로를 비교한다.
+- tests/installer-paths.ps1: 사용자 지정 경로·기존 설치 폴더·8개 바로가기 생성/갱신·비패키지 파일 보존·경로 이탈 거부·실패 문구 검사 통과. 빌드 완료. 실제 설치 UI에서 입력칸·찾아보기 창·C:\Pokechi 입력 표시 확인 후 설치하지 않고 닫았다. 새 기기의 전체 설치/제거 검증은 별도다.
+
+
+## 2026-10-03 한글 사용자 경로 설치 오류 대응
+
+- 사용자 보고: 새 기기의 한글 사용자 이름 경로에서 설치 중 '호출 대상이 예외를 Throw 했습니다' 표시. 원격 기기의 내부 예외·권한 상태는 확보하지 못해 한글 자체가 근본 원인인지는 미확정이다.
+- Installer.cs의 WScript.Shell 리플렉션 바로가기 생성을 Windows IShellLinkW/IPersistFile로 교체했다. 경로 문자열을 유니코드로 전달하고 COM 객체를 finally에서 해제한다. 실패하면 바로가기 경로와 내부 원인을 표시한다. 한글 경로를 영문으로 강제하거나 사용자 폴더를 옮기지 않는다.
+- tests/installer-paths.ps1: 영문/한글+공백 사용자 경로, 시작 메뉴/OneDrive 바탕화면 형태의 격리 폴더에서 생성·갱신 8건, 저장된 대상·작업 폴더·아이콘 경로 재읽기, 실패 원인 표시 검사 통과. 실제 새 기기 OneDrive 동기화·권한 환경 검증과는 구분한다.
+- 별도 격리 한글 폴더 및 한글 이름 실행 파일에서 730모습 카탈로그·2,954GIF 로딩·한글 저장 경로 왕복·PetWindow/PokedexWindow 초기화 통과. 실제 사용자 저장·바로가기·설치 레지스트리는 변경하지 않았다.
+- 수정 앱·ZIP·설치 파일 빌드 및 설치기 /verify 통과. 실제 오류 기기에서 재설치 결과 확인은 남아 있다. 5세대 미술 전수 검수 진행 상태를 완료로 변경하지 않는다.
+- API 근거: https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-shllink/a6c2f32d-2297-4727-bcd3-5d3669573bcb
+
+
 ## 2026-10-02 현재 진행 저장 및 Git 업로드 체크포인트
 
 사용자 요청으로 추가 화면 검수를 중단하고 현재까지의 작업을 저장한다. 이번 업로드는 진행 중 체크포인트이며 전수 검수 완료판이나 배포 완료판이 아니다.

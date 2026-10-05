@@ -5,6 +5,8 @@ using System.IO;
 using System.IO.Compression;
 using System.Reflection;
 using System.Runtime.InteropServices;
+using System.Runtime.InteropServices.ComTypes;
+using System.Text;
 using System.Windows.Forms;
 using Microsoft.Win32;
 
@@ -19,8 +21,34 @@ namespace PokechiInstaller
 {
     internal static class Program
     {
-        internal static readonly string InstallDir = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "Pokechi");
-        internal static readonly string AppPath = Path.Combine(InstallDir, "Pokechi.exe");
+        internal const string UninstallKey = @"Software\Microsoft\Windows\CurrentVersion\Uninstall\PokechiDesktop";
+        internal static string InstallDir = GetDefaultInstallDir();
+        internal static string AppPath { get { return Path.Combine(InstallDir, "Pokechi.exe"); } }
+
+        internal static string GetDefaultInstallDir()
+        {
+            using (var key = Registry.CurrentUser.OpenSubKey(UninstallKey))
+            {
+                string previous = key == null ? null : key.GetValue("InstallLocation") as string;
+                if (!string.IsNullOrEmpty(previous) && Directory.Exists(previous)) return previous;
+            }
+            return Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "Pokechi");
+        }
+
+        internal static string ValidateInstallDir(string path)
+        {
+            if (string.IsNullOrWhiteSpace(path) || !Path.IsPathRooted(path) ||
+                (!path.StartsWith(@"\\") && (path.Length < 3 || path[1] != ':' || path[2] != '\\')))
+                throw new ArgumentException(@"전체 설치 경로를 입력해 주세요. 예: C:\Pokechi");
+            string full = Path.GetFullPath(path).TrimEnd('\\');
+            if (full == Path.GetPathRoot(full).TrimEnd('\\'))
+                throw new ArgumentException("드라이브 최상위 대신 전용 폴더를 선택해 주세요.");
+            if (File.Exists(full)) throw new ArgumentException("선택한 경로에 파일이 있습니다.");
+            if (Directory.Exists(full) && Directory.GetFileSystemEntries(full).Length > 0 &&
+                !(File.Exists(Path.Combine(full, "Pokechi.exe")) && File.Exists(Path.Combine(full, "PokechiSetup.exe"))))
+                throw new ArgumentException("빈 폴더 또는 기존 포켓치 설치 폴더를 선택해 주세요.");
+            return full;
+        }
         internal static readonly string StartShortcut = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.Programs), "Pokechi.lnk");
         internal static readonly string DesktopShortcut = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.DesktopDirectory), "Pokechi.lnk");
 
@@ -37,25 +65,27 @@ namespace PokechiInstaller
             if (args.Length > 0 && args[0] == "/uninstall-clean")
             {
                 int parentId;
-                if (args.Length < 2 || !int.TryParse(args[1], out parentId)) return 2;
+                if (args.Length < 3 || !int.TryParse(args[1], out parentId)) return 2;
+                InstallDir = ValidateInstallDir(args[2]);
                 UninstallClean(parentId);
                 return 0;
             }
-            if (args.Length > 0 && args[0] == "/uninstall") { BeginUninstall(); return 0; }
+            if (args.Length > 0 && args[0] == "/uninstall") { InstallDir = ValidateInstallDir(Path.GetDirectoryName(Application.ExecutablePath)); BeginUninstall(); return 0; }
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
             Application.Run(new InstallerWindow());
             return 0;
         }
 
-        internal static void StopApp()
+        internal static void StopApp(string appPath = null)
         {
+            appPath = appPath ?? AppPath;
             foreach (var process in Process.GetProcessesByName("Pokechi"))
             {
                 try
                 {
                     if (process.HasExited) continue;
-                    if (!string.Equals(process.MainModule.FileName, AppPath, StringComparison.OrdinalIgnoreCase)) continue;
+                    if (!string.Equals(process.MainModule.FileName, appPath, StringComparison.OrdinalIgnoreCase)) continue;
                     if (!process.CloseMainWindow() || !process.WaitForExit(5000))
                         throw new InvalidOperationException("포켓치가 실행 중입니다. 트레이 아이콘에서 종료한 뒤 다시 설치해 주세요. 진행 기록을 보호하기 위해 강제로 종료하지 않습니다.");
                 }
@@ -71,8 +101,23 @@ namespace PokechiInstaller
             }
         }
 
-        internal static void Install(bool desktopShortcut)
+        internal static bool ReadGen5Mode(string directory)
         {
+            string path = Path.Combine(directory, "pokechi-mode.txt");
+            return File.Exists(path) && File.ReadAllText(path).Trim() == "gen5-only";
+        }
+
+        internal static void WriteGen5Mode(string directory, bool enabled)
+        {
+            File.WriteAllText(Path.Combine(directory, "pokechi-mode.txt"), enabled ? "gen5-only" : "all");
+        }
+
+        internal static void Install(bool desktopShortcut, bool? gen5Only = null)
+        {
+            InstallDir = ValidateInstallDir(InstallDir);
+            bool mode = gen5Only ?? ReadGen5Mode(InstallDir);
+            string previousApp = Path.Combine(GetDefaultInstallDir(), "Pokechi.exe");
+            if (!string.Equals(previousApp, AppPath, StringComparison.OrdinalIgnoreCase)) StopApp(previousApp);
             StopApp();
             Directory.CreateDirectory(InstallDir);
             using (var payload = Assembly.GetExecutingAssembly().GetManifestResourceStream("PokechiPayload.zip"))
@@ -89,7 +134,9 @@ namespace PokechiInstaller
                 }
             }
             string installedSetup = Path.Combine(InstallDir, "PokechiSetup.exe");
-            File.Copy(Application.ExecutablePath, installedSetup, true);
+            WriteGen5Mode(InstallDir, mode);
+            if (!string.Equals(Path.GetFullPath(Application.ExecutablePath), installedSetup, StringComparison.OrdinalIgnoreCase))
+                File.Copy(Application.ExecutablePath, installedSetup, true);
             CreateShortcut(StartShortcut, AppPath);
             if (desktopShortcut) CreateShortcut(DesktopShortcut, AppPath);
             else if (File.Exists(DesktopShortcut)) File.Delete(DesktopShortcut);
@@ -105,23 +152,40 @@ namespace PokechiInstaller
                 key.SetValue("NoModify", 1, RegistryValueKind.DWord);
                 key.SetValue("NoRepair", 1, RegistryValueKind.DWord);
             }
+            using (var key = Registry.CurrentUser.OpenSubKey(@"Software\Microsoft\Windows\CurrentVersion\Run", true))
+            {
+                string startup = key == null ? null : key.GetValue("PokechiDesktop") as string;
+                if (startup != null && string.Equals(startup.Trim('"'), previousApp, StringComparison.OrdinalIgnoreCase))
+                    key.SetValue("PokechiDesktop", "\"" + AppPath + "\"");
+            }
         }
 
-        private static void CreateShortcut(string shortcutPath, string targetPath)
+        internal static void CreateShortcut(string shortcutPath, string targetPath)
         {
-            Directory.CreateDirectory(Path.GetDirectoryName(shortcutPath));
-            Type shellType = Type.GetTypeFromProgID("WScript.Shell");
-            object shell = Activator.CreateInstance(shellType);
-            object shortcut = shellType.InvokeMember("CreateShortcut", BindingFlags.InvokeMethod, null, shell, new object[] { shortcutPath });
-            Type shortcutType = shortcut.GetType();
-            shortcutType.InvokeMember("TargetPath", BindingFlags.SetProperty, null, shortcut, new object[] { targetPath });
-            shortcutType.InvokeMember("WorkingDirectory", BindingFlags.SetProperty, null, shortcut, new object[] { InstallDir });
-            shortcutType.InvokeMember("IconLocation", BindingFlags.SetProperty, null, shortcut,
-                new object[] { Path.Combine(InstallDir, "assets", "pokechi.ico") + ",0" });
-            shortcutType.InvokeMember("Description", BindingFlags.SetProperty, null, shortcut, new object[] { "Pokechi Desktop" });
-            shortcutType.InvokeMember("Save", BindingFlags.InvokeMethod, null, shortcut, null);
-            Marshal.FinalReleaseComObject(shortcut);
-            Marshal.FinalReleaseComObject(shell);
+            object shortcut = null;
+            try
+            {
+                string target = Path.GetFullPath(targetPath);
+                string directory = Path.GetDirectoryName(target);
+                Directory.CreateDirectory(Path.GetDirectoryName(Path.GetFullPath(shortcutPath)));
+                // Use the Unicode Shell Link interface without Windows Script Host.
+                shortcut = new ShellLink();
+                var link = (IShellLinkW)shortcut;
+                link.SetPath(target);
+                link.SetWorkingDirectory(directory);
+                link.SetIconLocation(Path.Combine(directory, "assets", "pokechi.ico"), 0);
+                link.SetDescription("Pokechi Desktop");
+                ((IPersistFile)shortcut).Save(Path.GetFullPath(shortcutPath), true);
+            }
+            catch (Exception ex)
+            {
+                throw new InvalidOperationException("바로가기를 만들지 못했습니다.\n경로: " + shortcutPath +
+                    "\n원인: " + ex.GetBaseException().Message, ex);
+            }
+            finally
+            {
+                if (shortcut != null) Marshal.FinalReleaseComObject(shortcut);
+            }
         }
 
         private static void BeginUninstall()
@@ -129,7 +193,7 @@ namespace PokechiInstaller
             if (MessageBox.Show("Pokechi Desktop을 제거할까요?\n도감과 성장 기록은 보존됩니다.", "Pokechi 제거", MessageBoxButtons.YesNo, MessageBoxIcon.Question) != DialogResult.Yes) return;
             string temp = Path.Combine(Path.GetTempPath(), "PokechiUninstall-" + Guid.NewGuid().ToString("N") + ".exe");
             File.Copy(Application.ExecutablePath, temp, true);
-            Process.Start(new ProcessStartInfo { FileName = temp, Arguments = "/uninstall-clean " + Process.GetCurrentProcess().Id, UseShellExecute = true });
+            Process.Start(new ProcessStartInfo { FileName = temp, Arguments = "/uninstall-clean " + Process.GetCurrentProcess().Id + " \"" + InstallDir + "\"", UseShellExecute = true });
         }
 
         private static void UninstallClean(int parentId)
@@ -141,12 +205,22 @@ namespace PokechiInstaller
                 MessageBox.Show(ex.Message, "Pokechi 제거 오류", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
-            try { if (Directory.Exists(InstallDir)) Directory.Delete(InstallDir, true); }
+            try
+            {
+                using (var payload = Assembly.GetExecutingAssembly().GetManifestResourceStream("PokechiPayload.zip"))
+                using (var archive = new ZipArchive(payload, ZipArchiveMode.Read))
+                    RemovePackageFiles(InstallDir, archive);
+            }
             catch (Exception ex)
             {
                 MessageBox.Show("설치 폴더를 지우지 못했습니다.\n" + ex.Message, "Pokechi 제거 오류", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
+            bool registeredHere;
+            using (var key = Registry.CurrentUser.OpenSubKey(UninstallKey))
+                registeredHere = key != null && string.Equals(key.GetValue("InstallLocation") as string, InstallDir, StringComparison.OrdinalIgnoreCase);
+            if (registeredHere)
+            {
             try { if (File.Exists(StartShortcut)) File.Delete(StartShortcut); } catch { }
             try { if (File.Exists(DesktopShortcut)) File.Delete(DesktopShortcut); } catch { }
             try
@@ -160,8 +234,38 @@ namespace PokechiInstaller
             }
             catch { }
             try { Registry.CurrentUser.DeleteSubKeyTree(@"Software\Microsoft\Windows\CurrentVersion\Uninstall\PokechiDesktop", false); } catch { }
+            }
             MessageBox.Show("Pokechi Desktop을 제거했습니다.\n성장 기록은 %APPDATA%\\Pokechi에 남아 있습니다.", "Pokechi 제거", MessageBoxButtons.OK, MessageBoxIcon.Information);
             MoveFileEx(Application.ExecutablePath, null, 4);
+        }
+
+        internal static void RemovePackageFiles(string directory, ZipArchive archive)
+        {
+            string root = Path.GetFullPath(directory).TrimEnd('\\') + "\\";
+            var files = new System.Collections.Generic.List<string>();
+            foreach (var entry in archive.Entries)
+                if (!string.IsNullOrEmpty(entry.Name)) files.Add(Path.GetFullPath(Path.Combine(root, entry.FullName)));
+            files.Add(Path.Combine(root, "PokechiSetup.exe"));
+            files.Add(Path.Combine(root, "pokechi-mode.txt"));
+            foreach (string file in files)
+            {
+                if (!file.StartsWith(root, StringComparison.OrdinalIgnoreCase)) throw new InvalidDataException("Invalid package path.");
+                for (string parent = Path.GetDirectoryName(file); parent != null; parent = Path.GetDirectoryName(parent))
+                {
+                    if (Directory.Exists(parent) && (File.GetAttributes(parent) & FileAttributes.ReparsePoint) != 0)
+                        throw new IOException("연결된 폴더는 자동으로 제거하지 않습니다: " + parent);
+                }
+            }
+            foreach (string file in files)
+            {
+                if (File.Exists(file)) File.Delete(file);
+                string parent = Path.GetDirectoryName(file);
+                while (parent != null && (parent + "\\").StartsWith(root, StringComparison.OrdinalIgnoreCase) && Directory.Exists(parent) && Directory.GetFileSystemEntries(parent).Length == 0)
+                {
+                    Directory.Delete(parent, false);
+                    parent = Path.GetDirectoryName(parent);
+                }
+            }
         }
 
         [DllImport("kernel32.dll", CharSet = CharSet.Unicode, SetLastError = true)]
@@ -171,18 +275,47 @@ namespace PokechiInstaller
         private static extern void SHChangeNotify(uint eventId, uint flags, IntPtr item1, IntPtr item2);
     }
 
+    // Method order must match shobjidl_core.h IShellLinkW's COM vtable.
+    [ComImport, Guid("00021401-0000-0000-C000-000000000046")]
+    internal class ShellLink { }
+
+    [ComImport, Guid("000214F9-0000-0000-C000-000000000046"), InterfaceType(ComInterfaceType.InterfaceIsIUnknown)]
+    internal interface IShellLinkW
+    {
+        void GetPath([Out, MarshalAs(UnmanagedType.LPWStr)] StringBuilder path, int size, IntPtr findData, uint flags);
+        void GetIDList(out IntPtr idList);
+        void SetIDList(IntPtr idList);
+        void GetDescription([Out, MarshalAs(UnmanagedType.LPWStr)] StringBuilder description, int size);
+        void SetDescription([MarshalAs(UnmanagedType.LPWStr)] string description);
+        void GetWorkingDirectory([Out, MarshalAs(UnmanagedType.LPWStr)] StringBuilder directory, int size);
+        void SetWorkingDirectory([MarshalAs(UnmanagedType.LPWStr)] string directory);
+        void GetArguments([Out, MarshalAs(UnmanagedType.LPWStr)] StringBuilder arguments, int size);
+        void SetArguments([MarshalAs(UnmanagedType.LPWStr)] string arguments);
+        void GetHotkey(out short hotkey);
+        void SetHotkey(short hotkey);
+        void GetShowCmd(out int command);
+        void SetShowCmd(int command);
+        void GetIconLocation([Out, MarshalAs(UnmanagedType.LPWStr)] StringBuilder path, int size, out int index);
+        void SetIconLocation([MarshalAs(UnmanagedType.LPWStr)] string path, int index);
+        void SetRelativePath([MarshalAs(UnmanagedType.LPWStr)] string path, uint reserved);
+        void Resolve(IntPtr window, uint flags);
+        void SetPath([MarshalAs(UnmanagedType.LPWStr)] string path);
+    }
+
     internal sealed class InstallerWindow : Form
     {
         private readonly CheckBox desktop = new CheckBox();
         private readonly CheckBox launch = new CheckBox();
         private readonly Button install = new Button();
         private readonly Label status = new Label();
+        private readonly TextBox installPath = new TextBox();
+        private readonly CheckBox gen5Only = new CheckBox();
 
         public InstallerWindow()
         {
             Text = "Pokechi Desktop 설치";
             Icon = Icon.ExtractAssociatedIcon(Application.ExecutablePath);
-            ClientSize = new Size(500, 330);
+            ClientSize = new Size(500, 400);
             FormBorderStyle = FormBorderStyle.FixedDialog;
             MaximizeBox = false;
             StartPosition = FormStartPosition.CenterScreen;
@@ -191,12 +324,26 @@ namespace PokechiInstaller
 
             var title = new Label { Text = "POKECHI DESKTOP", Font = new Font("Malgun Gothic", 20, FontStyle.Bold), ForeColor = Color.FromArgb(255, 220, 63), Location = new Point(32, 30), AutoSize = true };
             var intro = new Label { Text = "모든 앱의 타이핑과 함께 성장하는 데스크톱 포켓몬", Font = new Font("Malgun Gothic", 10), ForeColor = Color.FromArgb(185, 198, 220), Location = new Point(35, 82), AutoSize = true };
-            var path = new Label { Text = "설치 위치\n" + Program.InstallDir, Font = new Font("Malgun Gothic", 9), ForeColor = Color.FromArgb(145, 161, 188), Location = new Point(35, 125), Size = new Size(430, 44) };
+            var path = new Label { Text = "설치 폴더", Location = new Point(35, 120), AutoSize = true };
+            installPath.Text = Program.InstallDir;
+            installPath.SetBounds(35, 144, 330, 26);
+            installPath.AccessibleName = "설치 폴더";
+            var browse = new Button { Text = "찾아보기...", Bounds = new Rectangle(375, 142, 90, 28) };
+            browse.Click += delegate {
+                using (var dialog = new FolderBrowserDialog { Description = "빈 폴더 또는 기존 포켓치 설치 폴더를 선택하세요.", SelectedPath = installPath.Text, ShowNewFolderButton = true })
+                    if (dialog.ShowDialog(this) == DialogResult.OK) installPath.Text = dialog.SelectedPath;
+            };
+            var hint = new Label { Text = @"예: C:\Pokechi 또는 D:\Games\Pokechi", Location = new Point(35, 176), AutoSize = true, ForeColor = Color.FromArgb(145, 161, 188) };
             desktop.Text = "바탕화면 바로가기 만들기"; desktop.Checked = true; desktop.Location = new Point(35, 185); desktop.AutoSize = true; desktop.ForeColor = Color.White;
             launch.Text = "설치 후 Pokechi 실행"; launch.Checked = true; launch.Location = new Point(35, 216); launch.AutoSize = true; launch.ForeColor = Color.White;
             install.Text = "설치"; install.Location = new Point(350, 267); install.Size = new Size(115, 38); install.BackColor = Color.FromArgb(255, 211, 54); install.FlatStyle = FlatStyle.Flat; install.Font = new Font("Malgun Gothic", 10, FontStyle.Bold); install.Click += InstallClick;
             status.Location = new Point(35, 275); status.Size = new Size(295, 25); status.ForeColor = Color.FromArgb(170, 187, 213);
-            Controls.AddRange(new Control[] { title, intro, path, desktop, launch, install, status });
+            desktop.Top += 24; launch.Top += 24; install.Top += 24; status.Top += 24;
+            gen5Only.Text = "5세대만 나오게 하기 (임시 테스트 / 별도 저장)";
+            gen5Only.Checked = Program.ReadGen5Mode(Program.InstallDir);
+            gen5Only.SetBounds(35, 270, 430, 26);
+            install.Top += 45; status.Top += 45;
+            Controls.AddRange(new Control[] { title, intro, path, installPath, browse, hint, desktop, launch, gen5Only, install, status });
         }
 
         private void InstallClick(object sender, EventArgs e)
@@ -206,7 +353,8 @@ namespace PokechiInstaller
             Refresh();
             try
             {
-                Program.Install(desktop.Checked);
+                Program.InstallDir = Program.ValidateInstallDir(installPath.Text.Trim());
+                Program.Install(desktop.Checked, gen5Only.Checked);
                 status.Text = "설치가 완료되었습니다.";
                 install.Text = "완료";
                 if (launch.Checked) Process.Start(Program.AppPath);

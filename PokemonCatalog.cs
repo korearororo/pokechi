@@ -31,6 +31,18 @@ namespace PokechiDesktop
         public const int ShinyOdds = 128;
         public const int RarePercent = 2;
         public bool HasGen5 { get; private set; }
+        public bool Gen5Only { get; private set; }
+        public const string ModeFile = "pokechi-mode.txt";
+        public static bool IsGen5Only(string basePath)
+        {
+            string path = Path.Combine(basePath, ModeFile);
+            return File.Exists(path) && File.ReadAllText(path).Trim() == "gen5-only";
+        }
+        public IEnumerable<PokemonSpecies> AvailableSpecies { get { return Species.Where(s => !Gen5Only || s.Generation == 5); } }
+        public static string SavePath(string basePath, string dataDirectory)
+        {
+            return Path.Combine(dataDirectory, IsGen5Only(basePath) ? "state.gen5-test.txt" : "state.txt");
+        }
         public readonly List<PokemonSpecies> Species = new List<PokemonSpecies>();
         public readonly List<EvolutionPath> Paths = new List<EvolutionPath>();
         private readonly Dictionary<string, PokemonSpecies> byKey = new Dictionary<string, PokemonSpecies>(StringComparer.OrdinalIgnoreCase);
@@ -107,6 +119,7 @@ namespace PokechiDesktop
             if (Species.Count != 554 || Species.Exists(species => species.Tier == int.MaxValue))
                 throw new InvalidDataException("Incomplete Pokechi catalog.");
             if (includeGen5) LoadGen5Assets(basePath);
+            Gen5Only = includeGen5 && IsGen5Only(basePath);
         }
 
         private void LoadGen5Assets(string basePath)
@@ -210,7 +223,7 @@ namespace PokechiDesktop
 
         public PokemonSpecies Draw(HashSet<string> discovered)
         {
-            var remaining = Species.Where(species => !discovered.Contains(species.Key)).ToList();
+            var remaining = AvailableSpecies.Where(species => !discovered.Contains(species.Key)).ToList();
             if (remaining.Count == 0) return null;
             int tier = remaining.Min(species => species.Tier);
             var candidates = remaining.Where(species => species.Tier == tier).ToList();
