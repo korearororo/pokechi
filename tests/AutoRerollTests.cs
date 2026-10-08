@@ -89,6 +89,9 @@ namespace PokechiDesktop
                 Check(state.ActiveKey == "ditto" && state.AutoRerollPending, "Single-stage hatch schedules reroll");
                 window.ProcessAutoReroll(later);
                 Check(state.Stage == 0 && state.DiscoveredKeys.Contains("ditto") && state.ShinyKeys.Contains("ditto"), "Shiny discovery survives automatic reroll");
+                var saved = PetState.Load(file, catalog);
+                Check(saved.DiscoveredKeys.Contains("ditto") && saved.ShinyKeys.Contains("ditto"),
+                    "A shiny-first hatch must persist both the normal and shiny discoveries");
             });
             var final = Seed("ivysaur", true); final.Xp = 1999;
             WithWindow(final, (window, file) => {
@@ -113,12 +116,41 @@ namespace PokechiDesktop
                 Check(State(window).Stage == 0, "Restart resumes pending natural completion");
             });
             var complete = Seed("ditto", true); complete.AutoRerollPending = true;
-            foreach (var species in catalog.Species) complete.DiscoveredKeys.Add(species.Key);
+            foreach (var species in catalog.Species)
+            {
+                complete.DiscoveredKeys.Add(species.Key);
+                complete.ShinyKeys.Add(species.Key);
+            }
             WithWindow(complete, (window, file) => {
                 window.ProcessAutoReroll(later);
-                Check(State(window).ActiveKey == "ditto" && !State(window).AutoRerollPending, "Full catalog retains current Pokemon and stops countdown");
+                Check(State(window).ActiveKey == "ditto" && !State(window).AutoRerollPending, "Both color collections complete: retain current Pokemon and stop countdown");
                 window.ProcessAutoReroll(later.AddDays(1));
                 Check(State(window).Stage > 0, "Full catalog cannot loop");
+            });
+            var shinyOnly = Seed("ditto", true); shinyOnly.AutoRerollPending = true;
+            foreach (var species in catalog.Species)
+            {
+                shinyOnly.DiscoveredKeys.Add(species.Key);
+                if (species.Key != "ditto") shinyOnly.ShinyKeys.Add(species.Key);
+            }
+            WithWindow(shinyOnly, (window, file) => {
+                window.ProcessAutoReroll(later);
+                Check(State(window).Stage == 0 && State(window).HatchKey == "ditto" && State(window).HatchShiny,
+                    "Auto reroll must choose the remaining shiny even after all normal forms are discovered");
+            });
+            var twoColors = Seed("bulbasaur", false); twoColors.Xp = 123; twoColors.ShinyKeys.Add("bulbasaur");
+            WithWindow(twoColors, (window, file) => {
+                Call(window, "SelectPokemonFromPokedex", "bulbasaur", true);
+                Check(State(window).ActiveShiny && State(window).Xp == 0, "First shiny selection must not inherit normal XP");
+                State(window).Xp = 456;
+                Call(window, "SelectPokemonFromPokedex", "bulbasaur", false);
+                Check(!State(window).ActiveShiny && State(window).Xp == 123, "Normal progress must survive shiny selection");
+                Call(window, "SelectPokemonFromPokedex", "bulbasaur", true);
+                Check(State(window).ActiveShiny && State(window).Xp == 456, "Shiny progress must survive normal selection");
+                var saved = PetState.Load(file, catalog);
+                Check(saved.ColorProgress[PetState.ColorProgressId(saved.ActivePath, false)].Xp == 123 &&
+                      saved.ColorProgress[PetState.ColorProgressId(saved.ActivePath, true)].Xp == 456,
+                      "Both color progress records must survive saving and loading");
             });
             WithWindow(pending, (window, file) => {
                 using (var locked = new FileStream(file + ".tmp", FileMode.Create, FileAccess.ReadWrite, FileShare.None))

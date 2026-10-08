@@ -161,6 +161,19 @@ namespace PokechiDesktop
                 new { p_mode = mode, p_expected_revision = revision, p_snapshot = snapshot }, session, cancellation);
         }
 
+        internal Task<string> ClaimReward(string[] keys, CloudSession session, CancellationToken cancellation)
+        {
+            ValidateSession(session);
+            if (keys == null || keys.Length != 3) throw new ArgumentException("Three reward Pokemon are required");
+            return Send("rest/v1/rpc/pokechi_claim_reward", HttpMethod.Post, new { p_keys = keys }, session, cancellation);
+        }
+
+        internal Task<string> FinishReward(CloudSession session, CancellationToken cancellation)
+        {
+            ValidateSession(session);
+            return Send("rest/v1/rpc/pokechi_finish_reward", HttpMethod.Post, new Dictionary<string, object>(), session, cancellation);
+        }
+
         private static void ValidateMode(string mode)
         {
             if (mode != "normal" && mode != "gen5-test") throw new ArgumentException("Unknown sync mode");

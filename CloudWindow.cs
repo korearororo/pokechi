@@ -22,6 +22,7 @@ namespace PokechiDesktop
         private CancellationTokenSource realtimeStop;
         private Task realtimeTask;
         private bool cloudBusy, cloudRequested, cloudDialogOpen;
+        private bool rewardReady, rewardBusy, rewardChecked;
         private DateTime cloudNextPoll, cloudRetryAfter;
 
         partial void InitializeCloud(bool enabled)
@@ -64,6 +65,7 @@ namespace PokechiDesktop
             if (pokedex != null && !pokedex.IsDisposed) pokedex.Close();
             pokedex = null;
             state = next; statePath = path; displayedAccount = user;
+            rewardReady = false; rewardChecked = false;
             autoRerollAt = null;
             if (state.AutoRerollPending) ScheduleAutoReroll(DateTime.UtcNow);
             UpdateAutoRerollButton(); UpdateSprite();
@@ -107,6 +109,7 @@ namespace PokechiDesktop
                 cloudMenu.Text = "계정 · 동기화 (연결됨)";
                 EnsureRealtime();
                 cloudNextPoll = DateTime.UtcNow.AddSeconds(30);
+                rewardReady = true;
             }
             catch (OperationCanceledException) { }
             catch (Exception)
@@ -116,6 +119,48 @@ namespace PokechiDesktop
                 cloudNextPoll = cloudRetryAfter;
             }
             finally { cloudBusy = false; }
+            if (rewardReady && startupNoticeHandled) await TryAccountReward();
+        }
+
+        partial void ContinueAccountReward() { if (rewardReady) TryAccountReward(); }
+
+        private async Task TryAccountReward()
+        {
+            if (rewardBusy || rewardChecked || !rewardReady || !startupNoticeHandled ||
+                displayedAccount == null || catalog.Gen5Only || cloudLifetime.IsCancellationRequested) return;
+            rewardBusy = true;
+            string user = displayedAccount;
+            try
+            {
+                string[] proposed = UpdateRewardManager.LegacyKeys(rewardDirectory, catalog) ??
+                    UpdateRewardManager.PickThree(catalog, state);
+                var claim = await cloudAccount.ClaimReward(user, proposed, cloudLifetime.Token);
+                if (IsDisposed || displayedAccount != user) return;
+                if (UpdateRewardManager.Apply(state, claim.Keys, catalog))
+                {
+                    state.Save(statePath);
+                    SaveCloudProgress();
+                    if (pokedex != null && !pokedex.IsDisposed) pokedex.RefreshDiscoveries();
+                }
+                rewardChecked = true;
+                if (!claim.Revealed)
+                {
+                    using (var reward = new UpdateRewardWindow(catalog, new UpdateRewardReceipt { Keys = claim.Keys }))
+                    {
+                        reward.ShowDialog(this);
+                        if (reward.AllRevealed && !IsDisposed && displayedAccount == user)
+                            await cloudAccount.FinishReward(user, cloudLifetime.Token);
+                    }
+                }
+                cloudRequested = true;
+            }
+            catch (OperationCanceledException) { }
+            catch (Exception)
+            {
+                if (!IsDisposed && displayedAccount == user)
+                    cloudMenu.Text = "계정 · 동기화 (선물 확인 재시도 중)";
+            }
+            finally { rewardBusy = false; }
         }
 
         private void EnsureRealtime()

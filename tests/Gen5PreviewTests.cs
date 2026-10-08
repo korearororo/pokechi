@@ -60,7 +60,13 @@ namespace PokechiDesktop
             Check(victiniBody.ToArgb() == Color.FromArgb(0xEC, 0xA7, 0x65).ToArgb(), "Gen5 palette board not applied");
             Check(UpdateNoticeWindow.SummaryText.Contains("5세대") &&
                   UpdateNoticeWindow.SummaryText.Contains("자동 리롤") &&
-                  UpdateNoticeWindow.SummaryText.Contains("전설·환상"), "3.0 notice must summarize changes since 2.0");
+                  UpdateNoticeWindow.SummaryText.Contains("전설·환상") &&
+                  UpdateNoticeWindow.SummaryText.Contains("Google로 로그인") &&
+                  UpdateNoticeWindow.SummaryText.Contains("90%") &&
+                  UpdateNoticeWindow.SummaryText.Contains("4.5%") &&
+                  UpdateNoticeWindow.SummaryText.Contains("계정 연동 선물") &&
+                  UpdateNoticeWindow.SummaryText.Contains("이로치 포켓몬 3마리"),
+                  "Update notice must summarize the new odds and three-shiny reward");
             string noticeFolder = Path.Combine(Path.GetTempPath(), "pokechi-notice-" + Guid.NewGuid().ToString("N"));
             string noticeStatePath = Path.Combine(noticeFolder, "state.txt");
             try
@@ -78,6 +84,44 @@ namespace PokechiDesktop
                 }
                 Check(!UpdateNoticePreferences.ShouldShow(noticeStatePath) && File.Exists(UpdateNoticePreferences.MarkerPath(noticeStatePath)),
                     "3.0 notice dismissal must persist");
+                var rewardState = PetState.Load(noticeStatePath, catalog);
+                var rewardKeys = UpdateRewardManager.PickThree(catalog, rewardState);
+                Check(rewardKeys.Length == 3 && rewardKeys.Select(key => catalog.Get(key).Number).Distinct().Count() == 3,
+                    "An account reward must offer three distinct Pokemon");
+                Check(UpdateRewardManager.Apply(rewardState, rewardKeys, catalog) &&
+                    rewardKeys.All(key => rewardState.ShinyKeys.Contains(key) && rewardState.DiscoveredKeys.Contains(key)),
+                    "Account reward must register shiny and normal entries together");
+                Check(!UpdateRewardManager.Apply(rewardState, rewardKeys, catalog), "Reapplying the same claim must be idempotent");
+                rewardState.Save(noticeStatePath);
+                Check(rewardKeys.All(key => PetState.Load(noticeStatePath, catalog).ShinyKeys.Contains(key)),
+                    "Account reward must survive a save/reload");
+                using (var rewardWindow = new UpdateRewardWindow(catalog, new UpdateRewardReceipt { Keys = rewardKeys }))
+                {
+                    rewardWindow.Show();
+                    Application.DoEvents();
+                    Directory.CreateDirectory("diagnostics");
+                    using (var unopened = new Bitmap(rewardWindow.Width, rewardWindow.Height))
+                    {
+                        rewardWindow.DrawToBitmap(unopened, new Rectangle(Point.Empty, unopened.Size));
+                        unopened.Save(Path.Combine("diagnostics", "update-reward-unopened.png"));
+                    }
+                    for (int i = 0; i < 3; i++) rewardWindow.RevealNext();
+                    Check(rewardWindow.AllRevealed, "The reward window must reveal all three shiny Pokemon");
+                    using (var preview = new Bitmap(rewardWindow.Width, rewardWindow.Height))
+                    {
+                        rewardWindow.DrawToBitmap(preview, new Rectangle(Point.Empty, preview.Size));
+                        preview.Save(Path.Combine("diagnostics", "update-reward-preview.png"));
+                    }
+                    rewardWindow.Hide();
+                }
+                string completeFolder = Path.Combine(noticeFolder, "complete-dex");
+                string completePath = Path.Combine(completeFolder, "state.txt");
+                var completeState = PetState.Load(completePath, catalog);
+                completeState.ShinyKeys.UnionWith(catalog.AvailableSpecies.Select(item => item.Key));
+                completeState.DiscoveredKeys.UnionWith(completeState.ShinyKeys);
+                var completeKeys = UpdateRewardManager.PickThree(catalog, completeState);
+                Check(completeKeys.Length == 3 && completeKeys.Select(key => catalog.Get(key).Number).Distinct().Count() == 3,
+                    "A completed shiny dex must settle the one-time claim without repeating a species");
             }
             finally { if (Directory.Exists(noticeFolder)) Directory.Delete(noticeFolder, true); }
             foreach (var item in catalog.Species.Where(item => item.Generation == 5))
@@ -103,6 +147,15 @@ namespace PokechiDesktop
                 lastTier = drawn.Tier;
             }
             Check(catalog.Draw(discovered) == null, "Complete dex should stop drawing");
+            var shinyDiscovered = new HashSet<string>(catalog.Species.Select(item => item.Key), StringComparer.OrdinalIgnoreCase);
+            shinyDiscovered.Remove("oshawott");
+            bool shinyResult;
+            var secondOshawott = catalog.Draw(discovered, shinyDiscovered, out shinyResult);
+            Check(secondOshawott != null && secondOshawott.Key == "oshawott" && shinyResult,
+                "A previously discovered normal Oshawott must remain obtainable as shiny");
+            shinyDiscovered.Add("oshawott");
+            Check(catalog.Draw(discovered, shinyDiscovered, out shinyResult) == null,
+                "A fully collected normal/shiny Gen5 catalog must be exhausted");
             string statePath = Path.Combine(Path.GetTempPath(), "pokechi-gen5-preview-" + Guid.NewGuid().ToString("N") + ".txt");
             try
             {

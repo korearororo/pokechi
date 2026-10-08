@@ -29,6 +29,11 @@ namespace PokechiDesktop
                     int xp;
                     if (!cloud.Experience.TryGetValue(CloudProgress.ProgressId(path.Id, key, shiny, false), out xp)) continue;
                     int index = path.IndexOf(key);
+                    string colorId = PetState.ColorProgressId(path.Id, shiny);
+                    PokemonProgress oldColor;
+                    if (!state.ColorProgress.TryGetValue(colorId, out oldColor) || path.IndexOf(oldColor.Key) < index ||
+                        (oldColor.Key == key && oldColor.Xp < xp))
+                        state.ColorProgress[colorId] = new PokemonProgress { Key = key, IsShiny = shiny, Xp = SafeXp(path, index + 1, xp) };
                     PokemonProgress old;
                     if (!state.Progress.TryGetValue(path.Id, out old) || path.IndexOf(old.Key) < index ||
                         (old.Key == key && old.IsShiny == shiny && old.Xp < xp))

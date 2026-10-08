@@ -1,9 +1,20 @@
 using System;
+using System.Collections;
+using System.Collections.Generic;
+using System.IO;
+using System.Linq;
 using System.Threading;
 using System.Threading.Tasks;
+using System.Web.Script.Serialization;
 
 namespace PokechiDesktop
 {
+    internal sealed class CloudRewardClaim
+    {
+        internal string[] Keys;
+        internal bool Revealed;
+    }
+
     // Network operations are serialized, while local progress can continue to
     // arrive during an upload. Callers tag every local update with its account.
     internal sealed class CloudAccount
@@ -159,6 +170,61 @@ namespace PokechiDesktop
         {
             return CloudSyncProtocol.Synchronize(outgoing, catalog, mode,
                 (revision, snapshot, token) => api.CompareAndSet(mode, revision, snapshot, session, token), cancellation);
+        }
+
+        internal async Task<CloudRewardClaim> ClaimReward(string expectedUser, string[] proposedKeys, CancellationToken cancellation)
+        {
+            if (mode != "normal") throw new InvalidOperationException("테스트 모드에서는 업데이트 선물을 받을 수 없습니다.");
+            await network.WaitAsync(cancellation).ConfigureAwait(false);
+            try
+            {
+                lock (stateLock) RequireUser(expectedUser);
+                if (session.ExpiresAt <= DateTime.UtcNow.AddMinutes(1)) await RefreshSession(cancellation).ConfigureAwait(false);
+                string response = null;
+                try { response = await api.ClaimReward(proposedKeys, session, cancellation).ConfigureAwait(false); }
+                catch (CloudRequestException ex)
+                {
+                    if (ex.StatusCode != 401) throw;
+                }
+                if (response == null)
+                {
+                    await RefreshSession(cancellation).ConfigureAwait(false);
+                    response = await api.ClaimReward(proposedKeys, session, cancellation).ConfigureAwait(false);
+                }
+                var data = new JavaScriptSerializer().Deserialize<Dictionary<string, object>>(response);
+                object keysValue, revealedValue;
+                if (data == null || !data.TryGetValue("keys", out keysValue) || !(keysValue is IList) ||
+                    !data.TryGetValue("revealed", out revealedValue) || !(revealedValue is bool))
+                    throw new InvalidDataException("보상 수령 응답 형식이 올바르지 않습니다.");
+                var keys = ((IList)keysValue).Cast<object>().Select(value => value as string).ToArray();
+                if (keys.Length != 3 || keys.Distinct(StringComparer.OrdinalIgnoreCase).Count() != 3 ||
+                    keys.Any(key => key == null || catalog.Get(key) == null || catalog.Get(key).Key != key))
+                    throw new InvalidDataException("계정의 보상 포켓몬을 확인할 수 없습니다.");
+                return new CloudRewardClaim { Keys = keys, Revealed = (bool)revealedValue };
+            }
+            finally { network.Release(); }
+        }
+
+        internal async Task FinishReward(string expectedUser, CancellationToken cancellation)
+        {
+            await network.WaitAsync(cancellation).ConfigureAwait(false);
+            try
+            {
+                lock (stateLock) RequireUser(expectedUser);
+                if (session.ExpiresAt <= DateTime.UtcNow.AddMinutes(1)) await RefreshSession(cancellation).ConfigureAwait(false);
+                bool finished = false;
+                try { await api.FinishReward(session, cancellation).ConfigureAwait(false); finished = true; }
+                catch (CloudRequestException ex)
+                {
+                    if (ex.StatusCode != 401) throw;
+                }
+                if (!finished)
+                {
+                    await RefreshSession(cancellation).ConfigureAwait(false);
+                    await api.FinishReward(session, cancellation).ConfigureAwait(false);
+                }
+            }
+            finally { network.Release(); }
         }
 
         internal async Task SignOut(CancellationToken cancellation)

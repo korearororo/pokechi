@@ -86,6 +86,22 @@ namespace PokechiDesktop
                 };
                 var result = await api.CompareAndSet("gen5-test", 7, new { version = 1 }, session, CancellationToken.None);
                 Check(result.Contains("false"), "Conflict response lost");
+                server.Handle = async request => {
+                    Check(request.RequestUri.AbsolutePath == "/rest/v1/rpc/pokechi_claim_reward" &&
+                        request.Headers.Authorization.Parameter == "fake-access", "Reward claim must use authenticated RPC");
+                    var body = json.Deserialize<Dictionary<string, object>>(await request.Content.ReadAsStringAsync());
+                    Check(body.Count == 1 && ((System.Collections.IList)body["p_keys"]).Count == 3 && !body.ContainsKey("user_id"),
+                        "Reward claim must not choose the account owner");
+                    return Reply("{\"keys\":[\"snivy\",\"tepig\",\"oshawott\"],\"revealed\":false}");
+                };
+                Check((await api.ClaimReward(new[] { "snivy", "tepig", "oshawott" }, session, CancellationToken.None)).Contains("oshawott"),
+                    "Reward claim response lost");
+                server.Handle = request => {
+                    Check(request.RequestUri.AbsolutePath == "/rest/v1/rpc/pokechi_finish_reward" &&
+                        request.Headers.Authorization.Parameter == "fake-access", "Reward completion must use authenticated RPC");
+                    return Task.FromResult(Reply("{\"revealed\":true}"));
+                };
+                Check((await api.FinishReward(session, CancellationToken.None)).Contains("true"), "Reward completion response lost");
                 int before = server.Calls;
                 try { await api.Fetch("invalid", session, CancellationToken.None); throw new Exception("Accepted bad mode"); }
                 catch (ArgumentException) { }

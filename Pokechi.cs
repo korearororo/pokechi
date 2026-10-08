@@ -54,12 +54,16 @@ namespace PokechiDesktop
         public bool HatchShiny;
         public bool AutoReroll;
         public bool AutoRerollPending;
+        public bool UpdateRewardClaimed;
         public readonly HashSet<string> DiscoveredKeys = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
         public readonly HashSet<string> ShinyKeys = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
         public readonly Dictionary<string, PokemonProgress> Progress = new Dictionary<string, PokemonProgress>(StringComparer.OrdinalIgnoreCase);
+        public readonly Dictionary<string, PokemonProgress> ColorProgress = new Dictionary<string, PokemonProgress>(StringComparer.OrdinalIgnoreCase);
         private bool legacySave;
         public int Left = -1;
         public int Top = -1;
+
+        public static string ColorProgressId(string path, bool shiny) { return path + "|" + (shiny ? "shiny" : "normal"); }
 
         public static PetState Load(string path, PokemonCatalog catalog)
         {
@@ -92,10 +96,20 @@ namespace PokechiDesktop
                             foreach (string key in parts[1].Split(',')) if (catalog.Get(key) != null) state.ShinyKeys.Add(key);
                             continue;
                         case "progress":
+                        case "colorProgress":
                             var fields = parts[1].Split(';');
                             int progressXp;
                             if ((fields.Length == 3 || fields.Length == 4) && catalog.GetPath(fields[0]) != null && catalog.Get(fields[1]) != null && int.TryParse(fields[2], out progressXp))
-                                state.Progress[fields[0]] = new PokemonProgress { Key = fields[1], Xp = Math.Max(0, progressXp), IsShiny = fields.Length == 4 && fields[3] == "1" };
+                            {
+                                var progress = new PokemonProgress { Key = fields[1], Xp = Math.Max(0, progressXp), IsShiny = fields.Length == 4 && fields[3] == "1" };
+                                string colorId = ColorProgressId(fields[0], progress.IsShiny);
+                                if (parts[0] == "progress")
+                                {
+                                    state.Progress[fields[0]] = progress;
+                                    if (!state.ColorProgress.ContainsKey(colorId)) state.ColorProgress[colorId] = progress;
+                                }
+                                else state.ColorProgress[colorId] = progress;
+                            }
                             continue;
                     }
                     long value;
@@ -107,6 +121,7 @@ namespace PokechiDesktop
                         case "hatchShiny": state.HatchShiny = value == 1; break;
                         case "autoReroll": state.AutoReroll = value == 1; break;
                         case "autoRerollPending": state.AutoRerollPending = value == 1; break;
+                        case "updateRewardClaimed": state.UpdateRewardClaimed = value == 1; break;
                         case "xp": state.Xp = (int)value; break;
                         case "total": state.Total = value; break;
                         case "line": state.Line = (int)value; break;
@@ -141,6 +156,7 @@ namespace PokechiDesktop
                         int level = Math.Min(3, state.LineStages[line]);
                         var raisedPath = catalog.PickPath(oldLines[line][level - 1], null);
                         state.Progress[raisedPath.Id] = new PokemonProgress { Key = oldLines[line][level - 1], Xp = Math.Max(0, state.LineXps[line]) };
+                        state.ColorProgress[ColorProgressId(raisedPath.Id, false)] = state.Progress[raisedPath.Id];
                     }
                 }
                 if (state.Stage > 0)
@@ -150,6 +166,7 @@ namespace PokechiDesktop
                     state.ActivePath = catalog.PickPath(state.ActiveKey, null).Id;
                     if (state.CanGain != 0)
                         state.Progress[state.ActivePath] = new PokemonProgress { Key = state.ActiveKey, Xp = Math.Max(0, state.Xp) };
+                        state.ColorProgress[ColorProgressId(state.ActivePath, false)] = state.Progress[state.ActivePath];
                 }
                 else
                 {
@@ -160,6 +177,7 @@ namespace PokechiDesktop
             if (catalog.GetPath(state.ActivePath) == null) throw new InvalidDataException("Invalid saved evolution path.");
             if (state.Stage > 0 && catalog.Get(state.ActiveKey) == null) throw new InvalidDataException("Invalid saved Pokemon.");
             if (state.Stage > 0 && state.ActiveShiny) state.ShinyKeys.Add(state.ActiveKey);
+            state.DiscoveredKeys.UnionWith(state.ShinyKeys);
             return state;
         }
 
@@ -173,11 +191,18 @@ namespace PokechiDesktop
                 "activeKey=" + ActiveKey, "hatchKey=" + HatchKey, "activePath=" + ActivePath,
                 "activeShiny=" + (ActiveShiny ? 1 : 0), "hatchShiny=" + (HatchShiny ? 1 : 0),
                 "autoReroll=" + (AutoReroll ? 1 : 0), "autoRerollPending=" + (AutoRerollPending ? 1 : 0),
+                "updateRewardClaimed=" + (UpdateRewardClaimed ? 1 : 0),
                 "canGain=" + CanGain, "discoveredKeys=" + string.Join(",", DiscoveredKeys),
                 "shinyKeys=" + string.Join(",", ShinyKeys),
                 "left=" + Left, "top=" + Top
             };
             foreach (var item in Progress) lines.Add("progress=" + item.Key + ";" + item.Value.Key + ";" + item.Value.Xp + ";" + (item.Value.IsShiny ? 1 : 0));
+            foreach (var item in ColorProgress)
+            {
+                int separator = item.Key.LastIndexOf('|');
+                if (separator > 0)
+                    lines.Add("colorProgress=" + item.Key.Substring(0, separator) + ";" + item.Value.Key + ";" + item.Value.Xp + ";" + (item.Value.IsShiny ? 1 : 0));
+            }
             File.WriteAllLines(temp, lines);
             if (File.Exists(path)) File.Replace(temp, path, null);
             else File.Move(temp, path);
@@ -194,7 +219,7 @@ namespace PokechiDesktop
 
     internal static class UpdateNoticePreferences
     {
-        private const string MarkerName = "update-notice-3.0.dismissed";
+        private const string MarkerName = "update-notice-2026-10.dismissed";
 
         internal static string MarkerPath(string statePath)
         {
@@ -207,7 +232,7 @@ namespace PokechiDesktop
         {
             string marker = MarkerPath(statePath);
             Directory.CreateDirectory(Path.GetDirectoryName(marker));
-            File.WriteAllText(marker, "3.0.0");
+            File.WriteAllText(marker, "2026-10");
         }
     }
 
@@ -217,6 +242,10 @@ namespace PokechiDesktop
             "• 5세대 추가: 156종, 176가지 모습과 일반·이로치 대기/걷기 도트 704개\n\n" +
             "• 전설·환상 연출: 1~5세대 종별 액자와 등장 파티클, 아르세우스 18타입 수집 보상 액자\n\n" +
             "• 자동 리롤: 최종 진화하거나 더 진화하지 않는 포켓몬을 잠시 보여준 뒤 새 알로 전환\n\n" +
+            "• 계정 동기화: Google로 로그인해 발견·이로치·성장 기록을 같은 계정의 PC에서 이어받을 수 있습니다.\n\n" +
+            "• 수집 개선: 일반색과 이로치를 별개로 모을 수 있습니다. 이로치를 먼저 얻으면 일반색도 함께 등록됩니다.\n\n" +
+            "• 새 알 확률: 일반색 일반 90% · 일반색 희귀 5% · 이로치 일반 4.5% · 이로치 희귀 0.5% (후보 소진 시 남은 그룹에 재분배)\n\n" +
+            "• 첫 계정 연동 선물: 계정에 처음 연결하면 이로치 포켓몬 3마리. 계정당 한 번만 받을 수 있습니다.\n\n" +
             "• 사용성 개선: 조작 버튼 정리, 도감 스크롤 및 GIF 표시 성능 개선";
 
         private readonly string statePath;
@@ -225,9 +254,9 @@ namespace PokechiDesktop
         internal UpdateNoticeWindow(string statePath)
         {
             this.statePath = statePath;
-            Text = "Pokechi 3.0 업데이트";
+            Text = "Pokechi 업데이트";
             Icon = Icon.ExtractAssociatedIcon(Application.ExecutablePath);
-            ClientSize = new Size(500, 370);
+            ClientSize = new Size(500, 400);
             MinimumSize = Size;
             MaximumSize = Size;
             FormBorderStyle = FormBorderStyle.FixedDialog;
@@ -238,17 +267,17 @@ namespace PokechiDesktop
             BackColor = Color.FromArgb(22, 29, 43);
             ForeColor = Color.FromArgb(235, 242, 249);
 
-            var title = new Label { Text = "Pokechi 3.0", Font = new Font("Malgun Gothic", 18f, FontStyle.Bold),
+            var title = new Label { Text = "Pokechi 업데이트", Font = new Font("Malgun Gothic", 18f, FontStyle.Bold),
                 ForeColor = Color.FromArgb(246, 226, 142), Location = new Point(24, 20), Size = new Size(450, 42) };
-            var subtitle = new Label { Text = "2.0 이후 달라진 점", Font = new Font("Malgun Gothic", 9.5f),
+            var subtitle = new Label { Text = "새로운 수집 규칙과 첫 계정 연동 선물", Font = new Font("Malgun Gothic", 9.5f),
                 ForeColor = Color.FromArgb(176, 198, 219), Location = new Point(26, 66), Size = new Size(440, 25) };
             var divider = new Panel { BackColor = Color.FromArgb(84, 105, 134), Location = new Point(24, 98), Size = new Size(452, 1) };
             var summary = new RichTextBox { Text = SummaryText, ReadOnly = true, BorderStyle = BorderStyle.None,
                 TabStop = false, BackColor = BackColor, ForeColor = ForeColor, Font = new Font("Malgun Gothic", 9.3f),
-                Location = new Point(28, 115), Size = new Size(444, 197), ScrollBars = RichTextBoxScrollBars.Vertical };
+                Location = new Point(28, 115), Size = new Size(444, 225), ScrollBars = RichTextBoxScrollBars.Vertical };
             dismissCheck = new CheckBox { Text = "다시 열지 않기", AutoSize = true, Font = new Font("Malgun Gothic", 9f),
-                Location = new Point(28, 327), ForeColor = ForeColor };
-            var close = new Button { Text = "확인", Location = new Point(381, 320), Size = new Size(94, 32),
+                Location = new Point(28, 355), ForeColor = ForeColor };
+            var close = new Button { Text = "확인", Location = new Point(381, 350), Size = new Size(94, 32),
                 BackColor = Color.FromArgb(61, 94, 134), ForeColor = Color.White, FlatStyle = FlatStyle.Flat };
             close.FlatAppearance.BorderColor = Color.FromArgb(137, 167, 198);
             close.Click += delegate { Close(); };
@@ -273,6 +302,149 @@ namespace PokechiDesktop
                 }
             }
             base.OnFormClosing(e);
+        }
+    }
+
+    internal sealed class UpdateRewardReceipt
+    {
+        internal string[] Keys = new string[0];
+    }
+
+    internal static class UpdateRewardManager
+    {
+        private const string MarkerName = "update-reward-shiny-2026-10.claim";
+
+        // A few local test builds used a device receipt before the account
+        // reward existed. Reuse those exact keys when that device links an
+        // account, but never create a new local receipt.
+        internal static string[] LegacyKeys(string dataDirectory, PokemonCatalog catalog)
+        {
+            string marker = Path.Combine(dataDirectory, MarkerName);
+            if (!File.Exists(marker)) return null;
+            var lines = File.ReadAllLines(marker);
+            if (lines.Length != 6 || lines[0] != "2026-10" || (lines[1] != "shown=0" && lines[1] != "shown=1") ||
+                !Path.IsPathRooted(lines[2]) || lines[3] == lines[4] || lines[3] == lines[5] || lines[4] == lines[5] ||
+                lines.Skip(3).Any(key => catalog.Get(key) == null))
+                throw new InvalidDataException("업데이트 보상 수령 기록을 읽을 수 없습니다. 원본은 보존했습니다.");
+            return lines.Skip(3).ToArray();
+        }
+
+        internal static string[] PickThree(PokemonCatalog catalog, PetState state)
+        {
+            var random = new Random();
+            var allGroups = catalog.AvailableSpecies.GroupBy(item => item.Number).ToList();
+            var groups = catalog.AvailableSpecies.Where(item => !state.ShinyKeys.Contains(item.Key))
+                .GroupBy(item => item.Number).ToList();
+            var keys = new List<string>();
+            var usedNumbers = new HashSet<int>();
+            while (keys.Count < 3)
+            {
+                // A completed shiny dex cannot gain three new entries. Still
+                // settle the one-time claim with three distinct display cards.
+                if (groups.Count == 0) groups = allGroups.Where(group => !usedNumbers.Contains(group.Key)).ToList();
+                if (groups.Count == 0) break;
+                int best = groups.Min(group => group.Min(item => (item.IsRare ? 10 : 0) + item.Tier));
+                var eligible = groups.Where(group => group.Min(item => (item.IsRare ? 10 : 0) + item.Tier) == best).ToList();
+                var chosen = eligible[random.Next(eligible.Count)];
+                var forms = chosen.ToList();
+                keys.Add(forms[random.Next(forms.Count)].Key);
+                usedNumbers.Add(chosen.Key);
+                groups.Remove(chosen);
+            }
+            return keys.ToArray();
+        }
+
+        internal static bool Apply(PetState state, IEnumerable<string> keys, PokemonCatalog catalog)
+        {
+            bool changed = false;
+            foreach (string key in keys)
+            {
+                if (catalog.Get(key) == null) throw new InvalidDataException("보상 포켓몬을 도감에서 찾지 못했습니다.");
+                changed |= state.ShinyKeys.Add(key);
+                changed |= state.DiscoveredKeys.Add(key);
+            }
+            return changed;
+        }
+    }
+
+    internal sealed class UpdateRewardWindow : Form
+    {
+        private readonly PokemonCatalog catalog;
+        private readonly UpdateRewardReceipt receipt;
+        private readonly PictureBox[] pictures = new PictureBox[3];
+        private readonly Label[] names = new Label[3];
+        private readonly List<Image> images = new List<Image>();
+        private readonly Button reveal;
+        private int revealed;
+        internal bool AllRevealed { get { return revealed == receipt.Keys.Length; } }
+
+        internal UpdateRewardWindow(PokemonCatalog catalog, UpdateRewardReceipt receipt)
+        {
+            this.catalog = catalog; this.receipt = receipt;
+            Text = "첫 계정 연동 선물";
+            Icon = Icon.ExtractAssociatedIcon(Application.ExecutablePath);
+            ClientSize = new Size(542, 328); FormBorderStyle = FormBorderStyle.FixedDialog;
+            MaximizeBox = false; MinimizeBox = false; StartPosition = FormStartPosition.CenterParent;
+            BackColor = Color.FromArgb(20, 29, 45); ForeColor = Color.FromArgb(240, 245, 250);
+            Controls.Add(new Label { Text = "반짝이는 선물 상자", Font = new Font("Malgun Gothic", 17f, FontStyle.Bold),
+                ForeColor = Color.FromArgb(249, 220, 125), Bounds = new Rectangle(24, 15, 490, 37) });
+            Controls.Add(new Label { Text = "카드를 하나씩 열어 보세요. 이로치 3마리가 도감에 등록됩니다.",
+                Font = new Font("Malgun Gothic", 9f), Bounds = new Rectangle(26, 56, 490, 28) });
+            for (int i = 0; i < 3; i++)
+            {
+                int slot = i;
+                var card = new Panel { Bounds = new Rectangle(24 + i * 172, 95, 150, 157),
+                    BackColor = Color.FromArgb(34, 45, 65) };
+                card.Paint += delegate(object sender, PaintEventArgs e) {
+                    var panel = (Panel)sender;
+                    using (var border = new Pen(Color.FromArgb(195, 166, 91), 2))
+                        e.Graphics.DrawRectangle(border, 1, 1, panel.Width - 3, panel.Height - 3);
+                    if (slot < revealed) return;
+                    using (var box = new SolidBrush(Color.FromArgb(86, 65, 132)))
+                    using (var trim = new Pen(Color.FromArgb(211, 181, 104), 3))
+                    {
+                        e.Graphics.FillRectangle(box, 28, 44, 94, 61);
+                        e.Graphics.DrawRectangle(trim, 28, 44, 94, 61);
+                        e.Graphics.DrawLine(trim, 28, 59, 122, 59);
+                        e.Graphics.DrawLine(trim, 75, 44, 75, 105);
+                    }
+                };
+                var picture = new PictureBox { Bounds = new Rectangle(33, 15, 84, 91), SizeMode = PictureBoxSizeMode.Zoom,
+                    BackColor = Color.Transparent, Visible = false };
+                var question = new Label { Text = "?", Font = new Font("Malgun Gothic", 22f, FontStyle.Bold),
+                    TextAlign = ContentAlignment.MiddleCenter, ForeColor = Color.FromArgb(249, 220, 125),
+                    BackColor = Color.Transparent, Bounds = new Rectangle(50, 51, 50, 45) };
+                var name = new Label { Text = "미공개", Font = new Font("Malgun Gothic", 9f, FontStyle.Bold),
+                    TextAlign = ContentAlignment.MiddleCenter, Bounds = new Rectangle(7, 112, 136, 31) };
+                pictures[i] = picture; names[i] = name;
+                card.Controls.AddRange(new Control[] { picture, question, name });
+                Controls.Add(card);
+            }
+            reveal = new Button { Text = "첫 번째 상자 열기", Bounds = new Rectangle(168, 269, 205, 38),
+                BackColor = Color.FromArgb(95, 70, 143), ForeColor = Color.White, FlatStyle = FlatStyle.Flat };
+            reveal.FlatAppearance.BorderColor = Color.FromArgb(202, 174, 239);
+            reveal.Click += delegate { if (AllRevealed) Close(); else RevealNext(); };
+            Controls.Add(reveal); AcceptButton = reveal;
+        }
+
+        internal void RevealNext()
+        {
+            if (AllRevealed) return;
+            int index = revealed++;
+            var species = catalog.Get(receipt.Keys[index]);
+            Image picture = Image.FromFile(catalog.Sprite(species.Key, false, true));
+            images.Add(picture);
+            pictures[index].Image = picture; pictures[index].Visible = true;
+            names[index].Text = "★ " + species.Name;
+            pictures[index].Parent.Controls.OfType<Label>().First(label => label.Text == "?").Visible = false;
+            pictures[index].Parent.Invalidate();
+            reveal.Text = AllRevealed ? "도감에서 확인하기" : revealed == 1 ? "두 번째 상자 열기" : "세 번째 상자 열기";
+        }
+
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing) foreach (var item in images) item.Dispose();
+            base.Dispose(disposing);
         }
     }
 
@@ -930,10 +1102,13 @@ namespace PokechiDesktop
     {
         private readonly string basePath = AppDomain.CurrentDomain.BaseDirectory;
         private string statePath = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData), "Pokechi", "state.txt");
+        private readonly string rewardDirectory;
+        private bool startupNoticeHandled;
         partial void InitializeCloud(bool enabled);
         partial void SaveCloudProgress();
         partial void RestoreCloudSelection();
         partial void StopCloud();
+        partial void ContinueAccountReward();
         private readonly PokemonCatalog catalog;
         private readonly int[] required = { 500, 1000, 2000, 0 };
         private readonly PixelPictureBox sprite = new PixelPictureBox();
@@ -970,6 +1145,7 @@ namespace PokechiDesktop
         {
             basePath = assetRoot;
             statePath = savePath;
+            rewardDirectory = Path.GetDirectoryName(Path.GetFullPath(savePath));
             catalog = new PokemonCatalog(basePath);
             if (catalog.HasGen5 && enableKeyboard && File.Exists(statePath) &&
                 string.Equals(Path.GetFullPath(statePath), Path.GetFullPath(Path.Combine(
@@ -1047,13 +1223,27 @@ namespace PokechiDesktop
                 keyboard = new KeyboardHook();
                 keyboard.Typed += OnTyped;
                 Shown += delegate {
-                    if (!UpdateNoticePreferences.ShouldShow(statePath)) return;
                     BeginInvoke((MethodInvoker)delegate {
                         if (IsDisposed || !Visible) return;
-                        using (var notice = new UpdateNoticeWindow(statePath)) notice.ShowDialog(this);
+                        ShowInitialUpdateFlow();
                     });
                 };
             }
+        }
+
+        private void ShowInitialUpdateFlow()
+        {
+            try
+            {
+                if (UpdateNoticePreferences.ShouldShow(Path.Combine(rewardDirectory, "state.txt")))
+                    using (var notice = new UpdateNoticeWindow(Path.Combine(rewardDirectory, "state.txt"))) notice.ShowDialog(this);
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(this, "업데이트 안내를 표시하지 못했습니다. 다음 실행 때 다시 확인합니다.\n" + ex.Message,
+                    "Pokechi 업데이트", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+            }
+            finally { startupNoticeHandled = true; ContinueAccountReward(); }
         }
 
         protected override void OnPaint(PaintEventArgs e)
@@ -1282,23 +1472,24 @@ namespace PokechiDesktop
 
         private void ResetPokemon()
         {
-            PokemonSpecies next = catalog.Draw(state.DiscoveredKeys);
+            bool shiny;
+            PokemonSpecies next = catalog.Draw(state.DiscoveredKeys, state.ShinyKeys, out shiny);
             if (next == null)
             {
-                MessageBox.Show("도감의 포켓몬을 모두 발견했습니다!", "Pokechi", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                MessageBox.Show("도감의 일반색과 이로치 모습을 모두 발견했습니다!", "Pokechi", MessageBoxButtons.OK, MessageBoxIcon.Information);
                 return;
             }
             choosingNewPokemon = true;
             DialogResult choice;
-            try { choice = MessageBox.Show(this, "현재 포켓몬은 보관하고 새로운 몬스터볼을 받을까요?\n이미 발견한 포켓몬은 다시 나오지 않습니다.", "Pokechi", MessageBoxButtons.YesNo, MessageBoxIcon.Question); }
+            try { choice = MessageBox.Show(this, "현재 포켓몬은 보관하고 새로운 몬스터볼을 받을까요?\n일반색과 이로치는 각각 한 번씩 발견할 수 있습니다.", "Pokechi", MessageBoxButtons.YesNo, MessageBoxIcon.Question); }
             finally { choosingNewPokemon = false; }
             if (choice != DialogResult.Yes) return;
             RememberProgress();
             if (!TrySaveState()) return;
-            StartNextPokemon(next);
+            StartNextPokemon(next, shiny);
         }
 
-        private void StartNextPokemon(PokemonSpecies next)
+        private void StartNextPokemon(PokemonSpecies next, bool shiny)
         {
             CancelAutoReroll();
             state.Stage = 0;
@@ -1306,7 +1497,7 @@ namespace PokechiDesktop
             state.ActiveKey = "";
             state.ActiveShiny = false;
             state.HatchKey = next.Key;
-            state.HatchShiny = catalog.RollShiny();
+            state.HatchShiny = shiny;
             state.ActivePath = catalog.PickPath(next.Key, null).Id;
             state.CanGain = 1;
             dirty = true;
@@ -1358,9 +1549,10 @@ namespace PokechiDesktop
             // Save discovery, shiny and path progress before choosing the next egg.
             RememberProgress();
             if (!TrySaveState()) return;
-            var next = catalog.Draw(state.DiscoveredKeys);
+            bool shiny;
+            var next = catalog.Draw(state.DiscoveredKeys, state.ShinyKeys, out shiny);
             if (next == null) { CancelAutoReroll(); SaveState(); return; }
-            StartNextPokemon(next);
+            StartNextPokemon(next, shiny);
         }
 
         private void ToggleVisible() { if (!Visible || WindowState == FormWindowState.Minimized) RestoreWindow(); else Hide(); }
@@ -1408,7 +1600,9 @@ namespace PokechiDesktop
         private void RememberProgress()
         {
             if (state.CanGain == 0 || state.Stage == 0) return;
-            state.Progress[state.ActivePath] = new PokemonProgress { Key = state.ActiveKey, Xp = state.Xp, IsShiny = state.ActiveShiny };
+            var progress = new PokemonProgress { Key = state.ActiveKey, Xp = state.Xp, IsShiny = state.ActiveShiny };
+            state.Progress[state.ActivePath] = progress;
+            state.ColorProgress[PetState.ColorProgressId(state.ActivePath, state.ActiveShiny)] = progress;
         }
 
         private void SelectPokemonFromPokedex(string key, bool shiny)
@@ -1418,22 +1612,24 @@ namespace PokechiDesktop
             CancelAutoReroll();
             RememberProgress();
             if (!TrySaveState()) return;
+            bool selectedShiny = shiny && state.ShinyKeys.Contains(key);
             EvolutionPath path = null;
             PokemonProgress progress = null;
             foreach (EvolutionPath candidate in catalog.Paths)
             {
                 PokemonProgress raised;
-                if (candidate.IndexOf(key) >= 0 && state.Progress.TryGetValue(candidate.Id, out raised) && raised.Key == key)
+                if (candidate.IndexOf(key) >= 0 &&
+                    state.ColorProgress.TryGetValue(PetState.ColorProgressId(candidate.Id, selectedShiny), out raised) && raised.Key == key)
                 { path = candidate; progress = raised; break; }
             }
             if (path == null)
             {
                 path = catalog.PickPath(key, state.ActivePath);
-                state.Progress.TryGetValue(path.Id, out progress);
+                state.ColorProgress.TryGetValue(PetState.ColorProgressId(path.Id, selectedShiny), out progress);
             }
             state.ActivePath = path.Id;
             state.ActiveKey = key;
-            state.ActiveShiny = shiny && state.ShinyKeys.Contains(key);
+            state.ActiveShiny = selectedShiny;
             state.Stage = path.IndexOf(key) + 1;
             if (progress == null || progress.Key == key)
             {

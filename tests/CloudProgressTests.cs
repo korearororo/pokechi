@@ -20,6 +20,19 @@ namespace PokechiDesktop
             {
                 var catalog = new PokemonCatalog(args[0]);
                 string path = catalog.PickPath("snivy", null).Id;
+                var paired = new PetState { ActivePath = path, ActiveKey = "snivy", Stage = 1, Xp = 100 };
+                paired.DiscoveredKeys.Add("snivy"); paired.ShinyKeys.Add("snivy");
+                paired.ColorProgress[PetState.ColorProgressId(path, false)] = new PokemonProgress { Key = "snivy", Xp = 100 };
+                paired.ColorProgress[PetState.ColorProgressId(path, true)] = new PokemonProgress { Key = "snivy", Xp = 300, IsShiny = true };
+                var pairedSnapshot = CloudProgress.Capture(paired, catalog);
+                Check(pairedSnapshot.Experience[CloudProgress.ProgressId(path, "snivy", false, false)] == 100 &&
+                      pairedSnapshot.Experience[CloudProgress.ProgressId(path, "snivy", true, false)] == 300,
+                      "Both local color progress records must upload independently");
+                var pairedRestored = new PetState { ActivePath = path, ActiveKey = "snivy", Stage = 1 };
+                CloudStateBridge.Apply(pairedRestored, pairedSnapshot, catalog);
+                Check(pairedRestored.ColorProgress[PetState.ColorProgressId(path, false)].Xp == 100 &&
+                      pairedRestored.ColorProgress[PetState.ColorProgressId(path, true)].Xp == 300,
+                      "Cloud merge must restore both color progress records");
                 var aState = new PetState { ActivePath = path, ActiveKey = "snivy", Stage = 1, Xp = 80 };
                 aState.DiscoveredKeys.Add("snivy");
                 var bState = new PetState { ActivePath = path, ActiveKey = "servine", Stage = 2, Xp = 20, ActiveShiny = true };

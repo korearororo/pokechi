@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.IO;
+using System.Linq;
 using System.Net;
 using System.Net.Http;
 using System.Threading;
@@ -21,6 +22,8 @@ namespace PokechiDesktop
             readonly JavaScriptSerializer json = new JavaScriptSerializer();
             readonly Dictionary<string, object> states = new Dictionary<string, object>();
             readonly Dictionary<string, long> revisions = new Dictionary<string, long>();
+            readonly Dictionary<string, string[]> rewards = new Dictionary<string, string[]>();
+            readonly HashSet<string> revealed = new HashSet<string>();
             protected override async Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken token)
             {
                 if (Offline) throw new HttpRequestException("Simulated offline");
@@ -32,6 +35,21 @@ namespace PokechiDesktop
                     string id = refresh ? (string)body["refresh_token"] : ((string)body["email"] == "b@example.invalid" ? B : A);
                     if (refresh) Refreshes++;
                     result = new { user = new { id = id }, access_token = id, refresh_token = id, expires_in = 3600 };
+                }
+                else if (request.RequestUri.AbsolutePath == "/rest/v1/rpc/pokechi_claim_reward")
+                {
+                    string owner = request.Headers.Authorization.Parameter;
+                    string[] keys;
+                    if (!rewards.TryGetValue(owner, out keys))
+                        rewards[owner] = keys = ((System.Collections.IList)body["p_keys"]).Cast<object>().Select(value => (string)value).ToArray();
+                    result = new { keys = keys, revealed = revealed.Contains(owner) };
+                }
+                else if (request.RequestUri.AbsolutePath == "/rest/v1/rpc/pokechi_finish_reward")
+                {
+                    string owner = request.Headers.Authorization.Parameter;
+                    if (!rewards.ContainsKey(owner)) throw new Exception("Unclaimed reward finished");
+                    revealed.Add(owner);
+                    result = new { revealed = true };
                 }
                 else
                 {
@@ -60,6 +78,14 @@ namespace PokechiDesktop
                 var pc2 = new CloudAccount(api, new CloudLocalStore(Path.Combine(folder, "pc2"), url), catalog, "normal");
                 Check(await pc1.SignIn("a@example.invalid", "fake", CancellationToken.None) == A, "Wrong login identity");
                 await pc2.SignIn("a@example.invalid", "fake", CancellationToken.None);
+                var firstReward = await pc1.ClaimReward(A, new[] { "bulbasaur", "charmander", "squirtle" }, CancellationToken.None);
+                var sameReward = await pc2.ClaimReward(A, new[] { "snivy", "tepig", "oshawott" }, CancellationToken.None);
+                Check(!firstReward.Revealed && !sameReward.Revealed &&
+                    sameReward.Keys[0] == "bulbasaur" && sameReward.Keys[2] == "squirtle",
+                    "Two devices must receive the same account-scoped reward selection");
+                await pc1.FinishReward(A, CancellationToken.None);
+                Check((await pc2.ClaimReward(A, new[] { "snivy", "tepig", "oshawott" }, CancellationToken.None)).Revealed,
+                    "Reinstall/second device must not reopen a completed reward");
                 pc1.Remember(A, Progress("snivy"));
                 server.Offline = true;
                 try { await pc1.Synchronize(A, CancellationToken.None); throw new Exception("Offline not detected"); }
@@ -84,6 +110,9 @@ namespace PokechiDesktop
                 Check((await pc2.Synchronize(A, CancellationToken.None)).Discovered.Contains("servine"), "Pending edit not sent next time");
                 await restart.SignIn("b@example.invalid", "fake", CancellationToken.None);
                 Check(restart.Snapshot(B).Discovered.Count == 0, "Previous account leaked into new login");
+                var otherReward = await restart.ClaimReward(B, new[] { "snivy", "tepig", "oshawott" }, CancellationToken.None);
+                Check(!otherReward.Revealed && otherReward.Keys[0] == "snivy",
+                    "A different account on the same PC must get its own first-link reward");
                 try { restart.Remember(A, Progress("oshawott")); throw new Exception("Stale account callback accepted"); }
                 catch (InvalidOperationException) { }
                 await restart.SignOut(CancellationToken.None);

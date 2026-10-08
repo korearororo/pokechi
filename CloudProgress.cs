@@ -29,6 +29,14 @@ namespace PokechiDesktop
                 if (path != null && path.IndexOf(pair.Value.Key) >= 0)
                     result.Put(ProgressId(pair.Key, pair.Value.Key, pair.Value.IsShiny, false), pair.Value.Xp);
             }
+            foreach (var path in catalog.Paths)
+            foreach (bool shiny in new[] { false, true })
+            {
+                PokemonProgress progress;
+                if (state.ColorProgress.TryGetValue(PetState.ColorProgressId(path.Id, shiny), out progress) &&
+                    progress.IsShiny == shiny && path.IndexOf(progress.Key) >= 0)
+                    result.Put(ProgressId(path.Id, progress.Key, shiny, false), progress.Xp);
+            }
             var active = catalog.GetPath(state.ActivePath);
             string key = state.Stage == 0 ? state.HatchKey : state.ActiveKey;
             if (active != null && active.IndexOf(key) >= 0 && state.CanGain != 0)

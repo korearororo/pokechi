@@ -156,12 +156,37 @@ namespace PokechiDesktop
                 if (sample.Number == 493) arceusDraws++;
                 if (sample.Number == 151) mewDraws++;
             }
-            Check(rareDraws > 3500 && rareDraws < 4500, "Rare draws should be about 2 percent");
+            Check(rareDraws > 9000 && rareDraws < 11000, "Rare draws should be about 5 percent");
             Check(arceusDraws > 0 && mewDraws > 0 && arceusDraws < mewDraws * 3 && mewDraws < arceusDraws * 3,
                 "Arceus forms should not inflate its species odds");
             int shinyRolls = 0;
             for (int i = 0; i < 100000; i++) if (catalog.RollShiny()) shinyRolls++;
-            Check(shinyRolls > 600 && shinyRolls < 1000, "Shiny rolls should be about 1 in 128");
+            Check(shinyRolls > 4400 && shinyRolls < 5600, "Starter shiny rolls should be about 5 percent");
+            var eggBuckets = new int[4];
+            for (int i = 0; i < 40000; i++)
+            {
+                bool eggShiny;
+                PokemonSpecies egg = catalog.Draw(noDiscoveries, noDiscoveries, out eggShiny);
+                Check(egg != null, "An uncollected egg must have a candidate");
+                eggBuckets[(eggShiny ? 2 : 0) + (egg.IsRare ? 1 : 0)]++;
+            }
+            Check(eggBuckets[0] > 35200 && eggBuckets[0] < 36800, "Normal common eggs should be about 90 percent");
+            Check(eggBuckets[1] > 1700 && eggBuckets[1] < 2300, "Normal rare eggs should be about 5 percent");
+            Check(eggBuckets[2] > 1500 && eggBuckets[2] < 2100, "Shiny common eggs should be about 4.5 percent");
+            Check(eggBuckets[3] > 130 && eggBuckets[3] < 270, "Shiny rare eggs should be about 0.5 percent");
+            var everyNormal = new HashSet<string>(catalog.Species.Select(species => species.Key));
+            var everyShiny = new HashSet<string>(everyNormal);
+            everyShiny.Remove("bulbasaur");
+            bool drawnShiny;
+            PokemonSpecies shinyAfterNormal = catalog.Draw(everyNormal, everyShiny, out drawnShiny);
+            Check(shinyAfterNormal != null && shinyAfterNormal.Key == "bulbasaur" && drawnShiny,
+                "A normal discovery must leave the same Pokemon's shiny form obtainable");
+            everyShiny.Add("bulbasaur");
+            Check(catalog.Draw(everyNormal, everyShiny, out drawnShiny) == null,
+                "A Pokemon must not repeat after both colors are collected");
+            everyNormal.Remove("bulbasaur");
+            Check(catalog.Draw(everyNormal, everyShiny, out drawnShiny) == null,
+                "A shiny discovery must also count as the normal form, even if a caller omitted that normal key");
 
             var discovered = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
             int lastTier = 0;
@@ -287,6 +312,11 @@ namespace PokechiDesktop
                 Check(!previousVersion.AutoReroll && !previousVersion.AutoRerollPending, "Older saves must default automatic reroll OFF");
                 Check(!previousVersion.ActiveShiny && !previousVersion.HatchShiny && !previousVersion.Progress[previousVersion.ActivePath].IsShiny,
                     "Previous version saves must remain readable");
+                File.WriteAllLines(savePath, new[] { "stage=0", "hatchKey=bulbasaur", "activePath=bulbasaur,ivysaur,venusaur",
+                    "discoveredKeys=", "shinyKeys=bulbasaur" });
+                PetState shinyOnlySave = PetState.Load(savePath, catalog);
+                Check(shinyOnlySave.ShinyKeys.Contains("bulbasaur") && shinyOnlySave.DiscoveredKeys.Contains("bulbasaur"),
+                    "A shiny-only older save must also unlock the normal form");
             }
             finally
             {

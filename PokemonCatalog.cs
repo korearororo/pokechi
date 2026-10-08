@@ -28,8 +28,9 @@ namespace PokechiDesktop
 
     internal sealed class PokemonCatalog
     {
-        public const int ShinyOdds = 128;
-        public const int RarePercent = 2;
+        public const int ShinyOdds = 20;
+        public const int RarePercent = 5;
+        private static readonly int[] EggWeights = { 900, 50, 45, 5 };
         public bool HasGen5 { get; private set; }
         public bool Gen5Only { get; private set; }
         public const string ModeFile = "pokechi-mode.txt";
@@ -221,19 +222,72 @@ namespace PokechiDesktop
             return candidates.Count == 0 ? null : candidates[random.Next(candidates.Count)];
         }
 
+        // Normal-only inventory draw retained for catalog audits and older callers.
         public PokemonSpecies Draw(HashSet<string> discovered)
         {
-            var remaining = AvailableSpecies.Where(species => !discovered.Contains(species.Key)).ToList();
-            if (remaining.Count == 0) return null;
+            return DrawCandidates(AvailableSpecies.Where(species => !discovered.Contains(species.Key)).ToList());
+        }
+
+        public PokemonSpecies Draw(HashSet<string> discovered, HashSet<string> discoveredShiny, out bool shiny)
+        {
+            // Normal and shiny are separate collection targets. A shiny discovery
+            // also unlocks its normal form, but a normal discovery leaves shiny
+            // eligible for a later egg. The four mutually exclusive outcome
+            // weights are normal/common, normal/rare, shiny/common, shiny/rare.
+            var available = AvailableSpecies.ToList();
+            var normalRemaining = available.Where(species => !discovered.Contains(species.Key) && !discoveredShiny.Contains(species.Key)).ToList();
+            var shinyRemaining = available.Where(species => !discoveredShiny.Contains(species.Key)).ToList();
+            var normalTier = FirstTier(normalRemaining);
+            var shinyTier = FirstTier(shinyRemaining);
+            var groups = new[]
+            {
+                normalTier.Where(species => !species.IsRare).ToList(),
+                normalTier.Where(species => species.IsRare).ToList(),
+                shinyTier.Where(species => !species.IsRare).ToList(),
+                shinyTier.Where(species => species.IsRare).ToList()
+            };
+            int totalWeight = 0;
+            for (int i = 0; i < groups.Length; i++) if (groups[i].Count > 0) totalWeight += EggWeights[i];
+            shiny = false;
+            if (totalWeight == 0) return null;
+            int roll = random.Next(totalWeight);
+            for (int i = 0; i < groups.Length; i++)
+            {
+                if (groups[i].Count == 0) continue;
+                if (roll < EggWeights[i])
+                {
+                    shiny = i >= 2;
+                    return PickSpecies(groups[i], i == 1 || i == 3);
+                }
+                roll -= EggWeights[i];
+            }
+            throw new InvalidOperationException("No eligible egg group was selected");
+        }
+
+        private static List<PokemonSpecies> FirstTier(List<PokemonSpecies> remaining)
+        {
+            if (remaining.Count == 0) return remaining;
             int tier = remaining.Min(species => species.Tier);
-            var candidates = remaining.Where(species => species.Tier == tier).ToList();
-            var common = candidates.Where(species => !species.IsRare).ToList();
-            var rare = candidates.Where(species => species.IsRare).ToList();
-            if (rare.Count == 0) return common[random.Next(common.Count)];
-            if (common.Count > 0 && random.Next(100) >= RarePercent) return common[random.Next(common.Count)];
-            var speciesGroups = rare.GroupBy(species => species.Number).ToList();
+            return remaining.Where(species => species.Tier == tier).ToList();
+        }
+
+        private PokemonSpecies PickSpecies(List<PokemonSpecies> candidates, bool rare)
+        {
+            if (!rare) return candidates[random.Next(candidates.Count)];
+            var speciesGroups = candidates.GroupBy(species => species.Number).ToList();
             var group = speciesGroups[random.Next(speciesGroups.Count)].ToList();
             return group[random.Next(group.Count)];
+        }
+
+        private PokemonSpecies DrawCandidates(List<PokemonSpecies> remaining)
+        {
+            if (remaining.Count == 0) return null;
+            var candidates = FirstTier(remaining);
+            var common = candidates.Where(species => !species.IsRare).ToList();
+            var rare = candidates.Where(species => species.IsRare).ToList();
+            if (rare.Count == 0) return PickSpecies(common, false);
+            if (common.Count > 0 && random.Next(100) >= RarePercent) return PickSpecies(common, false);
+            return PickSpecies(rare, true);
         }
 
         public bool RollShiny() { return random.Next(ShinyOdds) == 0; }
