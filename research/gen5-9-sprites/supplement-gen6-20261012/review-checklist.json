@@ -1,0 +1,28 @@
+{
+  "guiOpenedOnWindows": false,
+  "gitMutationPerformed": false,
+  "appOrServerModified": false,
+  "libraryUpload": "not performed; no generic authorized ZIP Library endpoint",
+  "unpackPolicy": "Extract into a new isolated review directory on dot; do not overwrite an existing checkout or user files.",
+  "canonicalIntegrationRequiresSeparateApproval": true,
+  "offlineVerifyCommand": "python -B tools/VerifyGen6Supplement.py",
+  "refreshAndPackCommand": "python -B tools/SupplementGen6Gaps.py --zip",
+  "onDot": [
+    "10모습 일반/이로치 색상과 표정 및 기존 PMD 자산과의 그림체/크기 비교",
+    "원본 32픽셀을 확대하지 않고 앱 배율에서 가독성 확인",
+    "20개 걷기 GIF 및 데뷔컷 왼쪽 2개: 좌우 진행방향, 발 동작, 접지, 루프 확인",
+    "대기는 원본 정면 1프레임: 기존 애니메이션과 정적 차이를 승인할지 판단",
+    "데뷔컷은 원본 좌우가 다름: 현재 앱 단순 반전 방식으로 연결하지 말 것",
+    "프레프티르는 기존 completed-17 흔들기 대체가 아닌 별도 실제 걷기 출처 후보",
+    "종별 작가 및 이용허락 확인 전 정식 자산 승격/외부 배포 금지"
+  ],
+  "scopeCounts": {
+    "selectedSpecies": 72,
+    "selectedForms": 119,
+    "beforeCompleteForms": 109,
+    "afterCandidateCompleteForms": 119,
+    "beforePrimaryPerKind": 109,
+    "afterReviewPrimaryPerKind": 119
+  },
+  "scopeNote": "Gourgeist average only; existing super GIF preserved but excluded from selected count. Pumpkaboo forms are unchanged. Costume Pikachu is outside the new-species count."
+}

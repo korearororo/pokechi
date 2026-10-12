@@ -70,7 +70,9 @@ namespace PokechiDesktop
             var state = new PetState();
             if (!File.Exists(path))
             {
-                string[] starters = catalog.Gen5Only ? new[] { "snivy", "tepig", "oshawott" } : catalog.HasGen5
+                string[] starters = catalog.Gen5Only ? new[] { "snivy", "tepig", "oshawott" } : catalog.HasGen6
+                    ? new[] { "bulbasaur", "charmander", "squirtle", "chikorita", "cyndaquil", "totodile", "treecko", "torchic", "mudkip", "turtwig", "chimchar", "piplup", "snivy", "tepig", "oshawott", "chespin", "fennekin", "froakie" }
+                    : catalog.HasGen5
                     ? new[] { "bulbasaur", "charmander", "squirtle", "chikorita", "cyndaquil", "totodile", "treecko", "torchic", "mudkip", "turtwig", "chimchar", "piplup", "snivy", "tepig", "oshawott" }
                     : new[] { "bulbasaur", "charmander", "squirtle", "chikorita", "cyndaquil", "totodile", "treecko", "torchic", "mudkip", "turtwig", "chimchar", "piplup" };
                 state.HatchKey = starters[new Random().Next(starters.Length)];
@@ -739,9 +741,12 @@ namespace PokechiDesktop
             { 642, new FramePalette(0x687CAD, 0xE4C55F) }, { 643, new FramePalette(0xF2EDE5, 0xEBC172) },
             { 644, new FramePalette(0x2D3745, 0x527BAF) }, { 645, new FramePalette(0xC78B5D, 0xECE3D2) },
             { 646, new FramePalette(0xA7C5D9, 0x656987) }, { 647, new FramePalette(0x64AFBE, 0xD75F62) },
-            { 648, new FramePalette(0xD7C3B1, 0x69ABC5) }, { 649, new FramePalette(0x92789B, 0xC55E79) }
+            { 648, new FramePalette(0xD7C3B1, 0x69ABC5) }, { 649, new FramePalette(0x92789B, 0xC55E79) },
+            { 716, new FramePalette(0x3A587B, 0xD8CA90) }, { 717, new FramePalette(0x252C37, 0xB43F4C) },
+            { 718, new FramePalette(0x4C8567, 0x272D34) }, { 719, new FramePalette(0xE6D5E2, 0x90D3DB) },
+            { 720, new FramePalette(0xC29783, 0x6F4FA0) }, { 721, new FramePalette(0xB75F3D, 0x3997B3) }
         };
-        private static readonly HashSet<int> superLegendaries = new HashSet<int> { 150, 249, 250, 382, 383, 384, 483, 484, 487, 643, 644, 646 };
+        private static readonly HashSet<int> superLegendaries = new HashSet<int> { 150, 249, 250, 382, 383, 384, 483, 484, 487, 643, 644, 646, 716, 717, 718 };
         private static readonly Dictionary<string, Color> typeInlays = new Dictionary<string, Color>(StringComparer.Ordinal) {
             { "normal", Rgb(0xB4B2A6) }, { "fighting", Rgb(0xB45E48) }, { "flying", Rgb(0x8FA9CC) },
             { "poison", Rgb(0xA56BBB) }, { "ground", Rgb(0xB99465) }, { "rock", Rgb(0xA9976F) },
@@ -1113,7 +1118,7 @@ namespace PokechiDesktop
         private readonly int[] required = { 500, 1000, 2000, 0 };
         private readonly PixelPictureBox sprite = new PixelPictureBox();
         private readonly NotifyIcon tray = new NotifyIcon();
-        private readonly Image[] cardThemes = new Image[6];
+        private readonly Image[] cardThemes = new Image[7];
         private readonly System.Windows.Forms.Timer saveTimer = new System.Windows.Forms.Timer();
         private readonly System.Windows.Forms.Timer walkTimer = new System.Windows.Forms.Timer();
         private KeyboardHook keyboard;
@@ -1346,7 +1351,7 @@ namespace PokechiDesktop
 
         private void LoadCardThemes()
         {
-            string[] names = { "egg-center-v2.png", "gen1-version-v2.png", "gen2-version-v2.png", "gen3-oras-v3.png", "gen4-version-v2.png", "gen5-black-white.png" };
+            string[] names = { "egg-center-v2.png", "gen1-version-v2.png", "gen2-version-v2.png", "gen3-oras-v3.png", "gen4-version-v2.png", "gen5-black-white.png", "gen6-xy.png" };
             for (int i = 0; i < names.Length; i++)
             {
                 string path = Path.Combine(basePath, "assets", "generation-themes", names[i]);
@@ -1400,9 +1405,9 @@ namespace PokechiDesktop
             sprite.Location = new Point((ClientSize.Width - size) / 2, state.Stage == 0 ? 87 : 84);
             isIdle = false;
             nextIdleAt = DateTime.UtcNow.AddMilliseconds(motionRandom.Next(3500, 7500));
+            walkDirection = 1;
             ChangeAnimation(state.Stage > 0);
             sprite.FlipHorizontal = false;
-            walkDirection = 1;
             shinySparkles = state.Stage > 0 && state.ActiveShiny ? new ShinySparkles(motionRandom, DateTime.UtcNow) : null;
             PokemonSpecies activeSpecies = state.Stage > 0 ? catalog.Get(state.ActiveKey) : null;
             legendaryParticles = activeSpecies != null && activeSpecies.IsRare
@@ -1414,7 +1419,7 @@ namespace PokechiDesktop
         {
             string path = state.Stage == 0
                 ? Path.Combine(basePath, "assets", "pokeball.gif")
-                : catalog.Sprite(state.ActiveKey, walking, state.ActiveShiny);
+                : catalog.Sprite(state.ActiveKey, walking, state.ActiveShiny, walkDirection);
             if (sprite.Image != null) sprite.Image.Dispose();
             if (File.Exists(path)) sprite.Image = Image.FromFile(path);
             sprite.Invalidate();
@@ -1453,11 +1458,14 @@ namespace PokechiDesktop
             }
             int minX = 14;
             int maxX = ClientSize.Width - sprite.Width - 14;
+            int oldDirection = walkDirection;
             int next = sprite.Left + walkDirection;
             if (next <= minX) { next = minX; walkDirection = 1; }
             else if (next >= maxX) { next = maxX; walkDirection = -1; }
             sprite.Left = next;
-            sprite.FlipHorizontal = FlipWalkSpriteForDirection(state.ActiveKey, walkDirection);
+            bool nativeLeft = string.Equals(state.ActiveKey, "furfrou_debutante", StringComparison.OrdinalIgnoreCase);
+            if (nativeLeft && oldDirection != walkDirection) ChangeAnimation(true);
+            sprite.FlipHorizontal = nativeLeft ? false : FlipWalkSpriteForDirection(state.ActiveKey, walkDirection);
             sprite.Invalidate();
             Invalidate();
         }
@@ -1709,7 +1717,7 @@ namespace PokechiDesktop
         private readonly List<PokedexRegionButton> regionButtons = new List<PokedexRegionButton>();
         private readonly PokedexGrid grid = new PokedexGrid();
         private readonly CheckBox discoveredOnly = new CheckBox();
-        private readonly Image[] themes = new Image[6];
+        private readonly Image[] themes = new Image[7];
         private readonly Rectangle minimizeBounds = new Rectangle(716, 22, 27, 27);
         private readonly Rectangle closeBounds = new Rectangle(749, 22, 27, 27);
         private int selectedGeneration;
@@ -1732,16 +1740,19 @@ namespace PokechiDesktop
             DoubleBuffered = true;
 
             LoadThemes();
-            string[] labels = catalog.HasGen5
-                ? new[] { "전체 도감", "1세대 · 관동", "2세대 · 성도", "3세대 · 호연", "4세대 · 신오", "5세대 · 하나" }
-                : new[] { "전체 도감", "1세대 · 관동", "2세대 · 성도", "3세대 · 호연", "4세대 · 신오" };
+            string[] labels = catalog.HasGen6
+                ? new[] { "전체 도감", "1세대 · 관동", "2세대 · 성도", "3세대 · 호연", "4세대 · 신오", "5세대 · 하나", "6세대 · 칼로스" }
+                : catalog.HasGen5
+                    ? new[] { "전체 도감", "1세대 · 관동", "2세대 · 성도", "3세대 · 호연", "4세대 · 신오", "5세대 · 하나" }
+                    : new[] { "전체 도감", "1세대 · 관동", "2세대 · 성도", "3세대 · 호연", "4세대 · 신오" };
             for (int i = 0; i < labels.Length; i++)
             {
                 if (catalog.Gen5Only && i != 5) continue;
                 if (catalog.Gen5Only) selectedGeneration = 5;
                 int generation = i;
                 var button = new PokedexRegionButton(i, labels[i])
-                { Location = new Point(19, 186 + (catalog.Gen5Only ? 0 : i * (catalog.HasGen5 ? 34 : 38))), Size = new Size(151, 32), Selected = catalog.Gen5Only || i == 0 };
+                { Location = new Point(19, 186 + (catalog.Gen5Only ? 0 : i * (catalog.HasGen6 ? 30 : catalog.HasGen5 ? 34 : 38))),
+                  Size = new Size(151, catalog.HasGen6 ? 28 : 32), Selected = catalog.Gen5Only || i == 0 };
                 button.Click += delegate { SelectGeneration(generation); };
                 regionButtons.Add(button);
                 Controls.Add(button);
@@ -1749,7 +1760,7 @@ namespace PokechiDesktop
 
             discoveredOnly.Name = "DiscoveredOnly";
             discoveredOnly.Text = "발견한 포켓몬만 보기";
-            discoveredOnly.Location = new Point(19, catalog.HasGen5 ? 408 : 390);
+            discoveredOnly.Location = new Point(19, catalog.HasGen6 ? 411 : catalog.HasGen5 ? 408 : 390);
             discoveredOnly.Size = new Size(160, 30);
             discoveredOnly.Font = new Font("Malgun Gothic", 8.5f, FontStyle.Bold);
             discoveredOnly.ForeColor = Color.FromArgb(248, 237, 225);
@@ -1825,7 +1836,7 @@ namespace PokechiDesktop
 
         private void LoadThemes()
         {
-            string[] names = { null, "gen1-version-v2.png", "gen2-version-v2.png", "gen3-oras-v3.png", "gen4-version-v2.png", "gen5-black-white.png" };
+            string[] names = { null, "gen1-version-v2.png", "gen2-version-v2.png", "gen3-oras-v3.png", "gen4-version-v2.png", "gen5-black-white.png", "gen6-xy.png" };
             for (int i = 1; i < names.Length; i++)
             {
                 string path = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "assets", "generation-themes", names[i]);
@@ -1869,7 +1880,7 @@ namespace PokechiDesktop
             }
             using (var scan = new SolidBrush(Color.FromArgb(78, 142, 131))) g.FillRectangle(scan, 29, 156, 82, 3);
             using (var scan = new SolidBrush(Color.FromArgb(146, 197, 165))) g.FillRectangle(scan, 111, 156, 17, 3);
-            int dividerY = catalog.HasGen5 ? 400 : 384;
+            int dividerY = catalog.HasGen6 ? 403 : catalog.HasGen5 ? 400 : 384;
             using (var line = new Pen(Color.FromArgb(178, 105, 105), 2)) g.DrawLine(line, 19, dividerY, 169, dividerY);
             using (var pad = new SolidBrush(Color.FromArgb(38, 30, 42)))
             {
@@ -2182,7 +2193,7 @@ namespace PokechiDesktop
 
     internal sealed class PokedexCard : Control
     {
-        private static readonly string[] regionNames = { "", "관동", "성도", "호연", "신오", "하나" };
+        private static readonly string[] regionNames = { "", "관동", "성도", "호연", "신오", "하나", "칼로스" };
         public readonly string Key;
         private readonly int number;
         private readonly string pokemonName;

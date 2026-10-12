@@ -7,7 +7,7 @@
 ## 현재 제품 범위
 
 - Pokechi Desktop 3.0.0 소스는 Windows용 독립 WinForms 앱이다. VS Code 확장이나 Electron 프로젝트가 아니다. 기존 설치본은 별도로 확인한다.
-- 현재 로컬 앱에 연결된 도감은 1~5세대, 730개 모습(전국도감 번호 649종)이다. 5세대 176모습/704GIF가 `assets/pokemon/gen5/`에 연결되어 있다. 6~9세대 자료는 `research/gen5-9-sprites/`에 수집했지만 앱에는 아직 연결되지 않았다. 5세대 자산의 외부 재배포 권리는 미확인이다.
+- 현재 로컬 앱 소스에 연결된 도감은 1~6세대, 849개 모습(전국도감 번호 721종)이다. 5세대 176모습/704GIF와 6세대 119모습/478GIF가 각각 `assets/pokemon/gen5/`, `assets/pokemon/gen6/`에 있다. 6세대는 백그라운드 등록·자산 검사 단계이며 화면 외형 전수검수와 재배포 권리 확인은 미완료다. 7~9세대 자료는 `research/gen5-9-sprites/`의 연구 자료다.
 - 전역 키보드 훅은 타이핑 키의 횟수만 센다. 문자 내용·키 이름·입력 대상 앱을 기록하거나 전송하는 기능을 추가하지 않는다.
 - 포켓몬 선택은 일반색·이로치를 별도 수집 대상으로 보며, 선택된 색상에서 미진화체/단일 진화 포켓몬 → 1차 진화체 → 최종 진화체 순서다. 이로치를 먼저 발견하면 일반색도 함께 발견 처리한다. 새 알은 상호 배타적인 일반색 일반 90%, 일반색 희귀 5%, 이로치 일반 4.5%, 이로치 희귀 0.5% 가중치로 뽑고, 후보가 없는 칸은 제외해 남은 가중치로 재분배한다. 최초 스타팅 알은 일반 포켓몬 중 이로치 5%다. 변경 요청이 없다면 이 규칙을 유지한다.
 
@@ -16,15 +16,16 @@
 - `Pokechi.cs`: 앱 진입점, 저장 상태, 키보드 훅, 펫 창, 도감 창, 파티클과 UI.
 - `PokemonCatalog.cs`: 종·진화 데이터 로딩, 스프라이트 경로, 뽑기와 이로치 확률.
 - `assets/pokemon-data.js`, `assets/pokemon-evolutions.js`, `assets/pokemon-names-ko.csv`: 현재 도감 데이터. 데이터 형식은 `PokemonCatalog`의 파서에 의존한다.
-- `assets/pokemon/`: 실제 앱에서 사용하는 1~5세대 일반/이로치 대기·걷기 GIF. 5세대 카탈로그는 `assets/pokemon-gen5-data.csv`와 `assets/pokemon-gen5-paths.csv`를 읽는다. `assets/generation-themes/`는 카드 테마 이미지.
+- `assets/pokemon/`: 앱에서 사용하는 1~6세대 일반/이로치 대기·걷기 GIF. 5·6세대 카탈로그는 각 `assets/pokemon-gen5-*`, `assets/pokemon-gen6-*` CSV를 읽는다. `assets/generation-themes/`는 카드 테마 이미지.
 - `Installer.cs`: 사용자별 Windows 설치/제거 프로그램.
 - `build.ps1`, `run.ps1`: 빌드·실행 진입점. `run.ps1`은 `dist/Pokechi.exe`가 이미 있으면 다시 빌드하지 않는다.
 - `tests/CatalogTests.cs`: 도감, 확률, 저장 호환성, 도감 UI 등의 회귀 테스트.
 - `research/gen5-9-sprites/`: 후속 세대 자산 조사·원본·보완본. 현황은 `SUMMARY.md`, `AVAILABILITY.md`, `completed-17/README.md`를 읽는다.
+- `tools/PromoteGen6Assets.py`, `tools/CorrectGen6PumpkabooHighlight.py`, `tools/VerifyGen6Integration.py`: 6세대 자산 재현·한정 팔레트 보정·창 없는 등록/해시 검사. 검수 자료와 952행 검수표는 `temp/gen6-app-review-20261012/`에 있다.
 
 ## 다른 Windows PC에서 이어서 작업하기
 
-1. `git clone https://github.com/korearororo/pokechi.git`으로 저장소를 받는다.
+1. 6세대 작업을 이어가려면 `git clone --branch codex/gen6-v4-review-handoff https://github.com/korearororo/pokechi.git`으로 저장소와 현재 작업 브랜치를 받는다. 기존 클론에서는 `git fetch origin` 후 `git switch codex/gen6-v4-review-handoff`한다.
 2. PowerShell에서 저장소 폴더로 이동해 `powershell -ExecutionPolicy Bypass -File .\build.ps1`을 실행한다. `build.ps1`은 `C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe`를 사용하므로 이 컴파일러가 있는 Windows 환경이 필요하다. 현재 빌드에는 Node.js 또는 .NET SDK가 필요 없다.
 3. 앱을 실행하려면 `run.cmd`를 열거나 `powershell -ExecutionPolicy Bypass -File .\run.ps1`을 실행한다. 코드·자산 변경 후에는 `run.ps1`만 호출하지 말고 먼저 `build.ps1`을 다시 실행한다.
 4. 빌드 결과는 `dist/Pokechi.exe`, `Pokechi-Windows.zip`, `Pokechi-Setup.exe`다. 이 파일들은 Git에 포함되지 않으며 새 PC에서 다시 생성한다.
@@ -48,6 +49,13 @@ WinForms UI 테스트가 포함되어 있으므로 Windows 데스크톱 세션�
 - 외부 포켓몬 이미지·타입 아이콘의 재배포 권리는 별도로 확인해야 한다. 특히 `assets/type-icons/SOURCE.txt`와 `research/gen5-9-sprites/licenses/`의 출처·조건을 검토하고, 조사 자산을 곧바로 배포 패키지에 넣지 않는다.
 - 저장 형식을 수정할 때 기존 `state.txt`와 레거시 저장 파일을 읽을 수 있게 유지하고, 필요하면 백업·마이그레이션 테스트를 추가한다. 일반/이로치 성장 XP는 선택적 `colorProgress` 줄로 분리하며 기존 `progress` 줄도 계속 읽는다.
 - 변경 후 관련 테스트와 빌드를 실행하고, 수행하지 못한 검증은 결과에 명시한다. 사용자 요청 없이 기존 진행 데이터 삭제, 대량 자산 교체, 릴리스 게시 또는 확률/게임 규칙 변경을 하지 않는다.
+
+## 2026-10-12 최신 체크포인트
+
+- 현재 작업 브랜치는 `codex/gen6-v4-review-handoff`다. 6세대 650~721번 72종/119모습을 앱에 연결했다. 펌킨인은 보통 크기만 등록하며, 이브이→님피아 진화 경로를 포함한다. XY 카드 배경과 716~721번 전설·환상 액자/파티클 분류를 연결했다.
+- 작은 호바귀 이로치 대기·걷기의 털 하이라이트만 원본 팔레트 인덱스에 근거해 갈색에서 회색으로 보정했다. 원본은 `research/gen5-9-sprites/prepared/gen6/`에 유지된다. `assets/pokemon/gen6/provenance.json`에 원본과 결과 해시를 구분한다.
+- 952행 검수표의 idle-left 238행은 실제 앱처럼 정면 고정 출력이다. 구조·해시 검사는 통과했지만 실제 화면에서 전 모습 일반/이로치·걷기·카드 배치 검수는 계속 남아 있다. 외부 자산 권리도 미확인이다. 기존 5세대 전용 저장 모드 및 사용자 저장은 보존한다.
+- 당시의 `6세대 보류`, `1~5세대만 연결` 기록은 아래 날짜의 이력이다. 최신 범위 판단에는 이 체크포인트와 ROADMAP.md 최상단을 우선한다.
 
 ## 2026-09-29 진행 상태
 

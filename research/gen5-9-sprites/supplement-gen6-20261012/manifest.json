@@ -1,0 +1,1795 @@
+{
+  "scope": "Gen6 ten missing appearances only; Gourgeist average only; costume Pikachu separate",
+  "officialPokemonAssets": false,
+  "canonicalCorpusModified": false,
+  "appIntegrated": false,
+  "visualReview": "pending-on-dot",
+  "redistributionApproved": false,
+  "selectedGen6Forms": 119,
+  "existingCompleteSelectedForms": 109,
+  "candidateSupplementForms": 10,
+  "existingPrimaryGIFs": 436,
+  "newPrimaryGIFs": 40,
+  "newDirectionalCompanionGIFs": 2,
+  "combinedReviewPrimaryGIFs": 476,
+  "excludedSizeForms": [
+    "gourgeist-large",
+    "gourgeist-small",
+    "gourgeist-super"
+  ],
+  "sourceRecords": [
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/README.md",
+      "path": "research/gen5-9-sprites/supplement-gen6-20261012/source-evidence/README.md",
+      "sha256": "d582524c553dcc66c4dcb37dd02c6e1d639ff794aa7c90f4110f99857fe0d5eb",
+      "bytes": 4502
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/CREDITS.md",
+      "path": "research/gen5-9-sprites/supplement-gen6-20261012/source-evidence/CREDITS.md",
+      "sha256": "fcbe3c3bdeb477a02d307c7b7a4437aadbd518b07392f679f07134dafd209a6e",
+      "bytes": 31586
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/docs/changelogs/1.9.x/1.9.0.md",
+      "path": "research/gen5-9-sprites/supplement-gen6-20261012/source-evidence/docs/changelogs/1.9.x/1.9.0.md",
+      "sha256": "9def1ac4cd8a6179c3676e210f1ae82084706f40b6119a5ca8b573ce72652c89",
+      "bytes": 49223
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/src/data/object_events/object_event_anims.h",
+      "path": "research/gen5-9-sprites/supplement-gen6-20261012/source-evidence/src/data/object_events/object_event_anims.h",
+      "sha256": "ce0c726165d9f3e36cbc04df76e93c9e54e8e08f84c555f1593440d564d7e445",
+      "bytes": 45070
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/src/data/pokemon/species_info/gen_6_families.h",
+      "path": "research/gen5-9-sprites/supplement-gen6-20261012/source-evidence/src/data/pokemon/species_info/gen_6_families.h",
+      "sha256": "c3fa6a32b8b56f4aee9c597d5e580fc2fa7c5d01136be39743dd6b85db380d3c",
+      "bytes": 295871
+    },
+    {
+      "url": "https://api.github.com/repos/rh-hideout/pokeemerald-expansion/contents?ref=7b4344c7ee867c98c8fb9d6026791df4f8eaecf7",
+      "path": "research/gen5-9-sprites/supplement-gen6-20261012/source-evidence/repository-root-files.json",
+      "sha256": "253b345f2fe307f7dd62e1ed23bbd2ed755caff2d71726c1e41c3e8eb9db1cab",
+      "bytes": 39565
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/e31cc11ef0d09629dc9cfaacfe07d805660bd22e/tracker.json",
+      "path": "research/gen5-9-sprites/supplement-gen6-20261012/source-evidence/spritecollab-tracker.json",
+      "sha256": "aff9fa10f1a04d662f134790ef7709394f2cb7b666a9a4e25da46235b5d2d02a",
+      "bytes": 10528385
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/pyroar/overworld.png",
+      "path": "research/gen5-9-sprites/supplement-gen6-20261012/sources/pyroar-male/overworld.png",
+      "sha256": "7ce49f129790cfd074dcf9cb255c73e251538f383653498005c14095847e8f78",
+      "bytes": 799
+    },
+    {
+      "url": "https://api.github.com/repos/rh-hideout/pokeemerald-expansion/commits?sha=7b4344c7ee867c98c8fb9d6026791df4f8eaecf7&path=graphics/pokemon/pyroar/overworld.png&per_page=3",
+      "path": "research/gen5-9-sprites/supplement-gen6-20261012/source-evidence/history/pyroar-male.json",
+      "sha256": "21fc6a8a085ddc26c707a41fa8408894422258ebf01001e076b54904ff0de1fe",
+      "bytes": 5065
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/pyroar/overworld_normal.pal",
+      "path": "research/gen5-9-sprites/supplement-gen6-20261012/sources/pyroar-male/overworld_normal.pal",
+      "sha256": "c8612ebc51bdf766394598f08194dfe6ac061e6e567da7f5ca5be7aa318d7241",
+      "bytes": 177
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/pyroar/overworld_shiny.pal",
+      "path": "research/gen5-9-sprites/supplement-gen6-20261012/sources/pyroar-male/overworld_shiny.pal",
+      "sha256": "ef43a4041f8f5f84d202dd6280007c52c683661457be4e1975f357570fc5cd8b",
+      "bytes": 181
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/aromatisse/overworld.png",
+      "path": "research/gen5-9-sprites/supplement-gen6-20261012/sources/aromatisse/overworld.png",
+      "sha256": "f06e257fb9a84dd84bb05e8798eb4459b3690f15610eecfa2ff368e05c26f9e1",
+      "bytes": 648
+    },
+    {
+      "url": "https://api.github.com/repos/rh-hideout/pokeemerald-expansion/commits?sha=7b4344c7ee867c98c8fb9d6026791df4f8eaecf7&path=graphics/pokemon/aromatisse/overworld.png&per_page=3",
+      "path": "research/gen5-9-sprites/supplement-gen6-20261012/source-evidence/history/aromatisse.json",
+      "sha256": "21fc6a8a085ddc26c707a41fa8408894422258ebf01001e076b54904ff0de1fe",
+      "bytes": 5065
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/aromatisse/overworld_normal.pal",
+      "path": "research/gen5-9-sprites/supplement-gen6-20261012/sources/aromatisse/overworld_normal.pal",
+      "sha256": "a9c65100fdf0ee1dfc0d5371946e762ef9af24c7c99ac98ef4fc2df3c2b9a951",
+      "bytes": 172
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/aromatisse/overworld_shiny.pal",
+      "path": "research/gen5-9-sprites/supplement-gen6-20261012/sources/aromatisse/overworld_shiny.pal",
+      "sha256": "4ff63c893c3380bdac10c1035de77bc6d78e214453efbfe94efb4379651fa0e6",
+      "bytes": 173
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/furfrou/heart/overworld.png",
+      "path": "research/gen5-9-sprites/supplement-gen6-20261012/sources/furfrou-heart/overworld.png",
+      "sha256": "f782c1059085b25597b90e4349ca3af367edc65fe06cfa38eb3c7b3c74a0bb43",
+      "bytes": 908
+    },
+    {
+      "url": "https://api.github.com/repos/rh-hideout/pokeemerald-expansion/commits?sha=7b4344c7ee867c98c8fb9d6026791df4f8eaecf7&path=graphics/pokemon/furfrou/heart/overworld.png&per_page=3",
+      "path": "research/gen5-9-sprites/supplement-gen6-20261012/source-evidence/history/furfrou-heart.json",
+      "sha256": "f497c3bf2329fa9533c82d06778df4618129f3d5d35b38107a3d657d11005334",
+      "bytes": 4539
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/furfrou/heart/overworld_normal.pal",
+      "path": "research/gen5-9-sprites/supplement-gen6-20261012/sources/furfrou-heart/overworld_normal.pal",
+      "sha256": "0f159f38aa254d8146e6a46aa0f5b2bfa4470cfe45cc2dc1f9d5e69076c9be65",
+      "bytes": 176
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/furfrou/heart/overworld_shiny.pal",
+      "path": "research/gen5-9-sprites/supplement-gen6-20261012/sources/furfrou-heart/overworld_shiny.pal",
+      "sha256": "da9e45816203aa9a73398ed6332597220e7e2b923e963215426c0fe5a3d5edcc",
+      "bytes": 176
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/furfrou/star/overworld.png",
+      "path": "research/gen5-9-sprites/supplement-gen6-20261012/sources/furfrou-star/overworld.png",
+      "sha256": "e554b8cb4e04e9def3be07b09f781d7762f81c05f8b5d09a44f7fb1628d1590f",
+      "bytes": 946
+    },
+    {
+      "url": "https://api.github.com/repos/rh-hideout/pokeemerald-expansion/commits?sha=7b4344c7ee867c98c8fb9d6026791df4f8eaecf7&path=graphics/pokemon/furfrou/star/overworld.png&per_page=3",
+      "path": "research/gen5-9-sprites/supplement-gen6-20261012/source-evidence/history/furfrou-star.json",
+      "sha256": "f497c3bf2329fa9533c82d06778df4618129f3d5d35b38107a3d657d11005334",
+      "bytes": 4539
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/furfrou/star/overworld_normal.pal",
+      "path": "research/gen5-9-sprites/supplement-gen6-20261012/sources/furfrou-star/overworld_normal.pal",
+      "sha256": "e23521c1335de95583057b4eea05dcc027bb2039897a0a89beb954e5925dea6f",
+      "bytes": 172
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/furfrou/star/overworld_shiny.pal",
+      "path": "research/gen5-9-sprites/supplement-gen6-20261012/sources/furfrou-star/overworld_shiny.pal",
+      "sha256": "51db8366bb0d1de32c60250b8871c494babfd48129d14b68dd6b32ece2d65f09",
+      "bytes": 172
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/furfrou/diamond/overworld.png",
+      "path": "research/gen5-9-sprites/supplement-gen6-20261012/sources/furfrou-diamond/overworld.png",
+      "sha256": "1beec88afba460bcdcaf598fa9160e3d51d5d18f681d7f58754a49e118e3b5c0",
+      "bytes": 909
+    },
+    {
+      "url": "https://api.github.com/repos/rh-hideout/pokeemerald-expansion/commits?sha=7b4344c7ee867c98c8fb9d6026791df4f8eaecf7&path=graphics/pokemon/furfrou/diamond/overworld.png&per_page=3",
+      "path": "research/gen5-9-sprites/supplement-gen6-20261012/source-evidence/history/furfrou-diamond.json",
+      "sha256": "f497c3bf2329fa9533c82d06778df4618129f3d5d35b38107a3d657d11005334",
+      "bytes": 4539
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/furfrou/diamond/overworld_normal.pal",
+      "path": "research/gen5-9-sprites/supplement-gen6-20261012/sources/furfrou-diamond/overworld_normal.pal",
+      "sha256": "cdf9942d16ebf946a485e84ad6a954967a3f03742ed27612b2aba5edf13c6ccc",
+      "bytes": 182
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/furfrou/diamond/overworld_shiny.pal",
+      "path": "research/gen5-9-sprites/supplement-gen6-20261012/sources/furfrou-diamond/overworld_shiny.pal",
+      "sha256": "844d6ad9a7293fab262b3bdc2394bc40f4e579236c6734bffa37757feb792416",
+      "bytes": 179
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/furfrou/debutante/overworld.png",
+      "path": "research/gen5-9-sprites/supplement-gen6-20261012/sources/furfrou-debutante/overworld.png",
+      "sha256": "d5b2405baec5c6704c36264b051fbadfc90ce5d77a00036b9017cffd0582c50e",
+      "bytes": 1119
+    },
+    {
+      "url": "https://api.github.com/repos/rh-hideout/pokeemerald-expansion/commits?sha=7b4344c7ee867c98c8fb9d6026791df4f8eaecf7&path=graphics/pokemon/furfrou/debutante/overworld.png&per_page=3",
+      "path": "research/gen5-9-sprites/supplement-gen6-20261012/source-evidence/history/furfrou-debutante.json",
+      "sha256": "d7585ceb21a1d8c316e03498158e118e14424b9a15b6b7b95cb882e3e7ab9269",
+      "bytes": 9119
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/furfrou/debutante/overworld_normal.pal",
+      "path": "research/gen5-9-sprites/supplement-gen6-20261012/sources/furfrou-debutante/overworld_normal.pal",
+      "sha256": "f54b32104b6377ceac12abc138da2aec6c8a1f4575c44f4a53f23f2d64c2d8da",
+      "bytes": 173
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/furfrou/debutante/overworld_shiny.pal",
+      "path": "research/gen5-9-sprites/supplement-gen6-20261012/sources/furfrou-debutante/overworld_shiny.pal",
+      "sha256": "f714b9d906d3b8ac977f502fc4620a70ad2ae19d0e6db0ca3971df12464e8267",
+      "bytes": 173
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/furfrou/matron/overworld.png",
+      "path": "research/gen5-9-sprites/supplement-gen6-20261012/sources/furfrou-matron/overworld.png",
+      "sha256": "0871138c048e92669acd47f44111f6187c6756e48f0519483a91c308d280c557",
+      "bytes": 930
+    },
+    {
+      "url": "https://api.github.com/repos/rh-hideout/pokeemerald-expansion/commits?sha=7b4344c7ee867c98c8fb9d6026791df4f8eaecf7&path=graphics/pokemon/furfrou/matron/overworld.png&per_page=3",
+      "path": "research/gen5-9-sprites/supplement-gen6-20261012/source-evidence/history/furfrou-matron.json",
+      "sha256": "f497c3bf2329fa9533c82d06778df4618129f3d5d35b38107a3d657d11005334",
+      "bytes": 4539
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/furfrou/matron/overworld_normal.pal",
+      "path": "research/gen5-9-sprites/supplement-gen6-20261012/sources/furfrou-matron/overworld_normal.pal",
+      "sha256": "99b4be295a5910dd97eef126a98d9e91363857e07f8b226e61d3ae72775b7b13",
+      "bytes": 173
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/furfrou/matron/overworld_shiny.pal",
+      "path": "research/gen5-9-sprites/supplement-gen6-20261012/sources/furfrou-matron/overworld_shiny.pal",
+      "sha256": "67fc17dcbd94be30638d92b91e7a5b673f2f177bd8de33838771fd9487e8a2d8",
+      "bytes": 173
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/furfrou/dandy/overworld.png",
+      "path": "research/gen5-9-sprites/supplement-gen6-20261012/sources/furfrou-dandy/overworld.png",
+      "sha256": "86716505041359f815525edd7b50106b45e2bb01e6b49f5607ba4e4ab0d1167d",
+      "bytes": 849
+    },
+    {
+      "url": "https://api.github.com/repos/rh-hideout/pokeemerald-expansion/commits?sha=7b4344c7ee867c98c8fb9d6026791df4f8eaecf7&path=graphics/pokemon/furfrou/dandy/overworld.png&per_page=3",
+      "path": "research/gen5-9-sprites/supplement-gen6-20261012/source-evidence/history/furfrou-dandy.json",
+      "sha256": "f497c3bf2329fa9533c82d06778df4618129f3d5d35b38107a3d657d11005334",
+      "bytes": 4539
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/furfrou/dandy/overworld_normal.pal",
+      "path": "research/gen5-9-sprites/supplement-gen6-20261012/sources/furfrou-dandy/overworld_normal.pal",
+      "sha256": "1e683a825d67228aea83b9e85c2ab2a2fa205dc47ddd75d5bf7d88c023d9b6dd",
+      "bytes": 171
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/furfrou/dandy/overworld_shiny.pal",
+      "path": "research/gen5-9-sprites/supplement-gen6-20261012/sources/furfrou-dandy/overworld_shiny.pal",
+      "sha256": "a9f4f895dbb112db663a111bdbfde84a636d6ff5c20f5d499fa535b6b9c26d30",
+      "bytes": 171
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/furfrou/la_reine/overworld.png",
+      "path": "research/gen5-9-sprites/supplement-gen6-20261012/sources/furfrou-la-reine/overworld.png",
+      "sha256": "1b92b09cbac99afde329bd2387a8867dfd71bc2d2eec9470d2b42e40b8cbfa51",
+      "bytes": 908
+    },
+    {
+      "url": "https://api.github.com/repos/rh-hideout/pokeemerald-expansion/commits?sha=7b4344c7ee867c98c8fb9d6026791df4f8eaecf7&path=graphics/pokemon/furfrou/la_reine/overworld.png&per_page=3",
+      "path": "research/gen5-9-sprites/supplement-gen6-20261012/source-evidence/history/furfrou-la-reine.json",
+      "sha256": "f497c3bf2329fa9533c82d06778df4618129f3d5d35b38107a3d657d11005334",
+      "bytes": 4539
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/furfrou/la_reine/overworld_normal.pal",
+      "path": "research/gen5-9-sprites/supplement-gen6-20261012/sources/furfrou-la-reine/overworld_normal.pal",
+      "sha256": "61267733b2dae06205c76ee4b0c08f8c57701900b58e0a400f7f8f15f46bd34d",
+      "bytes": 182
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/furfrou/la_reine/overworld_shiny.pal",
+      "path": "research/gen5-9-sprites/supplement-gen6-20261012/sources/furfrou-la-reine/overworld_shiny.pal",
+      "sha256": "2cf06a1ae4ff4b380cacfaa832806da340a168d2be28c53e24302a35c6419390",
+      "bytes": 179
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/furfrou/pharaoh/overworld.png",
+      "path": "research/gen5-9-sprites/supplement-gen6-20261012/sources/furfrou-pharaoh/overworld.png",
+      "sha256": "04eec1082e333638bfac16c28e2c3a4e9df623ac8e0f792ddd6ba76fbf4fa1fd",
+      "bytes": 938
+    },
+    {
+      "url": "https://api.github.com/repos/rh-hideout/pokeemerald-expansion/commits?sha=7b4344c7ee867c98c8fb9d6026791df4f8eaecf7&path=graphics/pokemon/furfrou/pharaoh/overworld.png&per_page=3",
+      "path": "research/gen5-9-sprites/supplement-gen6-20261012/source-evidence/history/furfrou-pharaoh.json",
+      "sha256": "f497c3bf2329fa9533c82d06778df4618129f3d5d35b38107a3d657d11005334",
+      "bytes": 4539
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/furfrou/pharaoh/overworld_normal.pal",
+      "path": "research/gen5-9-sprites/supplement-gen6-20261012/sources/furfrou-pharaoh/overworld_normal.pal",
+      "sha256": "7b925e256e2f8a0c624d175b08e31878d6b8f068eef64fc2bb53c7345e5a1846",
+      "bytes": 173
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/furfrou/pharaoh/overworld_shiny.pal",
+      "path": "research/gen5-9-sprites/supplement-gen6-20261012/sources/furfrou-pharaoh/overworld_shiny.pal",
+      "sha256": "592ef4496162fa8b8ba97bb3257a41174a53e7bfd13404a853ce01f97286d3b3",
+      "bytes": 173
+    }
+  ],
+  "pmdLatestAvailability": [
+    {
+      "identifier": "pyroar-male",
+      "color": "normal",
+      "sourcePath": "0668",
+      "Idle": false,
+      "Walk": false,
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      }
+    },
+    {
+      "identifier": "pyroar-male",
+      "color": "shiny",
+      "sourcePath": "0668/0000/0001",
+      "Idle": false,
+      "Walk": false,
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      }
+    },
+    {
+      "identifier": "aromatisse",
+      "color": "normal",
+      "sourcePath": "0683",
+      "Idle": true,
+      "Walk": false,
+      "credits": {
+        "primary": "<@!416340821617541141>",
+        "secondary": [
+          "<@!544245909639397378>"
+        ],
+        "total": 2
+      }
+    },
+    {
+      "identifier": "aromatisse",
+      "color": "shiny",
+      "sourcePath": "0683/0000/0001",
+      "Idle": true,
+      "Walk": false,
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      }
+    },
+    {
+      "identifier": "furfrou-heart",
+      "color": "normal",
+      "sourcePath": "0676/0001",
+      "Idle": false,
+      "Walk": false,
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      }
+    },
+    {
+      "identifier": "furfrou-heart",
+      "color": "shiny",
+      "sourcePath": "0676/0001/0001",
+      "Idle": false,
+      "Walk": false,
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      }
+    },
+    {
+      "identifier": "furfrou-star",
+      "color": "normal",
+      "sourcePath": "0676/0002",
+      "Idle": false,
+      "Walk": false,
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      }
+    },
+    {
+      "identifier": "furfrou-star",
+      "color": "shiny",
+      "sourcePath": "0676/0002/0001",
+      "Idle": false,
+      "Walk": false,
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      }
+    },
+    {
+      "identifier": "furfrou-diamond",
+      "color": "normal",
+      "sourcePath": "0676/0003",
+      "Idle": false,
+      "Walk": false,
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      }
+    },
+    {
+      "identifier": "furfrou-diamond",
+      "color": "shiny",
+      "sourcePath": "0676/0003/0001",
+      "Idle": false,
+      "Walk": false,
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      }
+    },
+    {
+      "identifier": "furfrou-debutante",
+      "color": "normal",
+      "sourcePath": "0676/0004",
+      "Idle": false,
+      "Walk": false,
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      }
+    },
+    {
+      "identifier": "furfrou-debutante",
+      "color": "shiny",
+      "sourcePath": "0676/0004/0001",
+      "Idle": false,
+      "Walk": false,
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      }
+    },
+    {
+      "identifier": "furfrou-matron",
+      "color": "normal",
+      "sourcePath": "0676/0005",
+      "Idle": false,
+      "Walk": false,
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      }
+    },
+    {
+      "identifier": "furfrou-matron",
+      "color": "shiny",
+      "sourcePath": "0676/0005/0001",
+      "Idle": false,
+      "Walk": false,
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      }
+    },
+    {
+      "identifier": "furfrou-dandy",
+      "color": "normal",
+      "sourcePath": "0676/0006",
+      "Idle": false,
+      "Walk": false,
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      }
+    },
+    {
+      "identifier": "furfrou-dandy",
+      "color": "shiny",
+      "sourcePath": "0676/0006/0001",
+      "Idle": false,
+      "Walk": false,
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      }
+    },
+    {
+      "identifier": "furfrou-la-reine",
+      "color": "normal",
+      "sourcePath": "0676/0007",
+      "Idle": false,
+      "Walk": false,
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      }
+    },
+    {
+      "identifier": "furfrou-la-reine",
+      "color": "shiny",
+      "sourcePath": "0676/0007/0001",
+      "Idle": false,
+      "Walk": false,
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      }
+    },
+    {
+      "identifier": "furfrou-pharaoh",
+      "color": "normal",
+      "sourcePath": "0676/0009",
+      "Idle": false,
+      "Walk": false,
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      }
+    },
+    {
+      "identifier": "furfrou-pharaoh",
+      "color": "shiny",
+      "sourcePath": "0676/0009/0001",
+      "Idle": false,
+      "Walk": false,
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      }
+    }
+  ],
+  "rights": {
+    "status": "unresolved-do-not-distribute",
+    "rootLicenseEvidence": "No LICENSE/COPYING/NOTICE file found in the pinned repository root listing; not a legal clearance.",
+    "repositoryAttribution": "RHH; upstream 1.9.0 follower credits name Eemeliri and Gerben BSc. Individual-form authorship/permission not yet established.",
+    "pokemonRights": "Public source availability does not grant Pokemon IP rights.",
+    "restriction": "Review-only. No release packaging or commercial-use approval."
+  },
+  "unresolvedCostumePikachu": [
+    "pikachu-belle",
+    "pikachu-phd",
+    "pikachu-pop-star",
+    "pikachu-rock-star"
+  ],
+  "originalPMDGapsStillMissing": [
+    "aromatisse",
+    "furfrou-dandy",
+    "furfrou-debutante",
+    "furfrou-diamond",
+    "furfrou-heart",
+    "furfrou-la-reine",
+    "furfrou-matron",
+    "furfrou-pharaoh",
+    "furfrou-star",
+    "pyroar-male"
+  ],
+  "entries": [
+    {
+      "identifier": "pyroar-male",
+      "number": 668,
+      "sourceType": "alternative-published-follower-art",
+      "sourceRepository": "rh-hideout/pokeemerald-expansion",
+      "sourceCommit": "7b4344c7ee867c98c8fb9d6026791df4f8eaecf7",
+      "sourceFolder": "graphics/pokemon/pyroar/",
+      "frameSize": [
+        32,
+        32
+      ],
+      "transparency": "source palette index 0",
+      "paletteMethod": "exact supplied indexed palettes; no inferred recoloring",
+      "idleMethod": "source facing-south pose, static; no synthesized idle motion",
+      "walkMethod": "source animation table: 4,5,5,4 mirrored right; asymmetric 6,7,7,6 native right",
+      "nativeLeftCompanion": false,
+      "integrationCaveat": "Requires visual style/scale approval against existing PMD art.",
+      "outputs": {
+        "normal_idle": {
+          "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/pyroar-male/normal_idle.gif",
+          "sha256": "4316b5c4134fa319889a9b3d5a55807d0a390b20bfc4207d0749899e62d2620e",
+          "size": [
+            32,
+            32
+          ],
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "durationsMs": [
+            1000
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 1000,
+            "uniquePixelFrames": 1,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "normal_walk": {
+          "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/pyroar-male/normal_walk.gif",
+          "sha256": "74671b10d3c0eeb5accdb7134b63ef17ad5ed2b196e4cace824b39896e14ac2e",
+          "size": [
+            32,
+            32
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "uniquePixelFrames": 2,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "shiny_idle": {
+          "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/pyroar-male/shiny_idle.gif",
+          "sha256": "f0ab982e4c1dd7bd9a8fd88fb54a630cb2d164f2f752cd76bdeba1470058a702",
+          "size": [
+            32,
+            32
+          ],
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "durationsMs": [
+            1000
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 1000,
+            "uniquePixelFrames": 1,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "shiny_walk": {
+          "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/pyroar-male/shiny_walk.gif",
+          "sha256": "2b52401e7fa057933e1a67737451154f8202e427f06e8e805f4a1745981b17f6",
+          "size": [
+            32,
+            32
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "uniquePixelFrames": 2,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        }
+      },
+      "visualReview": "pending-on-dot",
+      "redistributionApproved": false,
+      "productionReady": false
+    },
+    {
+      "identifier": "aromatisse",
+      "number": 683,
+      "sourceType": "alternative-published-follower-art",
+      "sourceRepository": "rh-hideout/pokeemerald-expansion",
+      "sourceCommit": "7b4344c7ee867c98c8fb9d6026791df4f8eaecf7",
+      "sourceFolder": "graphics/pokemon/aromatisse/",
+      "frameSize": [
+        32,
+        32
+      ],
+      "transparency": "source palette index 0",
+      "paletteMethod": "exact supplied indexed palettes; no inferred recoloring",
+      "idleMethod": "source facing-south pose, static; no synthesized idle motion",
+      "walkMethod": "source animation table: 4,5,5,4 mirrored right; asymmetric 6,7,7,6 native right",
+      "nativeLeftCompanion": false,
+      "integrationCaveat": "Requires visual style/scale approval against existing PMD art.",
+      "outputs": {
+        "normal_idle": {
+          "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/aromatisse/normal_idle.gif",
+          "sha256": "49a02236950832d3cc54c43b4ca4ba1d8be042e7b842391e623ee804ca046ba6",
+          "size": [
+            32,
+            32
+          ],
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "durationsMs": [
+            1000
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 1000,
+            "uniquePixelFrames": 1,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "normal_walk": {
+          "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/aromatisse/normal_walk.gif",
+          "sha256": "fd6cca8f39de2f6cb8a9b4065bf7a395a2b420b7fec9f976c0a867cfd861390e",
+          "size": [
+            32,
+            32
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "uniquePixelFrames": 2,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "shiny_idle": {
+          "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/aromatisse/shiny_idle.gif",
+          "sha256": "e888cf010979428b65154f85a94ba6c45acef1f690e08c9ed6fc88cf5726a5be",
+          "size": [
+            32,
+            32
+          ],
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "durationsMs": [
+            1000
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 1000,
+            "uniquePixelFrames": 1,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "shiny_walk": {
+          "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/aromatisse/shiny_walk.gif",
+          "sha256": "cba63afd6ec710b37a131ccdfead43857d56449332412ef7daacd2fb0ebe51a9",
+          "size": [
+            32,
+            32
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "uniquePixelFrames": 2,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        }
+      },
+      "visualReview": "pending-on-dot",
+      "redistributionApproved": false,
+      "productionReady": false
+    },
+    {
+      "identifier": "furfrou-heart",
+      "number": 676,
+      "sourceType": "alternative-published-follower-art",
+      "sourceRepository": "rh-hideout/pokeemerald-expansion",
+      "sourceCommit": "7b4344c7ee867c98c8fb9d6026791df4f8eaecf7",
+      "sourceFolder": "graphics/pokemon/furfrou/heart/",
+      "frameSize": [
+        32,
+        32
+      ],
+      "transparency": "source palette index 0",
+      "paletteMethod": "exact supplied indexed palettes; no inferred recoloring",
+      "idleMethod": "source facing-south pose, static; no synthesized idle motion",
+      "walkMethod": "source animation table: 4,5,5,4 mirrored right; asymmetric 6,7,7,6 native right",
+      "nativeLeftCompanion": false,
+      "integrationCaveat": "Requires visual style/scale approval against existing PMD art.",
+      "outputs": {
+        "normal_idle": {
+          "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-heart/normal_idle.gif",
+          "sha256": "c935e84b7604e7c1bc4694c0e926572b96021426a45071034c77d5a878bc8d46",
+          "size": [
+            32,
+            32
+          ],
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "durationsMs": [
+            1000
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 1000,
+            "uniquePixelFrames": 1,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "normal_walk": {
+          "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-heart/normal_walk.gif",
+          "sha256": "8e2345f94e09809b3b3eed5881330132054f1bd85f1738e39a43d4b16409167e",
+          "size": [
+            32,
+            32
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "uniquePixelFrames": 2,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "shiny_idle": {
+          "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-heart/shiny_idle.gif",
+          "sha256": "83987b1d14940bf040b13cd089de0c1ba3b0d443186b98816af0cc74bc4237f7",
+          "size": [
+            32,
+            32
+          ],
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "durationsMs": [
+            1000
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 1000,
+            "uniquePixelFrames": 1,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "shiny_walk": {
+          "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-heart/shiny_walk.gif",
+          "sha256": "bfd665af71b2c433d7531b5d44977cb1934bf093b84595bb8f8228936b018838",
+          "size": [
+            32,
+            32
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "uniquePixelFrames": 2,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        }
+      },
+      "visualReview": "pending-on-dot",
+      "redistributionApproved": false,
+      "productionReady": false
+    },
+    {
+      "identifier": "furfrou-star",
+      "number": 676,
+      "sourceType": "alternative-published-follower-art",
+      "sourceRepository": "rh-hideout/pokeemerald-expansion",
+      "sourceCommit": "7b4344c7ee867c98c8fb9d6026791df4f8eaecf7",
+      "sourceFolder": "graphics/pokemon/furfrou/star/",
+      "frameSize": [
+        32,
+        32
+      ],
+      "transparency": "source palette index 0",
+      "paletteMethod": "exact supplied indexed palettes; no inferred recoloring",
+      "idleMethod": "source facing-south pose, static; no synthesized idle motion",
+      "walkMethod": "source animation table: 4,5,5,4 mirrored right; asymmetric 6,7,7,6 native right",
+      "nativeLeftCompanion": false,
+      "integrationCaveat": "Requires visual style/scale approval against existing PMD art.",
+      "outputs": {
+        "normal_idle": {
+          "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-star/normal_idle.gif",
+          "sha256": "be21db446465f1b8ffe30a86c511c5f6fff57515762508ce869de5681de724fc",
+          "size": [
+            32,
+            32
+          ],
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "durationsMs": [
+            1000
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 1000,
+            "uniquePixelFrames": 1,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "normal_walk": {
+          "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-star/normal_walk.gif",
+          "sha256": "8e7b6f259b1ba5bde1286ed02e0fa2e2fb769ca33684cb618c6185a8d2857f39",
+          "size": [
+            32,
+            32
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "uniquePixelFrames": 2,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "shiny_idle": {
+          "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-star/shiny_idle.gif",
+          "sha256": "5a1c3966b676063717d77b53acba0f867065217cb543a8c68be60f8f1c869b1d",
+          "size": [
+            32,
+            32
+          ],
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "durationsMs": [
+            1000
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 1000,
+            "uniquePixelFrames": 1,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "shiny_walk": {
+          "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-star/shiny_walk.gif",
+          "sha256": "903eb87eb53dc1449d6bbc5dc601a82f314e2afe8eecd87f5e6828a7b836ad57",
+          "size": [
+            32,
+            32
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "uniquePixelFrames": 2,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        }
+      },
+      "visualReview": "pending-on-dot",
+      "redistributionApproved": false,
+      "productionReady": false
+    },
+    {
+      "identifier": "furfrou-diamond",
+      "number": 676,
+      "sourceType": "alternative-published-follower-art",
+      "sourceRepository": "rh-hideout/pokeemerald-expansion",
+      "sourceCommit": "7b4344c7ee867c98c8fb9d6026791df4f8eaecf7",
+      "sourceFolder": "graphics/pokemon/furfrou/diamond/",
+      "frameSize": [
+        32,
+        32
+      ],
+      "transparency": "source palette index 0",
+      "paletteMethod": "exact supplied indexed palettes; no inferred recoloring",
+      "idleMethod": "source facing-south pose, static; no synthesized idle motion",
+      "walkMethod": "source animation table: 4,5,5,4 mirrored right; asymmetric 6,7,7,6 native right",
+      "nativeLeftCompanion": false,
+      "integrationCaveat": "Requires visual style/scale approval against existing PMD art.",
+      "outputs": {
+        "normal_idle": {
+          "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-diamond/normal_idle.gif",
+          "sha256": "ebc19c73e34cb7e11b13300f02ddef9528d0c7119dbdc3911565576d31912b9c",
+          "size": [
+            32,
+            32
+          ],
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "durationsMs": [
+            1000
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 1000,
+            "uniquePixelFrames": 1,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "normal_walk": {
+          "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-diamond/normal_walk.gif",
+          "sha256": "6d2ad6437a0b6bb2024986f74676a09b2c489f32054b0e2b8c1d551671cffb8f",
+          "size": [
+            32,
+            32
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "uniquePixelFrames": 2,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "shiny_idle": {
+          "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-diamond/shiny_idle.gif",
+          "sha256": "0e42c8c51d03c35cdd4fc4a15a459a86dd58cf445ddab3254325a25423cff411",
+          "size": [
+            32,
+            32
+          ],
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "durationsMs": [
+            1000
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 1000,
+            "uniquePixelFrames": 1,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "shiny_walk": {
+          "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-diamond/shiny_walk.gif",
+          "sha256": "08ff1ac3d50564dc54d55481dd06b9f7a0a416afc901e00c0fc91b07f690e102",
+          "size": [
+            32,
+            32
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "uniquePixelFrames": 2,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        }
+      },
+      "visualReview": "pending-on-dot",
+      "redistributionApproved": false,
+      "productionReady": false
+    },
+    {
+      "identifier": "furfrou-debutante",
+      "number": 676,
+      "sourceType": "alternative-published-follower-art",
+      "sourceRepository": "rh-hideout/pokeemerald-expansion",
+      "sourceCommit": "7b4344c7ee867c98c8fb9d6026791df4f8eaecf7",
+      "sourceFolder": "graphics/pokemon/furfrou/debutante/",
+      "frameSize": [
+        32,
+        32
+      ],
+      "transparency": "source palette index 0",
+      "paletteMethod": "exact supplied indexed palettes; no inferred recoloring",
+      "idleMethod": "source facing-south pose, static; no synthesized idle motion",
+      "walkMethod": "source animation table: 4,5,5,4 mirrored right; asymmetric 6,7,7,6 native right",
+      "nativeLeftCompanion": true,
+      "integrationCaveat": "Asymmetric debutante requires native left asset support; do not mirror its right art.",
+      "outputs": {
+        "normal_idle": {
+          "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-debutante/normal_idle.gif",
+          "sha256": "8b6cae47e4cf6bd6f0f714dc680e98b79b1e27478b3f7bea2b96d6f1696169cd",
+          "size": [
+            32,
+            32
+          ],
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "durationsMs": [
+            1000
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 1000,
+            "uniquePixelFrames": 1,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "normal_walk": {
+          "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-debutante/normal_walk.gif",
+          "sha256": "bc831630bffa9f3dd75b32ae6799eeb4b93f915deaabb4d436c1f80f038b6dbd",
+          "size": [
+            32,
+            32
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "uniquePixelFrames": 2,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "normal_walk_left": {
+          "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-debutante/normal_walk_left.gif",
+          "sha256": "517133d87505c3d81a0ce92c1ff8758887a88180773e0e10290c7a065dd32ba8",
+          "size": [
+            32,
+            32
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "uniquePixelFrames": 2,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "shiny_idle": {
+          "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-debutante/shiny_idle.gif",
+          "sha256": "c6431e4210acb3f83822023caf01e1582ed12f25513e091bd6fee69dec972515",
+          "size": [
+            32,
+            32
+          ],
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "durationsMs": [
+            1000
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 1000,
+            "uniquePixelFrames": 1,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "shiny_walk": {
+          "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-debutante/shiny_walk.gif",
+          "sha256": "003730e797a32934a7b04c49db3e9d2d9b3e7f41eff3fc6f3346d08c29f280dc",
+          "size": [
+            32,
+            32
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "uniquePixelFrames": 2,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "shiny_walk_left": {
+          "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-debutante/shiny_walk_left.gif",
+          "sha256": "4fe809e936c9294ad6163baf63b1d0b722fcaebb643b7f14c2bf16baefa519d9",
+          "size": [
+            32,
+            32
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "uniquePixelFrames": 2,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        }
+      },
+      "visualReview": "pending-on-dot",
+      "redistributionApproved": false,
+      "productionReady": false
+    },
+    {
+      "identifier": "furfrou-matron",
+      "number": 676,
+      "sourceType": "alternative-published-follower-art",
+      "sourceRepository": "rh-hideout/pokeemerald-expansion",
+      "sourceCommit": "7b4344c7ee867c98c8fb9d6026791df4f8eaecf7",
+      "sourceFolder": "graphics/pokemon/furfrou/matron/",
+      "frameSize": [
+        32,
+        32
+      ],
+      "transparency": "source palette index 0",
+      "paletteMethod": "exact supplied indexed palettes; no inferred recoloring",
+      "idleMethod": "source facing-south pose, static; no synthesized idle motion",
+      "walkMethod": "source animation table: 4,5,5,4 mirrored right; asymmetric 6,7,7,6 native right",
+      "nativeLeftCompanion": false,
+      "integrationCaveat": "Requires visual style/scale approval against existing PMD art.",
+      "outputs": {
+        "normal_idle": {
+          "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-matron/normal_idle.gif",
+          "sha256": "e78aa804a6ee80f755b785ad749c82766dfe6a2df92c8abf42aa0b5374ff1be0",
+          "size": [
+            32,
+            32
+          ],
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "durationsMs": [
+            1000
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 1000,
+            "uniquePixelFrames": 1,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "normal_walk": {
+          "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-matron/normal_walk.gif",
+          "sha256": "59118499bf2ed2781b60943bb23b37c0571ef48d2d530d30eacd04a0321d055c",
+          "size": [
+            32,
+            32
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "uniquePixelFrames": 2,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "shiny_idle": {
+          "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-matron/shiny_idle.gif",
+          "sha256": "22370c5b6dc3859be16d00c345a4538c6ff91696a78b95bf43034cf7684ef928",
+          "size": [
+            32,
+            32
+          ],
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "durationsMs": [
+            1000
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 1000,
+            "uniquePixelFrames": 1,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "shiny_walk": {
+          "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-matron/shiny_walk.gif",
+          "sha256": "1f8328d7199268d8942dbf5216f2dd9b1dd37edf7364992d679967bdb9af2458",
+          "size": [
+            32,
+            32
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "uniquePixelFrames": 2,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        }
+      },
+      "visualReview": "pending-on-dot",
+      "redistributionApproved": false,
+      "productionReady": false
+    },
+    {
+      "identifier": "furfrou-dandy",
+      "number": 676,
+      "sourceType": "alternative-published-follower-art",
+      "sourceRepository": "rh-hideout/pokeemerald-expansion",
+      "sourceCommit": "7b4344c7ee867c98c8fb9d6026791df4f8eaecf7",
+      "sourceFolder": "graphics/pokemon/furfrou/dandy/",
+      "frameSize": [
+        32,
+        32
+      ],
+      "transparency": "source palette index 0",
+      "paletteMethod": "exact supplied indexed palettes; no inferred recoloring",
+      "idleMethod": "source facing-south pose, static; no synthesized idle motion",
+      "walkMethod": "source animation table: 4,5,5,4 mirrored right; asymmetric 6,7,7,6 native right",
+      "nativeLeftCompanion": false,
+      "integrationCaveat": "Requires visual style/scale approval against existing PMD art.",
+      "outputs": {
+        "normal_idle": {
+          "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-dandy/normal_idle.gif",
+          "sha256": "8e57280dc2220404b36a93836b002bc49d710d39051f2abd4d36829300d904da",
+          "size": [
+            32,
+            32
+          ],
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "durationsMs": [
+            1000
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 1000,
+            "uniquePixelFrames": 1,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "normal_walk": {
+          "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-dandy/normal_walk.gif",
+          "sha256": "6fef2e825cc7e4f8438ca40f21d2c4e1d6fd4e3637d44dd500b04f8482796478",
+          "size": [
+            32,
+            32
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "uniquePixelFrames": 2,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "shiny_idle": {
+          "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-dandy/shiny_idle.gif",
+          "sha256": "6198003c7ef7dc496f0c0ab5c0119d0ebebde5fc135f27411f19e248011d2ff9",
+          "size": [
+            32,
+            32
+          ],
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "durationsMs": [
+            1000
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 1000,
+            "uniquePixelFrames": 1,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "shiny_walk": {
+          "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-dandy/shiny_walk.gif",
+          "sha256": "df7d073afacce8876100770aa713d9b666528cf111eea29ee55f119c31e2e9e9",
+          "size": [
+            32,
+            32
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "uniquePixelFrames": 2,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        }
+      },
+      "visualReview": "pending-on-dot",
+      "redistributionApproved": false,
+      "productionReady": false
+    },
+    {
+      "identifier": "furfrou-la-reine",
+      "number": 676,
+      "sourceType": "alternative-published-follower-art",
+      "sourceRepository": "rh-hideout/pokeemerald-expansion",
+      "sourceCommit": "7b4344c7ee867c98c8fb9d6026791df4f8eaecf7",
+      "sourceFolder": "graphics/pokemon/furfrou/la_reine/",
+      "frameSize": [
+        32,
+        32
+      ],
+      "transparency": "source palette index 0",
+      "paletteMethod": "exact supplied indexed palettes; no inferred recoloring",
+      "idleMethod": "source facing-south pose, static; no synthesized idle motion",
+      "walkMethod": "source animation table: 4,5,5,4 mirrored right; asymmetric 6,7,7,6 native right",
+      "nativeLeftCompanion": false,
+      "integrationCaveat": "Requires visual style/scale approval against existing PMD art.",
+      "outputs": {
+        "normal_idle": {
+          "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-la-reine/normal_idle.gif",
+          "sha256": "2603173915a3c9b0d21d3c9e00590e56ffcb38663ab7f69ca0a879ef719eab9d",
+          "size": [
+            32,
+            32
+          ],
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "durationsMs": [
+            1000
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 1000,
+            "uniquePixelFrames": 1,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "normal_walk": {
+          "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-la-reine/normal_walk.gif",
+          "sha256": "699486c449814b7281538467ed4926c6f9740482a6a931c515190f623e9f5577",
+          "size": [
+            32,
+            32
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "uniquePixelFrames": 2,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "shiny_idle": {
+          "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-la-reine/shiny_idle.gif",
+          "sha256": "8c2c71dd9cf1569894e4b1752c111985415d68b43b79b61651a53fd416fe50f7",
+          "size": [
+            32,
+            32
+          ],
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "durationsMs": [
+            1000
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 1000,
+            "uniquePixelFrames": 1,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "shiny_walk": {
+          "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-la-reine/shiny_walk.gif",
+          "sha256": "a71c5935c442860cfd87b076ecca0187981b0e6ef97744fcd84967626295adef",
+          "size": [
+            32,
+            32
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "uniquePixelFrames": 2,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        }
+      },
+      "visualReview": "pending-on-dot",
+      "redistributionApproved": false,
+      "productionReady": false
+    },
+    {
+      "identifier": "furfrou-pharaoh",
+      "number": 676,
+      "sourceType": "alternative-published-follower-art",
+      "sourceRepository": "rh-hideout/pokeemerald-expansion",
+      "sourceCommit": "7b4344c7ee867c98c8fb9d6026791df4f8eaecf7",
+      "sourceFolder": "graphics/pokemon/furfrou/pharaoh/",
+      "frameSize": [
+        32,
+        32
+      ],
+      "transparency": "source palette index 0",
+      "paletteMethod": "exact supplied indexed palettes; no inferred recoloring",
+      "idleMethod": "source facing-south pose, static; no synthesized idle motion",
+      "walkMethod": "source animation table: 4,5,5,4 mirrored right; asymmetric 6,7,7,6 native right",
+      "nativeLeftCompanion": false,
+      "integrationCaveat": "Requires visual style/scale approval against existing PMD art.",
+      "outputs": {
+        "normal_idle": {
+          "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-pharaoh/normal_idle.gif",
+          "sha256": "37a771ed0905edbf31053eda7d9ff6f6d3a00d927e9479daf21019a7b7f2a674",
+          "size": [
+            32,
+            32
+          ],
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "durationsMs": [
+            1000
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 1000,
+            "uniquePixelFrames": 1,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "normal_walk": {
+          "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-pharaoh/normal_walk.gif",
+          "sha256": "50b880f3590fc224e0958c3fc2a08898908943c77de63e2aed15a391cbb39891",
+          "size": [
+            32,
+            32
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "uniquePixelFrames": 2,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "shiny_idle": {
+          "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-pharaoh/shiny_idle.gif",
+          "sha256": "b5b0fdf37136ac1aeef4a62f6bce038e089582edf646fe603cd809b8dcfa937d",
+          "size": [
+            32,
+            32
+          ],
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "durationsMs": [
+            1000
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 1000,
+            "uniquePixelFrames": 1,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "shiny_walk": {
+          "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-pharaoh/shiny_walk.gif",
+          "sha256": "4ab68730c0f3c8922054ddfd3972b8d60fad4043227584042be6c044c3c0c785",
+          "size": [
+            32,
+            32
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "uniquePixelFrames": 2,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        }
+      },
+      "visualReview": "pending-on-dot",
+      "redistributionApproved": false,
+      "productionReady": false
+    }
+  ]
+}

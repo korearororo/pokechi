@@ -1,0 +1,5495 @@
+{
+  "version": "v3-source-consistent-review-presets",
+  "appIntegrated": false,
+  "productionReady": false,
+  "sourceRecords": [
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/83a4d94ed193a58a0617271bc135f7c75fd25cc6/tracker.json",
+      "file": "research/gen5-9-sprites/supplement-gen6-v3-20261012/source-evidence/latest-pmd-tracker.json",
+      "sha256": "3ef1473681c586dbf4b6272be150b903d796bc1985ee1d8bbfcaef796ff0f83d"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/06332649ce16a3e6d5abf956540dabe7629bd718/graphics/pokemon/furfrou/debutante/overworld.png",
+      "file": "research/gen5-9-sprites/supplement-gen6-v3-20261012/source-evidence/debutante-before-asym/overworld.png",
+      "sha256": "c68951a416aaeeac3c5db9ca17272a9532fb2ca0a16195de77773484d6971994"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/06332649ce16a3e6d5abf956540dabe7629bd718/graphics/pokemon/furfrou/debutante/overworld_normal.pal",
+      "file": "research/gen5-9-sprites/supplement-gen6-v3-20261012/source-evidence/debutante-before-asym/overworld_normal.pal",
+      "sha256": "f54b32104b6377ceac12abc138da2aec6c8a1f4575c44f4a53f23f2d64c2d8da"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/06332649ce16a3e6d5abf956540dabe7629bd718/graphics/pokemon/furfrou/debutante/overworld_shiny.pal",
+      "file": "research/gen5-9-sprites/supplement-gen6-v3-20261012/source-evidence/debutante-before-asym/overworld_shiny.pal",
+      "sha256": "f714b9d906d3b8ac977f502fc4620a70ad2ae19d0e6db0ca3971df12464e8267"
+    }
+  ],
+  "latestPMDCommit": "83a4d94ed193a58a0617271bc135f7c75fd25cc6",
+  "availability": [
+    {
+      "identifier": "pyroar-male",
+      "color": "normal",
+      "path": "0668",
+      "Idle": false,
+      "Walk": false
+    },
+    {
+      "identifier": "pyroar-male",
+      "color": "shiny",
+      "path": "0668/0000/0001",
+      "Idle": false,
+      "Walk": false
+    },
+    {
+      "identifier": "aromatisse",
+      "color": "normal",
+      "path": "0683",
+      "Idle": true,
+      "Walk": false
+    },
+    {
+      "identifier": "aromatisse",
+      "color": "shiny",
+      "path": "0683/0000/0001",
+      "Idle": true,
+      "Walk": false
+    },
+    {
+      "identifier": "furfrou-heart",
+      "color": "normal",
+      "path": "0676/0001",
+      "Idle": false,
+      "Walk": false
+    },
+    {
+      "identifier": "furfrou-heart",
+      "color": "shiny",
+      "path": "0676/0001/0001",
+      "Idle": false,
+      "Walk": false
+    },
+    {
+      "identifier": "furfrou-star",
+      "color": "normal",
+      "path": "0676/0002",
+      "Idle": false,
+      "Walk": false
+    },
+    {
+      "identifier": "furfrou-star",
+      "color": "shiny",
+      "path": "0676/0002/0001",
+      "Idle": false,
+      "Walk": false
+    },
+    {
+      "identifier": "furfrou-diamond",
+      "color": "normal",
+      "path": "0676/0003",
+      "Idle": false,
+      "Walk": false
+    },
+    {
+      "identifier": "furfrou-diamond",
+      "color": "shiny",
+      "path": "0676/0003/0001",
+      "Idle": false,
+      "Walk": false
+    },
+    {
+      "identifier": "furfrou-debutante",
+      "color": "normal",
+      "path": "0676/0004",
+      "Idle": false,
+      "Walk": false
+    },
+    {
+      "identifier": "furfrou-debutante",
+      "color": "shiny",
+      "path": "0676/0004/0001",
+      "Idle": false,
+      "Walk": false
+    },
+    {
+      "identifier": "furfrou-matron",
+      "color": "normal",
+      "path": "0676/0005",
+      "Idle": false,
+      "Walk": false
+    },
+    {
+      "identifier": "furfrou-matron",
+      "color": "shiny",
+      "path": "0676/0005/0001",
+      "Idle": false,
+      "Walk": false
+    },
+    {
+      "identifier": "furfrou-dandy",
+      "color": "normal",
+      "path": "0676/0006",
+      "Idle": false,
+      "Walk": false
+    },
+    {
+      "identifier": "furfrou-dandy",
+      "color": "shiny",
+      "path": "0676/0006/0001",
+      "Idle": false,
+      "Walk": false
+    },
+    {
+      "identifier": "furfrou-la-reine",
+      "color": "normal",
+      "path": "0676/0007",
+      "Idle": false,
+      "Walk": false
+    },
+    {
+      "identifier": "furfrou-la-reine",
+      "color": "shiny",
+      "path": "0676/0007/0001",
+      "Idle": false,
+      "Walk": false
+    },
+    {
+      "identifier": "furfrou-pharaoh",
+      "color": "normal",
+      "path": "0676/0009",
+      "Idle": false,
+      "Walk": false
+    },
+    {
+      "identifier": "furfrou-pharaoh",
+      "color": "shiny",
+      "path": "0676/0009/0001",
+      "Idle": false,
+      "Walk": false
+    }
+  ],
+  "presets": [
+    {
+      "identifier": "pyroar-male",
+      "number": 668,
+      "sourceFamily": "RHH-follower-32-native",
+      "status": "higher-detail-source-insufficient",
+      "selectionFixStatus": "mixed-source-selection-resolved-by-coherent-preset",
+      "sameViewHigherDetailSource": "not-found",
+      "productionReady": false,
+      "layout": {
+        "crop": [
+          0,
+          0,
+          32,
+          32
+        ],
+        "scale": 1,
+        "footReferenceY": 32,
+        "perFrameAlignment": false,
+        "perMotionScale": false
+      },
+      "files": {
+        "normal_idle": "research/gen5-9-sprites/supplement-gen6-v3-20261012/coherent-follower/pyroar-male/normal_idle.gif",
+        "normal_walk": "research/gen5-9-sprites/supplement-gen6-v3-20261012/coherent-follower/pyroar-male/normal_walk.gif",
+        "shiny_idle": "research/gen5-9-sprites/supplement-gen6-v3-20261012/coherent-follower/pyroar-male/shiny_idle.gif",
+        "shiny_walk": "research/gen5-9-sprites/supplement-gen6-v3-20261012/coherent-follower/pyroar-male/shiny_walk.gif"
+      },
+      "referenceOnly": {
+        "48": {
+          "normal": "research/gen5-9-sprites/supplement-gen6-v3-20261012/idle-reference-only/48/pyroar-male/normal_idle.gif",
+          "shiny": "research/gen5-9-sprites/supplement-gen6-v3-20261012/idle-reference-only/48/pyroar-male/shiny_idle.gif"
+        },
+        "64": {
+          "normal": "research/gen5-9-sprites/supplement-gen6-v3-20261012/idle-reference-only/64/pyroar-male/normal_idle.gif",
+          "shiny": "research/gen5-9-sprites/supplement-gen6-v3-20261012/idle-reference-only/64/pyroar-male/shiny_idle.gif"
+        }
+      },
+      "referenceCannotReplacePresetIdle": true,
+      "referenceDefaultForDetailComparison": "64",
+      "detailCheckpoint": "얼굴/갈기",
+      "sourceFamilyGaitAndViewChanges": "Native follower source front/side pose differences preserved, not artificially scaled away.",
+      "sourceModelTimingMs": {
+        "normal": 1770,
+        "shiny": 1770
+      },
+      "timingMismatchIsUpstream": false,
+      "stats": {
+        "normal_idle": {
+          "canvas": [
+            32,
+            32
+          ],
+          "frames": 1,
+          "durationsMs": [
+            1000
+          ],
+          "loopMs": 1000,
+          "bodyHeightAt50px": [
+            37.5,
+            37.5
+          ],
+          "footRangeAt50px": [
+            45.3125,
+            45.3125
+          ],
+          "croppedPoses": 1
+        },
+        "normal_walk": {
+          "canvas": [
+            32,
+            32
+          ],
+          "frames": 3,
+          "durationsMs": [
+            100,
+            200,
+            100
+          ],
+          "loopMs": 400,
+          "bodyHeightAt50px": [
+            28.125,
+            28.125
+          ],
+          "footRangeAt50px": [
+            48.4375,
+            48.4375
+          ],
+          "croppedPoses": 2
+        },
+        "shiny_idle": {
+          "canvas": [
+            32,
+            32
+          ],
+          "frames": 1,
+          "durationsMs": [
+            1000
+          ],
+          "loopMs": 1000,
+          "bodyHeightAt50px": [
+            37.5,
+            37.5
+          ],
+          "footRangeAt50px": [
+            45.3125,
+            45.3125
+          ],
+          "croppedPoses": 1
+        },
+        "shiny_walk": {
+          "canvas": [
+            32,
+            32
+          ],
+          "frames": 3,
+          "durationsMs": [
+            100,
+            200,
+            100
+          ],
+          "loopMs": 400,
+          "bodyHeightAt50px": [
+            28.125,
+            28.125
+          ],
+          "footRangeAt50px": [
+            48.4375,
+            48.4375
+          ],
+          "croppedPoses": 2
+        }
+      },
+      "transitionChecks": [
+        {
+          "color": "normal",
+          "transition": "idle->walk->idle",
+          "direction": "left",
+          "sourceFamilyConsistent": true,
+          "fixedLayout": true,
+          "motionFramesMatchSource": true,
+          "nativeLeftRequired": false,
+          "paletteApprovalPending": false
+        },
+        {
+          "color": "normal",
+          "transition": "idle->walk->idle",
+          "direction": "right",
+          "sourceFamilyConsistent": true,
+          "fixedLayout": true,
+          "motionFramesMatchSource": true,
+          "nativeLeftRequired": false,
+          "paletteApprovalPending": false
+        },
+        {
+          "color": "shiny",
+          "transition": "idle->walk->idle",
+          "direction": "left",
+          "sourceFamilyConsistent": true,
+          "fixedLayout": true,
+          "motionFramesMatchSource": true,
+          "nativeLeftRequired": false,
+          "paletteApprovalPending": false
+        },
+        {
+          "color": "shiny",
+          "transition": "idle->walk->idle",
+          "direction": "right",
+          "sourceFamilyConsistent": true,
+          "fixedLayout": true,
+          "motionFramesMatchSource": true,
+          "nativeLeftRequired": false,
+          "paletteApprovalPending": false
+        }
+      ]
+    },
+    {
+      "identifier": "aromatisse",
+      "number": 683,
+      "sourceFamily": "RHH-follower-32-native",
+      "status": "higher-detail-source-insufficient",
+      "selectionFixStatus": "mixed-source-selection-resolved-by-coherent-preset",
+      "sameViewHigherDetailSource": "not-found",
+      "productionReady": false,
+      "layout": {
+        "crop": [
+          0,
+          0,
+          32,
+          32
+        ],
+        "scale": 1,
+        "footReferenceY": 32,
+        "perFrameAlignment": false,
+        "perMotionScale": false
+      },
+      "files": {
+        "normal_idle": "research/gen5-9-sprites/supplement-gen6-v3-20261012/coherent-follower/aromatisse/normal_idle.gif",
+        "normal_walk": "research/gen5-9-sprites/supplement-gen6-v3-20261012/coherent-follower/aromatisse/normal_walk.gif",
+        "shiny_idle": "research/gen5-9-sprites/supplement-gen6-v3-20261012/coherent-follower/aromatisse/shiny_idle.gif",
+        "shiny_walk": "research/gen5-9-sprites/supplement-gen6-v3-20261012/coherent-follower/aromatisse/shiny_walk.gif"
+      },
+      "referenceOnly": {
+        "48": {
+          "normal": "research/gen5-9-sprites/supplement-gen6-v3-20261012/idle-reference-only/48/aromatisse/normal_idle.gif",
+          "shiny": "research/gen5-9-sprites/supplement-gen6-v3-20261012/idle-reference-only/48/aromatisse/shiny_idle.gif"
+        },
+        "64": {
+          "normal": "research/gen5-9-sprites/supplement-gen6-v3-20261012/idle-reference-only/64/aromatisse/normal_idle.gif",
+          "shiny": "research/gen5-9-sprites/supplement-gen6-v3-20261012/idle-reference-only/64/aromatisse/shiny_idle.gif"
+        }
+      },
+      "referenceCannotReplacePresetIdle": true,
+      "referenceDefaultForDetailComparison": "64",
+      "detailCheckpoint": "얼굴/깃털",
+      "sourceFamilyGaitAndViewChanges": "Native follower source front/side pose differences preserved, not artificially scaled away.",
+      "sourceModelTimingMs": {
+        "normal": 1770,
+        "shiny": 1770
+      },
+      "timingMismatchIsUpstream": false,
+      "stats": {
+        "normal_idle": {
+          "canvas": [
+            32,
+            32
+          ],
+          "frames": 1,
+          "durationsMs": [
+            1000
+          ],
+          "loopMs": 1000,
+          "bodyHeightAt50px": [
+            35.9375,
+            35.9375
+          ],
+          "footRangeAt50px": [
+            48.4375,
+            48.4375
+          ],
+          "croppedPoses": 1
+        },
+        "normal_walk": {
+          "canvas": [
+            32,
+            32
+          ],
+          "frames": 3,
+          "durationsMs": [
+            100,
+            200,
+            100
+          ],
+          "loopMs": 400,
+          "bodyHeightAt50px": [
+            35.9375,
+            35.9375
+          ],
+          "footRangeAt50px": [
+            46.875,
+            46.875
+          ],
+          "croppedPoses": 2
+        },
+        "shiny_idle": {
+          "canvas": [
+            32,
+            32
+          ],
+          "frames": 1,
+          "durationsMs": [
+            1000
+          ],
+          "loopMs": 1000,
+          "bodyHeightAt50px": [
+            35.9375,
+            35.9375
+          ],
+          "footRangeAt50px": [
+            48.4375,
+            48.4375
+          ],
+          "croppedPoses": 1
+        },
+        "shiny_walk": {
+          "canvas": [
+            32,
+            32
+          ],
+          "frames": 3,
+          "durationsMs": [
+            100,
+            200,
+            100
+          ],
+          "loopMs": 400,
+          "bodyHeightAt50px": [
+            35.9375,
+            35.9375
+          ],
+          "footRangeAt50px": [
+            46.875,
+            46.875
+          ],
+          "croppedPoses": 2
+        }
+      },
+      "transitionChecks": [
+        {
+          "color": "normal",
+          "transition": "idle->walk->idle",
+          "direction": "left",
+          "sourceFamilyConsistent": true,
+          "fixedLayout": true,
+          "motionFramesMatchSource": true,
+          "nativeLeftRequired": false,
+          "paletteApprovalPending": false
+        },
+        {
+          "color": "normal",
+          "transition": "idle->walk->idle",
+          "direction": "right",
+          "sourceFamilyConsistent": true,
+          "fixedLayout": true,
+          "motionFramesMatchSource": true,
+          "nativeLeftRequired": false,
+          "paletteApprovalPending": false
+        },
+        {
+          "color": "shiny",
+          "transition": "idle->walk->idle",
+          "direction": "left",
+          "sourceFamilyConsistent": true,
+          "fixedLayout": true,
+          "motionFramesMatchSource": true,
+          "nativeLeftRequired": false,
+          "paletteApprovalPending": false
+        },
+        {
+          "color": "shiny",
+          "transition": "idle->walk->idle",
+          "direction": "right",
+          "sourceFamilyConsistent": true,
+          "fixedLayout": true,
+          "motionFramesMatchSource": true,
+          "nativeLeftRequired": false,
+          "paletteApprovalPending": false
+        }
+      ]
+    },
+    {
+      "identifier": "furfrou-heart",
+      "number": 676,
+      "sourceFamily": "RHH-follower-32-native",
+      "status": "higher-detail-source-insufficient",
+      "selectionFixStatus": "mixed-source-selection-resolved-by-coherent-preset",
+      "sameViewHigherDetailSource": "not-found",
+      "productionReady": false,
+      "layout": {
+        "crop": [
+          0,
+          0,
+          32,
+          32
+        ],
+        "scale": 1,
+        "footReferenceY": 32,
+        "perFrameAlignment": false,
+        "perMotionScale": false
+      },
+      "files": {
+        "normal_idle": "research/gen5-9-sprites/supplement-gen6-v3-20261012/coherent-follower/furfrou-heart/normal_idle.gif",
+        "normal_walk": "research/gen5-9-sprites/supplement-gen6-v3-20261012/coherent-follower/furfrou-heart/normal_walk.gif",
+        "shiny_idle": "research/gen5-9-sprites/supplement-gen6-v3-20261012/coherent-follower/furfrou-heart/shiny_idle.gif",
+        "shiny_walk": "research/gen5-9-sprites/supplement-gen6-v3-20261012/coherent-follower/furfrou-heart/shiny_walk.gif"
+      },
+      "referenceOnly": {
+        "48": {
+          "normal": "research/gen5-9-sprites/supplement-gen6-v3-20261012/idle-reference-only/48/furfrou-heart/normal_idle.gif",
+          "shiny": "research/gen5-9-sprites/supplement-gen6-v3-20261012/idle-reference-only/48/furfrou-heart/shiny_idle.gif"
+        },
+        "64": {
+          "normal": "research/gen5-9-sprites/supplement-gen6-v3-20261012/idle-reference-only/64/furfrou-heart/normal_idle.gif",
+          "shiny": "research/gen5-9-sprites/supplement-gen6-v3-20261012/idle-reference-only/64/furfrou-heart/shiny_idle.gif"
+        }
+      },
+      "referenceCannotReplacePresetIdle": true,
+      "referenceDefaultForDetailComparison": "64",
+      "detailCheckpoint": "머리선",
+      "sourceFamilyGaitAndViewChanges": "Native follower source front/side pose differences preserved, not artificially scaled away.",
+      "sourceModelTimingMs": {
+        "normal": 1200,
+        "shiny": 1200
+      },
+      "timingMismatchIsUpstream": false,
+      "stats": {
+        "normal_idle": {
+          "canvas": [
+            32,
+            32
+          ],
+          "frames": 1,
+          "durationsMs": [
+            1000
+          ],
+          "loopMs": 1000,
+          "bodyHeightAt50px": [
+            39.0625,
+            39.0625
+          ],
+          "footRangeAt50px": [
+            48.4375,
+            48.4375
+          ],
+          "croppedPoses": 1
+        },
+        "normal_walk": {
+          "canvas": [
+            32,
+            32
+          ],
+          "frames": 3,
+          "durationsMs": [
+            100,
+            200,
+            100
+          ],
+          "loopMs": 400,
+          "bodyHeightAt50px": [
+            35.9375,
+            35.9375
+          ],
+          "footRangeAt50px": [
+            46.875,
+            46.875
+          ],
+          "croppedPoses": 2
+        },
+        "shiny_idle": {
+          "canvas": [
+            32,
+            32
+          ],
+          "frames": 1,
+          "durationsMs": [
+            1000
+          ],
+          "loopMs": 1000,
+          "bodyHeightAt50px": [
+            39.0625,
+            39.0625
+          ],
+          "footRangeAt50px": [
+            48.4375,
+            48.4375
+          ],
+          "croppedPoses": 1
+        },
+        "shiny_walk": {
+          "canvas": [
+            32,
+            32
+          ],
+          "frames": 3,
+          "durationsMs": [
+            100,
+            200,
+            100
+          ],
+          "loopMs": 400,
+          "bodyHeightAt50px": [
+            35.9375,
+            35.9375
+          ],
+          "footRangeAt50px": [
+            46.875,
+            46.875
+          ],
+          "croppedPoses": 2
+        }
+      },
+      "transitionChecks": [
+        {
+          "color": "normal",
+          "transition": "idle->walk->idle",
+          "direction": "left",
+          "sourceFamilyConsistent": true,
+          "fixedLayout": true,
+          "motionFramesMatchSource": true,
+          "nativeLeftRequired": false,
+          "paletteApprovalPending": false
+        },
+        {
+          "color": "normal",
+          "transition": "idle->walk->idle",
+          "direction": "right",
+          "sourceFamilyConsistent": true,
+          "fixedLayout": true,
+          "motionFramesMatchSource": true,
+          "nativeLeftRequired": false,
+          "paletteApprovalPending": false
+        },
+        {
+          "color": "shiny",
+          "transition": "idle->walk->idle",
+          "direction": "left",
+          "sourceFamilyConsistent": true,
+          "fixedLayout": true,
+          "motionFramesMatchSource": true,
+          "nativeLeftRequired": false,
+          "paletteApprovalPending": false
+        },
+        {
+          "color": "shiny",
+          "transition": "idle->walk->idle",
+          "direction": "right",
+          "sourceFamilyConsistent": true,
+          "fixedLayout": true,
+          "motionFramesMatchSource": true,
+          "nativeLeftRequired": false,
+          "paletteApprovalPending": false
+        }
+      ]
+    },
+    {
+      "identifier": "furfrou-star",
+      "number": 676,
+      "sourceFamily": "RHH-follower-32-native",
+      "status": "higher-detail-source-insufficient",
+      "selectionFixStatus": "mixed-source-selection-resolved-by-coherent-preset",
+      "sameViewHigherDetailSource": "not-found",
+      "productionReady": false,
+      "layout": {
+        "crop": [
+          0,
+          0,
+          32,
+          32
+        ],
+        "scale": 1,
+        "footReferenceY": 32,
+        "perFrameAlignment": false,
+        "perMotionScale": false
+      },
+      "files": {
+        "normal_idle": "research/gen5-9-sprites/supplement-gen6-v3-20261012/coherent-follower/furfrou-star/normal_idle.gif",
+        "normal_walk": "research/gen5-9-sprites/supplement-gen6-v3-20261012/coherent-follower/furfrou-star/normal_walk.gif",
+        "shiny_idle": "research/gen5-9-sprites/supplement-gen6-v3-20261012/coherent-follower/furfrou-star/shiny_idle.gif",
+        "shiny_walk": "research/gen5-9-sprites/supplement-gen6-v3-20261012/coherent-follower/furfrou-star/shiny_walk.gif"
+      },
+      "referenceOnly": {
+        "48": {
+          "normal": "research/gen5-9-sprites/supplement-gen6-v3-20261012/idle-reference-only/48/furfrou-star/normal_idle.gif",
+          "shiny": "research/gen5-9-sprites/supplement-gen6-v3-20261012/idle-reference-only/48/furfrou-star/shiny_idle.gif"
+        },
+        "64": {
+          "normal": "research/gen5-9-sprites/supplement-gen6-v3-20261012/idle-reference-only/64/furfrou-star/normal_idle.gif",
+          "shiny": "research/gen5-9-sprites/supplement-gen6-v3-20261012/idle-reference-only/64/furfrou-star/shiny_idle.gif"
+        }
+      },
+      "referenceCannotReplacePresetIdle": true,
+      "referenceDefaultForDetailComparison": "64",
+      "detailCheckpoint": "꼬리 끝",
+      "sourceFamilyGaitAndViewChanges": "Native follower source front/side pose differences preserved, not artificially scaled away.",
+      "sourceModelTimingMs": {
+        "normal": 1200,
+        "shiny": 1200
+      },
+      "timingMismatchIsUpstream": false,
+      "stats": {
+        "normal_idle": {
+          "canvas": [
+            32,
+            32
+          ],
+          "frames": 1,
+          "durationsMs": [
+            1000
+          ],
+          "loopMs": 1000,
+          "bodyHeightAt50px": [
+            39.0625,
+            39.0625
+          ],
+          "footRangeAt50px": [
+            48.4375,
+            48.4375
+          ],
+          "croppedPoses": 1
+        },
+        "normal_walk": {
+          "canvas": [
+            32,
+            32
+          ],
+          "frames": 3,
+          "durationsMs": [
+            100,
+            200,
+            100
+          ],
+          "loopMs": 400,
+          "bodyHeightAt50px": [
+            35.9375,
+            35.9375
+          ],
+          "footRangeAt50px": [
+            46.875,
+            46.875
+          ],
+          "croppedPoses": 2
+        },
+        "shiny_idle": {
+          "canvas": [
+            32,
+            32
+          ],
+          "frames": 1,
+          "durationsMs": [
+            1000
+          ],
+          "loopMs": 1000,
+          "bodyHeightAt50px": [
+            39.0625,
+            39.0625
+          ],
+          "footRangeAt50px": [
+            48.4375,
+            48.4375
+          ],
+          "croppedPoses": 1
+        },
+        "shiny_walk": {
+          "canvas": [
+            32,
+            32
+          ],
+          "frames": 3,
+          "durationsMs": [
+            100,
+            200,
+            100
+          ],
+          "loopMs": 400,
+          "bodyHeightAt50px": [
+            35.9375,
+            35.9375
+          ],
+          "footRangeAt50px": [
+            46.875,
+            46.875
+          ],
+          "croppedPoses": 2
+        }
+      },
+      "transitionChecks": [
+        {
+          "color": "normal",
+          "transition": "idle->walk->idle",
+          "direction": "left",
+          "sourceFamilyConsistent": true,
+          "fixedLayout": true,
+          "motionFramesMatchSource": true,
+          "nativeLeftRequired": false,
+          "paletteApprovalPending": false
+        },
+        {
+          "color": "normal",
+          "transition": "idle->walk->idle",
+          "direction": "right",
+          "sourceFamilyConsistent": true,
+          "fixedLayout": true,
+          "motionFramesMatchSource": true,
+          "nativeLeftRequired": false,
+          "paletteApprovalPending": false
+        },
+        {
+          "color": "shiny",
+          "transition": "idle->walk->idle",
+          "direction": "left",
+          "sourceFamilyConsistent": true,
+          "fixedLayout": true,
+          "motionFramesMatchSource": true,
+          "nativeLeftRequired": false,
+          "paletteApprovalPending": false
+        },
+        {
+          "color": "shiny",
+          "transition": "idle->walk->idle",
+          "direction": "right",
+          "sourceFamilyConsistent": true,
+          "fixedLayout": true,
+          "motionFramesMatchSource": true,
+          "nativeLeftRequired": false,
+          "paletteApprovalPending": false
+        }
+      ]
+    },
+    {
+      "identifier": "furfrou-diamond",
+      "number": 676,
+      "sourceFamily": "RHH-follower-32-native",
+      "status": "higher-detail-source-insufficient",
+      "selectionFixStatus": "mixed-source-selection-resolved-by-coherent-preset",
+      "sameViewHigherDetailSource": "not-found",
+      "productionReady": false,
+      "layout": {
+        "crop": [
+          0,
+          0,
+          32,
+          32
+        ],
+        "scale": 1,
+        "footReferenceY": 32,
+        "perFrameAlignment": false,
+        "perMotionScale": false
+      },
+      "files": {
+        "normal_idle": "research/gen5-9-sprites/supplement-gen6-v3-20261012/coherent-follower/furfrou-diamond/normal_idle.gif",
+        "normal_walk": "research/gen5-9-sprites/supplement-gen6-v3-20261012/coherent-follower/furfrou-diamond/normal_walk.gif",
+        "shiny_idle": "research/gen5-9-sprites/supplement-gen6-v3-20261012/coherent-follower/furfrou-diamond/shiny_idle.gif",
+        "shiny_walk": "research/gen5-9-sprites/supplement-gen6-v3-20261012/coherent-follower/furfrou-diamond/shiny_walk.gif"
+      },
+      "referenceOnly": {
+        "48": {
+          "normal": "research/gen5-9-sprites/supplement-gen6-v3-20261012/idle-reference-only/48/furfrou-diamond/normal_idle.gif",
+          "shiny": "research/gen5-9-sprites/supplement-gen6-v3-20261012/idle-reference-only/48/furfrou-diamond/shiny_idle.gif"
+        },
+        "64": {
+          "normal": "research/gen5-9-sprites/supplement-gen6-v3-20261012/idle-reference-only/64/furfrou-diamond/normal_idle.gif",
+          "shiny": "research/gen5-9-sprites/supplement-gen6-v3-20261012/idle-reference-only/64/furfrou-diamond/shiny_idle.gif"
+        }
+      },
+      "referenceCannotReplacePresetIdle": true,
+      "referenceDefaultForDetailComparison": "64",
+      "detailCheckpoint": "장식",
+      "sourceFamilyGaitAndViewChanges": "Native follower source front/side pose differences preserved, not artificially scaled away.",
+      "sourceModelTimingMs": {
+        "normal": 1200,
+        "shiny": 1200
+      },
+      "timingMismatchIsUpstream": false,
+      "stats": {
+        "normal_idle": {
+          "canvas": [
+            32,
+            32
+          ],
+          "frames": 1,
+          "durationsMs": [
+            1000
+          ],
+          "loopMs": 1000,
+          "bodyHeightAt50px": [
+            39.0625,
+            39.0625
+          ],
+          "footRangeAt50px": [
+            48.4375,
+            48.4375
+          ],
+          "croppedPoses": 1
+        },
+        "normal_walk": {
+          "canvas": [
+            32,
+            32
+          ],
+          "frames": 3,
+          "durationsMs": [
+            100,
+            200,
+            100
+          ],
+          "loopMs": 400,
+          "bodyHeightAt50px": [
+            34.375,
+            34.375
+          ],
+          "footRangeAt50px": [
+            46.875,
+            46.875
+          ],
+          "croppedPoses": 2
+        },
+        "shiny_idle": {
+          "canvas": [
+            32,
+            32
+          ],
+          "frames": 1,
+          "durationsMs": [
+            1000
+          ],
+          "loopMs": 1000,
+          "bodyHeightAt50px": [
+            39.0625,
+            39.0625
+          ],
+          "footRangeAt50px": [
+            48.4375,
+            48.4375
+          ],
+          "croppedPoses": 1
+        },
+        "shiny_walk": {
+          "canvas": [
+            32,
+            32
+          ],
+          "frames": 3,
+          "durationsMs": [
+            100,
+            200,
+            100
+          ],
+          "loopMs": 400,
+          "bodyHeightAt50px": [
+            34.375,
+            34.375
+          ],
+          "footRangeAt50px": [
+            46.875,
+            46.875
+          ],
+          "croppedPoses": 2
+        }
+      },
+      "transitionChecks": [
+        {
+          "color": "normal",
+          "transition": "idle->walk->idle",
+          "direction": "left",
+          "sourceFamilyConsistent": true,
+          "fixedLayout": true,
+          "motionFramesMatchSource": true,
+          "nativeLeftRequired": false,
+          "paletteApprovalPending": false
+        },
+        {
+          "color": "normal",
+          "transition": "idle->walk->idle",
+          "direction": "right",
+          "sourceFamilyConsistent": true,
+          "fixedLayout": true,
+          "motionFramesMatchSource": true,
+          "nativeLeftRequired": false,
+          "paletteApprovalPending": false
+        },
+        {
+          "color": "shiny",
+          "transition": "idle->walk->idle",
+          "direction": "left",
+          "sourceFamilyConsistent": true,
+          "fixedLayout": true,
+          "motionFramesMatchSource": true,
+          "nativeLeftRequired": false,
+          "paletteApprovalPending": false
+        },
+        {
+          "color": "shiny",
+          "transition": "idle->walk->idle",
+          "direction": "right",
+          "sourceFamilyConsistent": true,
+          "fixedLayout": true,
+          "motionFramesMatchSource": true,
+          "nativeLeftRequired": false,
+          "paletteApprovalPending": false
+        }
+      ]
+    },
+    {
+      "identifier": "furfrou-debutante",
+      "number": 676,
+      "sourceFamily": "RHH-follower-32-native",
+      "status": "palette-approval-hold",
+      "selectionFixStatus": "mixed-source-selection-resolved-by-coherent-preset",
+      "sameViewHigherDetailSource": "not-found",
+      "productionReady": false,
+      "layout": {
+        "crop": [
+          0,
+          0,
+          32,
+          32
+        ],
+        "scale": 1,
+        "footReferenceY": 32,
+        "perFrameAlignment": false,
+        "perMotionScale": false
+      },
+      "files": {
+        "normal_idle": "research/gen5-9-sprites/supplement-gen6-v3-20261012/coherent-follower/furfrou-debutante/normal_idle.gif",
+        "normal_walk": "research/gen5-9-sprites/supplement-gen6-v3-20261012/coherent-follower/furfrou-debutante/normal_walk.gif",
+        "normal_walk_left": "research/gen5-9-sprites/supplement-gen6-v3-20261012/coherent-follower/furfrou-debutante/normal_walk_left.gif",
+        "shiny_idle": "research/gen5-9-sprites/supplement-gen6-v3-20261012/coherent-follower/furfrou-debutante/shiny_idle.gif",
+        "shiny_walk": "research/gen5-9-sprites/supplement-gen6-v3-20261012/coherent-follower/furfrou-debutante/shiny_walk.gif",
+        "shiny_walk_left": "research/gen5-9-sprites/supplement-gen6-v3-20261012/coherent-follower/furfrou-debutante/shiny_walk_left.gif"
+      },
+      "referenceOnly": {
+        "48": {
+          "normal": "research/gen5-9-sprites/supplement-gen6-v3-20261012/idle-reference-only/48/furfrou-debutante/normal_idle.gif",
+          "shiny": "research/gen5-9-sprites/supplement-gen6-v3-20261012/idle-reference-only/48/furfrou-debutante/shiny_idle.gif"
+        },
+        "64": {
+          "normal": "research/gen5-9-sprites/supplement-gen6-v3-20261012/idle-reference-only/64/furfrou-debutante/normal_idle.gif",
+          "shiny": "research/gen5-9-sprites/supplement-gen6-v3-20261012/idle-reference-only/64/furfrou-debutante/shiny_idle.gif"
+        }
+      },
+      "referenceCannotReplacePresetIdle": true,
+      "referenceDefaultForDetailComparison": "64",
+      "detailCheckpoint": "모자/얼굴",
+      "sourceFamilyGaitAndViewChanges": "Native follower source front/side pose differences preserved, not artificially scaled away.",
+      "sourceModelTimingMs": {
+        "normal": 1050,
+        "shiny": 1050
+      },
+      "timingMismatchIsUpstream": false,
+      "stats": {
+        "normal_idle": {
+          "canvas": [
+            32,
+            32
+          ],
+          "frames": 1,
+          "durationsMs": [
+            1000
+          ],
+          "loopMs": 1000,
+          "bodyHeightAt50px": [
+            35.9375,
+            35.9375
+          ],
+          "footRangeAt50px": [
+            48.4375,
+            48.4375
+          ],
+          "croppedPoses": 1
+        },
+        "normal_walk": {
+          "canvas": [
+            32,
+            32
+          ],
+          "frames": 3,
+          "durationsMs": [
+            100,
+            200,
+            100
+          ],
+          "loopMs": 400,
+          "bodyHeightAt50px": [
+            34.375,
+            34.375
+          ],
+          "footRangeAt50px": [
+            46.875,
+            46.875
+          ],
+          "croppedPoses": 2
+        },
+        "normal_walk_left": {
+          "canvas": [
+            32,
+            32
+          ],
+          "frames": 3,
+          "durationsMs": [
+            100,
+            200,
+            100
+          ],
+          "loopMs": 400,
+          "bodyHeightAt50px": [
+            32.8125,
+            32.8125
+          ],
+          "footRangeAt50px": [
+            46.875,
+            46.875
+          ],
+          "croppedPoses": 2
+        },
+        "shiny_idle": {
+          "canvas": [
+            32,
+            32
+          ],
+          "frames": 1,
+          "durationsMs": [
+            1000
+          ],
+          "loopMs": 1000,
+          "bodyHeightAt50px": [
+            35.9375,
+            35.9375
+          ],
+          "footRangeAt50px": [
+            48.4375,
+            48.4375
+          ],
+          "croppedPoses": 1
+        },
+        "shiny_walk": {
+          "canvas": [
+            32,
+            32
+          ],
+          "frames": 3,
+          "durationsMs": [
+            100,
+            200,
+            100
+          ],
+          "loopMs": 400,
+          "bodyHeightAt50px": [
+            34.375,
+            34.375
+          ],
+          "footRangeAt50px": [
+            46.875,
+            46.875
+          ],
+          "croppedPoses": 2
+        },
+        "shiny_walk_left": {
+          "canvas": [
+            32,
+            32
+          ],
+          "frames": 3,
+          "durationsMs": [
+            100,
+            200,
+            100
+          ],
+          "loopMs": 400,
+          "bodyHeightAt50px": [
+            32.8125,
+            32.8125
+          ],
+          "footRangeAt50px": [
+            46.875,
+            46.875
+          ],
+          "croppedPoses": 2
+        }
+      },
+      "transitionChecks": [
+        {
+          "color": "normal",
+          "transition": "idle->walk->idle",
+          "direction": "left",
+          "sourceFamilyConsistent": true,
+          "fixedLayout": true,
+          "motionFramesMatchSource": true,
+          "nativeLeftRequired": true,
+          "paletteApprovalPending": false
+        },
+        {
+          "color": "normal",
+          "transition": "idle->walk->idle",
+          "direction": "right",
+          "sourceFamilyConsistent": true,
+          "fixedLayout": true,
+          "motionFramesMatchSource": true,
+          "nativeLeftRequired": true,
+          "paletteApprovalPending": false
+        },
+        {
+          "color": "shiny",
+          "transition": "idle->walk->idle",
+          "direction": "left",
+          "sourceFamilyConsistent": true,
+          "fixedLayout": true,
+          "motionFramesMatchSource": true,
+          "nativeLeftRequired": true,
+          "paletteApprovalPending": true
+        },
+        {
+          "color": "shiny",
+          "transition": "idle->walk->idle",
+          "direction": "right",
+          "sourceFamilyConsistent": true,
+          "fixedLayout": true,
+          "motionFramesMatchSource": true,
+          "nativeLeftRequired": true,
+          "paletteApprovalPending": true
+        }
+      ]
+    },
+    {
+      "identifier": "furfrou-matron",
+      "number": 676,
+      "sourceFamily": "RHH-follower-32-native",
+      "status": "higher-detail-source-insufficient",
+      "selectionFixStatus": "mixed-source-selection-resolved-by-coherent-preset",
+      "sameViewHigherDetailSource": "not-found",
+      "productionReady": false,
+      "layout": {
+        "crop": [
+          0,
+          0,
+          32,
+          32
+        ],
+        "scale": 1,
+        "footReferenceY": 32,
+        "perFrameAlignment": false,
+        "perMotionScale": false
+      },
+      "files": {
+        "normal_idle": "research/gen5-9-sprites/supplement-gen6-v3-20261012/coherent-follower/furfrou-matron/normal_idle.gif",
+        "normal_walk": "research/gen5-9-sprites/supplement-gen6-v3-20261012/coherent-follower/furfrou-matron/normal_walk.gif",
+        "shiny_idle": "research/gen5-9-sprites/supplement-gen6-v3-20261012/coherent-follower/furfrou-matron/shiny_idle.gif",
+        "shiny_walk": "research/gen5-9-sprites/supplement-gen6-v3-20261012/coherent-follower/furfrou-matron/shiny_walk.gif"
+      },
+      "referenceOnly": {
+        "48": {
+          "normal": "research/gen5-9-sprites/supplement-gen6-v3-20261012/idle-reference-only/48/furfrou-matron/normal_idle.gif",
+          "shiny": "research/gen5-9-sprites/supplement-gen6-v3-20261012/idle-reference-only/48/furfrou-matron/shiny_idle.gif"
+        },
+        "64": {
+          "normal": "research/gen5-9-sprites/supplement-gen6-v3-20261012/idle-reference-only/64/furfrou-matron/normal_idle.gif",
+          "shiny": "research/gen5-9-sprites/supplement-gen6-v3-20261012/idle-reference-only/64/furfrou-matron/shiny_idle.gif"
+        }
+      },
+      "referenceCannotReplacePresetIdle": true,
+      "referenceDefaultForDetailComparison": "64",
+      "detailCheckpoint": "모자",
+      "sourceFamilyGaitAndViewChanges": "Native follower source front/side pose differences preserved, not artificially scaled away.",
+      "sourceModelTimingMs": {
+        "normal": 1200,
+        "shiny": 1200
+      },
+      "timingMismatchIsUpstream": false,
+      "stats": {
+        "normal_idle": {
+          "canvas": [
+            32,
+            32
+          ],
+          "frames": 1,
+          "durationsMs": [
+            1000
+          ],
+          "loopMs": 1000,
+          "bodyHeightAt50px": [
+            35.9375,
+            35.9375
+          ],
+          "footRangeAt50px": [
+            48.4375,
+            48.4375
+          ],
+          "croppedPoses": 1
+        },
+        "normal_walk": {
+          "canvas": [
+            32,
+            32
+          ],
+          "frames": 3,
+          "durationsMs": [
+            100,
+            200,
+            100
+          ],
+          "loopMs": 400,
+          "bodyHeightAt50px": [
+            37.5,
+            37.5
+          ],
+          "footRangeAt50px": [
+            46.875,
+            46.875
+          ],
+          "croppedPoses": 2
+        },
+        "shiny_idle": {
+          "canvas": [
+            32,
+            32
+          ],
+          "frames": 1,
+          "durationsMs": [
+            1000
+          ],
+          "loopMs": 1000,
+          "bodyHeightAt50px": [
+            35.9375,
+            35.9375
+          ],
+          "footRangeAt50px": [
+            48.4375,
+            48.4375
+          ],
+          "croppedPoses": 1
+        },
+        "shiny_walk": {
+          "canvas": [
+            32,
+            32
+          ],
+          "frames": 3,
+          "durationsMs": [
+            100,
+            200,
+            100
+          ],
+          "loopMs": 400,
+          "bodyHeightAt50px": [
+            37.5,
+            37.5
+          ],
+          "footRangeAt50px": [
+            46.875,
+            46.875
+          ],
+          "croppedPoses": 2
+        }
+      },
+      "transitionChecks": [
+        {
+          "color": "normal",
+          "transition": "idle->walk->idle",
+          "direction": "left",
+          "sourceFamilyConsistent": true,
+          "fixedLayout": true,
+          "motionFramesMatchSource": true,
+          "nativeLeftRequired": false,
+          "paletteApprovalPending": false
+        },
+        {
+          "color": "normal",
+          "transition": "idle->walk->idle",
+          "direction": "right",
+          "sourceFamilyConsistent": true,
+          "fixedLayout": true,
+          "motionFramesMatchSource": true,
+          "nativeLeftRequired": false,
+          "paletteApprovalPending": false
+        },
+        {
+          "color": "shiny",
+          "transition": "idle->walk->idle",
+          "direction": "left",
+          "sourceFamilyConsistent": true,
+          "fixedLayout": true,
+          "motionFramesMatchSource": true,
+          "nativeLeftRequired": false,
+          "paletteApprovalPending": false
+        },
+        {
+          "color": "shiny",
+          "transition": "idle->walk->idle",
+          "direction": "right",
+          "sourceFamilyConsistent": true,
+          "fixedLayout": true,
+          "motionFramesMatchSource": true,
+          "nativeLeftRequired": false,
+          "paletteApprovalPending": false
+        }
+      ]
+    },
+    {
+      "identifier": "furfrou-dandy",
+      "number": 676,
+      "sourceFamily": "RHH-follower-32-native",
+      "status": "higher-detail-source-insufficient",
+      "selectionFixStatus": "mixed-source-selection-resolved-by-coherent-preset",
+      "sameViewHigherDetailSource": "not-found",
+      "productionReady": false,
+      "layout": {
+        "crop": [
+          0,
+          0,
+          32,
+          32
+        ],
+        "scale": 1,
+        "footReferenceY": 32,
+        "perFrameAlignment": false,
+        "perMotionScale": false
+      },
+      "files": {
+        "normal_idle": "research/gen5-9-sprites/supplement-gen6-v3-20261012/coherent-follower/furfrou-dandy/normal_idle.gif",
+        "normal_walk": "research/gen5-9-sprites/supplement-gen6-v3-20261012/coherent-follower/furfrou-dandy/normal_walk.gif",
+        "shiny_idle": "research/gen5-9-sprites/supplement-gen6-v3-20261012/coherent-follower/furfrou-dandy/shiny_idle.gif",
+        "shiny_walk": "research/gen5-9-sprites/supplement-gen6-v3-20261012/coherent-follower/furfrou-dandy/shiny_walk.gif"
+      },
+      "referenceOnly": {
+        "48": {
+          "normal": "research/gen5-9-sprites/supplement-gen6-v3-20261012/idle-reference-only/48/furfrou-dandy/normal_idle.gif",
+          "shiny": "research/gen5-9-sprites/supplement-gen6-v3-20261012/idle-reference-only/48/furfrou-dandy/shiny_idle.gif"
+        },
+        "64": {
+          "normal": "research/gen5-9-sprites/supplement-gen6-v3-20261012/idle-reference-only/64/furfrou-dandy/normal_idle.gif",
+          "shiny": "research/gen5-9-sprites/supplement-gen6-v3-20261012/idle-reference-only/64/furfrou-dandy/shiny_idle.gif"
+        }
+      },
+      "referenceCannotReplacePresetIdle": true,
+      "referenceDefaultForDetailComparison": "64",
+      "detailCheckpoint": "챙/눈",
+      "sourceFamilyGaitAndViewChanges": "Native follower source front/side pose differences preserved, not artificially scaled away.",
+      "sourceModelTimingMs": {
+        "normal": 1050,
+        "shiny": 1050
+      },
+      "timingMismatchIsUpstream": false,
+      "stats": {
+        "normal_idle": {
+          "canvas": [
+            32,
+            32
+          ],
+          "frames": 1,
+          "durationsMs": [
+            1000
+          ],
+          "loopMs": 1000,
+          "bodyHeightAt50px": [
+            39.0625,
+            39.0625
+          ],
+          "footRangeAt50px": [
+            48.4375,
+            48.4375
+          ],
+          "croppedPoses": 1
+        },
+        "normal_walk": {
+          "canvas": [
+            32,
+            32
+          ],
+          "frames": 3,
+          "durationsMs": [
+            100,
+            200,
+            100
+          ],
+          "loopMs": 400,
+          "bodyHeightAt50px": [
+            35.9375,
+            35.9375
+          ],
+          "footRangeAt50px": [
+            46.875,
+            46.875
+          ],
+          "croppedPoses": 2
+        },
+        "shiny_idle": {
+          "canvas": [
+            32,
+            32
+          ],
+          "frames": 1,
+          "durationsMs": [
+            1000
+          ],
+          "loopMs": 1000,
+          "bodyHeightAt50px": [
+            39.0625,
+            39.0625
+          ],
+          "footRangeAt50px": [
+            48.4375,
+            48.4375
+          ],
+          "croppedPoses": 1
+        },
+        "shiny_walk": {
+          "canvas": [
+            32,
+            32
+          ],
+          "frames": 3,
+          "durationsMs": [
+            100,
+            200,
+            100
+          ],
+          "loopMs": 400,
+          "bodyHeightAt50px": [
+            35.9375,
+            35.9375
+          ],
+          "footRangeAt50px": [
+            46.875,
+            46.875
+          ],
+          "croppedPoses": 2
+        }
+      },
+      "transitionChecks": [
+        {
+          "color": "normal",
+          "transition": "idle->walk->idle",
+          "direction": "left",
+          "sourceFamilyConsistent": true,
+          "fixedLayout": true,
+          "motionFramesMatchSource": true,
+          "nativeLeftRequired": false,
+          "paletteApprovalPending": false
+        },
+        {
+          "color": "normal",
+          "transition": "idle->walk->idle",
+          "direction": "right",
+          "sourceFamilyConsistent": true,
+          "fixedLayout": true,
+          "motionFramesMatchSource": true,
+          "nativeLeftRequired": false,
+          "paletteApprovalPending": false
+        },
+        {
+          "color": "shiny",
+          "transition": "idle->walk->idle",
+          "direction": "left",
+          "sourceFamilyConsistent": true,
+          "fixedLayout": true,
+          "motionFramesMatchSource": true,
+          "nativeLeftRequired": false,
+          "paletteApprovalPending": false
+        },
+        {
+          "color": "shiny",
+          "transition": "idle->walk->idle",
+          "direction": "right",
+          "sourceFamilyConsistent": true,
+          "fixedLayout": true,
+          "motionFramesMatchSource": true,
+          "nativeLeftRequired": false,
+          "paletteApprovalPending": false
+        }
+      ]
+    },
+    {
+      "identifier": "furfrou-la-reine",
+      "number": 676,
+      "sourceFamily": "RHH-follower-32-native",
+      "status": "higher-detail-source-insufficient",
+      "selectionFixStatus": "mixed-source-selection-resolved-by-coherent-preset",
+      "sameViewHigherDetailSource": "not-found",
+      "productionReady": false,
+      "layout": {
+        "crop": [
+          0,
+          0,
+          32,
+          32
+        ],
+        "scale": 1,
+        "footReferenceY": 32,
+        "perFrameAlignment": false,
+        "perMotionScale": false
+      },
+      "files": {
+        "normal_idle": "research/gen5-9-sprites/supplement-gen6-v3-20261012/coherent-follower/furfrou-la-reine/normal_idle.gif",
+        "normal_walk": "research/gen5-9-sprites/supplement-gen6-v3-20261012/coherent-follower/furfrou-la-reine/normal_walk.gif",
+        "shiny_idle": "research/gen5-9-sprites/supplement-gen6-v3-20261012/coherent-follower/furfrou-la-reine/shiny_idle.gif",
+        "shiny_walk": "research/gen5-9-sprites/supplement-gen6-v3-20261012/coherent-follower/furfrou-la-reine/shiny_walk.gif"
+      },
+      "referenceOnly": {
+        "48": {
+          "normal": "research/gen5-9-sprites/supplement-gen6-v3-20261012/idle-reference-only/48/furfrou-la-reine/normal_idle.gif",
+          "shiny": "research/gen5-9-sprites/supplement-gen6-v3-20261012/idle-reference-only/48/furfrou-la-reine/shiny_idle.gif"
+        },
+        "64": {
+          "normal": "research/gen5-9-sprites/supplement-gen6-v3-20261012/idle-reference-only/64/furfrou-la-reine/normal_idle.gif",
+          "shiny": "research/gen5-9-sprites/supplement-gen6-v3-20261012/idle-reference-only/64/furfrou-la-reine/shiny_idle.gif"
+        }
+      },
+      "referenceCannotReplacePresetIdle": true,
+      "referenceDefaultForDetailComparison": "64",
+      "detailCheckpoint": "파란 장식",
+      "sourceFamilyGaitAndViewChanges": "Native follower source front/side pose differences preserved, not artificially scaled away.",
+      "sourceModelTimingMs": {
+        "normal": 1110,
+        "shiny": 1200
+      },
+      "timingMismatchIsUpstream": true,
+      "stats": {
+        "normal_idle": {
+          "canvas": [
+            32,
+            32
+          ],
+          "frames": 1,
+          "durationsMs": [
+            1000
+          ],
+          "loopMs": 1000,
+          "bodyHeightAt50px": [
+            39.0625,
+            39.0625
+          ],
+          "footRangeAt50px": [
+            48.4375,
+            48.4375
+          ],
+          "croppedPoses": 1
+        },
+        "normal_walk": {
+          "canvas": [
+            32,
+            32
+          ],
+          "frames": 3,
+          "durationsMs": [
+            100,
+            200,
+            100
+          ],
+          "loopMs": 400,
+          "bodyHeightAt50px": [
+            34.375,
+            34.375
+          ],
+          "footRangeAt50px": [
+            46.875,
+            46.875
+          ],
+          "croppedPoses": 2
+        },
+        "shiny_idle": {
+          "canvas": [
+            32,
+            32
+          ],
+          "frames": 1,
+          "durationsMs": [
+            1000
+          ],
+          "loopMs": 1000,
+          "bodyHeightAt50px": [
+            39.0625,
+            39.0625
+          ],
+          "footRangeAt50px": [
+            48.4375,
+            48.4375
+          ],
+          "croppedPoses": 1
+        },
+        "shiny_walk": {
+          "canvas": [
+            32,
+            32
+          ],
+          "frames": 3,
+          "durationsMs": [
+            100,
+            200,
+            100
+          ],
+          "loopMs": 400,
+          "bodyHeightAt50px": [
+            34.375,
+            34.375
+          ],
+          "footRangeAt50px": [
+            46.875,
+            46.875
+          ],
+          "croppedPoses": 2
+        }
+      },
+      "transitionChecks": [
+        {
+          "color": "normal",
+          "transition": "idle->walk->idle",
+          "direction": "left",
+          "sourceFamilyConsistent": true,
+          "fixedLayout": true,
+          "motionFramesMatchSource": true,
+          "nativeLeftRequired": false,
+          "paletteApprovalPending": false
+        },
+        {
+          "color": "normal",
+          "transition": "idle->walk->idle",
+          "direction": "right",
+          "sourceFamilyConsistent": true,
+          "fixedLayout": true,
+          "motionFramesMatchSource": true,
+          "nativeLeftRequired": false,
+          "paletteApprovalPending": false
+        },
+        {
+          "color": "shiny",
+          "transition": "idle->walk->idle",
+          "direction": "left",
+          "sourceFamilyConsistent": true,
+          "fixedLayout": true,
+          "motionFramesMatchSource": true,
+          "nativeLeftRequired": false,
+          "paletteApprovalPending": false
+        },
+        {
+          "color": "shiny",
+          "transition": "idle->walk->idle",
+          "direction": "right",
+          "sourceFamilyConsistent": true,
+          "fixedLayout": true,
+          "motionFramesMatchSource": true,
+          "nativeLeftRequired": false,
+          "paletteApprovalPending": false
+        }
+      ]
+    },
+    {
+      "identifier": "furfrou-pharaoh",
+      "number": 676,
+      "sourceFamily": "RHH-follower-32-native",
+      "status": "higher-detail-source-insufficient",
+      "selectionFixStatus": "mixed-source-selection-resolved-by-coherent-preset",
+      "sameViewHigherDetailSource": "not-found",
+      "productionReady": false,
+      "layout": {
+        "crop": [
+          0,
+          0,
+          32,
+          32
+        ],
+        "scale": 1,
+        "footReferenceY": 32,
+        "perFrameAlignment": false,
+        "perMotionScale": false
+      },
+      "files": {
+        "normal_idle": "research/gen5-9-sprites/supplement-gen6-v3-20261012/coherent-follower/furfrou-pharaoh/normal_idle.gif",
+        "normal_walk": "research/gen5-9-sprites/supplement-gen6-v3-20261012/coherent-follower/furfrou-pharaoh/normal_walk.gif",
+        "shiny_idle": "research/gen5-9-sprites/supplement-gen6-v3-20261012/coherent-follower/furfrou-pharaoh/shiny_idle.gif",
+        "shiny_walk": "research/gen5-9-sprites/supplement-gen6-v3-20261012/coherent-follower/furfrou-pharaoh/shiny_walk.gif"
+      },
+      "referenceOnly": {
+        "48": {
+          "normal": "research/gen5-9-sprites/supplement-gen6-v3-20261012/idle-reference-only/48/furfrou-pharaoh/normal_idle.gif",
+          "shiny": "research/gen5-9-sprites/supplement-gen6-v3-20261012/idle-reference-only/48/furfrou-pharaoh/shiny_idle.gif"
+        },
+        "64": {
+          "normal": "research/gen5-9-sprites/supplement-gen6-v3-20261012/idle-reference-only/64/furfrou-pharaoh/normal_idle.gif",
+          "shiny": "research/gen5-9-sprites/supplement-gen6-v3-20261012/idle-reference-only/64/furfrou-pharaoh/shiny_idle.gif"
+        }
+      },
+      "referenceCannotReplacePresetIdle": true,
+      "referenceDefaultForDetailComparison": "64",
+      "detailCheckpoint": "줄무늬",
+      "sourceFamilyGaitAndViewChanges": "Native follower source front/side pose differences preserved, not artificially scaled away.",
+      "sourceModelTimingMs": {
+        "normal": 1110,
+        "shiny": 1050
+      },
+      "timingMismatchIsUpstream": true,
+      "stats": {
+        "normal_idle": {
+          "canvas": [
+            32,
+            32
+          ],
+          "frames": 1,
+          "durationsMs": [
+            1000
+          ],
+          "loopMs": 1000,
+          "bodyHeightAt50px": [
+            37.5,
+            37.5
+          ],
+          "footRangeAt50px": [
+            48.4375,
+            48.4375
+          ],
+          "croppedPoses": 1
+        },
+        "normal_walk": {
+          "canvas": [
+            32,
+            32
+          ],
+          "frames": 3,
+          "durationsMs": [
+            100,
+            200,
+            100
+          ],
+          "loopMs": 400,
+          "bodyHeightAt50px": [
+            35.9375,
+            35.9375
+          ],
+          "footRangeAt50px": [
+            46.875,
+            46.875
+          ],
+          "croppedPoses": 2
+        },
+        "shiny_idle": {
+          "canvas": [
+            32,
+            32
+          ],
+          "frames": 1,
+          "durationsMs": [
+            1000
+          ],
+          "loopMs": 1000,
+          "bodyHeightAt50px": [
+            37.5,
+            37.5
+          ],
+          "footRangeAt50px": [
+            48.4375,
+            48.4375
+          ],
+          "croppedPoses": 1
+        },
+        "shiny_walk": {
+          "canvas": [
+            32,
+            32
+          ],
+          "frames": 3,
+          "durationsMs": [
+            100,
+            200,
+            100
+          ],
+          "loopMs": 400,
+          "bodyHeightAt50px": [
+            35.9375,
+            35.9375
+          ],
+          "footRangeAt50px": [
+            46.875,
+            46.875
+          ],
+          "croppedPoses": 2
+        }
+      },
+      "transitionChecks": [
+        {
+          "color": "normal",
+          "transition": "idle->walk->idle",
+          "direction": "left",
+          "sourceFamilyConsistent": true,
+          "fixedLayout": true,
+          "motionFramesMatchSource": true,
+          "nativeLeftRequired": false,
+          "paletteApprovalPending": false
+        },
+        {
+          "color": "normal",
+          "transition": "idle->walk->idle",
+          "direction": "right",
+          "sourceFamilyConsistent": true,
+          "fixedLayout": true,
+          "motionFramesMatchSource": true,
+          "nativeLeftRequired": false,
+          "paletteApprovalPending": false
+        },
+        {
+          "color": "shiny",
+          "transition": "idle->walk->idle",
+          "direction": "left",
+          "sourceFamilyConsistent": true,
+          "fixedLayout": true,
+          "motionFramesMatchSource": true,
+          "nativeLeftRequired": false,
+          "paletteApprovalPending": false
+        },
+        {
+          "color": "shiny",
+          "transition": "idle->walk->idle",
+          "direction": "right",
+          "sourceFamilyConsistent": true,
+          "fixedLayout": true,
+          "motionFramesMatchSource": true,
+          "nativeLeftRequired": false,
+          "paletteApprovalPending": false
+        }
+      ]
+    }
+  ],
+  "baselineAudit": {
+    "gifFiles": 84,
+    "decodedFrames": 1782,
+    "files": [
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-v2-20261012/model-idle-48/pyroar-male/normal_idle.gif",
+        "canvas": [
+          48,
+          48
+        ],
+        "frames": 59,
+        "durationsMs": [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        "loopMs": 1770,
+        "bodyHeightAt50px": [
+          44.791666666666664,
+          45.833333333333336
+        ],
+        "footRangeAt50px": [
+          47.916666666666664,
+          47.916666666666664
+        ],
+        "croppedPoses": 59
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-v2-20261012/model-idle-48/pyroar-male/shiny_idle.gif",
+        "canvas": [
+          48,
+          48
+        ],
+        "frames": 59,
+        "durationsMs": [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        "loopMs": 1770,
+        "bodyHeightAt50px": [
+          44.791666666666664,
+          45.833333333333336
+        ],
+        "footRangeAt50px": [
+          47.916666666666664,
+          47.916666666666664
+        ],
+        "croppedPoses": 59
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-v2-20261012/model-idle-64/pyroar-male/normal_idle.gif",
+        "canvas": [
+          64,
+          64
+        ],
+        "frames": 59,
+        "durationsMs": [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        "loopMs": 1770,
+        "bodyHeightAt50px": [
+          45.3125,
+          46.875
+        ],
+        "footRangeAt50px": [
+          48.4375,
+          48.4375
+        ],
+        "croppedPoses": 59
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-v2-20261012/model-idle-64/pyroar-male/shiny_idle.gif",
+        "canvas": [
+          64,
+          64
+        ],
+        "frames": 59,
+        "durationsMs": [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        "loopMs": 1770,
+        "bodyHeightAt50px": [
+          45.3125,
+          46.875
+        ],
+        "footRangeAt50px": [
+          48.4375,
+          48.4375
+        ],
+        "croppedPoses": 59
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/pyroar-male/normal_idle.gif",
+        "canvas": [
+          32,
+          32
+        ],
+        "frames": 1,
+        "durationsMs": [
+          1000
+        ],
+        "loopMs": 1000,
+        "bodyHeightAt50px": [
+          37.5,
+          37.5
+        ],
+        "footRangeAt50px": [
+          45.3125,
+          45.3125
+        ],
+        "croppedPoses": 1
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/pyroar-male/normal_walk.gif",
+        "canvas": [
+          32,
+          32
+        ],
+        "frames": 3,
+        "durationsMs": [
+          100,
+          200,
+          100
+        ],
+        "loopMs": 400,
+        "bodyHeightAt50px": [
+          28.125,
+          28.125
+        ],
+        "footRangeAt50px": [
+          48.4375,
+          48.4375
+        ],
+        "croppedPoses": 2
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/pyroar-male/shiny_idle.gif",
+        "canvas": [
+          32,
+          32
+        ],
+        "frames": 1,
+        "durationsMs": [
+          1000
+        ],
+        "loopMs": 1000,
+        "bodyHeightAt50px": [
+          37.5,
+          37.5
+        ],
+        "footRangeAt50px": [
+          45.3125,
+          45.3125
+        ],
+        "croppedPoses": 1
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/pyroar-male/shiny_walk.gif",
+        "canvas": [
+          32,
+          32
+        ],
+        "frames": 3,
+        "durationsMs": [
+          100,
+          200,
+          100
+        ],
+        "loopMs": 400,
+        "bodyHeightAt50px": [
+          28.125,
+          28.125
+        ],
+        "footRangeAt50px": [
+          48.4375,
+          48.4375
+        ],
+        "croppedPoses": 2
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-v2-20261012/model-idle-48/aromatisse/normal_idle.gif",
+        "canvas": [
+          48,
+          48
+        ],
+        "frames": 59,
+        "durationsMs": [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        "loopMs": 1770,
+        "bodyHeightAt50px": [
+          44.791666666666664,
+          45.833333333333336
+        ],
+        "footRangeAt50px": [
+          47.916666666666664,
+          47.916666666666664
+        ],
+        "croppedPoses": 59
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-v2-20261012/model-idle-48/aromatisse/shiny_idle.gif",
+        "canvas": [
+          48,
+          48
+        ],
+        "frames": 59,
+        "durationsMs": [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        "loopMs": 1770,
+        "bodyHeightAt50px": [
+          44.791666666666664,
+          45.833333333333336
+        ],
+        "footRangeAt50px": [
+          47.916666666666664,
+          47.916666666666664
+        ],
+        "croppedPoses": 59
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-v2-20261012/model-idle-64/aromatisse/normal_idle.gif",
+        "canvas": [
+          64,
+          64
+        ],
+        "frames": 59,
+        "durationsMs": [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        "loopMs": 1770,
+        "bodyHeightAt50px": [
+          46.09375,
+          46.875
+        ],
+        "footRangeAt50px": [
+          48.4375,
+          48.4375
+        ],
+        "croppedPoses": 59
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-v2-20261012/model-idle-64/aromatisse/shiny_idle.gif",
+        "canvas": [
+          64,
+          64
+        ],
+        "frames": 59,
+        "durationsMs": [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        "loopMs": 1770,
+        "bodyHeightAt50px": [
+          46.09375,
+          46.875
+        ],
+        "footRangeAt50px": [
+          48.4375,
+          48.4375
+        ],
+        "croppedPoses": 59
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/aromatisse/normal_idle.gif",
+        "canvas": [
+          32,
+          32
+        ],
+        "frames": 1,
+        "durationsMs": [
+          1000
+        ],
+        "loopMs": 1000,
+        "bodyHeightAt50px": [
+          35.9375,
+          35.9375
+        ],
+        "footRangeAt50px": [
+          48.4375,
+          48.4375
+        ],
+        "croppedPoses": 1
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/aromatisse/normal_walk.gif",
+        "canvas": [
+          32,
+          32
+        ],
+        "frames": 3,
+        "durationsMs": [
+          100,
+          200,
+          100
+        ],
+        "loopMs": 400,
+        "bodyHeightAt50px": [
+          35.9375,
+          35.9375
+        ],
+        "footRangeAt50px": [
+          46.875,
+          46.875
+        ],
+        "croppedPoses": 2
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/aromatisse/shiny_idle.gif",
+        "canvas": [
+          32,
+          32
+        ],
+        "frames": 1,
+        "durationsMs": [
+          1000
+        ],
+        "loopMs": 1000,
+        "bodyHeightAt50px": [
+          35.9375,
+          35.9375
+        ],
+        "footRangeAt50px": [
+          48.4375,
+          48.4375
+        ],
+        "croppedPoses": 1
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/aromatisse/shiny_walk.gif",
+        "canvas": [
+          32,
+          32
+        ],
+        "frames": 3,
+        "durationsMs": [
+          100,
+          200,
+          100
+        ],
+        "loopMs": 400,
+        "bodyHeightAt50px": [
+          35.9375,
+          35.9375
+        ],
+        "footRangeAt50px": [
+          46.875,
+          46.875
+        ],
+        "croppedPoses": 2
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-v2-20261012/model-idle-48/furfrou-heart/normal_idle.gif",
+        "canvas": [
+          48,
+          48
+        ],
+        "frames": 40,
+        "durationsMs": [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        "loopMs": 1200,
+        "bodyHeightAt50px": [
+          45.833333333333336,
+          45.833333333333336
+        ],
+        "footRangeAt50px": [
+          47.916666666666664,
+          47.916666666666664
+        ],
+        "croppedPoses": 40
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-v2-20261012/model-idle-48/furfrou-heart/shiny_idle.gif",
+        "canvas": [
+          48,
+          48
+        ],
+        "frames": 40,
+        "durationsMs": [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        "loopMs": 1200,
+        "bodyHeightAt50px": [
+          45.833333333333336,
+          45.833333333333336
+        ],
+        "footRangeAt50px": [
+          47.916666666666664,
+          47.916666666666664
+        ],
+        "croppedPoses": 40
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-v2-20261012/model-idle-64/furfrou-heart/normal_idle.gif",
+        "canvas": [
+          64,
+          64
+        ],
+        "frames": 40,
+        "durationsMs": [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        "loopMs": 1200,
+        "bodyHeightAt50px": [
+          46.875,
+          46.875
+        ],
+        "footRangeAt50px": [
+          48.4375,
+          48.4375
+        ],
+        "croppedPoses": 40
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-v2-20261012/model-idle-64/furfrou-heart/shiny_idle.gif",
+        "canvas": [
+          64,
+          64
+        ],
+        "frames": 40,
+        "durationsMs": [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        "loopMs": 1200,
+        "bodyHeightAt50px": [
+          46.875,
+          46.875
+        ],
+        "footRangeAt50px": [
+          48.4375,
+          48.4375
+        ],
+        "croppedPoses": 40
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-heart/normal_idle.gif",
+        "canvas": [
+          32,
+          32
+        ],
+        "frames": 1,
+        "durationsMs": [
+          1000
+        ],
+        "loopMs": 1000,
+        "bodyHeightAt50px": [
+          39.0625,
+          39.0625
+        ],
+        "footRangeAt50px": [
+          48.4375,
+          48.4375
+        ],
+        "croppedPoses": 1
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-heart/normal_walk.gif",
+        "canvas": [
+          32,
+          32
+        ],
+        "frames": 3,
+        "durationsMs": [
+          100,
+          200,
+          100
+        ],
+        "loopMs": 400,
+        "bodyHeightAt50px": [
+          35.9375,
+          35.9375
+        ],
+        "footRangeAt50px": [
+          46.875,
+          46.875
+        ],
+        "croppedPoses": 2
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-heart/shiny_idle.gif",
+        "canvas": [
+          32,
+          32
+        ],
+        "frames": 1,
+        "durationsMs": [
+          1000
+        ],
+        "loopMs": 1000,
+        "bodyHeightAt50px": [
+          39.0625,
+          39.0625
+        ],
+        "footRangeAt50px": [
+          48.4375,
+          48.4375
+        ],
+        "croppedPoses": 1
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-heart/shiny_walk.gif",
+        "canvas": [
+          32,
+          32
+        ],
+        "frames": 3,
+        "durationsMs": [
+          100,
+          200,
+          100
+        ],
+        "loopMs": 400,
+        "bodyHeightAt50px": [
+          35.9375,
+          35.9375
+        ],
+        "footRangeAt50px": [
+          46.875,
+          46.875
+        ],
+        "croppedPoses": 2
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-v2-20261012/model-idle-48/furfrou-star/normal_idle.gif",
+        "canvas": [
+          48,
+          48
+        ],
+        "frames": 40,
+        "durationsMs": [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        "loopMs": 1200,
+        "bodyHeightAt50px": [
+          44.791666666666664,
+          45.833333333333336
+        ],
+        "footRangeAt50px": [
+          47.916666666666664,
+          47.916666666666664
+        ],
+        "croppedPoses": 40
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-v2-20261012/model-idle-48/furfrou-star/shiny_idle.gif",
+        "canvas": [
+          48,
+          48
+        ],
+        "frames": 40,
+        "durationsMs": [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        "loopMs": 1200,
+        "bodyHeightAt50px": [
+          44.791666666666664,
+          45.833333333333336
+        ],
+        "footRangeAt50px": [
+          47.916666666666664,
+          47.916666666666664
+        ],
+        "croppedPoses": 40
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-v2-20261012/model-idle-64/furfrou-star/normal_idle.gif",
+        "canvas": [
+          64,
+          64
+        ],
+        "frames": 40,
+        "durationsMs": [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        "loopMs": 1200,
+        "bodyHeightAt50px": [
+          46.09375,
+          46.875
+        ],
+        "footRangeAt50px": [
+          48.4375,
+          48.4375
+        ],
+        "croppedPoses": 40
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-v2-20261012/model-idle-64/furfrou-star/shiny_idle.gif",
+        "canvas": [
+          64,
+          64
+        ],
+        "frames": 40,
+        "durationsMs": [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        "loopMs": 1200,
+        "bodyHeightAt50px": [
+          46.09375,
+          46.875
+        ],
+        "footRangeAt50px": [
+          48.4375,
+          48.4375
+        ],
+        "croppedPoses": 40
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-star/normal_idle.gif",
+        "canvas": [
+          32,
+          32
+        ],
+        "frames": 1,
+        "durationsMs": [
+          1000
+        ],
+        "loopMs": 1000,
+        "bodyHeightAt50px": [
+          39.0625,
+          39.0625
+        ],
+        "footRangeAt50px": [
+          48.4375,
+          48.4375
+        ],
+        "croppedPoses": 1
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-star/normal_walk.gif",
+        "canvas": [
+          32,
+          32
+        ],
+        "frames": 3,
+        "durationsMs": [
+          100,
+          200,
+          100
+        ],
+        "loopMs": 400,
+        "bodyHeightAt50px": [
+          35.9375,
+          35.9375
+        ],
+        "footRangeAt50px": [
+          46.875,
+          46.875
+        ],
+        "croppedPoses": 2
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-star/shiny_idle.gif",
+        "canvas": [
+          32,
+          32
+        ],
+        "frames": 1,
+        "durationsMs": [
+          1000
+        ],
+        "loopMs": 1000,
+        "bodyHeightAt50px": [
+          39.0625,
+          39.0625
+        ],
+        "footRangeAt50px": [
+          48.4375,
+          48.4375
+        ],
+        "croppedPoses": 1
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-star/shiny_walk.gif",
+        "canvas": [
+          32,
+          32
+        ],
+        "frames": 3,
+        "durationsMs": [
+          100,
+          200,
+          100
+        ],
+        "loopMs": 400,
+        "bodyHeightAt50px": [
+          35.9375,
+          35.9375
+        ],
+        "footRangeAt50px": [
+          46.875,
+          46.875
+        ],
+        "croppedPoses": 2
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-v2-20261012/model-idle-48/furfrou-diamond/normal_idle.gif",
+        "canvas": [
+          48,
+          48
+        ],
+        "frames": 40,
+        "durationsMs": [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        "loopMs": 1200,
+        "bodyHeightAt50px": [
+          45.833333333333336,
+          45.833333333333336
+        ],
+        "footRangeAt50px": [
+          47.916666666666664,
+          47.916666666666664
+        ],
+        "croppedPoses": 40
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-v2-20261012/model-idle-48/furfrou-diamond/shiny_idle.gif",
+        "canvas": [
+          48,
+          48
+        ],
+        "frames": 40,
+        "durationsMs": [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        "loopMs": 1200,
+        "bodyHeightAt50px": [
+          45.833333333333336,
+          45.833333333333336
+        ],
+        "footRangeAt50px": [
+          47.916666666666664,
+          47.916666666666664
+        ],
+        "croppedPoses": 40
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-v2-20261012/model-idle-64/furfrou-diamond/normal_idle.gif",
+        "canvas": [
+          64,
+          64
+        ],
+        "frames": 40,
+        "durationsMs": [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        "loopMs": 1200,
+        "bodyHeightAt50px": [
+          46.875,
+          46.875
+        ],
+        "footRangeAt50px": [
+          48.4375,
+          48.4375
+        ],
+        "croppedPoses": 40
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-v2-20261012/model-idle-64/furfrou-diamond/shiny_idle.gif",
+        "canvas": [
+          64,
+          64
+        ],
+        "frames": 40,
+        "durationsMs": [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        "loopMs": 1200,
+        "bodyHeightAt50px": [
+          46.875,
+          46.875
+        ],
+        "footRangeAt50px": [
+          48.4375,
+          48.4375
+        ],
+        "croppedPoses": 40
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-diamond/normal_idle.gif",
+        "canvas": [
+          32,
+          32
+        ],
+        "frames": 1,
+        "durationsMs": [
+          1000
+        ],
+        "loopMs": 1000,
+        "bodyHeightAt50px": [
+          39.0625,
+          39.0625
+        ],
+        "footRangeAt50px": [
+          48.4375,
+          48.4375
+        ],
+        "croppedPoses": 1
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-diamond/normal_walk.gif",
+        "canvas": [
+          32,
+          32
+        ],
+        "frames": 3,
+        "durationsMs": [
+          100,
+          200,
+          100
+        ],
+        "loopMs": 400,
+        "bodyHeightAt50px": [
+          34.375,
+          34.375
+        ],
+        "footRangeAt50px": [
+          46.875,
+          46.875
+        ],
+        "croppedPoses": 2
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-diamond/shiny_idle.gif",
+        "canvas": [
+          32,
+          32
+        ],
+        "frames": 1,
+        "durationsMs": [
+          1000
+        ],
+        "loopMs": 1000,
+        "bodyHeightAt50px": [
+          39.0625,
+          39.0625
+        ],
+        "footRangeAt50px": [
+          48.4375,
+          48.4375
+        ],
+        "croppedPoses": 1
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-diamond/shiny_walk.gif",
+        "canvas": [
+          32,
+          32
+        ],
+        "frames": 3,
+        "durationsMs": [
+          100,
+          200,
+          100
+        ],
+        "loopMs": 400,
+        "bodyHeightAt50px": [
+          34.375,
+          34.375
+        ],
+        "footRangeAt50px": [
+          46.875,
+          46.875
+        ],
+        "croppedPoses": 2
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-v2-20261012/model-idle-48/furfrou-debutante/normal_idle.gif",
+        "canvas": [
+          48,
+          48
+        ],
+        "frames": 35,
+        "durationsMs": [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        "loopMs": 1050,
+        "bodyHeightAt50px": [
+          44.791666666666664,
+          45.833333333333336
+        ],
+        "footRangeAt50px": [
+          47.916666666666664,
+          47.916666666666664
+        ],
+        "croppedPoses": 35
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-v2-20261012/model-idle-48/furfrou-debutante/shiny_idle.gif",
+        "canvas": [
+          48,
+          48
+        ],
+        "frames": 35,
+        "durationsMs": [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        "loopMs": 1050,
+        "bodyHeightAt50px": [
+          44.791666666666664,
+          45.833333333333336
+        ],
+        "footRangeAt50px": [
+          47.916666666666664,
+          47.916666666666664
+        ],
+        "croppedPoses": 35
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-v2-20261012/model-idle-64/furfrou-debutante/normal_idle.gif",
+        "canvas": [
+          64,
+          64
+        ],
+        "frames": 35,
+        "durationsMs": [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        "loopMs": 1050,
+        "bodyHeightAt50px": [
+          45.3125,
+          46.875
+        ],
+        "footRangeAt50px": [
+          48.4375,
+          48.4375
+        ],
+        "croppedPoses": 35
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-v2-20261012/model-idle-64/furfrou-debutante/shiny_idle.gif",
+        "canvas": [
+          64,
+          64
+        ],
+        "frames": 35,
+        "durationsMs": [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        "loopMs": 1050,
+        "bodyHeightAt50px": [
+          45.3125,
+          46.875
+        ],
+        "footRangeAt50px": [
+          48.4375,
+          48.4375
+        ],
+        "croppedPoses": 35
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-debutante/normal_idle.gif",
+        "canvas": [
+          32,
+          32
+        ],
+        "frames": 1,
+        "durationsMs": [
+          1000
+        ],
+        "loopMs": 1000,
+        "bodyHeightAt50px": [
+          35.9375,
+          35.9375
+        ],
+        "footRangeAt50px": [
+          48.4375,
+          48.4375
+        ],
+        "croppedPoses": 1
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-debutante/normal_walk.gif",
+        "canvas": [
+          32,
+          32
+        ],
+        "frames": 3,
+        "durationsMs": [
+          100,
+          200,
+          100
+        ],
+        "loopMs": 400,
+        "bodyHeightAt50px": [
+          34.375,
+          34.375
+        ],
+        "footRangeAt50px": [
+          46.875,
+          46.875
+        ],
+        "croppedPoses": 2
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-debutante/normal_walk_left.gif",
+        "canvas": [
+          32,
+          32
+        ],
+        "frames": 3,
+        "durationsMs": [
+          100,
+          200,
+          100
+        ],
+        "loopMs": 400,
+        "bodyHeightAt50px": [
+          32.8125,
+          32.8125
+        ],
+        "footRangeAt50px": [
+          46.875,
+          46.875
+        ],
+        "croppedPoses": 2
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-debutante/shiny_idle.gif",
+        "canvas": [
+          32,
+          32
+        ],
+        "frames": 1,
+        "durationsMs": [
+          1000
+        ],
+        "loopMs": 1000,
+        "bodyHeightAt50px": [
+          35.9375,
+          35.9375
+        ],
+        "footRangeAt50px": [
+          48.4375,
+          48.4375
+        ],
+        "croppedPoses": 1
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-debutante/shiny_walk.gif",
+        "canvas": [
+          32,
+          32
+        ],
+        "frames": 3,
+        "durationsMs": [
+          100,
+          200,
+          100
+        ],
+        "loopMs": 400,
+        "bodyHeightAt50px": [
+          34.375,
+          34.375
+        ],
+        "footRangeAt50px": [
+          46.875,
+          46.875
+        ],
+        "croppedPoses": 2
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-debutante/shiny_walk_left.gif",
+        "canvas": [
+          32,
+          32
+        ],
+        "frames": 3,
+        "durationsMs": [
+          100,
+          200,
+          100
+        ],
+        "loopMs": 400,
+        "bodyHeightAt50px": [
+          32.8125,
+          32.8125
+        ],
+        "footRangeAt50px": [
+          46.875,
+          46.875
+        ],
+        "croppedPoses": 2
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-v2-20261012/model-idle-48/furfrou-matron/normal_idle.gif",
+        "canvas": [
+          48,
+          48
+        ],
+        "frames": 40,
+        "durationsMs": [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        "loopMs": 1200,
+        "bodyHeightAt50px": [
+          44.791666666666664,
+          45.833333333333336
+        ],
+        "footRangeAt50px": [
+          47.916666666666664,
+          47.916666666666664
+        ],
+        "croppedPoses": 40
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-v2-20261012/model-idle-48/furfrou-matron/shiny_idle.gif",
+        "canvas": [
+          48,
+          48
+        ],
+        "frames": 40,
+        "durationsMs": [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        "loopMs": 1200,
+        "bodyHeightAt50px": [
+          44.791666666666664,
+          45.833333333333336
+        ],
+        "footRangeAt50px": [
+          47.916666666666664,
+          47.916666666666664
+        ],
+        "croppedPoses": 40
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-v2-20261012/model-idle-64/furfrou-matron/normal_idle.gif",
+        "canvas": [
+          64,
+          64
+        ],
+        "frames": 40,
+        "durationsMs": [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        "loopMs": 1200,
+        "bodyHeightAt50px": [
+          46.09375,
+          46.875
+        ],
+        "footRangeAt50px": [
+          48.4375,
+          48.4375
+        ],
+        "croppedPoses": 40
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-v2-20261012/model-idle-64/furfrou-matron/shiny_idle.gif",
+        "canvas": [
+          64,
+          64
+        ],
+        "frames": 40,
+        "durationsMs": [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        "loopMs": 1200,
+        "bodyHeightAt50px": [
+          46.09375,
+          46.875
+        ],
+        "footRangeAt50px": [
+          48.4375,
+          48.4375
+        ],
+        "croppedPoses": 40
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-matron/normal_idle.gif",
+        "canvas": [
+          32,
+          32
+        ],
+        "frames": 1,
+        "durationsMs": [
+          1000
+        ],
+        "loopMs": 1000,
+        "bodyHeightAt50px": [
+          35.9375,
+          35.9375
+        ],
+        "footRangeAt50px": [
+          48.4375,
+          48.4375
+        ],
+        "croppedPoses": 1
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-matron/normal_walk.gif",
+        "canvas": [
+          32,
+          32
+        ],
+        "frames": 3,
+        "durationsMs": [
+          100,
+          200,
+          100
+        ],
+        "loopMs": 400,
+        "bodyHeightAt50px": [
+          37.5,
+          37.5
+        ],
+        "footRangeAt50px": [
+          46.875,
+          46.875
+        ],
+        "croppedPoses": 2
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-matron/shiny_idle.gif",
+        "canvas": [
+          32,
+          32
+        ],
+        "frames": 1,
+        "durationsMs": [
+          1000
+        ],
+        "loopMs": 1000,
+        "bodyHeightAt50px": [
+          35.9375,
+          35.9375
+        ],
+        "footRangeAt50px": [
+          48.4375,
+          48.4375
+        ],
+        "croppedPoses": 1
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-matron/shiny_walk.gif",
+        "canvas": [
+          32,
+          32
+        ],
+        "frames": 3,
+        "durationsMs": [
+          100,
+          200,
+          100
+        ],
+        "loopMs": 400,
+        "bodyHeightAt50px": [
+          37.5,
+          37.5
+        ],
+        "footRangeAt50px": [
+          46.875,
+          46.875
+        ],
+        "croppedPoses": 2
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-v2-20261012/model-idle-48/furfrou-dandy/normal_idle.gif",
+        "canvas": [
+          48,
+          48
+        ],
+        "frames": 35,
+        "durationsMs": [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        "loopMs": 1050,
+        "bodyHeightAt50px": [
+          44.791666666666664,
+          45.833333333333336
+        ],
+        "footRangeAt50px": [
+          47.916666666666664,
+          47.916666666666664
+        ],
+        "croppedPoses": 35
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-v2-20261012/model-idle-48/furfrou-dandy/shiny_idle.gif",
+        "canvas": [
+          48,
+          48
+        ],
+        "frames": 35,
+        "durationsMs": [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        "loopMs": 1050,
+        "bodyHeightAt50px": [
+          44.791666666666664,
+          45.833333333333336
+        ],
+        "footRangeAt50px": [
+          47.916666666666664,
+          47.916666666666664
+        ],
+        "croppedPoses": 35
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-v2-20261012/model-idle-64/furfrou-dandy/normal_idle.gif",
+        "canvas": [
+          64,
+          64
+        ],
+        "frames": 35,
+        "durationsMs": [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        "loopMs": 1050,
+        "bodyHeightAt50px": [
+          46.09375,
+          46.875
+        ],
+        "footRangeAt50px": [
+          48.4375,
+          48.4375
+        ],
+        "croppedPoses": 35
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-v2-20261012/model-idle-64/furfrou-dandy/shiny_idle.gif",
+        "canvas": [
+          64,
+          64
+        ],
+        "frames": 35,
+        "durationsMs": [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        "loopMs": 1050,
+        "bodyHeightAt50px": [
+          46.09375,
+          46.875
+        ],
+        "footRangeAt50px": [
+          48.4375,
+          48.4375
+        ],
+        "croppedPoses": 35
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-dandy/normal_idle.gif",
+        "canvas": [
+          32,
+          32
+        ],
+        "frames": 1,
+        "durationsMs": [
+          1000
+        ],
+        "loopMs": 1000,
+        "bodyHeightAt50px": [
+          39.0625,
+          39.0625
+        ],
+        "footRangeAt50px": [
+          48.4375,
+          48.4375
+        ],
+        "croppedPoses": 1
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-dandy/normal_walk.gif",
+        "canvas": [
+          32,
+          32
+        ],
+        "frames": 3,
+        "durationsMs": [
+          100,
+          200,
+          100
+        ],
+        "loopMs": 400,
+        "bodyHeightAt50px": [
+          35.9375,
+          35.9375
+        ],
+        "footRangeAt50px": [
+          46.875,
+          46.875
+        ],
+        "croppedPoses": 2
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-dandy/shiny_idle.gif",
+        "canvas": [
+          32,
+          32
+        ],
+        "frames": 1,
+        "durationsMs": [
+          1000
+        ],
+        "loopMs": 1000,
+        "bodyHeightAt50px": [
+          39.0625,
+          39.0625
+        ],
+        "footRangeAt50px": [
+          48.4375,
+          48.4375
+        ],
+        "croppedPoses": 1
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-dandy/shiny_walk.gif",
+        "canvas": [
+          32,
+          32
+        ],
+        "frames": 3,
+        "durationsMs": [
+          100,
+          200,
+          100
+        ],
+        "loopMs": 400,
+        "bodyHeightAt50px": [
+          35.9375,
+          35.9375
+        ],
+        "footRangeAt50px": [
+          46.875,
+          46.875
+        ],
+        "croppedPoses": 2
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-v2-20261012/model-idle-48/furfrou-la-reine/normal_idle.gif",
+        "canvas": [
+          48,
+          48
+        ],
+        "frames": 37,
+        "durationsMs": [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        "loopMs": 1110,
+        "bodyHeightAt50px": [
+          44.791666666666664,
+          45.833333333333336
+        ],
+        "footRangeAt50px": [
+          47.916666666666664,
+          47.916666666666664
+        ],
+        "croppedPoses": 37
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-v2-20261012/model-idle-48/furfrou-la-reine/shiny_idle.gif",
+        "canvas": [
+          48,
+          48
+        ],
+        "frames": 40,
+        "durationsMs": [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        "loopMs": 1200,
+        "bodyHeightAt50px": [
+          44.791666666666664,
+          45.833333333333336
+        ],
+        "footRangeAt50px": [
+          47.916666666666664,
+          47.916666666666664
+        ],
+        "croppedPoses": 40
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-v2-20261012/model-idle-64/furfrou-la-reine/normal_idle.gif",
+        "canvas": [
+          64,
+          64
+        ],
+        "frames": 37,
+        "durationsMs": [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        "loopMs": 1110,
+        "bodyHeightAt50px": [
+          46.09375,
+          46.875
+        ],
+        "footRangeAt50px": [
+          48.4375,
+          48.4375
+        ],
+        "croppedPoses": 37
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-v2-20261012/model-idle-64/furfrou-la-reine/shiny_idle.gif",
+        "canvas": [
+          64,
+          64
+        ],
+        "frames": 40,
+        "durationsMs": [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        "loopMs": 1200,
+        "bodyHeightAt50px": [
+          46.09375,
+          46.875
+        ],
+        "footRangeAt50px": [
+          48.4375,
+          48.4375
+        ],
+        "croppedPoses": 40
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-la-reine/normal_idle.gif",
+        "canvas": [
+          32,
+          32
+        ],
+        "frames": 1,
+        "durationsMs": [
+          1000
+        ],
+        "loopMs": 1000,
+        "bodyHeightAt50px": [
+          39.0625,
+          39.0625
+        ],
+        "footRangeAt50px": [
+          48.4375,
+          48.4375
+        ],
+        "croppedPoses": 1
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-la-reine/normal_walk.gif",
+        "canvas": [
+          32,
+          32
+        ],
+        "frames": 3,
+        "durationsMs": [
+          100,
+          200,
+          100
+        ],
+        "loopMs": 400,
+        "bodyHeightAt50px": [
+          34.375,
+          34.375
+        ],
+        "footRangeAt50px": [
+          46.875,
+          46.875
+        ],
+        "croppedPoses": 2
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-la-reine/shiny_idle.gif",
+        "canvas": [
+          32,
+          32
+        ],
+        "frames": 1,
+        "durationsMs": [
+          1000
+        ],
+        "loopMs": 1000,
+        "bodyHeightAt50px": [
+          39.0625,
+          39.0625
+        ],
+        "footRangeAt50px": [
+          48.4375,
+          48.4375
+        ],
+        "croppedPoses": 1
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-la-reine/shiny_walk.gif",
+        "canvas": [
+          32,
+          32
+        ],
+        "frames": 3,
+        "durationsMs": [
+          100,
+          200,
+          100
+        ],
+        "loopMs": 400,
+        "bodyHeightAt50px": [
+          34.375,
+          34.375
+        ],
+        "footRangeAt50px": [
+          46.875,
+          46.875
+        ],
+        "croppedPoses": 2
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-v2-20261012/model-idle-48/furfrou-pharaoh/normal_idle.gif",
+        "canvas": [
+          48,
+          48
+        ],
+        "frames": 37,
+        "durationsMs": [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        "loopMs": 1110,
+        "bodyHeightAt50px": [
+          45.833333333333336,
+          45.833333333333336
+        ],
+        "footRangeAt50px": [
+          47.916666666666664,
+          47.916666666666664
+        ],
+        "croppedPoses": 37
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-v2-20261012/model-idle-48/furfrou-pharaoh/shiny_idle.gif",
+        "canvas": [
+          48,
+          48
+        ],
+        "frames": 35,
+        "durationsMs": [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        "loopMs": 1050,
+        "bodyHeightAt50px": [
+          45.833333333333336,
+          45.833333333333336
+        ],
+        "footRangeAt50px": [
+          47.916666666666664,
+          47.916666666666664
+        ],
+        "croppedPoses": 35
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-v2-20261012/model-idle-64/furfrou-pharaoh/normal_idle.gif",
+        "canvas": [
+          64,
+          64
+        ],
+        "frames": 37,
+        "durationsMs": [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        "loopMs": 1110,
+        "bodyHeightAt50px": [
+          46.875,
+          46.875
+        ],
+        "footRangeAt50px": [
+          48.4375,
+          48.4375
+        ],
+        "croppedPoses": 37
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-v2-20261012/model-idle-64/furfrou-pharaoh/shiny_idle.gif",
+        "canvas": [
+          64,
+          64
+        ],
+        "frames": 35,
+        "durationsMs": [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        "loopMs": 1050,
+        "bodyHeightAt50px": [
+          46.875,
+          46.875
+        ],
+        "footRangeAt50px": [
+          48.4375,
+          48.4375
+        ],
+        "croppedPoses": 35
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-pharaoh/normal_idle.gif",
+        "canvas": [
+          32,
+          32
+        ],
+        "frames": 1,
+        "durationsMs": [
+          1000
+        ],
+        "loopMs": 1000,
+        "bodyHeightAt50px": [
+          37.5,
+          37.5
+        ],
+        "footRangeAt50px": [
+          48.4375,
+          48.4375
+        ],
+        "croppedPoses": 1
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-pharaoh/normal_walk.gif",
+        "canvas": [
+          32,
+          32
+        ],
+        "frames": 3,
+        "durationsMs": [
+          100,
+          200,
+          100
+        ],
+        "loopMs": 400,
+        "bodyHeightAt50px": [
+          35.9375,
+          35.9375
+        ],
+        "footRangeAt50px": [
+          46.875,
+          46.875
+        ],
+        "croppedPoses": 2
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-pharaoh/shiny_idle.gif",
+        "canvas": [
+          32,
+          32
+        ],
+        "frames": 1,
+        "durationsMs": [
+          1000
+        ],
+        "loopMs": 1000,
+        "bodyHeightAt50px": [
+          37.5,
+          37.5
+        ],
+        "footRangeAt50px": [
+          48.4375,
+          48.4375
+        ],
+        "croppedPoses": 1
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-pharaoh/shiny_walk.gif",
+        "canvas": [
+          32,
+          32
+        ],
+        "frames": 3,
+        "durationsMs": [
+          100,
+          200,
+          100
+        ],
+        "loopMs": 400,
+        "bodyHeightAt50px": [
+          35.9375,
+          35.9375
+        ],
+        "footRangeAt50px": [
+          46.875,
+          46.875
+        ],
+        "croppedPoses": 2
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-v2-20261012/palette-review/furfrou-debutante/strict-correspondence-shiny-walk-right.gif",
+        "canvas": [
+          32,
+          32
+        ],
+        "frames": 3,
+        "durationsMs": [
+          100,
+          200,
+          100
+        ],
+        "loopMs": 400,
+        "bodyHeightAt50px": [
+          34.375,
+          34.375
+        ],
+        "footRangeAt50px": [
+          46.875,
+          46.875
+        ],
+        "croppedPoses": 2
+      },
+      {
+        "file": "research/gen5-9-sprites/supplement-gen6-v2-20261012/palette-review/furfrou-debutante/tentative-fur-class-shiny-walk-right.gif",
+        "canvas": [
+          32,
+          32
+        ],
+        "frames": 3,
+        "durationsMs": [
+          100,
+          200,
+          100
+        ],
+        "loopMs": 400,
+        "bodyHeightAt50px": [
+          34.375,
+          34.375
+        ],
+        "footRangeAt50px": [
+          46.875,
+          46.875
+        ],
+        "croppedPoses": 2
+      }
+    ]
+  },
+  "debutante": {
+    "previousAsymmetricParent": "06332649ce16a3e6d5abf956540dabe7629bd718",
+    "firstSixIndexedFramesUnchanged": true,
+    "normalAndShinyPalettesUnchanged": true,
+    "supportedDiagnosis": "Only added native right frames introduced duplicate-normal-RGB index 11 for fur that existing frames map with index 3.",
+    "strictCorrection": "69/71 exact pixel correspondences; safe correspondence evidence, incomplete visual correction.",
+    "broadCorrection": "76 pixels each right pose excluding eye highlight; better dot visual consistency, official intended mapping unconfirmed.",
+    "selectedRepair": null,
+    "noGlobalRGBReplacement": true,
+    "nativeLeftAlphaEyeAndTimingPreserved": true,
+    "needsApproval": "Do not promote broad repair without original-author/official-view confirmation or explicit acceptance."
+  },
+  "nameUIReview": {
+    "windowsGen6Registered": false,
+    "Pokechi.cs:1312": "Pet title deliberately uses NoWrap/EllipsisCharacter within 104px; long names have reduced font.",
+    "Pokechi.cs:2369": "Dex names deliberately use NoWrap/EllipsisCharacter within Width-102.",
+    "conclusion": "Similar trimming policy exists, but dot English-name truncation is not evidence these unregistered Gen6 forms fail in Windows. No UI modified."
+  },
+  "sourcePropertiesNotBugs": [
+    "V1 walks decode as 3 frames 100/200/100ms with two poses, not a missing-frame bug.",
+    "La Reine 37/40 frames and Pharaoh 37/35 are source differences; no interpolation or frame deletion.",
+    "V2 fixed crop/scale is preserved; moving bbox centers are natural poses, not recentering evidence.",
+    "48px source detail loss is resampling; prefer 64 or native references for inspection, never invented sharpening/recoloring."
+  ],
+  "unresolved": [
+    "Ten richer same-view idle/walk source sets remain unavailable in checked PMD sources.",
+    "Static follower idle and two-pose gait are inherent source limits.",
+    "Debutante shiny native-right definitive color remains pending.",
+    "Redistribution permission and new dot review remain pending."
+  ],
+  "beforeAfter": {
+    "forms": [
+      10,
+      10
+    ],
+    "coherentIdle": [
+      20,
+      20
+    ],
+    "coherentWalk": [
+      22,
+      22
+    ],
+    "referenceIdle": [
+      40,
+      40
+    ],
+    "paletteProposals": [
+      2,
+      2
+    ],
+    "newMotionFrames": 0
+  },
+  "preservedLocalArtifacts": {
+    "diagnostics/gen6-gap-handoff-20261012.zip": "f359e4df02ac6fbd7a993c7d77cd3531b89179edcfacf76ae39cd83e59960965",
+    "diagnostics/gen6-gap-v2-handoff-20261012.zip": "625fbb70ddfa5846b5c0f9596107e1ac88a55b14ef59aa3c2d9ee706b7db9552"
+  },
+  "diagnosticZipBundling": {
+    "v1": "Included for previous verifier compatibility.",
+    "v2": "ZIP not included to avoid nested duplication; all source/version files are bundled."
+  },
+  "offlineVerifyCommand": "python -B tools/ResolveGen6ReviewFindings.py --verify-only",
+  "onDot": [
+    "Unpack in an isolated directory; do not overwrite existing work.",
+    "Use coherent-follower only for idle/walk switching. Model idle references are a separate comparison, not fallback idle.",
+    "Recheck ten source-consistent presets; Debutante shiny palette remains on hold.",
+    "Compare both palette proposals against original-index evidence; neither is automatically selected.",
+    "No app integration, release, or copyright permission is implied."
+  ]
+}

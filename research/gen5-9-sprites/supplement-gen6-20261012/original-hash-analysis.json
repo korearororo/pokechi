@@ -1,0 +1,860 @@
+{
+  "filesModified": false,
+  "rawMismatches": 142,
+  "newlineOnly": 142,
+  "records": [
+    {
+      "file": "pmd/gen6/0650/normal/credits.txt",
+      "expected": "40a620d346e81474e6fabb56555ad2cd94b1605791e98d7989b26b441fd73c2f",
+      "actual": "47276bbd8e25a4d3cbdbe1833f096eb5a4149f55c80032b1b85577bbcf14ad9f",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0650/shiny/credits.txt",
+      "expected": "8f49a019e6f541a2aaadf6a9777351a49d6a9855eda73398ce6c8de7e4865873",
+      "actual": "ff6c1f2053ffb65f440b1687d13f2c77718be4a121b14c96d5082ae33de13905",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0651/normal/credits.txt",
+      "expected": "7e8b7bc3abda468f1dd0725263c439103e890a0d0ed8a9fb99b2de746d455ecc",
+      "actual": "9b1b57d94f331d2c4af95793debfed81b874b1138230f93a10383aa5331b724c",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0651/shiny/credits.txt",
+      "expected": "b9cc790198cdd6b6d4b0a11a6ce1cde28ccc6b0a519e468b651468a6678640e8",
+      "actual": "dd7cd1b09e5ffaf1e6a061c41da79f65fe21ee886910d4970d556be7cd9308f5",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0652/normal/credits.txt",
+      "expected": "2d04a8128654255f4f420ee31253694402ed657e894e8f3ae61109d7af003cbc",
+      "actual": "a49b91d2a94c2eb208ce6b84749da699f04e08464aa36478cc42a88785c979d0",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0652/shiny/credits.txt",
+      "expected": "070b1d243e7e002a915ceefd66c30346abfa12d1e18bc97bbf718a57fa7e1251",
+      "actual": "b93811f5c9ac98259a413d27cd694ca57186085338eef19f90da31db0a690c98",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0653/normal/credits.txt",
+      "expected": "cfaa4f733f357088ece461f561a279179cac8c85995fd8619f1e1c65a2757fe5",
+      "actual": "f55a479580ed83f1269f5e6fe1fedfacfd2f8a8eed75ed0daca531cbbe4fa060",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0653/shiny/credits.txt",
+      "expected": "6680f7e02233c4792efeb5150bd8cb6ca49a4b92e4cfe5029d46839cff64aeeb",
+      "actual": "86f59148b9e014e15ae6b48288e7647ada398bc36f41dc6712aa227736110e87",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0654/normal/credits.txt",
+      "expected": "bd8efebe1c5ef5cfe0e2586c587d2147d1821c2e2f5955557282787f7abbd20d",
+      "actual": "d753a2384ab29f40f355d3adf05dc95c67227e883fa5d2072dabf16d9ad1a51c",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0654/shiny/credits.txt",
+      "expected": "97201395fa5e05ec64046c0060a1036cabb77b6447da80193b89752a15753532",
+      "actual": "11d2eb9798db5f975138a957812e2ae9fc382240d493b252b7b793b42070e5ed",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0655/normal/credits.txt",
+      "expected": "56ab091b3f4a9d94d9c64def293e1ec884c276d4f5a9ee3cef37d15a2252b07f",
+      "actual": "9dc1b987348ff5319d15215fadb75048302e71664429baf669b84cde910eb1fe",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0655/shiny/credits.txt",
+      "expected": "523b8a4f30eb5ef7fedc6c245d14502a9e06c7ac6d4a4b570330fa1bc376c00e",
+      "actual": "e4a72f2755d6c7a3704f3ad5862c22cb5314a379150a2f41388b4b8a38d06503",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0656/normal/credits.txt",
+      "expected": "8b0d0b2db5d223d74cad56e7114084bded758f8d552d4ffed585657f355320a7",
+      "actual": "c3b97ae9a32c60cef30f6bef8c207682819b5d7677252d6b02797f10b2184caf",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0656/shiny/credits.txt",
+      "expected": "1fa3b7396669c72f1056d11151875c08b74b9d3b295642db7f365382898e2d59",
+      "actual": "d881b4a3ea0ab918ce2bea31a33faf32597fd0c9174a0dc33d79e5f82e3e844b",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0657/normal/credits.txt",
+      "expected": "fc09199f2118188f760cfee64f361565116dd09aa78cbf2dc56617aa26c1bdc7",
+      "actual": "c2193169f4bfdebdcee38f82c0db987dfe8fe75a680fd3d70d7d6c536875fef9",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0657/shiny/credits.txt",
+      "expected": "f994c81798171a164182d16332e91b25dbe4b043fb80d51697f8179f8f5cf2e1",
+      "actual": "124cd1185b917212009e966a38d22d587130636ce3fe38619ba141172f8a03b9",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0658/normal/credits.txt",
+      "expected": "42b06e328c5fcdeec3ed8efe388cd46a63d3023b67569d4c34c217ab685d94f7",
+      "actual": "7f393723cba91907833d1e605e8f167f6f1d1ad010f00e9d42d5147519f0e430",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0658/shiny/credits.txt",
+      "expected": "2fff864fd6eb532514dbfbb69944a14e53975e88ec125c9a02c4f921ea582b1c",
+      "actual": "e23f7814ab63e74271e03b698105525fb98bff737ee6e79543762a903c7eb47b",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0659/normal/credits.txt",
+      "expected": "22a7bfaa64ac7813380110ff8e47a099182b3506420e3dd2095ed9d9d51d83b0",
+      "actual": "6635a2098a81b97601a491dc85af3c4646025772d727e9c7b947be73f2e4d398",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0659/shiny/credits.txt",
+      "expected": "7ee523dc129c29963f8a9ad2a4717ad214f389e4cacdea7d80bf3bdb0385140e",
+      "actual": "a11dad59e732d23658fc575dcff5b46bbb5edf1f82219f498fa3b5c3135b9346",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0660/normal/credits.txt",
+      "expected": "3e63f52ddc91a951e4c84699dcf4d7bb8bfb2486ff46c8f58c1a3bb5e0936a79",
+      "actual": "44e4341f3eb44aff271e71df468d540eadd9bfd8d881c10712603cdf72b4e2c2",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0660/shiny/credits.txt",
+      "expected": "c15fac43ec5243f45f24029472f55736456d50b49aea59a65305f2e34b698d06",
+      "actual": "70b47ec6443e17de032e4e6d21840f098ff10b8e6a538e366e7e2d2a6b3ce9b1",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0661/normal/credits.txt",
+      "expected": "ed333b6dde46e0e45b45391779fde6d64b3f0a635ab534ec470bfb1db67b926c",
+      "actual": "32d8b95a430daa626f35b2c73be3d571ba4a00d3a47bb5355744c0666fe61199",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0661/shiny/credits.txt",
+      "expected": "91b3ad377488f0607fed38ebe5893ae4f44e2ff401d094f6ac7edcbf701575c9",
+      "actual": "a63d484509b10a2f2c91866a959b9c8973b9bd079402b2d873c60c9779fff0dc",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0662/normal/credits.txt",
+      "expected": "ce7b70f47fcf090e9b9b1eeb84dfb8f3da496b394a438bcb504cdf6e7bc37f58",
+      "actual": "8f67a44a29f9f38858394608762e8d7ea0bad5767092c0346186d247410bee48",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0662/shiny/credits.txt",
+      "expected": "8d7c0234ca2df20b18d87cbb5b1ee33aefc3f368b00a9b748b988f362e87a070",
+      "actual": "d77618b6a2be59017f18bef1d229a09e6ca8ebf0e0a2e7dfc902d3e214b1c70f",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0663/normal/credits.txt",
+      "expected": "0287d93d6aa81602facb0f19a3310653e8caee5eeaa8351842c74bd6dbef25d1",
+      "actual": "e62b4b84b9abb27913a0d8e74454f2bb2f88c64697648f31fa6d30f4f3ac8566",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0663/shiny/credits.txt",
+      "expected": "8b5c90267a96e26412c3f542eaaddd23c7dc929c805216e1153595505e7a20de",
+      "actual": "4194b5cbc193b34eead02a62dd01775cd6d49f51ab005e2fdac2d846444475db",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0664/normal/credits.txt",
+      "expected": "94cc8171ba688afb4e4cb412fe066a1ad818cbcfe6df6983d814345bf5d3c5a0",
+      "actual": "620797a24fec9c818e277daa8a85a4cc01101d6480f533bf545b76207135e433",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0664/shiny/credits.txt",
+      "expected": "c88f5e29329d0226878135c832452d8e009963081cfbd031bc4615b4b9f75252",
+      "actual": "889f20e1f9a0ddfb2ff54883831a7ab0efabf183ce54f99e30cc412682507b3c",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0665/normal/credits.txt",
+      "expected": "5743bb0973f6b84aabe518cb01651ec9468fe36844d902eb5d2d8b5e46c99746",
+      "actual": "d4faf8aef1e94e8df4edfd51d524a7caa689d46227903f18db60265702303ba9",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0665/shiny/credits.txt",
+      "expected": "788963ccb9e3f4e0fbfc60fdf0c9935b6554bcd3c9c416e7dd1acc7b3d0acaf5",
+      "actual": "378bc242343a63b1588c9fbd23fc781208b2ab130a406c0b659429087ea56040",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0666/normal/credits.txt",
+      "expected": "33aee319965e9ba972c7bb3104df0ce912696edd8b24293aa7bc58cd7b2da6b4",
+      "actual": "4ec162922adda884c35e8710322b26c203556f9aec2f0e723e2c594623ad8829",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0666/shiny/credits.txt",
+      "expected": "fef6bcb0ed61af1cc9965f70d9a98dc7fca3e50375777c1fb977789cf5642b8a",
+      "actual": "e4b7515a215719d14ae1edde71c107d83387621813b36d25ac6bd4c57c09966e",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0667/normal/credits.txt",
+      "expected": "731bea16bed4096489b626208ccec00f36d217d5a4a72f4cb25a7326a2f348f4",
+      "actual": "65b23749475ec86a3a705ac320406098fd5337bf2e8a4150d9367c538c085243",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0667/shiny/credits.txt",
+      "expected": "2c07a643a2a9518c2a4d29390bff66be2fa3d50e99596ffe5a54f64eba1e55d6",
+      "actual": "074a1acd0644a36798a7e5f7820eeff5492a051f8a59e6eb02d7b8cc7524b6aa",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0669/normal/credits.txt",
+      "expected": "6e774d8b7b09a5d715251d0f0d8963c0a6bf1962010977950a2bd47be057d6b6",
+      "actual": "fb38b5be6a74e77641b0cb854347e8e863a74f3b0e409748538ad3617a03a7bd",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0669/shiny/credits.txt",
+      "expected": "3d3c680b26cadf8b1f6c5833e1b9d0e0686649f127ec903d34276801d6e06f37",
+      "actual": "8eab71e2bef8b3af6ff8cbadaff6ab1737273734b92695cd3e5269cb99af978e",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0670/normal/credits.txt",
+      "expected": "5ad86096e023433651ac080aef1bd26ce991fdf85a169683f49ac23ed2de37e7",
+      "actual": "a6457c416880ac2f1337b6125a27fa8dcc6e949a3d6f82ee81702be545371c24",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0670/shiny/credits.txt",
+      "expected": "97fd197f189c62309794034ccaf0e8f95f91acab432c4f7a10692fb06be0dcbb",
+      "actual": "7b6d4457aa0f394aad9b29887b65d9981c4938344b9dbd3a4b12392f3da45492",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0671/normal/credits.txt",
+      "expected": "8d2a555284bacce11c16fba1fdc90f420f4d1323f0f70e6e63ef806927f9e382",
+      "actual": "4714b8700d8bb244053cfe8368fd4da7504841e3671763b50a55843dbc3ae1e9",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0671/shiny/credits.txt",
+      "expected": "efd1c4b4733f12b3e293cbc13ecdbd56a73ab726a09bb2498a073935a1916681",
+      "actual": "ac3da3d395b2db6f06e93842e7f49d4430224f6690195b34ad5ff2e3591397f9",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0672/normal/credits.txt",
+      "expected": "da5e171f7c8462e21567ea7a4f653cfded22060d89dbfd6905b30f144bb5583a",
+      "actual": "36ce5f2e91557b65fcf0866ad7bc3345a6c5017f7979df65c702dd81428d0301",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0672/shiny/credits.txt",
+      "expected": "736e008cc2b3c6db07a128de1eb3b0bd9aebf3764d29e2195879732217c98c69",
+      "actual": "836f3d20802c3f285845bfa2dddc17f6d0616609c6690dfdfe285d3f83b9840b",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0673/normal/credits.txt",
+      "expected": "c60f8cd735792acb1e118772ceec94e0e78fde8d470f6a90f3eba5dc946115a8",
+      "actual": "eb21975783000c992aa4281ce4e2d57245d7d5dfb6d3d7043ee9f935a52b2927",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0673/shiny/credits.txt",
+      "expected": "0d7697679bf98a614a32f47fc1911bda04653affb0a0fed16b53ed279b70691e",
+      "actual": "9321cf0b99db8015436f8ff76d54316b925c711f87140b513dd040333172f7fb",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0674/normal/credits.txt",
+      "expected": "ea78eb3e820f05bbc5b35099274fda57d9e10a5a1bc130f78e48815bcfce0621",
+      "actual": "1c5c961046e2b48b2228bf28121f44a711682629c873fb2bc8381cfe384bd9b5",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0674/shiny/credits.txt",
+      "expected": "90e15856272cc5fa7548e26e626078e9aeefefc1d97ba2f42238150f0bc69356",
+      "actual": "b8fa16f22652690c48673d00f66bdda86d266aa45d66f36d03d68da82a66995a",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0675/normal/credits.txt",
+      "expected": "079b7aca88d98330a2befadea755428f383b2ba995e5c22f207c18b35bad9bae",
+      "actual": "8d91824edc0b36a55332d218d1fa6226c70638c85554df5dc510be0c284b9fb9",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0675/shiny/credits.txt",
+      "expected": "5d154608d2588b0f3f965786125dd01101346b4ce5334eb018966e2b9331470d",
+      "actual": "80bb561fd3fea1b803698e13d3fc625f6b50e51cb279655f3d70dd952b9a2568",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0676/normal/credits.txt",
+      "expected": "959a7c57e1f6b8d9d0561232905a79ffd6e07f7e39c67ef287822fe67f84743d",
+      "actual": "4827f9de3eb038f4cd207815aff55ea90dccdf68930bb8b285b925cee2d995be",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0676/shiny/credits.txt",
+      "expected": "42ac4da18e994b40f73552542116ff75c7a6bab851a87da07b57b467ec771173",
+      "actual": "46174508b68e7bdd3686403c5d3a354b6a4339cb5ad4f2e23158f559006483cb",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0677/normal/credits.txt",
+      "expected": "cbd43e96a31182e1be409e682087fc643627b4a76adb29e89701324bdf76ebda",
+      "actual": "94780b0d4132f98528b7dad8bf0856d4da0d249f2dcb62447f44416efa222d40",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0677/shiny/credits.txt",
+      "expected": "d580ad95f78649bc55b90c7e3873b6de2d15d1060952907cea856a901e2625ca",
+      "actual": "3fbc5ebe3ec99c6b206e9cd5a7b2899373001b7bb4954bad9bc8a6081838bf7a",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0678/normal/credits.txt",
+      "expected": "2dc675c3f2a9bb169836269b6a3c92a6d83c6bab419557b91621bbbe6ab2e850",
+      "actual": "4d0c05fd5975c8b1b8da12e9c3ebeab799dfe7f78c51e56179f1b7b796e117f0",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0678/shiny/credits.txt",
+      "expected": "cfab71233984bb4742b6877c1d7718cc7dd91aa19bcd157d7291c51a18ad96bd",
+      "actual": "d0c60a37ea57eca0a1f4cefc9c0cdf3426c894383e404e65646a35bb14c69392",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0679/normal/credits.txt",
+      "expected": "f612fea0e7681580c4235e6fd56983d2d6cbfb2c5037199b91f0e6d3ef0b7425",
+      "actual": "ce75139d636c9bd4549efcc256171cd1c1adcb6e7f9ec5a8447a794573a49723",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0679/shiny/credits.txt",
+      "expected": "40fa14d8a964430a9174d5b55fe35b27e0a8c6de7e43bb46ac07e9a03aa67328",
+      "actual": "47544ed64dfa048d918d3cd09c071611ec1a12aeee93f2701ab5d9d1f7e3b16f",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0680/normal/credits.txt",
+      "expected": "ffc7daa1f5169ec65d20fbd9ba7754393b03388bb03d89e2850090a3b16ac820",
+      "actual": "bd5b00b0cc93ec4bf92f7ebd86df777594f876c74ca586a4fb4d6c1fbf5b305d",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0680/shiny/credits.txt",
+      "expected": "b1ade5bb0f66cba8325dcfcb02d7ad1fecfe326f008f5568dddb3e9ec00f16da",
+      "actual": "b3e918b0418c5a1002c41b2977bce6105e009acf71287d40713bdbd2f16f252f",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0681/normal/credits.txt",
+      "expected": "c4e788b775541ee6efb43c7d5e4311c2d60aa993cb83e6142aaf8ad71f5bef31",
+      "actual": "8195577e7bf59ba75258a278b83facc3704d59681c4ccd90012562dc8c34706f",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0681/shiny/credits.txt",
+      "expected": "aaf265542391ae8eaed5e975a920a34d6d81963616325d7474264c679e9f0d34",
+      "actual": "1e75e5f14120623afd1a099b10e7e93d94a012c333a2d84d19f8282024db2767",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0682/normal/credits.txt",
+      "expected": "cd995faf37884fb92888312306147af06a59f3dbf54f2ab04f195e259a344a81",
+      "actual": "5eac65ee75a0f1441f6644e060c6fedb27174ee4cb4648cae9d006eddb10f9d5",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0682/shiny/credits.txt",
+      "expected": "d2409431aa2a6f4a0004a8b303b7749d024d231206115a06f60ab897c7819599",
+      "actual": "568fdbdb10ecdae90623daf785609adc1d705cf106ea62d58dd63a08ad815d4a",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0683/normal/credits.txt",
+      "expected": "d670497055ea11ea40b4f021e52487b76649f1fcc579636f0ac4a65faededbb3",
+      "actual": "858bc400c166235163c3c30713dfa3fc691686916a904ddcddc9a579fef47d01",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0683/shiny/credits.txt",
+      "expected": "87b883421f28573146dac82805bf54fe74f2e8ee6e06fbbe51ad155b4444d464",
+      "actual": "27cf1481cfe30f2b7850fee4d0ceb4a890249edd3984e3cfe23f177f4ee053aa",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0684/normal/credits.txt",
+      "expected": "6c18c1709383bfb42a23682e8bbc7b0eaf93d5b1b5b71ebc7c0fb4e4e3b72b60",
+      "actual": "bab0ad9e52d38a30e97b35ca4538d295a8acd29ade93a6258fcf12e641b7c8ba",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0684/shiny/credits.txt",
+      "expected": "07be82934699a1d0066634a069e9bf394c2007d315e77e3e9dd76d5814e83f2f",
+      "actual": "9d2328828b39a3aef3d2853a1450f45cae93233e855abc7bca5fff3890de6976",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0685/normal/credits.txt",
+      "expected": "16030531f8b1aa98807ca701e0f86d87873dfc37bf5dd2ab089b0ba1a451d7cc",
+      "actual": "29f55301d8f510619cdd1c8899d41b05600c18885a084ff1ce674e9cbaadee67",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0685/shiny/credits.txt",
+      "expected": "b689ca6ca71ac67c72a42bf734152e8925f3643bb93ea950d8b2ec1d2ffcf58c",
+      "actual": "6039b5e85da1db84a5463aa5f2b2f7ef03a380234f568101108b72d4f955a11c",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0686/normal/credits.txt",
+      "expected": "e60a0dc761bff7fdfac741b8a1fb460df5bb07795fde9f73a950c96525e76319",
+      "actual": "cb61c905bfc41b987e96d3060b2328165e40705619fe38dfe4e53d17292ab406",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0686/shiny/credits.txt",
+      "expected": "fe8fd14a3d97f0d4007a3de2d0ecd806318718881152b6fdc15f3ad3773801f5",
+      "actual": "7770e2734e22a8243bf5d60153fa4317153218de3ecffd9291fb4ddb4a0ee3e8",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0687/normal/credits.txt",
+      "expected": "f2ff2143851c52f532a0fbf1e86639b11ff7799f3354ca33a60a384f854f5791",
+      "actual": "0143561f989ba2f0af05e743af217dfc5c923e3f4abfacb346d60d79f129741e",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0687/shiny/credits.txt",
+      "expected": "1ae5c76b7fcd9251cbe06b20a7eabcc17b8acdc38e171ff18cedef54d7b5678e",
+      "actual": "b639477f98f363b684b03c9a9f70042463207b60966a30c0028be847394843f2",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0688/normal/credits.txt",
+      "expected": "49782a9555c3ef124b045b277a5ab781ffd59446fd0e012b02cda231487f8d0b",
+      "actual": "cfacff86140f25ddde345e24a0f373eeae2c63d43b2d1a6f779016ebcc370f72",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0688/shiny/credits.txt",
+      "expected": "b0b253e4e740a5bcf239a1fcff6529463bd54ddc7f50b228151aa64d3b909fee",
+      "actual": "d5d65e01e70a3ff05d7c14ef76dbdde64b805a324047f7f453f5de307b233e55",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0689/normal/credits.txt",
+      "expected": "14964186c5228f3d3b151bf6ddcdeb5cf924d5bc1b548032f03a31f921ac62c9",
+      "actual": "5b6251bc861104efadd4f44c78e3ecfddeb48ada9d9d6e91152973f30fd69da0",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0689/shiny/credits.txt",
+      "expected": "17ba50ee7925fdb3a147deee91ee270b4586e0e5ef48fc50343629329949161b",
+      "actual": "3d449e8fee2f2eb3dc6fdb7ef205910e945d9c03c708eb2079282280fe500008",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0690/normal/credits.txt",
+      "expected": "e479c1ea42fbf0f84d91052802e2b625d2ef54c140ce5f9e6ec63818eb332679",
+      "actual": "bc942a53e1c32962ad140294fdf60a52bd25239370d23e3305b6bee713e6d994",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0690/shiny/credits.txt",
+      "expected": "18cfff76869cabfb20a9b929c8f57f1b05b202b0de4cb5d8d4c62dd84dddb0e4",
+      "actual": "a705a2060a32116e7faee61300d628c16a868cda2792751b080ae43a33f92d2e",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0691/normal/credits.txt",
+      "expected": "5c9cdcc4fb0d5cdb44b3d7f182bd3ad2fd7c4a6b8d6cadac78f232a30a97779b",
+      "actual": "28dc6868c077045d00b0c2108913193f1098fe67ce1a995c71c0022330184a88",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0691/shiny/credits.txt",
+      "expected": "9e896f64faa609dbecd3dcd571c7eff70ba3348d9649e240297931bf2e62b290",
+      "actual": "cc32552a220e3d87442c2f716155edd3ca918630be084fb4797118a4d2caec5e",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0692/normal/credits.txt",
+      "expected": "87fe556998ed10a98318300775cbfd2057ddbd4cdc5bad8cdacf6e9260d15280",
+      "actual": "52a101e036902721f3bc3e81b65556673d41d45064da28e327d9f2b4d12266cd",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0692/shiny/credits.txt",
+      "expected": "80e77b270418862f31e4b863295cec4440cf66c5d59dee1dfa0567339236b5ad",
+      "actual": "52d8fab6b787566008536fd0a0c232b5ff85c7929f7376e653567866a840df4d",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0693/normal/credits.txt",
+      "expected": "b61be16380fd3b68e9eaf159333b3f519e750b80a32d7a93aa99e944e331354f",
+      "actual": "9eaef95a9674e234402963e3c03bf64ecc7cc3c6f490d8266378fdf6f2b10b0f",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0693/shiny/credits.txt",
+      "expected": "1df41b1f6d3bd4890042d85bd89d48b6b8548e852f41663797cd5263a5fdf9fa",
+      "actual": "8732cbe09aed044ee891ae3b3e9b0c54be4469515cbada4007431f52e3c9f1cf",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0694/normal/AnimData.xml",
+      "expected": "6e30498d910ea2b03f03ba623c48d2bb0c837a40287e07e7c742fc8b8ebf2cf6",
+      "actual": "f5a0b0d786093d9195a7370fa47054166ff075cf02a388bf91aef3de4b6f5d34",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0694/normal/credits.txt",
+      "expected": "205a2927c38184d2107d757c54fcfad0034eebacd8ae2dfbfc3f8294a812ad1a",
+      "actual": "13b89394f5ce272754172b77ee2afe2002505a6f672f35b4ae92013e47e66c2e",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0694/shiny/AnimData.xml",
+      "expected": "6e30498d910ea2b03f03ba623c48d2bb0c837a40287e07e7c742fc8b8ebf2cf6",
+      "actual": "f5a0b0d786093d9195a7370fa47054166ff075cf02a388bf91aef3de4b6f5d34",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0694/shiny/credits.txt",
+      "expected": "246f397c8b19c7357a130f72f96756e720f3cd61813b49610e304a8d030bd3b7",
+      "actual": "df020f515757a0fc3010fa66fcac1796ee1e23490a5ac0b1258b22c0e3bf68e3",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0695/normal/credits.txt",
+      "expected": "74e1af49833cb80192853416e095a2b7a36f248763225cefae4cf5dd2f0aa3c7",
+      "actual": "f985630ae9685cb4c22e1121bc1c1740559016b7baa7c14f18f76ba982cb29d7",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0695/shiny/credits.txt",
+      "expected": "aef3fd4a8e8e230d4930ac9c303d79a17aac9c97103a060aa5043941173f9b60",
+      "actual": "b1453b99af638867d3650a9920cdddf22c5740c65e607564f543290fb7b46568",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0696/normal/credits.txt",
+      "expected": "6004ac24fb164f6eb5bc80f01a66a7babb5f706974469cfb13a8ad9772b26657",
+      "actual": "5c4b5022008d5e4c8cf0bf51a19eed064d0cf6f58c34087b8f260f0b4340cecc",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0696/shiny/credits.txt",
+      "expected": "5275e549fcc70ec9ab48c9adc389aab2a7a1742beabc7a2a6112d1e059c8b48a",
+      "actual": "ad20e9b9966924ec15cf01414c0cdae67ac66b40478020b2fea1ad4481f9e76e",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0697/normal/credits.txt",
+      "expected": "537fe36c5e43d1b57eb4201ceda3dc3bea30af7b250f9f6fd65e4755a30448bc",
+      "actual": "d905b886a6dee303592356e7a8054e69cd7dabfdee6da0eddd4a728ab1649d8d",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0697/shiny/credits.txt",
+      "expected": "c3df9e4dbff878bd9cd3015540a88a97bad17420f945ce1c27e316403769f917",
+      "actual": "ecfe28b48c20e766b6c4c5894b37b66029787c9b3e6e12b1d6f8475f3c408c7b",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0698/normal/credits.txt",
+      "expected": "0470d6f2429a07d283d1b0b835b38a49cd13919d338fb5ca412b3586963f0d87",
+      "actual": "3cbbf7ac3cbc39758d3d4f252347f3817ddc18fafecedb110b0c5a8ba73b5e86",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0698/shiny/credits.txt",
+      "expected": "3afc1c56c03adcc9f87f3b182342908e903c1373b6d97c1477db6bec0c1b55b3",
+      "actual": "15c7ce544503ff41927486acbb9a0fcee0a035857cdfb807e6dfff106a61e726",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0699/normal/credits.txt",
+      "expected": "cc5dd4509035901451636ae0c68d1f6daf175e62078fce9708e79bccc4f3e628",
+      "actual": "9c218712da319e693fd0d01d39bd370c8d726e495419fd883c94456397d87e55",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0699/shiny/credits.txt",
+      "expected": "464e4aa1ef712b955e0b8b4e01bb510a75901055881c77d2ce08841876545289",
+      "actual": "dc9633019394d9df5089cd5191963b9db0aa73d2f44e9c8900dded749870ba1d",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0700/normal/credits.txt",
+      "expected": "0ae2a68ff72b1b94b2d00bccc579d52317f3347d0a9f57a71df458dba2b3a23e",
+      "actual": "ad52dcf3b7eea80caadf2b3f30f8e295be951488fdd9d3dc4a5983ec9a172ba3",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0700/shiny/credits.txt",
+      "expected": "dfa9bd3c7ed61a97773742d11c92d8252598173ab9627ad590ab730476a2058c",
+      "actual": "5cab9b54287f9d6d6d5d0d9b227f4ffeeb2bd384630e019db9ec64e6a3fe03fe",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0701/normal/credits.txt",
+      "expected": "7ae5e3ef83a9e3941dbe7f308dd52cd69c3cd4a65403d5d0d0961e0c83cb696b",
+      "actual": "18f1a677484392c3c6db1e3b1002e049c908a6128bbbde599fe0aabfb049bd79",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0701/shiny/credits.txt",
+      "expected": "02eaa6363934f76622e73e7dcf08f14aa911595f368308426c3660d290065c0f",
+      "actual": "29544071d22956b62614f1c013c7a298cc3f65301adaf761be1b1de249c087a0",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0702/normal/credits.txt",
+      "expected": "0b73a7b4fd0ed1075376c89dc9524cbef2e9f30b20345f92d8620540bf3fb3e9",
+      "actual": "fab1e60a3fc5562ec6eab635b08cd1f766b1e765ca64077e9593e5b0eb909d10",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0702/shiny/credits.txt",
+      "expected": "85768a594813f9354062b1494615f7f64be235b1e8f5aeee0bd12e27261526ac",
+      "actual": "1408b2a59b78d31609828fdfaf47e1cbb692b99b4d672ab1764e311b817d82f4",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0703/normal/credits.txt",
+      "expected": "666a5d89dd5bf1eedba15b9dfd15c79ecc091847ead1bc363d04f1c9aef41074",
+      "actual": "fef86ad1055452fad1215b3fea70423ab556a3037f6cbeac6cf919b2c5d2252e",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0703/shiny/credits.txt",
+      "expected": "2468e10548c138ab4e8b26500a86507fd7e310f678cdfca7e039bc38968c39b9",
+      "actual": "3a59a42cd816fcbd8054eff5ddb96fdaef7662eed24a3f576f9186e86e772b1e",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0704/normal/credits.txt",
+      "expected": "0a34a81eb132b19432e93f7c03aef75e1deca149ff9536fffb1b6bac4c16c52a",
+      "actual": "7e2023c26f8d32e2c0f8c2fddd6afb9705251a693f99c76352d311f4fe40eb4d",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0704/shiny/credits.txt",
+      "expected": "2c8b300550fe504c24ca89caa50504f4338f0b42a991bf58b7f783fd145a6091",
+      "actual": "472ba486efb33c197135c983fd4a24b2241e58bd529982a9c393f3c70684c235",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0705/normal/credits.txt",
+      "expected": "7989218e5413bb74d7404f371cd1efa1829e49763ca25ea795ce48ea6de4c10d",
+      "actual": "826929575dc09b1bf4610917a192bcd7d95dfc078b06bff100e630e21c6df8f0",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0705/shiny/credits.txt",
+      "expected": "9c0456de278fd9897040dab15cee9bf7e703c7b579744699ee87ae8f24ab9837",
+      "actual": "54827da344a3c4bc939beced72d3508a53d026faa52a41878ac5318bb9e391a6",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0706/normal/credits.txt",
+      "expected": "60de6461b02874ea264a1b9dc2ec925e8a2947890f7b36e356c7d8e50cc24897",
+      "actual": "cdd8da122b36c06045a20a7debce50d40dc4ba5a43d6214c7067d85235c8099c",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0706/shiny/credits.txt",
+      "expected": "d0cb746d202f36877b8e934e9527aa5638089b08212e2c9e3596b47fbc90b1da",
+      "actual": "b652a8c4ab05683c0e7ed2ed3e570c739f0c22d38dfb72bf182eb92b5384b974",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0707/normal/credits.txt",
+      "expected": "dcb0591169987bbb72f630875dfb4b1ca860fae0d09febb348e22795d9d71569",
+      "actual": "91001bd425ac71900c485296310206852c3d9db74986bcd19c2ad2c6c05a6726",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0707/shiny/credits.txt",
+      "expected": "a6678291ae0727a22b9f4f94dfb3b12d6b030ac5bba9fbba324b910f041db9fb",
+      "actual": "8538f9396d398ea8183df37e9f21d141631c0af42086d62fb451e4bd169245d0",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0708/normal/credits.txt",
+      "expected": "1b59bbf1bfa8ee4ba21d1e296b0a2dce037e452cb1d4b25858ad2082e7a78e80",
+      "actual": "c1373fbbeb744b22379bb5c4f29569516a274148509c4cd96de72f515b55b407",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0708/shiny/credits.txt",
+      "expected": "9dcd3a45e9f3f78284e5dbfec90da40ad34aca79ee2d68e6e6eca922291e19a3",
+      "actual": "9c28e674da44f3916fdce406bf0d8a9363e8616c9a21ea17c0e75393d9bcf03a",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0709/normal/credits.txt",
+      "expected": "b9dd23911a4857a820dee2ec525a70edea48af1fa0e3481644bc811b6b0b6362",
+      "actual": "ecca72ae6908ba2c2a4592af2624e2455754d7f03ebcda6354ca6f03081b4af6",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0709/shiny/credits.txt",
+      "expected": "5979379b4ae6e39e1116f6a29efdb916a49924e2e281947676d5c0a958466d5c",
+      "actual": "30fa5e67cbaab7a506c9c72fbc605cc8d48f419f74c5e02d2d17b8179b715815",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0710/normal/credits.txt",
+      "expected": "0786f8a5b1c9b4cc75e8160f7815dfa36d67f88479399c0ac821ad4b2e2c2182",
+      "actual": "68a098fa7bd34c5c91d40c8c825003245fcb4c4ff1beb1db8023b920103fcc49",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0710/shiny/credits.txt",
+      "expected": "9d773afd6c90df12e9dc18be70670c27aecdc9c711cf286cde862223f37378f3",
+      "actual": "3ab4bfc131eaa695fc91489ff657980f4c3822c33bde6b7e4d00663ba6289429",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0711/normal/credits.txt",
+      "expected": "a6021aec84ad3177c147d0d3a7e01f23ec72e2940ba7530dac57cf2bb0d3afd7",
+      "actual": "da6c197a813b73bc16c29bdc4cb88d86e61a4d75bd65d74556cb974e40b627ba",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0711/shiny/credits.txt",
+      "expected": "e542e7efd4e752922a711cdbb0eda623efbf11f1fb5aef117322c6a9430e62ee",
+      "actual": "3b7f0993883f92d451d0d3c4d489bb08bd67abeae059e19d0618f45d4185d750",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0712/normal/credits.txt",
+      "expected": "7c6b1417e970a211e1cf0d77c6723cb0370ba9377955978e941686e707a1757b",
+      "actual": "702e4a0bb9e75e8158ed442064cedd02d8c528750790dfe2e37753eb357b3d96",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0712/shiny/credits.txt",
+      "expected": "d4ec2f08b64945f564875f928133b293b3f2668b94eb1c2c819a9fc429eb33a7",
+      "actual": "2ee9a303d66db08f50e65e295024d962c516b1cef629ee7f477b3986a1010097",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0713/normal/credits.txt",
+      "expected": "a0dfb9baa60e47d6e58a4743727c44eb34181375d8f00906ada8950c950df286",
+      "actual": "154606a99b0cf5fb8f88150cbfe70a345574e13b6fdc19edb02cbaa0aaafc3e4",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0713/shiny/credits.txt",
+      "expected": "93c60304de8ed5abec382f33cc45e6596372f6915bcbf7aa46c3404a58e474c7",
+      "actual": "06b5f75c00707aab2eac8e755a19ad52bf5c6d7fabeb908bb1be34cf86924488",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0714/normal/credits.txt",
+      "expected": "8fa4cf4493e1db69d5df294f0643424a6ec68875c5eb3b70a15f8505cb7fe1a3",
+      "actual": "b89ba30d70e5daa5fdaa53b046dc8bce87a194e16311f62964097fe4d6d4cb1d",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0714/shiny/credits.txt",
+      "expected": "9b5f2401edcf53e16ed3d224de6304d9fc6c165b35727e66a46df24ce4fc2541",
+      "actual": "e2fc88063fa14b4bf6d448addbe9e21cb267bca0a0bebf58e831b4b917fda245",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0715/normal/credits.txt",
+      "expected": "acc86b967994ff3dc6c84067cca03988ebe0aee847a4b8c7eac19a7d8305cc1b",
+      "actual": "8892f55f1165616f8f71af36c67132782d468ffb20a361f7b5bc1315d2384d82",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0715/shiny/credits.txt",
+      "expected": "971091e8a5be3d3a33eb3905eda25d3f39a8f80ab7534c84dc136f48c0aa6735",
+      "actual": "805a25f7ac8f44c1255a57c9a258af05ec41db1e58b12eec0d1a04d35ef5d547",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0717/normal/credits.txt",
+      "expected": "b8213609029028cf138d091db5cd105b8e6886e1f4243888397d92ad7f2ce0a2",
+      "actual": "b693beb4af4b199443018a2b88cda8b06b526c4b867ef764c07cd7844fe2116b",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0717/shiny/credits.txt",
+      "expected": "f18c0d13cb21550d8a9f270a29deb9a60871c3755672a7b76bbc08ebcbb45e32",
+      "actual": "1db2fa673411c16142ad038c029d78afb547c797cbfeab440bf89b1102e6ae01",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0718/normal/credits.txt",
+      "expected": "5a3b5ab93a02527387f7871710ddba581dac0e8c6f84a626a21fbe18d43eaf07",
+      "actual": "0138115fea0a445c243042461e8954d0173f5c9b095cfcb65a6763f10ab7150a",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0718/shiny/credits.txt",
+      "expected": "11b444ec7675989918a4b5b864381a0ffd99f0b502d6450cb9ae820d77562585",
+      "actual": "9279bc01f1eb1e4112d18a52b033c015822ac9433f0069d722b52a7c83cc023c",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0719/normal/credits.txt",
+      "expected": "b5422f46f652a0cf7a552437f424c167c34a36bac286d4d4a75feaed92f5f438",
+      "actual": "055cf0f1fcdc1e91af6f1f5bd5679a9ebc26ad9513238587b71243736909f4bc",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0719/shiny/credits.txt",
+      "expected": "1510dec058ffd954efd260431c298d57352807e34a58910e20104e3097d47b3d",
+      "actual": "edc87748e0a01750511cb76126e210d868fe7296cc104718ad9858aba528281b",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0720/normal/credits.txt",
+      "expected": "3cceb3ba12ef656cc5b76c6937e0e3876ed70368980deece29b3b35c6ffceabf",
+      "actual": "1a17e844eaa7f0419eaea2e4ddffa7e9c0c6b48e9a296831eb15d5f5641167cc",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0720/shiny/credits.txt",
+      "expected": "a7b666c0e906d4574cee2c507e753979c07e96e0207de356adb0be5dd34cf4c6",
+      "actual": "2fdbf6d3329cce22409c2bae5f947796013a0a042eb34bf6a4127b20d43d99d3",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0721/normal/credits.txt",
+      "expected": "1d8691df2f069b741ec78cf6985dfb901d633619015b77bdd69cff9750b4b980",
+      "actual": "c84c8e500b61390f7c6107e9895453f7cc1c2488ea48d224f1858f2c7589c664",
+      "lineEndingOnly": true
+    },
+    {
+      "file": "pmd/gen6/0721/shiny/credits.txt",
+      "expected": "73965af8b1a2ec6538d01f1d72c3fd90a546cdedbfdc703144be1d7a4c9f5c09",
+      "actual": "c86b50c7fdbda47e021a2d1a888b1584002a552c8660f3c169e4669b5ea5e235",
+      "lineEndingOnly": true
+    }
+  ],
+  "note": "All prior 142 differences are explainable by LF/CRLF, including Helioptile XML. The old byte-strict export still needs explicit line-ending policy; originals were not rewritten."
+}

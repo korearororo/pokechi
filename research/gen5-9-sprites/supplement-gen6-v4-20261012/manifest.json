@@ -1,0 +1,2569 @@
+{
+  "version": "v4-appearance-corrections",
+  "appIntegrated": false,
+  "productionReady": false,
+  "appearanceEvidence": {
+    "type": "Delegated dot game-image appearance audit plus local source index/palette comparison",
+    "localGUIOpened": false,
+    "notClaimed": "No fresh human-like full appearance verdict from checksum/direction tests.",
+    "referenceCommit": "0dc105d5b12416932f29b594078282ab4be045f5",
+    "sourcesIndependent": false,
+    "warning": "PokeAPI is a game-image mirror, not official distribution. XY and Showdown captures may overlap. No official-artwork/shiny fan recolors used."
+  },
+  "sourceRecords": [
+    {
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/versions/generation-vi/x-y/668.png",
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/xy/pyroar-male/normal.png",
+      "status": "present",
+      "sha256": "1517ac403c6f23f4dc09a4dc1dde263fb0a4354e90a7e00a6b50aacde28726ae",
+      "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/versions/generation-vi/x-y/shiny/668.png",
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/xy/pyroar-male/shiny.png",
+      "status": "present",
+      "sha256": "d234996fcab435f7b2cc315e18908aff4e04e32d47d0a979fd2afef1cfccbb9d",
+      "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/other/home/668.png",
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/home/pyroar-male/normal.png",
+      "status": "present",
+      "sha256": "123c2406b7fb412a7ee655453bdb221ca8a214db5613984015dd73592d184fcc",
+      "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/other/home/shiny/668.png",
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/home/pyroar-male/shiny.png",
+      "status": "present",
+      "sha256": "2698ca0679a2a8ad6a3f44ef27f73efd55713890ad522b3767c1d868fec07c26",
+      "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/versions/generation-vi/x-y/683.png",
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/xy/aromatisse/normal.png",
+      "status": "present",
+      "sha256": "e0d8620e4d91a639e7476b64569346e8e7642700969922d8aa836455f9c37e98",
+      "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/versions/generation-vi/x-y/shiny/683.png",
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/xy/aromatisse/shiny.png",
+      "status": "present",
+      "sha256": "a8922adc9ea21b63ea041580be6ec96004796281fe38d3678cc13f00c010b0c8",
+      "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/other/home/683.png",
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/home/aromatisse/normal.png",
+      "status": "present",
+      "sha256": "c9ae0a6dee4cb9d49b726f8cc2e489c5f0998a6ca4caf8804065598d26074046",
+      "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/other/home/shiny/683.png",
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/home/aromatisse/shiny.png",
+      "status": "present",
+      "sha256": "fe2b8419be91b27a06d9a140f092b1d7c5ceb66dc90480ef0d78da5ffed1aa24",
+      "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/versions/generation-vi/x-y/676-heart.png",
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/xy/furfrou-heart/normal.png",
+      "status": "present",
+      "sha256": "8423f51b794443b24dbe1f21a59b947290ccb5f376463c7dda2989557ba3deaa",
+      "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/versions/generation-vi/x-y/shiny/676-heart.png",
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/xy/furfrou-heart/shiny.png",
+      "status": "present",
+      "sha256": "18a8c2d76015005fc10c4659e38627d9149386e6d8d241c52fa42c6a26237c2e",
+      "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/other/home/676-heart.png",
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/home/furfrou-heart/normal.png",
+      "status": "present",
+      "sha256": "9c86eb5a51f92f8fbf4d7c94eeba9a89f630cd4d7019486435f6952bda4c061e",
+      "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/other/home/shiny/676-heart.png",
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/home/furfrou-heart/shiny.png",
+      "status": "present",
+      "sha256": "fc3c548564e977a0b9c704e8c2ea1bd6b95acc3928bb8b93a154b61576cb132f",
+      "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/versions/generation-vi/x-y/676-star.png",
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/xy/furfrou-star/normal.png",
+      "status": "present",
+      "sha256": "7d31f0ee00437339f546e330025e6e983c13828219f10f66fda296b46c2e3fc2",
+      "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/versions/generation-vi/x-y/shiny/676-star.png",
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/xy/furfrou-star/shiny.png",
+      "status": "present",
+      "sha256": "0f5ead758dae50d271324f6e97a085ec52160139bce8b189473e60b101625574",
+      "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/other/home/676-star.png",
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/home/furfrou-star/normal.png",
+      "status": "present",
+      "sha256": "38742316285c79526d7254039917874529e2e09ffa001126aae99f7d01f7abbe",
+      "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/other/home/shiny/676-star.png",
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/home/furfrou-star/shiny.png",
+      "status": "present",
+      "sha256": "7a67bac1de19be1ab3d99472f46ab3d3fd39dee35e409f9af198d5d202e278a2",
+      "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/versions/generation-vi/x-y/676-diamond.png",
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/xy/furfrou-diamond/normal.png",
+      "status": "present",
+      "sha256": "883de1265a52044b077d0e6f03645accfdbcbca8e3e42814372599da55ab9fdc",
+      "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/versions/generation-vi/x-y/shiny/676-diamond.png",
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/xy/furfrou-diamond/shiny.png",
+      "status": "present",
+      "sha256": "ce7b0e311704c5688cc67807e85ea08f6b05fb675aa760bbc169ff24a3917ac9",
+      "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/other/home/676-diamond.png",
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/home/furfrou-diamond/normal.png",
+      "status": "present",
+      "sha256": "3dad2f0829c0723c1fa2db23295cea1a1c95d5f9df421fdbe76e4123d7004f8d",
+      "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/other/home/shiny/676-diamond.png",
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/home/furfrou-diamond/shiny.png",
+      "status": "present",
+      "sha256": "f4d0267e0eb4625fced2fd7df36d5997183d16dfd44bd270995e0be2640ce032",
+      "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/versions/generation-vi/x-y/676-debutante.png",
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/xy/furfrou-debutante/normal.png",
+      "status": "present",
+      "sha256": "e885145814d7bc5926788650abdee7b0fd18e3e165adc2ba066cd4323a08391f",
+      "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/versions/generation-vi/x-y/shiny/676-debutante.png",
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/xy/furfrou-debutante/shiny.png",
+      "status": "present",
+      "sha256": "09b20c88955b063e62f81dcb56039419e60034328af681889af44a1f3dae2049",
+      "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/other/home/676-debutante.png",
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/home/furfrou-debutante/normal.png",
+      "status": "present",
+      "sha256": "2050783c7b462fa3d2edcc8234ce16fe1eae09b28429742f4c14ad09e743c33c",
+      "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/other/home/shiny/676-debutante.png",
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/home/furfrou-debutante/shiny.png",
+      "status": "present",
+      "sha256": "8cd27f48ef04c99dbc11bc093538de37f297b227b96231932cafca2cbab173bc",
+      "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/versions/generation-vi/x-y/676-matron.png",
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/xy/furfrou-matron/normal.png",
+      "status": "present",
+      "sha256": "3c12c91629521e1fc815d196dbd4a490484735381d127abbc286bc3f55335b25",
+      "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/versions/generation-vi/x-y/shiny/676-matron.png",
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/xy/furfrou-matron/shiny.png",
+      "status": "present",
+      "sha256": "747586fbb59b0e8c95955e21237ae636a863a7b223cdedb47c849cbe6be55123",
+      "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/other/home/676-matron.png",
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/home/furfrou-matron/normal.png",
+      "status": "present",
+      "sha256": "f078f04dda5ccc39a2e0339614dd608fd33c7cc900ac944a599824bbc024b8eb",
+      "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/other/home/shiny/676-matron.png",
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/home/furfrou-matron/shiny.png",
+      "status": "present",
+      "sha256": "34a36a0482c258cfc9f2ae0e9a21c26a68580d0a932028649c499a28684b7145",
+      "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/versions/generation-vi/x-y/676-dandy.png",
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/xy/furfrou-dandy/normal.png",
+      "status": "present",
+      "sha256": "3d27d503c24c7be8f81bc6c82ae19b1b984354307ce385e60721e38ee2029c9f",
+      "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/versions/generation-vi/x-y/shiny/676-dandy.png",
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/xy/furfrou-dandy/shiny.png",
+      "status": "present",
+      "sha256": "bca3e7abcc5b32e31a3d094f301367b9d6b54304ce18706352cb3324f168bccb",
+      "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/other/home/676-dandy.png",
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/home/furfrou-dandy/normal.png",
+      "status": "present",
+      "sha256": "6b4cfe287fa7cf71063b488037e0d4771bd53715e7244f00e8535ea6cf16b7ed",
+      "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/other/home/shiny/676-dandy.png",
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/home/furfrou-dandy/shiny.png",
+      "status": "present",
+      "sha256": "90f5892dc9d455c8c81142d7fcf229c55ea072a8f4743045f7491fcb216d7c30",
+      "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/versions/generation-vi/x-y/676-la-reine.png",
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/xy/furfrou-la-reine/normal.png",
+      "status": "present",
+      "sha256": "f4e7891d9b8225e7149e5f5c175e85dd0f6ce31e0a99897e6db7b8ad436d2a9e",
+      "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/versions/generation-vi/x-y/shiny/676-la-reine.png",
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/xy/furfrou-la-reine/shiny.png",
+      "status": "present",
+      "sha256": "917073c0f349a63ec32cc3b7a98c8e430c7629cbb57958b58e09e5100d66d585",
+      "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/other/home/676-la-reine.png",
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/home/furfrou-la-reine/normal.png",
+      "status": "present",
+      "sha256": "52d785fece788de0d181261d17c33a12784d6ba2a3b91136b2df1e8e615a707a",
+      "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/other/home/shiny/676-la-reine.png",
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/home/furfrou-la-reine/shiny.png",
+      "status": "present",
+      "sha256": "9c3e8624dc5d80d9741e9d4ceb52769f1c81129046e7e3fd0df98b179d9a316e",
+      "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/versions/generation-vi/x-y/676-pharaoh.png",
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/xy/furfrou-pharaoh/normal.png",
+      "status": "present",
+      "sha256": "82d59253377344f1c362b8c9c361c2d78a00905ecb507c3827ac349f079d29bf",
+      "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/versions/generation-vi/x-y/shiny/676-pharaoh.png",
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/xy/furfrou-pharaoh/shiny.png",
+      "status": "present",
+      "sha256": "ad6a90b81a0b3da18173272512ff04e15e7b4f397d7d99f6d76c592cc093de57",
+      "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/other/home/676-pharaoh.png",
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/home/furfrou-pharaoh/normal.png",
+      "status": "present",
+      "sha256": "0a1effce7c8811feafc75c72fdb9572b44f44e3708d31a8f460dfc8b9f884be6",
+      "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/other/home/shiny/676-pharaoh.png",
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/home/furfrou-pharaoh/shiny.png",
+      "status": "present",
+      "sha256": "cb40664a443ddd3e73a19fc1e82d40f0fc421dc364e15b1e747bd9b2ee3eb629",
+      "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+    },
+    {
+      "url": "https://www.pokemon.co.jp/ex/xy/pokemon/new/25.html",
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/official-xy/25.html",
+      "status": "present",
+      "sha256": "14164392199d4e4449aa9d80adcecbea313de9b04a6715c4e34673a49136da11",
+      "context": "Official X/Y species page"
+    },
+    {
+      "url": "https://www.pokemon.co.jp/ex/xy/pokemon/new/images/img_new_25.png",
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/official-xy/25/image-1.png",
+      "status": "present",
+      "sha256": "7eb627806c11edb4472b982610db616705d5ae663362730c09ddaff349fa30f8",
+      "context": "Official page inline image: トリミアン"
+    },
+    {
+      "url": "https://www.pokemon.co.jp/ex/xy/pokemon/new/images/img_new_25_cap_01.jpg",
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/official-xy/25/image-3.jpg",
+      "status": "present",
+      "sha256": "c33d9b8c61cbac174d32dae953bc2dbcd652075677d5cdbf176eb91ab66f7f00",
+      "context": "Official page inline image: ゲーム画面"
+    },
+    {
+      "url": "https://www.pokemon.co.jp/ex/xy/pokemon/new/images/img_new_25_cap_02.jpg",
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/official-xy/25/image-4.jpg",
+      "status": "present",
+      "sha256": "7e70e800ab6a1ad58fe16f85976383f9263390627347e715d8547aa4d4f2a107",
+      "context": "Official page inline image: ゲーム画面"
+    },
+    {
+      "url": "https://www.pokemon.co.jp/ex/xy/pokemon/new/images/img_new_25_cap_03.jpg",
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/official-xy/25/image-5.jpg",
+      "status": "present",
+      "sha256": "3817ed9e2f2ff897ec905cc58e674fed87d2c5a7711ba02b032a0ed96d1bd938",
+      "context": "Official page inline image: ゲーム画面"
+    },
+    {
+      "url": "https://www.pokemon.co.jp/ex/xy/pokemon/new/images/img_new_25_cap_04.png",
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/official-xy/25/image-6.png",
+      "status": "present",
+      "sha256": "d428a63b60bbd932fc6d7575a99aa0a33d9beeb246daef63a3d97169acb0f959",
+      "context": "Official page inline image: ゲーム画面"
+    },
+    {
+      "url": "https://www.pokemon.co.jp/ex/xy/pokemon/new/images/img_new_25_cap_05.png",
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/official-xy/25/image-7.png",
+      "status": "present",
+      "sha256": "985eec2db223fd5cde570f802d500b946c786c5b09953f5509c5a2f05d6bbada",
+      "context": "Official page inline image: ゲーム画面"
+    },
+    {
+      "url": "https://www.pokemon.co.jp/ex/xy/pokemon/new/images/img_new_25_cap_06.png",
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/official-xy/25/image-8.png",
+      "status": "present",
+      "sha256": "c06c7a0c76881a11d0c1e0407916d402da7631002c69e3e6adb7bb65f973d6e4",
+      "context": "Official page inline image: ゲーム画面"
+    },
+    {
+      "url": "https://www.pokemon.co.jp/ex/xy/pokemon/new/29.html",
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/official-xy/29.html",
+      "status": "present",
+      "sha256": "5b714e01b734d966df6ffc910866b1c92a8cdc6ab20238379b2fff40c8b47056",
+      "context": "Official X/Y species page"
+    },
+    {
+      "url": "https://www.pokemon.co.jp/ex/xy/pokemon/new/images/img_new_29m.png",
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/official-xy/29/image-1.png",
+      "status": "present",
+      "sha256": "ca953f190f1c94bfeb946fda547f558c289337ab30a0c9e1b0d3ed30759221d1",
+      "context": "Official page inline image: カエンジシ オスのすがた"
+    },
+    {
+      "url": "https://www.pokemon.co.jp/ex/xy/pokemon/new/images/img_new_29f.png",
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/official-xy/29/image-2.png",
+      "status": "present",
+      "sha256": "340aa783c48031babb19e5d966b35e0ba2586312d930055ecda6b2754bf976ca",
+      "context": "Official page inline image: カエンジシ メスのすがた"
+    },
+    {
+      "url": "https://www.pokemon.co.jp/ex/xy/pokemon/new/images/img_new_29_cap_01.jpg",
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/official-xy/29/image-4.jpg",
+      "status": "present",
+      "sha256": "7a1ca58c93a9b80d208aec2a3742fa1ee47402b29987cad62d892453d956677a",
+      "context": "Official page inline image: ゲーム画面"
+    },
+    {
+      "url": "https://www.pokemon.co.jp/ex/xy/pokemon/new/images/img_new_29_cap_02.jpg",
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/official-xy/29/image-5.jpg",
+      "status": "present",
+      "sha256": "21d6da447a6f0e466319e15172c3b31da1a5213fdce942c7bc262806ece6f57c",
+      "context": "Official page inline image: ゲーム画面"
+    },
+    {
+      "url": "https://www.pokemon.co.jp/ex/xy/pokemon/new/images/img_new_29_cap_03.jpg",
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/official-xy/29/image-6.jpg",
+      "status": "present",
+      "sha256": "5d43ec8ab4d77825b8ca29c4b5476b60d42dd9377d4165a0749b1ebe5a971f63",
+      "context": "Official page inline image: ゲーム画面"
+    },
+    {
+      "url": "https://www.pokemon.co.jp/ex/xy/pokemon/new/images/img_new_29_cap_04.jpg",
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/official-xy/29/image-7.jpg",
+      "status": "present",
+      "sha256": "32f563c7de19ba19f384750556290fb957d47f879a508514cb64fd05963f6c07",
+      "context": "Official page inline image: ゲーム画面"
+    },
+    {
+      "url": "https://www.pokemon.co.jp/ex/xy/pokemon/new/images/img_new_29_cap_05.jpg",
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/official-xy/29/image-8.jpg",
+      "status": "present",
+      "sha256": "ad5997dda07858d92a6dd1a389907fc3e8dda43ea64000baa627847e784fbf63",
+      "context": "Official page inline image: ゲーム画面"
+    },
+    {
+      "url": "https://www.pokemon.co.jp/ex/xy/pokemon/new/images/img_new_29_cap_06.jpg",
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/official-xy/29/image-9.jpg",
+      "status": "present",
+      "sha256": "1baa9ca504fd83bd564e69d66e30946e81d368d064d993c9ef7f464c87461957",
+      "context": "Official page inline image: ゲーム画面"
+    },
+    {
+      "url": "https://www.pokemon.co.jp/ex/xy/pokemon/new/33.html",
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/official-xy/33.html",
+      "status": "present",
+      "sha256": "6121e5e702af8fdabbf978938229d09aab70c1bd1ecb06965a1f084648282be5",
+      "context": "Official X/Y species page"
+    },
+    {
+      "url": "https://www.pokemon.co.jp/ex/xy/pokemon/new/images/img_new_33_after.png",
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/official-xy/33/image-3.png",
+      "status": "present",
+      "sha256": "2b94d4dc528eed07f35cc37e347500234c58c13baa26653e1381f345df15120c",
+      "context": "Official page inline image: フレフワン\r\n　分類：ほうこうポケモン、タイプ：フェアリー、特性：いやしのこころ、高さ：0.8m、重さ：15.5kg"
+    },
+    {
+      "url": "https://www.pokemon.co.jp/ex/xy/pokemon/new/images/img_new_33_cap_01.jpg",
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/official-xy/33/image-4.jpg",
+      "status": "present",
+      "sha256": "2fd5a76882753124e125683f1f53dfaf84ad9ada0a8e444038eaf27f49bb8cd2",
+      "context": "Official page inline image: ゲーム画面"
+    },
+    {
+      "url": "https://www.pokemon.co.jp/ex/xy/pokemon/new/images/img_new_33_cap_02.jpg",
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/official-xy/33/image-5.jpg",
+      "status": "present",
+      "sha256": "eff55af13911f57ad8798b2d82bedafa5247e2ec78281d2a08364b8f45dce955",
+      "context": "Official page inline image: ゲーム画面"
+    },
+    {
+      "url": "https://www.pokemon.co.jp/ex/xy/pokemon/new/images/img_new_33_cap_03.jpg",
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/official-xy/33/image-6.jpg",
+      "status": "present",
+      "sha256": "5692197b163090fe40cf6bc6c22ab9220cf9d1ffbc8ba5ebc40c7c9d59a70f82",
+      "context": "Official page inline image: ゲーム画面"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/smogon/sprites/8d8d474e677e5a524f6564f2f208111d70cc3a4a/src/models/sfurfrou-ola_reine-b.gif",
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/model-back/furfrou-la-reine/normal.gif",
+      "status": "present",
+      "sha256": "cf9f189837515af2fb3f8a7a0b8ea5972383c39350feb4b1ba51b7d100b15089",
+      "context": "Published back model reference; not an independent left-side or walking animation"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/smogon/sprites/8d8d474e677e5a524f6564f2f208111d70cc3a4a/src/models/sfurfrou-ola_reine-b-s.gif",
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/model-back/furfrou-la-reine/shiny.gif",
+      "status": "present",
+      "sha256": "cd3c6929a36eb074f478abff719068b0099401f103e533d776e8c186b9f5ea96",
+      "context": "Published back model reference; not an independent left-side or walking animation"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/smogon/sprites/8d8d474e677e5a524f6564f2f208111d70cc3a4a/src/models/sfurfrou-opharaoh-b.gif",
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/model-back/furfrou-pharaoh/normal.gif",
+      "status": "present",
+      "sha256": "29806578b57b806d29f254a9721394a3da7feb446de9261c03a16ab7d103e4b5",
+      "context": "Published back model reference; not an independent left-side or walking animation"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/smogon/sprites/8d8d474e677e5a524f6564f2f208111d70cc3a4a/src/models/sfurfrou-opharaoh-b-s.gif",
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/model-back/furfrou-pharaoh/shiny.gif",
+      "status": "present",
+      "sha256": "7c99558057cd107dbe61ab9fa8f018c7de10bd4b5279dd856064a2a2aee45eac",
+      "context": "Published back model reference; not an independent left-side or walking animation"
+    }
+  ],
+  "forms": [
+    {
+      "identifier": "pyroar-male",
+      "number": 668,
+      "status": "unchanged-no-supported-appearance-error",
+      "appearanceAssessment": "Dot game comparison found no supported eye/body/part reversal. Preserve colors and mane; independent opposite-side proof remains incomplete.",
+      "files": {
+        "normal_idle": {
+          "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/corrected-candidate-set/pyroar-male/normal_idle.gif",
+          "sha256": "4316b5c4134fa319889a9b3d5a55807d0a390b20bfc4207d0749899e62d2620e"
+        },
+        "normal_walk": {
+          "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/corrected-candidate-set/pyroar-male/normal_walk.gif",
+          "sha256": "74671b10d3c0eeb5accdb7134b63ef17ad5ed2b196e4cace824b39896e14ac2e"
+        },
+        "shiny_idle": {
+          "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/corrected-candidate-set/pyroar-male/shiny_idle.gif",
+          "sha256": "f0ab982e4c1dd7bd9a8fd88fb54a630cb2d164f2f752cd76bdeba1470058a702"
+        },
+        "shiny_walk": {
+          "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/corrected-candidate-set/pyroar-male/shiny_walk.gif",
+          "sha256": "2b52401e7fa057933e1a67737451154f8202e427f06e8e805f4a1745981b17f6"
+        }
+      },
+      "leftSideEvidence": "mirrored source only; anatomy not independently proven",
+      "styleCompatibility": "Follower set only. V2 battle idle cannot be mixed as a matching walk set.",
+      "visualRecheck": "pending-on-dot",
+      "productionReady": false
+    },
+    {
+      "identifier": "aromatisse",
+      "number": 683,
+      "status": "unchanged-no-supported-appearance-error",
+      "appearanceAssessment": "Dot game comparison found no supported eye/body/part reversal. No hue-only correction.",
+      "files": {
+        "normal_idle": {
+          "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/corrected-candidate-set/aromatisse/normal_idle.gif",
+          "sha256": "49a02236950832d3cc54c43b4ca4ba1d8be042e7b842391e623ee804ca046ba6"
+        },
+        "normal_walk": {
+          "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/corrected-candidate-set/aromatisse/normal_walk.gif",
+          "sha256": "fd6cca8f39de2f6cb8a9b4065bf7a395a2b420b7fec9f976c0a867cfd861390e"
+        },
+        "shiny_idle": {
+          "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/corrected-candidate-set/aromatisse/shiny_idle.gif",
+          "sha256": "e888cf010979428b65154f85a94ba6c45acef1f690e08c9ed6fc88cf5726a5be"
+        },
+        "shiny_walk": {
+          "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/corrected-candidate-set/aromatisse/shiny_walk.gif",
+          "sha256": "cba63afd6ec710b37a131ccdfead43857d56449332412ef7daacd2fb0ebe51a9"
+        }
+      },
+      "leftSideEvidence": "mirrored source only; anatomy not independently proven",
+      "styleCompatibility": "Follower set only. V2 battle idle cannot be mixed as a matching walk set.",
+      "visualRecheck": "pending-on-dot",
+      "productionReady": false
+    },
+    {
+      "identifier": "furfrou-heart",
+      "number": 676,
+      "status": "unchanged-protected-exposed-parts",
+      "appearanceAssessment": "White ears/muzzle are exposed parts, not erroneous chest fur; preserve.",
+      "files": {
+        "normal_idle": {
+          "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/corrected-candidate-set/furfrou-heart/normal_idle.gif",
+          "sha256": "c935e84b7604e7c1bc4694c0e926572b96021426a45071034c77d5a878bc8d46"
+        },
+        "normal_walk": {
+          "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/corrected-candidate-set/furfrou-heart/normal_walk.gif",
+          "sha256": "8e2345f94e09809b3b3eed5881330132054f1bd85f1738e39a43d4b16409167e"
+        },
+        "shiny_idle": {
+          "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/corrected-candidate-set/furfrou-heart/shiny_idle.gif",
+          "sha256": "83987b1d14940bf040b13cd089de0c1ba3b0d443186b98816af0cc74bc4237f7"
+        },
+        "shiny_walk": {
+          "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/corrected-candidate-set/furfrou-heart/shiny_walk.gif",
+          "sha256": "bfd665af71b2c433d7531b5d44977cb1934bf093b84595bb8f8228936b018838"
+        }
+      },
+      "leftSideEvidence": "mirrored source only; anatomy not independently proven",
+      "styleCompatibility": "Follower set only. V2 battle idle cannot be mixed as a matching walk set.",
+      "visualRecheck": "pending-on-dot",
+      "productionReady": false
+    },
+    {
+      "identifier": "furfrou-star",
+      "number": 676,
+      "status": "unchanged-protected-exposed-parts",
+      "appearanceAssessment": "White ears/muzzle are exposed parts, not erroneous chest fur; preserve.",
+      "files": {
+        "normal_idle": {
+          "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/corrected-candidate-set/furfrou-star/normal_idle.gif",
+          "sha256": "be21db446465f1b8ffe30a86c511c5f6fff57515762508ce869de5681de724fc"
+        },
+        "normal_walk": {
+          "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/corrected-candidate-set/furfrou-star/normal_walk.gif",
+          "sha256": "8e7b6f259b1ba5bde1286ed02e0fa2e2fb769ca33684cb618c6185a8d2857f39"
+        },
+        "shiny_idle": {
+          "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/corrected-candidate-set/furfrou-star/shiny_idle.gif",
+          "sha256": "5a1c3966b676063717d77b53acba0f867065217cb543a8c68be60f8f1c869b1d"
+        },
+        "shiny_walk": {
+          "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/corrected-candidate-set/furfrou-star/shiny_walk.gif",
+          "sha256": "903eb87eb53dc1449d6bbc5dc601a82f314e2afe8eecd87f5e6828a7b836ad57"
+        }
+      },
+      "leftSideEvidence": "mirrored source only; anatomy not independently proven",
+      "styleCompatibility": "Follower set only. V2 battle idle cannot be mixed as a matching walk set.",
+      "visualRecheck": "pending-on-dot",
+      "productionReady": false
+    },
+    {
+      "identifier": "furfrou-diamond",
+      "number": 676,
+      "status": "medium-confidence-shiny-proposal-only",
+      "appearanceAssessment": "Both XY and HOME shiny accents support peach. Normal references differ by game/artwork; normal and V2 unchanged. Shiny proposal remains separate, not selected.",
+      "files": {
+        "normal_idle": {
+          "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/corrected-candidate-set/furfrou-diamond/normal_idle.gif",
+          "sha256": "ebc19c73e34cb7e11b13300f02ddef9528d0c7119dbdc3911565576d31912b9c"
+        },
+        "normal_walk": {
+          "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/corrected-candidate-set/furfrou-diamond/normal_walk.gif",
+          "sha256": "6d2ad6437a0b6bb2024986f74676a09b2c489f32054b0e2b8c1d551671cffb8f"
+        },
+        "shiny_idle": {
+          "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/corrected-candidate-set/furfrou-diamond/shiny_idle.gif",
+          "sha256": "0e42c8c51d03c35cdd4fc4a15a459a86dd58cf445ddab3254325a25423cff411"
+        },
+        "shiny_walk": {
+          "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/corrected-candidate-set/furfrou-diamond/shiny_walk.gif",
+          "sha256": "08ff1ac3d50564dc54d55481dd06b9f7a0a416afc901e00c0fc91b07f690e102"
+        }
+      },
+      "leftSideEvidence": "mirrored source only; anatomy not independently proven",
+      "styleCompatibility": "Follower set only. V2 battle idle cannot be mixed as a matching walk set.",
+      "visualRecheck": "pending-on-dot",
+      "productionReady": false
+    },
+    {
+      "identifier": "furfrou-debutante",
+      "number": 676,
+      "status": "supported-fur-hat-correction-partial",
+      "appearanceAssessment": "Strict source correspondence + approved five hat pixels corrected; first-pose two foot/cuff boundary pixels preserved pending anatomy proof.",
+      "files": {
+        "normal_idle": {
+          "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/corrected-candidate-set/furfrou-debutante/normal_idle.gif",
+          "sha256": "8b6cae47e4cf6bd6f0f714dc680e98b79b1e27478b3f7bea2b96d6f1696169cd"
+        },
+        "normal_walk": {
+          "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/corrected-candidate-set/furfrou-debutante/normal_walk.gif",
+          "sha256": "bc831630bffa9f3dd75b32ae6799eeb4b93f915deaabb4d436c1f80f038b6dbd"
+        },
+        "normal_walk_left": {
+          "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/corrected-candidate-set/furfrou-debutante/normal_walk_left.gif",
+          "sha256": "517133d87505c3d81a0ce92c1ff8758887a88180773e0e10290c7a065dd32ba8"
+        },
+        "shiny_idle": {
+          "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/corrected-candidate-set/furfrou-debutante/shiny_idle.gif",
+          "sha256": "c6431e4210acb3f83822023caf01e1582ed12f25513e091bd6fee69dec972515"
+        },
+        "shiny_walk": {
+          "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/corrected-candidate-set/furfrou-debutante/shiny_walk.gif",
+          "sha256": "979ceb0376c251c545517f1015d81f40128eac9cffa3a46e85acc2bcda167ad5"
+        },
+        "shiny_walk_left": {
+          "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/corrected-candidate-set/furfrou-debutante/shiny_walk_left.gif",
+          "sha256": "4fe809e936c9294ad6163baf63b1d0b722fcaebb643b7f14c2bf16baefa519d9"
+        }
+      },
+      "leftSideEvidence": "independent native follower frames",
+      "styleCompatibility": "Follower set only. V2 battle idle cannot be mixed as a matching walk set.",
+      "visualRecheck": "pending-on-dot",
+      "productionReady": false
+    },
+    {
+      "identifier": "furfrou-matron",
+      "number": 676,
+      "status": "supported-accent-hue-correction",
+      "appearanceAssessment": "Normal/shiny idle/walk decoration indices 3/7/6 changed purple->pink using game-reference hue agreement; body fur, alpha, silhouette unchanged. Exact RGB is a review calibration.",
+      "files": {
+        "normal_idle": {
+          "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/corrected-candidate-set/furfrou-matron/normal_idle.gif",
+          "sha256": "ab021dd0ee2a1efc7c37c5d70392696593034b400874116fe8ee9aa5f3d053d0"
+        },
+        "normal_walk": {
+          "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/corrected-candidate-set/furfrou-matron/normal_walk.gif",
+          "sha256": "64764ae9577e274c14a90b13610c87be4497149a5706914247756eeca7595ad0"
+        },
+        "shiny_idle": {
+          "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/corrected-candidate-set/furfrou-matron/shiny_idle.gif",
+          "sha256": "bbf2962628ceb04c1c5518d975ed0319db6b8a1a3a8b37b196ae3d1bd2a482cf"
+        },
+        "shiny_walk": {
+          "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/corrected-candidate-set/furfrou-matron/shiny_walk.gif",
+          "sha256": "414cabc1ab3bc50fa2b44ef1076cc11656c618d5a494244533468f7efeab77c7"
+        }
+      },
+      "leftSideEvidence": "mirrored source only; anatomy not independently proven",
+      "styleCompatibility": "Follower set only. V2 battle idle cannot be mixed as a matching walk set.",
+      "visualRecheck": "pending-on-dot",
+      "productionReady": false
+    },
+    {
+      "identifier": "furfrou-dandy",
+      "number": 676,
+      "status": "unchanged-protected-exposed-parts",
+      "appearanceAssessment": "White waist skin is valid; preserve.",
+      "files": {
+        "normal_idle": {
+          "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/corrected-candidate-set/furfrou-dandy/normal_idle.gif",
+          "sha256": "8e57280dc2220404b36a93836b002bc49d710d39051f2abd4d36829300d904da"
+        },
+        "normal_walk": {
+          "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/corrected-candidate-set/furfrou-dandy/normal_walk.gif",
+          "sha256": "6fef2e825cc7e4f8438ca40f21d2c4e1d6fd4e3637d44dd500b04f8482796478"
+        },
+        "shiny_idle": {
+          "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/corrected-candidate-set/furfrou-dandy/shiny_idle.gif",
+          "sha256": "6198003c7ef7dc496f0c0ab5c0119d0ebebde5fc135f27411f19e248011d2ff9"
+        },
+        "shiny_walk": {
+          "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/corrected-candidate-set/furfrou-dandy/shiny_walk.gif",
+          "sha256": "df7d073afacce8876100770aa713d9b666528cf111eea29ee55f119c31e2e9e9"
+        }
+      },
+      "leftSideEvidence": "mirrored source only; anatomy not independently proven",
+      "styleCompatibility": "Follower set only. V2 battle idle cannot be mixed as a matching walk set.",
+      "visualRecheck": "pending-on-dot",
+      "productionReady": false
+    },
+    {
+      "identifier": "furfrou-la-reine",
+      "number": 676,
+      "status": "original-detail-and-side-evidence-insufficient",
+      "appearanceAssessment": "Curled striped ear details cannot be reconstructed safely from low-resolution follower pixels. Back reference provided; no invented lines.",
+      "files": {
+        "normal_idle": {
+          "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/corrected-candidate-set/furfrou-la-reine/normal_idle.gif",
+          "sha256": "2603173915a3c9b0d21d3c9e00590e56ffcb38663ab7f69ca0a879ef719eab9d"
+        },
+        "normal_walk": {
+          "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/corrected-candidate-set/furfrou-la-reine/normal_walk.gif",
+          "sha256": "699486c449814b7281538467ed4926c6f9740482a6a931c515190f623e9f5577"
+        },
+        "shiny_idle": {
+          "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/corrected-candidate-set/furfrou-la-reine/shiny_idle.gif",
+          "sha256": "8c2c71dd9cf1569894e4b1752c111985415d68b43b79b61651a53fd416fe50f7"
+        },
+        "shiny_walk": {
+          "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/corrected-candidate-set/furfrou-la-reine/shiny_walk.gif",
+          "sha256": "a71c5935c442860cfd87b076ecca0187981b0e6ef97744fcd84967626295adef"
+        }
+      },
+      "leftSideEvidence": "mirrored source only; anatomy not independently proven",
+      "styleCompatibility": "Follower set only. V2 battle idle cannot be mixed as a matching walk set.",
+      "visualRecheck": "pending-on-dot",
+      "productionReady": false
+    },
+    {
+      "identifier": "furfrou-pharaoh",
+      "number": 676,
+      "status": "original-detail-and-side-evidence-insufficient",
+      "appearanceAssessment": "Asymmetric oval ear details/opposite-side anatomical agreement remain unconfirmed. Back reference provided; do not invent or declare mirroring accurate.",
+      "files": {
+        "normal_idle": {
+          "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/corrected-candidate-set/furfrou-pharaoh/normal_idle.gif",
+          "sha256": "37a771ed0905edbf31053eda7d9ff6f6d3a00d927e9479daf21019a7b7f2a674"
+        },
+        "normal_walk": {
+          "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/corrected-candidate-set/furfrou-pharaoh/normal_walk.gif",
+          "sha256": "50b880f3590fc224e0958c3fc2a08898908943c77de63e2aed15a391cbb39891"
+        },
+        "shiny_idle": {
+          "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/corrected-candidate-set/furfrou-pharaoh/shiny_idle.gif",
+          "sha256": "b5b0fdf37136ac1aeef4a62f6bce038e089582edf646fe603cd809b8dcfa937d"
+        },
+        "shiny_walk": {
+          "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/corrected-candidate-set/furfrou-pharaoh/shiny_walk.gif",
+          "sha256": "4ab68730c0f3c8922054ddfd3972b8d60fad4043227584042be6c044c3c0c785"
+        }
+      },
+      "leftSideEvidence": "mirrored source only; anatomy not independently proven",
+      "styleCompatibility": "Follower set only. V2 battle idle cannot be mixed as a matching walk set.",
+      "visualRecheck": "pending-on-dot",
+      "productionReady": false
+    }
+  ],
+  "actualChangedSelectedFiles": [
+    "furfrou-debutante/shiny_walk.gif",
+    "furfrou-matron/normal_idle.gif",
+    "furfrou-matron/normal_walk.gif",
+    "furfrou-matron/shiny_idle.gif",
+    "furfrou-matron/shiny_walk.gif"
+  ],
+  "referenceIntegrity": [
+    {
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/xy/pyroar-male/normal.png",
+      "format": "PNG",
+      "size": [
+        71,
+        98
+      ],
+      "framesDecoded": 1
+    },
+    {
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/xy/pyroar-male/shiny.png",
+      "format": "PNG",
+      "size": [
+        73,
+        96
+      ],
+      "framesDecoded": 1
+    },
+    {
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/home/pyroar-male/normal.png",
+      "format": "PNG",
+      "size": [
+        512,
+        512
+      ],
+      "framesDecoded": 1
+    },
+    {
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/home/pyroar-male/shiny.png",
+      "format": "PNG",
+      "size": [
+        512,
+        512
+      ],
+      "framesDecoded": 1
+    },
+    {
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/xy/aromatisse/normal.png",
+      "format": "PNG",
+      "size": [
+        64,
+        80
+      ],
+      "framesDecoded": 1
+    },
+    {
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/xy/aromatisse/shiny.png",
+      "format": "PNG",
+      "size": [
+        63,
+        80
+      ],
+      "framesDecoded": 1
+    },
+    {
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/home/aromatisse/normal.png",
+      "format": "PNG",
+      "size": [
+        512,
+        512
+      ],
+      "framesDecoded": 1
+    },
+    {
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/home/aromatisse/shiny.png",
+      "format": "PNG",
+      "size": [
+        512,
+        512
+      ],
+      "framesDecoded": 1
+    },
+    {
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/xy/furfrou-heart/normal.png",
+      "format": "PNG",
+      "size": [
+        49,
+        83
+      ],
+      "framesDecoded": 1
+    },
+    {
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/xy/furfrou-heart/shiny.png",
+      "format": "PNG",
+      "size": [
+        49,
+        83
+      ],
+      "framesDecoded": 1
+    },
+    {
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/home/furfrou-heart/normal.png",
+      "format": "PNG",
+      "size": [
+        512,
+        512
+      ],
+      "framesDecoded": 1
+    },
+    {
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/home/furfrou-heart/shiny.png",
+      "format": "PNG",
+      "size": [
+        512,
+        512
+      ],
+      "framesDecoded": 1
+    },
+    {
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/xy/furfrou-star/normal.png",
+      "format": "PNG",
+      "size": [
+        51,
+        84
+      ],
+      "framesDecoded": 1
+    },
+    {
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/xy/furfrou-star/shiny.png",
+      "format": "PNG",
+      "size": [
+        51,
+        83
+      ],
+      "framesDecoded": 1
+    },
+    {
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/home/furfrou-star/normal.png",
+      "format": "PNG",
+      "size": [
+        512,
+        512
+      ],
+      "framesDecoded": 1
+    },
+    {
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/home/furfrou-star/shiny.png",
+      "format": "PNG",
+      "size": [
+        512,
+        512
+      ],
+      "framesDecoded": 1
+    },
+    {
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/xy/furfrou-diamond/normal.png",
+      "format": "PNG",
+      "size": [
+        50,
+        86
+      ],
+      "framesDecoded": 1
+    },
+    {
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/xy/furfrou-diamond/shiny.png",
+      "format": "PNG",
+      "size": [
+        50,
+        86
+      ],
+      "framesDecoded": 1
+    },
+    {
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/home/furfrou-diamond/normal.png",
+      "format": "PNG",
+      "size": [
+        512,
+        512
+      ],
+      "framesDecoded": 1
+    },
+    {
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/home/furfrou-diamond/shiny.png",
+      "format": "PNG",
+      "size": [
+        512,
+        512
+      ],
+      "framesDecoded": 1
+    },
+    {
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/xy/furfrou-debutante/normal.png",
+      "format": "PNG",
+      "size": [
+        56,
+        76
+      ],
+      "framesDecoded": 1
+    },
+    {
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/xy/furfrou-debutante/shiny.png",
+      "format": "PNG",
+      "size": [
+        56,
+        76
+      ],
+      "framesDecoded": 1
+    },
+    {
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/home/furfrou-debutante/normal.png",
+      "format": "PNG",
+      "size": [
+        512,
+        512
+      ],
+      "framesDecoded": 1
+    },
+    {
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/home/furfrou-debutante/shiny.png",
+      "format": "PNG",
+      "size": [
+        512,
+        512
+      ],
+      "framesDecoded": 1
+    },
+    {
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/xy/furfrou-matron/normal.png",
+      "format": "PNG",
+      "size": [
+        54,
+        74
+      ],
+      "framesDecoded": 1
+    },
+    {
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/xy/furfrou-matron/shiny.png",
+      "format": "PNG",
+      "size": [
+        54,
+        74
+      ],
+      "framesDecoded": 1
+    },
+    {
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/home/furfrou-matron/normal.png",
+      "format": "PNG",
+      "size": [
+        512,
+        512
+      ],
+      "framesDecoded": 1
+    },
+    {
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/home/furfrou-matron/shiny.png",
+      "format": "PNG",
+      "size": [
+        512,
+        512
+      ],
+      "framesDecoded": 1
+    },
+    {
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/xy/furfrou-dandy/normal.png",
+      "format": "PNG",
+      "size": [
+        55,
+        79
+      ],
+      "framesDecoded": 1
+    },
+    {
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/xy/furfrou-dandy/shiny.png",
+      "format": "PNG",
+      "size": [
+        55,
+        79
+      ],
+      "framesDecoded": 1
+    },
+    {
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/home/furfrou-dandy/normal.png",
+      "format": "PNG",
+      "size": [
+        512,
+        512
+      ],
+      "framesDecoded": 1
+    },
+    {
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/home/furfrou-dandy/shiny.png",
+      "format": "PNG",
+      "size": [
+        512,
+        512
+      ],
+      "framesDecoded": 1
+    },
+    {
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/xy/furfrou-la-reine/normal.png",
+      "format": "PNG",
+      "size": [
+        49,
+        78
+      ],
+      "framesDecoded": 1
+    },
+    {
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/xy/furfrou-la-reine/shiny.png",
+      "format": "PNG",
+      "size": [
+        48,
+        78
+      ],
+      "framesDecoded": 1
+    },
+    {
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/home/furfrou-la-reine/normal.png",
+      "format": "PNG",
+      "size": [
+        512,
+        512
+      ],
+      "framesDecoded": 1
+    },
+    {
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/home/furfrou-la-reine/shiny.png",
+      "format": "PNG",
+      "size": [
+        512,
+        512
+      ],
+      "framesDecoded": 1
+    },
+    {
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/xy/furfrou-pharaoh/normal.png",
+      "format": "PNG",
+      "size": [
+        47,
+        84
+      ],
+      "framesDecoded": 1
+    },
+    {
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/xy/furfrou-pharaoh/shiny.png",
+      "format": "PNG",
+      "size": [
+        48,
+        84
+      ],
+      "framesDecoded": 1
+    },
+    {
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/home/furfrou-pharaoh/normal.png",
+      "format": "PNG",
+      "size": [
+        512,
+        512
+      ],
+      "framesDecoded": 1
+    },
+    {
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/home/furfrou-pharaoh/shiny.png",
+      "format": "PNG",
+      "size": [
+        512,
+        512
+      ],
+      "framesDecoded": 1
+    },
+    {
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/official-xy/25/image-1.png",
+      "format": "PNG",
+      "size": [
+        291,
+        316
+      ],
+      "framesDecoded": 1
+    },
+    {
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/official-xy/25/image-3.jpg",
+      "format": "JPEG",
+      "size": [
+        210,
+        128
+      ],
+      "framesDecoded": 1
+    },
+    {
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/official-xy/25/image-4.jpg",
+      "format": "JPEG",
+      "size": [
+        160,
+        128
+      ],
+      "framesDecoded": 1
+    },
+    {
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/official-xy/25/image-5.jpg",
+      "format": "JPEG",
+      "size": [
+        210,
+        128
+      ],
+      "framesDecoded": 1
+    },
+    {
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/official-xy/25/image-6.png",
+      "format": "PNG",
+      "size": [
+        206,
+        354
+      ],
+      "framesDecoded": 1
+    },
+    {
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/official-xy/25/image-7.png",
+      "format": "PNG",
+      "size": [
+        200,
+        349
+      ],
+      "framesDecoded": 1
+    },
+    {
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/official-xy/25/image-8.png",
+      "format": "PNG",
+      "size": [
+        205,
+        342
+      ],
+      "framesDecoded": 1
+    },
+    {
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/official-xy/29/image-1.png",
+      "format": "PNG",
+      "size": [
+        307,
+        310
+      ],
+      "framesDecoded": 1
+    },
+    {
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/official-xy/29/image-2.png",
+      "format": "PNG",
+      "size": [
+        299,
+        310
+      ],
+      "framesDecoded": 1
+    },
+    {
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/official-xy/29/image-4.jpg",
+      "format": "JPEG",
+      "size": [
+        210,
+        128
+      ],
+      "framesDecoded": 1
+    },
+    {
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/official-xy/29/image-5.jpg",
+      "format": "JPEG",
+      "size": [
+        210,
+        128
+      ],
+      "framesDecoded": 1
+    },
+    {
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/official-xy/29/image-6.jpg",
+      "format": "JPEG",
+      "size": [
+        160,
+        128
+      ],
+      "framesDecoded": 1
+    },
+    {
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/official-xy/29/image-7.jpg",
+      "format": "JPEG",
+      "size": [
+        160,
+        128
+      ],
+      "framesDecoded": 1
+    },
+    {
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/official-xy/29/image-8.jpg",
+      "format": "JPEG",
+      "size": [
+        210,
+        128
+      ],
+      "framesDecoded": 1
+    },
+    {
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/official-xy/29/image-9.jpg",
+      "format": "JPEG",
+      "size": [
+        210,
+        128
+      ],
+      "framesDecoded": 1
+    },
+    {
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/official-xy/33/image-3.png",
+      "format": "PNG",
+      "size": [
+        305,
+        502
+      ],
+      "framesDecoded": 1
+    },
+    {
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/official-xy/33/image-4.jpg",
+      "format": "JPEG",
+      "size": [
+        210,
+        128
+      ],
+      "framesDecoded": 1
+    },
+    {
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/official-xy/33/image-5.jpg",
+      "format": "JPEG",
+      "size": [
+        160,
+        128
+      ],
+      "framesDecoded": 1
+    },
+    {
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/official-xy/33/image-6.jpg",
+      "format": "JPEG",
+      "size": [
+        210,
+        128
+      ],
+      "framesDecoded": 1
+    },
+    {
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/model-back/furfrou-la-reine/normal.gif",
+      "format": "GIF",
+      "size": [
+        53,
+        76
+      ],
+      "framesDecoded": 40
+    },
+    {
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/model-back/furfrou-la-reine/shiny.gif",
+      "format": "GIF",
+      "size": [
+        53,
+        76
+      ],
+      "framesDecoded": 35
+    },
+    {
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/model-back/furfrou-pharaoh/normal.gif",
+      "format": "GIF",
+      "size": [
+        52,
+        81
+      ],
+      "framesDecoded": 35
+    },
+    {
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/model-back/furfrou-pharaoh/shiny.gif",
+      "format": "GIF",
+      "size": [
+        52,
+        81
+      ],
+      "framesDecoded": 35
+    }
+  ],
+  "debutante": {
+    "output": {
+      "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/corrected-candidate-set/furfrou-debutante/shiny_walk.gif",
+      "sha256": "979ceb0376c251c545517f1015d81f40128eac9cffa3a46e85acc2bcda167ad5",
+      "size": [
+        32,
+        32
+      ],
+      "sourceFrames": 4,
+      "durationMs": 400,
+      "durationsMs": [
+        100,
+        100,
+        100,
+        100
+      ],
+      "validation": {
+        "sourceFrameCount": 4,
+        "decodedFrameCount": 3,
+        "durationMs": 400,
+        "visibleColors": 12,
+        "distinctCroppedPoses": 2,
+        "edgeTouchFrames": 0,
+        "exactPixelTimeline": true,
+        "newMotionFrames": 0
+      }
+    },
+    "pixelChanges": [
+      {
+        "sourcePose": 6,
+        "strictPixels": 69,
+        "additionalApprovedHatPixels": [
+          [
+            19,
+            11
+          ],
+          [
+            15,
+            13
+          ],
+          [
+            15,
+            14
+          ],
+          [
+            16,
+            15
+          ],
+          [
+            17,
+            15
+          ]
+        ],
+        "changedPixels": 74,
+        "coordinates": [
+          [
+            19,
+            10
+          ],
+          [
+            20,
+            10
+          ],
+          [
+            21,
+            10
+          ],
+          [
+            18,
+            11
+          ],
+          [
+            19,
+            11
+          ],
+          [
+            24,
+            11
+          ],
+          [
+            25,
+            11
+          ],
+          [
+            24,
+            12
+          ],
+          [
+            25,
+            12
+          ],
+          [
+            26,
+            12
+          ],
+          [
+            15,
+            13
+          ],
+          [
+            23,
+            13
+          ],
+          [
+            24,
+            13
+          ],
+          [
+            25,
+            13
+          ],
+          [
+            14,
+            14
+          ],
+          [
+            15,
+            14
+          ],
+          [
+            21,
+            14
+          ],
+          [
+            22,
+            14
+          ],
+          [
+            23,
+            14
+          ],
+          [
+            24,
+            14
+          ],
+          [
+            13,
+            15
+          ],
+          [
+            14,
+            15
+          ],
+          [
+            15,
+            15
+          ],
+          [
+            16,
+            15
+          ],
+          [
+            17,
+            15
+          ],
+          [
+            18,
+            15
+          ],
+          [
+            19,
+            15
+          ],
+          [
+            20,
+            15
+          ],
+          [
+            21,
+            15
+          ],
+          [
+            22,
+            15
+          ],
+          [
+            13,
+            16
+          ],
+          [
+            14,
+            16
+          ],
+          [
+            15,
+            16
+          ],
+          [
+            16,
+            16
+          ],
+          [
+            17,
+            16
+          ],
+          [
+            18,
+            16
+          ],
+          [
+            19,
+            16
+          ],
+          [
+            15,
+            17
+          ],
+          [
+            16,
+            17
+          ],
+          [
+            10,
+            19
+          ],
+          [
+            11,
+            19
+          ],
+          [
+            12,
+            19
+          ],
+          [
+            18,
+            19
+          ],
+          [
+            19,
+            19
+          ],
+          [
+            9,
+            20
+          ],
+          [
+            10,
+            20
+          ],
+          [
+            11,
+            20
+          ],
+          [
+            17,
+            20
+          ],
+          [
+            18,
+            20
+          ],
+          [
+            8,
+            21
+          ],
+          [
+            9,
+            21
+          ],
+          [
+            10,
+            21
+          ],
+          [
+            11,
+            21
+          ],
+          [
+            15,
+            21
+          ],
+          [
+            16,
+            21
+          ],
+          [
+            18,
+            21
+          ],
+          [
+            8,
+            22
+          ],
+          [
+            9,
+            22
+          ],
+          [
+            10,
+            22
+          ],
+          [
+            11,
+            22
+          ],
+          [
+            15,
+            22
+          ],
+          [
+            8,
+            23
+          ],
+          [
+            9,
+            23
+          ],
+          [
+            10,
+            23
+          ],
+          [
+            11,
+            23
+          ],
+          [
+            12,
+            23
+          ],
+          [
+            15,
+            23
+          ],
+          [
+            9,
+            24
+          ],
+          [
+            10,
+            24
+          ],
+          [
+            11,
+            24
+          ],
+          [
+            20,
+            24
+          ],
+          [
+            21,
+            24
+          ],
+          [
+            19,
+            25
+          ],
+          [
+            20,
+            25
+          ]
+        ],
+        "uncertainFootPixelsPreserved": [
+          [
+            18,
+            25
+          ],
+          [
+            19,
+            26
+          ]
+        ],
+        "whiteFaceAndSkinPixelsPreserved": 12,
+        "sourceIndexMapping": {
+          "from": 11,
+          "to": 3
+        },
+        "eyeHighlightPreserved": 1
+      },
+      {
+        "sourcePose": 7,
+        "strictPixels": 71,
+        "additionalApprovedHatPixels": [
+          [
+            19,
+            11
+          ],
+          [
+            15,
+            13
+          ],
+          [
+            15,
+            14
+          ],
+          [
+            16,
+            15
+          ],
+          [
+            17,
+            15
+          ]
+        ],
+        "changedPixels": 76,
+        "coordinates": [
+          [
+            19,
+            10
+          ],
+          [
+            20,
+            10
+          ],
+          [
+            21,
+            10
+          ],
+          [
+            18,
+            11
+          ],
+          [
+            19,
+            11
+          ],
+          [
+            24,
+            11
+          ],
+          [
+            25,
+            11
+          ],
+          [
+            24,
+            12
+          ],
+          [
+            25,
+            12
+          ],
+          [
+            26,
+            12
+          ],
+          [
+            15,
+            13
+          ],
+          [
+            23,
+            13
+          ],
+          [
+            24,
+            13
+          ],
+          [
+            25,
+            13
+          ],
+          [
+            14,
+            14
+          ],
+          [
+            15,
+            14
+          ],
+          [
+            21,
+            14
+          ],
+          [
+            22,
+            14
+          ],
+          [
+            23,
+            14
+          ],
+          [
+            24,
+            14
+          ],
+          [
+            13,
+            15
+          ],
+          [
+            14,
+            15
+          ],
+          [
+            15,
+            15
+          ],
+          [
+            16,
+            15
+          ],
+          [
+            17,
+            15
+          ],
+          [
+            18,
+            15
+          ],
+          [
+            19,
+            15
+          ],
+          [
+            20,
+            15
+          ],
+          [
+            21,
+            15
+          ],
+          [
+            22,
+            15
+          ],
+          [
+            13,
+            16
+          ],
+          [
+            14,
+            16
+          ],
+          [
+            15,
+            16
+          ],
+          [
+            16,
+            16
+          ],
+          [
+            17,
+            16
+          ],
+          [
+            18,
+            16
+          ],
+          [
+            19,
+            16
+          ],
+          [
+            15,
+            17
+          ],
+          [
+            16,
+            17
+          ],
+          [
+            10,
+            19
+          ],
+          [
+            11,
+            19
+          ],
+          [
+            12,
+            19
+          ],
+          [
+            18,
+            19
+          ],
+          [
+            19,
+            19
+          ],
+          [
+            9,
+            20
+          ],
+          [
+            10,
+            20
+          ],
+          [
+            11,
+            20
+          ],
+          [
+            17,
+            20
+          ],
+          [
+            18,
+            20
+          ],
+          [
+            8,
+            21
+          ],
+          [
+            9,
+            21
+          ],
+          [
+            10,
+            21
+          ],
+          [
+            11,
+            21
+          ],
+          [
+            15,
+            21
+          ],
+          [
+            16,
+            21
+          ],
+          [
+            18,
+            21
+          ],
+          [
+            8,
+            22
+          ],
+          [
+            9,
+            22
+          ],
+          [
+            10,
+            22
+          ],
+          [
+            11,
+            22
+          ],
+          [
+            15,
+            22
+          ],
+          [
+            8,
+            23
+          ],
+          [
+            9,
+            23
+          ],
+          [
+            10,
+            23
+          ],
+          [
+            11,
+            23
+          ],
+          [
+            12,
+            23
+          ],
+          [
+            15,
+            23
+          ],
+          [
+            9,
+            24
+          ],
+          [
+            10,
+            24
+          ],
+          [
+            11,
+            24
+          ],
+          [
+            20,
+            24
+          ],
+          [
+            21,
+            24
+          ],
+          [
+            18,
+            25
+          ],
+          [
+            19,
+            25
+          ],
+          [
+            20,
+            25
+          ],
+          [
+            19,
+            26
+          ]
+        ],
+        "uncertainFootPixelsPreserved": [],
+        "whiteFaceAndSkinPixelsPreserved": 12,
+        "sourceIndexMapping": {
+          "from": 11,
+          "to": 3
+        },
+        "eyeHighlightPreserved": 1
+      }
+    ],
+    "normalAndNativeLeftUnchanged": true,
+    "blanketRGBReplacement": false,
+    "remaining": "First pose (18,25),(19,26) foot/cuff identity unresolved; unchanged. No all-anatomy-complete claim."
+  },
+  "matron": {
+    "outputs": {
+      "normal_idle": {
+        "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/corrected-candidate-set/furfrou-matron/normal_idle.gif",
+        "sha256": "ab021dd0ee2a1efc7c37c5d70392696593034b400874116fe8ee9aa5f3d053d0",
+        "size": [
+          32,
+          32
+        ],
+        "sourceFrames": 1,
+        "durationMs": 1000,
+        "durationsMs": [
+          1000
+        ],
+        "validation": {
+          "sourceFrameCount": 1,
+          "decodedFrameCount": 1,
+          "durationMs": 1000,
+          "visibleColors": 10,
+          "distinctCroppedPoses": 1,
+          "edgeTouchFrames": 0,
+          "exactPixelTimeline": true,
+          "newMotionFrames": 0
+        }
+      },
+      "normal_walk": {
+        "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/corrected-candidate-set/furfrou-matron/normal_walk.gif",
+        "sha256": "64764ae9577e274c14a90b13610c87be4497149a5706914247756eeca7595ad0",
+        "size": [
+          32,
+          32
+        ],
+        "sourceFrames": 4,
+        "durationMs": 400,
+        "durationsMs": [
+          100,
+          100,
+          100,
+          100
+        ],
+        "validation": {
+          "sourceFrameCount": 4,
+          "decodedFrameCount": 3,
+          "durationMs": 400,
+          "visibleColors": 10,
+          "distinctCroppedPoses": 2,
+          "edgeTouchFrames": 0,
+          "exactPixelTimeline": true,
+          "newMotionFrames": 0
+        }
+      },
+      "shiny_idle": {
+        "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/corrected-candidate-set/furfrou-matron/shiny_idle.gif",
+        "sha256": "bbf2962628ceb04c1c5518d975ed0319db6b8a1a3a8b37b196ae3d1bd2a482cf",
+        "size": [
+          32,
+          32
+        ],
+        "sourceFrames": 1,
+        "durationMs": 1000,
+        "durationsMs": [
+          1000
+        ],
+        "validation": {
+          "sourceFrameCount": 1,
+          "decodedFrameCount": 1,
+          "durationMs": 1000,
+          "visibleColors": 12,
+          "distinctCroppedPoses": 1,
+          "edgeTouchFrames": 0,
+          "exactPixelTimeline": true,
+          "newMotionFrames": 0
+        }
+      },
+      "shiny_walk": {
+        "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/corrected-candidate-set/furfrou-matron/shiny_walk.gif",
+        "sha256": "414cabc1ab3bc50fa2b44ef1076cc11656c618d5a494244533468f7efeab77c7",
+        "size": [
+          32,
+          32
+        ],
+        "sourceFrames": 4,
+        "durationMs": 400,
+        "durationsMs": [
+          100,
+          100,
+          100,
+          100
+        ],
+        "validation": {
+          "sourceFrameCount": 4,
+          "decodedFrameCount": 3,
+          "durationMs": 400,
+          "visibleColors": 12,
+          "distinctCroppedPoses": 2,
+          "edgeTouchFrames": 0,
+          "exactPixelTimeline": true,
+          "newMotionFrames": 0
+        }
+      }
+    },
+    "pixelChanges": {
+      "normal_idle": [
+        {
+          "sourcePose": 0,
+          "changedPixels": 75,
+          "perIndex": {
+            "3": 46,
+            "7": 25,
+            "6": 4
+          }
+        }
+      ],
+      "normal_walk": [
+        {
+          "sourcePose": 4,
+          "changedPixels": 91,
+          "perIndex": {
+            "3": 53,
+            "7": 17,
+            "6": 21
+          }
+        },
+        {
+          "sourcePose": 5,
+          "changedPixels": 89,
+          "perIndex": {
+            "3": 53,
+            "7": 15,
+            "6": 21
+          }
+        },
+        {
+          "sourcePose": 5,
+          "changedPixels": 89,
+          "perIndex": {
+            "3": 53,
+            "7": 15,
+            "6": 21
+          }
+        },
+        {
+          "sourcePose": 4,
+          "changedPixels": 91,
+          "perIndex": {
+            "3": 53,
+            "7": 17,
+            "6": 21
+          }
+        }
+      ],
+      "shiny_idle": [
+        {
+          "sourcePose": 0,
+          "changedPixels": 75,
+          "perIndex": {
+            "3": 46,
+            "7": 25,
+            "6": 4
+          }
+        }
+      ],
+      "shiny_walk": [
+        {
+          "sourcePose": 4,
+          "changedPixels": 91,
+          "perIndex": {
+            "3": 53,
+            "7": 17,
+            "6": 21
+          }
+        },
+        {
+          "sourcePose": 5,
+          "changedPixels": 89,
+          "perIndex": {
+            "3": 53,
+            "7": 15,
+            "6": 21
+          }
+        },
+        {
+          "sourcePose": 5,
+          "changedPixels": 89,
+          "perIndex": {
+            "3": 53,
+            "7": 15,
+            "6": 21
+          }
+        },
+        {
+          "sourcePose": 4,
+          "changedPixels": 91,
+          "perIndex": {
+            "3": 53,
+            "7": 17,
+            "6": 21
+          }
+        }
+      ]
+    },
+    "paletteEvidence": {
+      "xy": {
+        "hueMedianDegrees": 330.7692307692308,
+        "saturationMedian": 0.24761904761904757,
+        "pixels": 1645,
+        "source": "xy",
+        "colors": [
+          "normal",
+          "shiny"
+        ]
+      },
+      "home": {
+        "hueMedianDegrees": 330.5084745762712,
+        "saturationMedian": 0.2982456140350877,
+        "pixels": 70245,
+        "source": "home",
+        "colors": [
+          "normal",
+          "shiny"
+        ]
+      },
+      "method": "Exact XY pixel selections constrained by two-family hue agreement and existing index brightness order; RGB is a review calibration, not a universal game color.",
+      "mapping": {
+        "3": {
+          "before": [
+            181,
+            107,
+            211
+          ],
+          "after": [
+            211,
+            158,
+            184
+          ],
+          "xyOccurrences": 1,
+          "exactSourcePixelLocations": [
+            {
+              "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/xy/furfrou-matron/normal.png",
+              "pixels": [
+                [
+                  12,
+                  44
+                ]
+              ]
+            }
+          ]
+        },
+        "7": {
+          "before": [
+            136,
+            62,
+            182
+          ],
+          "after": [
+            181,
+            132,
+            153
+          ],
+          "xyOccurrences": 1,
+          "exactSourcePixelLocations": [
+            {
+              "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/xy/furfrou-matron/shiny.png",
+              "pixels": [
+                [
+                  23,
+                  62
+                ]
+              ]
+            }
+          ]
+        },
+        "6": {
+          "before": [
+            73,
+            47,
+            89
+          ],
+          "after": [
+            89,
+            67,
+            78
+          ],
+          "xyOccurrences": 2,
+          "exactSourcePixelLocations": [
+            {
+              "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/xy/furfrou-matron/shiny.png",
+              "pixels": [
+                [
+                  3,
+                  53
+                ],
+                [
+                  26,
+                  70
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "shadeOrderPreserved": [
+        6,
+        7,
+        3
+      ],
+      "silhouetteOrPoseChanges": false
+    },
+    "bodyColorsAndGeometryChanged": false,
+    "requiresDotPaletteCalibrationReview": true
+  },
+  "diamondProposal": {
+    "outputs": {
+      "idle": {
+        "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/unselected-proposals/furfrou-diamond/shiny_idle.gif",
+        "sha256": "b2a833bdef17f4cc36c8364c0c0e88b0eb8e22f021634db07683aad9b18ade83",
+        "size": [
+          32,
+          32
+        ],
+        "sourceFrames": 1,
+        "durationMs": 1000,
+        "durationsMs": [
+          1000
+        ],
+        "validation": {
+          "sourceFrameCount": 1,
+          "decodedFrameCount": 1,
+          "durationMs": 1000,
+          "visibleColors": 14,
+          "distinctCroppedPoses": 1,
+          "edgeTouchFrames": 0,
+          "exactPixelTimeline": true,
+          "newMotionFrames": 0
+        }
+      },
+      "walk": {
+        "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/unselected-proposals/furfrou-diamond/shiny_walk.gif",
+        "sha256": "6570b0d327279546b4922742b13bf5840f75c424c7fe7208ae166af8f90ddf2b",
+        "size": [
+          32,
+          32
+        ],
+        "sourceFrames": 4,
+        "durationMs": 400,
+        "durationsMs": [
+          100,
+          100,
+          100,
+          100
+        ],
+        "validation": {
+          "sourceFrameCount": 4,
+          "decodedFrameCount": 3,
+          "durationMs": 400,
+          "visibleColors": 14,
+          "distinctCroppedPoses": 2,
+          "edgeTouchFrames": 0,
+          "exactPixelTimeline": true,
+          "newMotionFrames": 0
+        }
+      }
+    },
+    "paletteEvidence": {
+      "xy": {
+        "hueMedianDegrees": 27.169811320754715,
+        "saturationMedian": 0.4461538461538461,
+        "pixels": 455,
+        "source": "xy",
+        "colors": [
+          "shiny"
+        ]
+      },
+      "home": {
+        "hueMedianDegrees": 26.72727272727272,
+        "saturationMedian": 0.4788135593220339,
+        "pixels": 12624,
+        "source": "home",
+        "colors": [
+          "shiny"
+        ]
+      },
+      "method": "Exact XY pixel selections constrained by two-family hue agreement and existing index brightness order; RGB is a review calibration, not a universal game color.",
+      "mapping": {
+        "4": {
+          "before": [
+            252,
+            141,
+            44
+          ],
+          "after": [
+            252,
+            190,
+            140
+          ],
+          "xyOccurrences": 2,
+          "exactSourcePixelLocations": [
+            {
+              "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/xy/furfrou-diamond/shiny.png",
+              "pixels": [
+                [
+                  12,
+                  22
+                ],
+                [
+                  8,
+                  24
+                ]
+              ]
+            }
+          ]
+        },
+        "7": {
+          "before": [
+            228,
+            94,
+            48
+          ],
+          "after": [
+            227,
+            170,
+            123
+          ],
+          "xyOccurrences": 1,
+          "exactSourcePixelLocations": [
+            {
+              "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/xy/furfrou-diamond/shiny.png",
+              "pixels": [
+                [
+                  29,
+                  73
+                ]
+              ]
+            }
+          ]
+        },
+        "2": {
+          "before": [
+            111,
+            51,
+            19
+          ],
+          "after": [
+            102,
+            78,
+            58
+          ],
+          "xyOccurrences": 2,
+          "exactSourcePixelLocations": [
+            {
+              "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/xy/furfrou-diamond/shiny.png",
+              "pixels": [
+                [
+                  10,
+                  18
+                ],
+                [
+                  48,
+                  25
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "shadeOrderPreserved": [
+        2,
+        7,
+        4
+      ],
+      "silhouetteOrPoseChanges": false
+    },
+    "selected": false,
+    "normalAndV2Unchanged": true,
+    "confidence": "medium; rendered-reference hue/saturation corroboration, exact palette remains a review choice"
+  },
+  "counts": {
+    "beforeUniqueCandidateFiles": 84,
+    "beforeDecodedFrames": 1782,
+    "selectedFollowerFiles": 42,
+    "selectedFilesActuallyChanged": 5,
+    "additionalUnselectedDiamondFiles": 2,
+    "newPosesOrMotionFrames": 0
+  },
+  "notChanged": [
+    "All V1/V2/V3 originals and previous ZIPs preserved.",
+    "No changes to normal Diamond or any V2 model image.",
+    "La Reine/Pharaoh native timing differences remain upstream.",
+    "Other exposed white skin/ears/muzzles and Matron pink chest decoration are not darkened.",
+    "No new walk, ear lines, silhouette, interpolation, per-frame scale or mixed-style matching."
+  ],
+  "remaining": [
+    "Dot full appearance recheck of 5 corrections + 2 optional proposals.",
+    "Debutante foot/cuff boundaries and exact palette calibration review.",
+    "Independent opposite-side evidence for nine mirrored followers; La Reine/Pharaoh fine ear details.",
+    "Compatible higher-detail idle/walk source sets, not synthetic walking.",
+    "Redistribution rights still unapproved."
+  ],
+  "fullPriorCorpusPreservedFiles": 753,
+  "priorZIPsPreservedNotBundled": {
+    "diagnostics/gen6-gap-handoff-20261012.zip": "f359e4df02ac6fbd7a993c7d77cd3531b89179edcfacf76ae39cd83e59960965",
+    "diagnostics/gen6-gap-v2-handoff-20261012.zip": "625fbb70ddfa5846b5c0f9596107e1ac88a55b14ef59aa3c2d9ee706b7db9552",
+    "diagnostics/gen6-gap-v3-handoff-20261012.zip": "a5de8b35642a2c8ca8320f9565e7399b111a493080a8dac56573596c1f68273a"
+  },
+  "offlineVerify": "python -B tools/CorrectGen6Appearance.py --verify-only",
+  "onDot": [
+    "Unpack isolated; compare corrected-candidate-set with V1 originals.",
+    "Check Debutante hat/eye/muzzle/feet in both native directions; uncertain feet intentionally unchanged.",
+    "Check Matron pink accent shade steps on both colors and motions; body/shape must match original.",
+    "Diamond shiny peach proposals are separate and not automatically selected.",
+    "Do not call loading/direction/checksum success full appearance approval."
+  ]
+}

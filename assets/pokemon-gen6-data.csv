@@ -1,0 +1,120 @@
+key,number,name,type1,type2,rarity,sprite
+chespin,650,도치마론,grass,,normal,chespin
+quilladin,651,도치보구,grass,,normal,quilladin
+chesnaught,652,브리가론,grass,fighting,normal,chesnaught
+fennekin,653,푸호꼬,fire,,normal,fennekin
+braixen,654,테르나,fire,,normal,braixen
+delphox,655,마폭시,fire,psychic,normal,delphox
+froakie,656,개구마르,water,,normal,froakie
+frogadier,657,개굴반장,water,,normal,frogadier
+greninja,658,개굴닌자,water,dark,normal,greninja
+bunnelby,659,파르빗,normal,,normal,bunnelby
+diggersby,660,파르토,normal,ground,normal,diggersby
+fletchling,661,화살꼬빈,normal,flying,normal,fletchling
+fletchinder,662,불화살빈,fire,flying,normal,fletchinder
+talonflame,663,파이어로,fire,flying,normal,talonflame
+scatterbug_icy_snow,664,분이벌레,bug,,normal,scatterbug-icy-snow
+spewpa_icy_snow,665,분떠도리,bug,,normal,spewpa-icy-snow
+vivillon_meadow,666,비비용 (화원의 모양),bug,flying,normal,vivillon-meadow
+vivillon_icy_snow,666,비비용 (빙설의 모양),bug,flying,normal,vivillon-icy-snow
+vivillon_polar,666,비비용 (설국의 모양),bug,flying,normal,vivillon-polar
+vivillon_tundra,666,비비용 (설원의 모양),bug,flying,normal,vivillon-tundra
+vivillon_continental,666,비비용 (대륙의 모양),bug,flying,normal,vivillon-continental
+vivillon_garden,666,비비용 (정원의 모양),bug,flying,normal,vivillon-garden
+vivillon_elegant,666,비비용 (우아한 모양),bug,flying,normal,vivillon-elegant
+vivillon_modern,666,비비용 (모던한 모양),bug,flying,normal,vivillon-modern
+vivillon_marine,666,비비용 (마린의 모양),bug,flying,normal,vivillon-marine
+vivillon_archipelago,666,비비용 (군도의 모양),bug,flying,normal,vivillon-archipelago
+vivillon_high_plains,666,비비용 (황야의 모양),bug,flying,normal,vivillon-high-plains
+vivillon_sandstorm,666,비비용 (사진의 모양),bug,flying,normal,vivillon-sandstorm
+vivillon_river,666,비비용 (대하의 모양),bug,flying,normal,vivillon-river
+vivillon_monsoon,666,비비용 (스콜의 모양),bug,flying,normal,vivillon-monsoon
+vivillon_savanna,666,비비용 (사바나의 모양),bug,flying,normal,vivillon-savanna
+vivillon_sun,666,비비용 (태양의 모양),bug,flying,normal,vivillon-sun
+vivillon_ocean,666,비비용 (오션의 모양),bug,flying,normal,vivillon-ocean
+vivillon_jungle,666,비비용 (정글의 모양),bug,flying,normal,vivillon-jungle
+vivillon_fancy,666,비비용 (팬시한 모양),bug,flying,normal,vivillon-fancy
+vivillon_poke_ball,666,비비용 (볼의 모양),bug,flying,normal,vivillon-poke-ball
+litleo,667,레오꼬,fire,normal,normal,litleo
+pyroar_male,668,화염레오 (수컷의 모습),fire,normal,normal,pyroar-male
+pyroar_female,668,화염레오 (암컷의 모습),fire,normal,normal,pyroar-female
+flabebe_red,669,플라베베 (빨간 꽃),fairy,,normal,flabebe-red
+flabebe_yellow,669,플라베베 (노란 꽃),fairy,,normal,flabebe-yellow
+flabebe_orange,669,플라베베 (오렌지색 꽃),fairy,,normal,flabebe-orange
+flabebe_blue,669,플라베베 (파란 꽃),fairy,,normal,flabebe-blue
+flabebe_white,669,플라베베 (하얀 꽃),fairy,,normal,flabebe-white
+floette_red,670,플라엣테 (빨간 꽃),fairy,,normal,floette-red
+floette_yellow,670,플라엣테 (노란 꽃),fairy,,normal,floette-yellow
+floette_orange,670,플라엣테 (오렌지색 꽃),fairy,,normal,floette-orange
+floette_blue,670,플라엣테 (파란 꽃),fairy,,normal,floette-blue
+floette_white,670,플라엣테 (하얀 꽃),fairy,,normal,floette-white
+floette_eternal,670,플라엣테 (영원의 꽃),fairy,,normal,floette-eternal
+florges_red,671,플라제스 (빨간 꽃),fairy,,normal,florges-red
+florges_yellow,671,플라제스 (노란 꽃),fairy,,normal,florges-yellow
+florges_orange,671,플라제스 (오렌지색 꽃),fairy,,normal,florges-orange
+florges_blue,671,플라제스 (파란 꽃),fairy,,normal,florges-blue
+florges_white,671,플라제스 (하얀 꽃),fairy,,normal,florges-white
+skiddo,672,메이클,grass,,normal,skiddo
+gogoat,673,고고트,grass,,normal,gogoat
+pancham,674,판짱,fighting,,normal,pancham
+pangoro,675,부란다,fighting,dark,normal,pangoro
+furfrou_natural,676,트리미앙 (야생의 모습),normal,,normal,furfrou-natural
+furfrou_heart,676,트리미앙 (하트컷),normal,,normal,furfrou-heart
+furfrou_star,676,트리미앙 (스타컷),normal,,normal,furfrou-star
+furfrou_diamond,676,트리미앙 (다이아컷),normal,,normal,furfrou-diamond
+furfrou_debutante,676,트리미앙 (레이디컷),normal,,normal,furfrou-debutante
+furfrou_matron,676,트리미앙 (마담컷),normal,,normal,furfrou-matron
+furfrou_dandy,676,트리미앙 (젠틀컷),normal,,normal,furfrou-dandy
+furfrou_la_reine,676,트리미앙 (퀸컷),normal,,normal,furfrou-la-reine
+furfrou_kabuki,676,트리미앙 (가부키컷),normal,,normal,furfrou-kabuki
+furfrou_pharaoh,676,트리미앙 (킹덤컷),normal,,normal,furfrou-pharaoh
+espurr,677,냐스퍼,psychic,,normal,espurr
+meowstic_male,678,냐오닉스 (수컷의 모습),psychic,,normal,meowstic-male
+meowstic_female,678,냐오닉스 (암컷의 모습),psychic,,normal,meowstic-female
+honedge,679,단칼빙,steel,ghost,normal,honedge
+doublade,680,쌍검킬,steel,ghost,normal,doublade
+aegislash_shield,681,킬가르도,steel,ghost,normal,aegislash-shield
+spritzee,682,슈쁘,fairy,,normal,spritzee
+aromatisse,683,프레프티르,fairy,,normal,aromatisse
+swirlix,684,나룸퍼프,fairy,,normal,swirlix
+slurpuff,685,나루림,fairy,,normal,slurpuff
+inkay,686,오케이징,dark,psychic,normal,inkay
+malamar,687,칼라마네로,dark,psychic,normal,malamar
+binacle,688,거북손손,rock,water,normal,binacle
+barbaracle,689,거북손데스,rock,water,normal,barbaracle
+skrelp,690,수레기,poison,water,normal,skrelp
+dragalge,691,드래캄,poison,dragon,normal,dragalge
+clauncher,692,완철포,water,,normal,clauncher
+clawitzer,693,블로스터,water,,normal,clawitzer
+helioptile,694,목도리키텔,electric,normal,normal,helioptile
+heliolisk,695,일레도리자드,electric,normal,normal,heliolisk
+tyrunt,696,티고라스,rock,dragon,normal,tyrunt
+tyrantrum,697,견고라스,rock,dragon,normal,tyrantrum
+amaura,698,아마루스,rock,ice,normal,amaura
+aurorus,699,아마루르가,rock,ice,normal,aurorus
+sylveon,700,님피아,fairy,,normal,sylveon
+hawlucha,701,루차불,fighting,flying,normal,hawlucha
+dedenne,702,데덴네,electric,fairy,normal,dedenne
+carbink,703,멜리시,rock,fairy,normal,carbink
+goomy,704,미끄메라,dragon,,normal,goomy
+sliggoo,705,미끄네일,dragon,,normal,sliggoo
+goodra,706,미끄래곤,dragon,,normal,goodra
+klefki,707,클레피,steel,fairy,normal,klefki
+phantump,708,나목령,ghost,grass,normal,phantump
+trevenant,709,대로트,ghost,grass,normal,trevenant
+pumpkaboo_average,710,호바귀 (보통 사이즈),ghost,grass,normal,pumpkaboo-average
+pumpkaboo_small,710,호바귀 (작은 사이즈),ghost,grass,normal,pumpkaboo-small
+pumpkaboo_large,710,호바귀 (큰 사이즈),ghost,grass,normal,pumpkaboo-large
+pumpkaboo_super,710,호바귀 (특대 사이즈),ghost,grass,normal,pumpkaboo-super
+gourgeist_average,711,펌킨인,ghost,grass,normal,gourgeist-average
+bergmite,712,꽁어름,ice,,normal,bergmite
+avalugg,713,크레베이스,ice,,normal,avalugg
+noibat,714,음뱃,flying,dragon,normal,noibat
+noivern,715,음번,flying,dragon,normal,noivern
+xerneas_neutral,716,제르네아스,fairy,,legendary,xerneas-neutral
+yveltal,717,이벨타르,dark,flying,legendary,yveltal
+zygarde_50,718,지가르데,dragon,ground,legendary,zygarde-50
+diancie,719,디안시,rock,fairy,mythical,diancie
+hoopa,720,후파 (굴레에 빠진 후파),psychic,ghost,mythical,hoopa
+hoopa_unbound,720,후파 (굴레를 벗어난 후파),psychic,dark,mythical,hoopa-unbound
+volcanion,721,볼케니온,fire,water,mythical,volcanion

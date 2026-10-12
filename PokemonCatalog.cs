@@ -14,7 +14,7 @@ namespace PokechiDesktop
         public string[] Types = new string[0];
         public string Rarity = "normal";
         public bool IsRare { get { return Rarity == "sub-legendary" || Rarity == "legendary" || Rarity == "mythical"; } }
-        public int Generation { get { return Number <= 151 ? 1 : Number <= 251 ? 2 : Number <= 386 ? 3 : Number <= 493 ? 4 : 5; } }
+        public int Generation { get { return Number <= 151 ? 1 : Number <= 251 ? 2 : Number <= 386 ? 3 : Number <= 493 ? 4 : Number <= 649 ? 5 : 6; } }
         public string Folder;
         public int Tier = int.MaxValue;
     }
@@ -32,6 +32,7 @@ namespace PokechiDesktop
         public const int RarePercent = 5;
         private static readonly int[] EggWeights = { 900, 50, 45, 5 };
         public bool HasGen5 { get; private set; }
+        public bool HasGen6 { get; private set; }
         public bool Gen5Only { get; private set; }
         public const string ModeFile = "pokechi-mode.txt";
         public static bool IsGen5Only(string basePath)
@@ -119,7 +120,11 @@ namespace PokechiDesktop
             }
             if (Species.Count != 554 || Species.Exists(species => species.Tier == int.MaxValue))
                 throw new InvalidDataException("Incomplete Pokechi catalog.");
-            if (includeGen5) LoadGen5Assets(basePath);
+            if (includeGen5)
+            {
+                LoadGen5Assets(basePath);
+                LoadGen6Assets(basePath);
+            }
             Gen5Only = includeGen5 && IsGen5Only(basePath);
         }
 
@@ -167,6 +172,53 @@ namespace PokechiDesktop
                 Species.Select(species => species.Number).Distinct().Count() != 649)
                 throw new InvalidDataException("Incomplete Gen5 app catalog.");
             HasGen5 = true;
+        }
+
+        private void LoadGen6Assets(string basePath)
+        {
+            string spriteRoot = Path.Combine(basePath, "assets", "pokemon", "gen6");
+            string dataPath = Path.Combine(basePath, "assets", "pokemon-gen6-data.csv");
+            string pathPath = Path.Combine(basePath, "assets", "pokemon-gen6-paths.csv");
+            if (!File.Exists(dataPath) || !File.Exists(pathPath))
+                throw new InvalidDataException("Gen6 app data not found in assets/. Run tools/PromoteGen6Assets.py.");
+            int added = 0;
+            foreach (string line in File.ReadAllLines(dataPath).Skip(1))
+            {
+                if (string.IsNullOrWhiteSpace(line)) continue;
+                string[] fields = line.Split(',');
+                if (fields.Length != 7) throw new InvalidDataException("Invalid Gen6 app row: " + line);
+                var species = new PokemonSpecies
+                {
+                    Key = fields[0], Number = int.Parse(fields[1]), Name = fields[2],
+                    Types = string.IsNullOrEmpty(fields[4]) ? new[] { fields[3] } : new[] { fields[3], fields[4] },
+                    Rarity = fields[5], Folder = Path.Combine(spriteRoot, fields[6])
+                };
+                if (species.Number < 650 || species.Number > 721 || species.Types.Any(type => !KnownTypes.Contains(type)) ||
+                    !Directory.Exists(species.Folder) || byKey.ContainsKey(species.Key))
+                    throw new InvalidDataException("Invalid Gen6 app species: " + species.Key);
+                foreach (string color in new[] { "normal", "shiny" })
+                    foreach (string motion in new[] { "idle", "walk" })
+                        if (!File.Exists(Path.Combine(species.Folder, color + "_" + motion + ".gif")))
+                            throw new InvalidDataException("Missing Gen6 app sprite: " + species.Key + " " + color + " " + motion);
+                Species.Add(species);
+                byKey.Add(species.Key, species);
+                added++;
+            }
+            foreach (string line in File.ReadAllLines(pathPath).Skip(1))
+            {
+                if (string.IsNullOrWhiteSpace(line)) continue;
+                string[] keys = line.Split(',').Where(key => !string.IsNullOrEmpty(key)).ToArray();
+                if (keys.Length < 1 || keys.Length > 3 || keys.Any(key => !byKey.ContainsKey(key)))
+                    throw new InvalidDataException("Invalid Gen6 app evolution: " + line);
+                var path = new EvolutionPath { Keys = keys };
+                Paths.Add(path);
+                byPath[path.Id] = path;
+                for (int i = 0; i < keys.Length; i++) byKey[keys[i]].Tier = Math.Min(byKey[keys[i]].Tier, i);
+            }
+            if (added != 119 || Species.Count != 849 || Species.Any(species => species.Tier == int.MaxValue) ||
+                Species.Select(species => species.Number).Distinct().Count() != 721)
+                throw new InvalidDataException("Incomplete Gen6 app catalog.");
+            HasGen6 = true;
         }
 
         private static readonly HashSet<string> KnownTypes = new HashSet<string>(StringComparer.Ordinal)
@@ -296,7 +348,7 @@ namespace PokechiDesktop
         {
             PokemonSpecies species = Get(key);
             if (species == null) return null;
-            if (HasGen5 && species.Generation == 5)
+            if ((HasGen5 && species.Generation == 5) || (HasGen6 && species.Generation == 6))
             {
                 string previewColor = shiny ? "shiny" : "normal";
                 return Path.Combine(species.Folder, previewColor + (walking ? "_walk.gif" : "_idle.gif"));
@@ -304,6 +356,15 @@ namespace PokechiDesktop
             string color = shiny ? "shiny" : "default";
             string path = Path.Combine(species.Folder, color + (walking ? "_walk_8fps.gif" : "_idle_8fps.gif"));
             return File.Exists(path) ? path : Path.Combine(species.Folder, color + "_idle_8fps.gif");
+        }
+
+        public string Sprite(string key, bool walking, bool shiny, int direction)
+        {
+            string ordinary = Sprite(key, walking, shiny);
+            if (ordinary == null || !walking || direction >= 0 ||
+                !string.Equals(key, "furfrou_debutante", StringComparison.OrdinalIgnoreCase)) return ordinary;
+            string nativeLeft = Path.Combine(Get(key).Folder, (shiny ? "shiny" : "normal") + "_walk_left.gif");
+            return File.Exists(nativeLeft) ? nativeLeft : ordinary;
         }
 
         private static string Normalize(string value) { return value.Replace("_", "").Replace("-", "").ToLowerInvariant(); }

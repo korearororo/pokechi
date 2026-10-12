@@ -23,12 +23,12 @@ namespace PokechiDesktop
             var catalog = new PokemonCatalog(root);
             string builtRoot = Path.Combine(root, "dist");
             if (Directory.Exists(Path.Combine(builtRoot, "assets")))
-                Check(new PokemonCatalog(builtRoot).Species.Count == 730, "Built app cannot locate Gen5 sprites");
+                Check(new PokemonCatalog(builtRoot).Species.Count == 849, "Built app cannot locate Gen5 and Gen6 sprites");
             Check(!oldCatalog.HasGen5 && oldCatalog.Species.Count == 554, "Legacy catalog changed");
-            Check(catalog.HasGen5 && catalog.Species.Count == 730, "Gen5 forms are missing");
-            Check(catalog.Species.Select(item => item.Number).Distinct().Count() == 649, "Gen5 National Dex count");
+            Check(catalog.HasGen5 && catalog.HasGen6 && catalog.Species.Count == 849, "Gen5/Gen6 forms are missing");
+            Check(catalog.Species.Select(item => item.Number).Distinct().Count() == 721, "National Dex count");
             Check(catalog.Species.Count(item => item.Generation == 5) == 176, "Gen5 form count");
-            Check(catalog.Species.Select(item => item.Name).Distinct().Count() == 730, "Korean form names must be unique");
+            Check(catalog.Species.Select(item => item.Name).Distinct().Count() == 849, "Korean form names must be unique");
             Check(catalog.Get("snivy").Name == "주리비얀" && catalog.Get("tornadus_therian").Name.Contains("영물폼"),
                 "Representative Korean names");
             Check(catalog.Get("kyurem_black").IsRare && catalog.Get("genesect_chill").IsRare, "Rare form classification");
@@ -140,7 +140,7 @@ namespace PokechiDesktop
             Check(catalog.PickPath("frillish_female", null).Keys.Contains("jellicent_female"), "Female evolution mismatch");
             var discovered = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
             int lastTier = 0;
-            for (int i = 0; i < 730; i++)
+            for (int i = 0; i < catalog.Species.Count; i++)
             {
                 var drawn = catalog.Draw(discovered);
                 Check(drawn != null && drawn.Tier >= lastTier && discovered.Add(drawn.Key), "Draw order or duplicate");
@@ -168,11 +168,11 @@ namespace PokechiDesktop
                     restored.ShinyKeys.Contains("snivy"), "Gen5 save roundtrip");
                 using (var dex = new PokedexWindow(catalog, restored, null))
                 {
-                    Check(dex.Controls.OfType<PokedexRegionButton>().Count() == 6, "Gen5 region filter missing");
+                    Check(dex.Controls.OfType<PokedexRegionButton>().Count() == 7, "Generation region filters missing");
                     Check(dex.Controls.OfType<PokedexRegionButton>().Max(button => button.Bottom) <
                           dex.Controls.OfType<CheckBox>().Single().Top, "Gen5 sidebar controls overlap");
                     var grid = dex.Controls.OfType<PokedexGrid>().Single();
-                    Check(grid.Controls.Count == 730, "Gen5 dex cards missing");
+                    Check(grid.Controls.Count == 849, "Dex cards missing");
                     typeof(PokedexWindow).GetMethod("SelectGeneration", BindingFlags.NonPublic | BindingFlags.Instance)
                         .Invoke(dex, new object[] { 5 });
                     Check(dex.Controls.OfType<PokedexRegionButton>().Single(button => button.GenerationIndex == 5).Selected &&

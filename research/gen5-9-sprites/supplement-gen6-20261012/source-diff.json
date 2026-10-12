@@ -1,0 +1,180 @@
+{
+  "canonicalFilesChanged": [],
+  "candidateOnly": true,
+  "newSourceCommit": "7b4344c7ee867c98c8fb9d6026791df4f8eaecf7",
+  "excludedFromSelectedScopeNotDeleted": [
+    "gourgeist-large",
+    "gourgeist-small",
+    "gourgeist-super"
+  ],
+  "changes": [
+    {
+      "identifier": "pyroar-male",
+      "previousCanonicalStatus": "incomplete",
+      "previousMissing": [
+        "normal_idle",
+        "normal_walk",
+        "shiny_idle",
+        "shiny_walk"
+      ],
+      "newStatus": "alternative-source-candidate-pending-review",
+      "newPrimaryFiles": {
+        "normal_idle": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/pyroar-male/normal_idle.gif",
+        "normal_walk": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/pyroar-male/normal_walk.gif",
+        "shiny_idle": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/pyroar-male/shiny_idle.gif",
+        "shiny_walk": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/pyroar-male/shiny_walk.gif"
+      }
+    },
+    {
+      "identifier": "aromatisse",
+      "previousCanonicalStatus": "incomplete",
+      "previousMissing": [
+        "normal_walk",
+        "shiny_walk"
+      ],
+      "newStatus": "alternative-source-candidate-pending-review",
+      "newPrimaryFiles": {
+        "normal_idle": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/aromatisse/normal_idle.gif",
+        "normal_walk": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/aromatisse/normal_walk.gif",
+        "shiny_idle": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/aromatisse/shiny_idle.gif",
+        "shiny_walk": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/aromatisse/shiny_walk.gif"
+      }
+    },
+    {
+      "identifier": "furfrou-heart",
+      "previousCanonicalStatus": "incomplete",
+      "previousMissing": [
+        "normal_idle",
+        "normal_walk",
+        "shiny_idle",
+        "shiny_walk"
+      ],
+      "newStatus": "alternative-source-candidate-pending-review",
+      "newPrimaryFiles": {
+        "normal_idle": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-heart/normal_idle.gif",
+        "normal_walk": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-heart/normal_walk.gif",
+        "shiny_idle": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-heart/shiny_idle.gif",
+        "shiny_walk": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-heart/shiny_walk.gif"
+      }
+    },
+    {
+      "identifier": "furfrou-star",
+      "previousCanonicalStatus": "incomplete",
+      "previousMissing": [
+        "normal_idle",
+        "normal_walk",
+        "shiny_idle",
+        "shiny_walk"
+      ],
+      "newStatus": "alternative-source-candidate-pending-review",
+      "newPrimaryFiles": {
+        "normal_idle": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-star/normal_idle.gif",
+        "normal_walk": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-star/normal_walk.gif",
+        "shiny_idle": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-star/shiny_idle.gif",
+        "shiny_walk": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-star/shiny_walk.gif"
+      }
+    },
+    {
+      "identifier": "furfrou-diamond",
+      "previousCanonicalStatus": "incomplete",
+      "previousMissing": [
+        "normal_idle",
+        "normal_walk",
+        "shiny_idle",
+        "shiny_walk"
+      ],
+      "newStatus": "alternative-source-candidate-pending-review",
+      "newPrimaryFiles": {
+        "normal_idle": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-diamond/normal_idle.gif",
+        "normal_walk": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-diamond/normal_walk.gif",
+        "shiny_idle": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-diamond/shiny_idle.gif",
+        "shiny_walk": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-diamond/shiny_walk.gif"
+      }
+    },
+    {
+      "identifier": "furfrou-debutante",
+      "previousCanonicalStatus": "incomplete",
+      "previousMissing": [
+        "normal_idle",
+        "normal_walk",
+        "shiny_idle",
+        "shiny_walk"
+      ],
+      "newStatus": "alternative-source-candidate-pending-review",
+      "newPrimaryFiles": {
+        "normal_idle": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-debutante/normal_idle.gif",
+        "normal_walk": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-debutante/normal_walk.gif",
+        "shiny_idle": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-debutante/shiny_idle.gif",
+        "shiny_walk": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-debutante/shiny_walk.gif"
+      }
+    },
+    {
+      "identifier": "furfrou-matron",
+      "previousCanonicalStatus": "incomplete",
+      "previousMissing": [
+        "normal_idle",
+        "normal_walk",
+        "shiny_idle",
+        "shiny_walk"
+      ],
+      "newStatus": "alternative-source-candidate-pending-review",
+      "newPrimaryFiles": {
+        "normal_idle": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-matron/normal_idle.gif",
+        "normal_walk": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-matron/normal_walk.gif",
+        "shiny_idle": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-matron/shiny_idle.gif",
+        "shiny_walk": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-matron/shiny_walk.gif"
+      }
+    },
+    {
+      "identifier": "furfrou-dandy",
+      "previousCanonicalStatus": "incomplete",
+      "previousMissing": [
+        "normal_idle",
+        "normal_walk",
+        "shiny_idle",
+        "shiny_walk"
+      ],
+      "newStatus": "alternative-source-candidate-pending-review",
+      "newPrimaryFiles": {
+        "normal_idle": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-dandy/normal_idle.gif",
+        "normal_walk": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-dandy/normal_walk.gif",
+        "shiny_idle": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-dandy/shiny_idle.gif",
+        "shiny_walk": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-dandy/shiny_walk.gif"
+      }
+    },
+    {
+      "identifier": "furfrou-la-reine",
+      "previousCanonicalStatus": "incomplete",
+      "previousMissing": [
+        "normal_idle",
+        "normal_walk",
+        "shiny_idle",
+        "shiny_walk"
+      ],
+      "newStatus": "alternative-source-candidate-pending-review",
+      "newPrimaryFiles": {
+        "normal_idle": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-la-reine/normal_idle.gif",
+        "normal_walk": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-la-reine/normal_walk.gif",
+        "shiny_idle": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-la-reine/shiny_idle.gif",
+        "shiny_walk": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-la-reine/shiny_walk.gif"
+      }
+    },
+    {
+      "identifier": "furfrou-pharaoh",
+      "previousCanonicalStatus": "incomplete",
+      "previousMissing": [
+        "normal_idle",
+        "normal_walk",
+        "shiny_idle",
+        "shiny_walk"
+      ],
+      "newStatus": "alternative-source-candidate-pending-review",
+      "newPrimaryFiles": {
+        "normal_idle": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-pharaoh/normal_idle.gif",
+        "normal_walk": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-pharaoh/normal_walk.gif",
+        "shiny_idle": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-pharaoh/shiny_idle.gif",
+        "shiny_walk": "research/gen5-9-sprites/supplement-gen6-20261012/candidates/furfrou-pharaoh/shiny_walk.gif"
+      }
+    }
+  ]
+}

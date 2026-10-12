@@ -1,0 +1,464 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/versions/generation-vi/x-y/668.png",
+    "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/xy/pyroar-male/normal.png",
+    "status": "present",
+    "sha256": "1517ac403c6f23f4dc09a4dc1dde263fb0a4354e90a7e00a6b50aacde28726ae",
+    "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/versions/generation-vi/x-y/shiny/668.png",
+    "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/xy/pyroar-male/shiny.png",
+    "status": "present",
+    "sha256": "d234996fcab435f7b2cc315e18908aff4e04e32d47d0a979fd2afef1cfccbb9d",
+    "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/other/home/668.png",
+    "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/home/pyroar-male/normal.png",
+    "status": "present",
+    "sha256": "123c2406b7fb412a7ee655453bdb221ca8a214db5613984015dd73592d184fcc",
+    "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/other/home/shiny/668.png",
+    "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/home/pyroar-male/shiny.png",
+    "status": "present",
+    "sha256": "2698ca0679a2a8ad6a3f44ef27f73efd55713890ad522b3767c1d868fec07c26",
+    "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/versions/generation-vi/x-y/683.png",
+    "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/xy/aromatisse/normal.png",
+    "status": "present",
+    "sha256": "e0d8620e4d91a639e7476b64569346e8e7642700969922d8aa836455f9c37e98",
+    "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/versions/generation-vi/x-y/shiny/683.png",
+    "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/xy/aromatisse/shiny.png",
+    "status": "present",
+    "sha256": "a8922adc9ea21b63ea041580be6ec96004796281fe38d3678cc13f00c010b0c8",
+    "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/other/home/683.png",
+    "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/home/aromatisse/normal.png",
+    "status": "present",
+    "sha256": "c9ae0a6dee4cb9d49b726f8cc2e489c5f0998a6ca4caf8804065598d26074046",
+    "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/other/home/shiny/683.png",
+    "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/home/aromatisse/shiny.png",
+    "status": "present",
+    "sha256": "fe2b8419be91b27a06d9a140f092b1d7c5ceb66dc90480ef0d78da5ffed1aa24",
+    "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/versions/generation-vi/x-y/676-heart.png",
+    "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/xy/furfrou-heart/normal.png",
+    "status": "present",
+    "sha256": "8423f51b794443b24dbe1f21a59b947290ccb5f376463c7dda2989557ba3deaa",
+    "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/versions/generation-vi/x-y/shiny/676-heart.png",
+    "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/xy/furfrou-heart/shiny.png",
+    "status": "present",
+    "sha256": "18a8c2d76015005fc10c4659e38627d9149386e6d8d241c52fa42c6a26237c2e",
+    "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/other/home/676-heart.png",
+    "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/home/furfrou-heart/normal.png",
+    "status": "present",
+    "sha256": "9c86eb5a51f92f8fbf4d7c94eeba9a89f630cd4d7019486435f6952bda4c061e",
+    "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/other/home/shiny/676-heart.png",
+    "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/home/furfrou-heart/shiny.png",
+    "status": "present",
+    "sha256": "fc3c548564e977a0b9c704e8c2ea1bd6b95acc3928bb8b93a154b61576cb132f",
+    "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/versions/generation-vi/x-y/676-star.png",
+    "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/xy/furfrou-star/normal.png",
+    "status": "present",
+    "sha256": "7d31f0ee00437339f546e330025e6e983c13828219f10f66fda296b46c2e3fc2",
+    "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/versions/generation-vi/x-y/shiny/676-star.png",
+    "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/xy/furfrou-star/shiny.png",
+    "status": "present",
+    "sha256": "0f5ead758dae50d271324f6e97a085ec52160139bce8b189473e60b101625574",
+    "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/other/home/676-star.png",
+    "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/home/furfrou-star/normal.png",
+    "status": "present",
+    "sha256": "38742316285c79526d7254039917874529e2e09ffa001126aae99f7d01f7abbe",
+    "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/other/home/shiny/676-star.png",
+    "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/home/furfrou-star/shiny.png",
+    "status": "present",
+    "sha256": "7a67bac1de19be1ab3d99472f46ab3d3fd39dee35e409f9af198d5d202e278a2",
+    "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/versions/generation-vi/x-y/676-diamond.png",
+    "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/xy/furfrou-diamond/normal.png",
+    "status": "present",
+    "sha256": "883de1265a52044b077d0e6f03645accfdbcbca8e3e42814372599da55ab9fdc",
+    "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/versions/generation-vi/x-y/shiny/676-diamond.png",
+    "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/xy/furfrou-diamond/shiny.png",
+    "status": "present",
+    "sha256": "ce7b0e311704c5688cc67807e85ea08f6b05fb675aa760bbc169ff24a3917ac9",
+    "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/other/home/676-diamond.png",
+    "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/home/furfrou-diamond/normal.png",
+    "status": "present",
+    "sha256": "3dad2f0829c0723c1fa2db23295cea1a1c95d5f9df421fdbe76e4123d7004f8d",
+    "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/other/home/shiny/676-diamond.png",
+    "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/home/furfrou-diamond/shiny.png",
+    "status": "present",
+    "sha256": "f4d0267e0eb4625fced2fd7df36d5997183d16dfd44bd270995e0be2640ce032",
+    "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/versions/generation-vi/x-y/676-debutante.png",
+    "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/xy/furfrou-debutante/normal.png",
+    "status": "present",
+    "sha256": "e885145814d7bc5926788650abdee7b0fd18e3e165adc2ba066cd4323a08391f",
+    "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/versions/generation-vi/x-y/shiny/676-debutante.png",
+    "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/xy/furfrou-debutante/shiny.png",
+    "status": "present",
+    "sha256": "09b20c88955b063e62f81dcb56039419e60034328af681889af44a1f3dae2049",
+    "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/other/home/676-debutante.png",
+    "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/home/furfrou-debutante/normal.png",
+    "status": "present",
+    "sha256": "2050783c7b462fa3d2edcc8234ce16fe1eae09b28429742f4c14ad09e743c33c",
+    "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/other/home/shiny/676-debutante.png",
+    "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/home/furfrou-debutante/shiny.png",
+    "status": "present",
+    "sha256": "8cd27f48ef04c99dbc11bc093538de37f297b227b96231932cafca2cbab173bc",
+    "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/versions/generation-vi/x-y/676-matron.png",
+    "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/xy/furfrou-matron/normal.png",
+    "status": "present",
+    "sha256": "3c12c91629521e1fc815d196dbd4a490484735381d127abbc286bc3f55335b25",
+    "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/versions/generation-vi/x-y/shiny/676-matron.png",
+    "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/xy/furfrou-matron/shiny.png",
+    "status": "present",
+    "sha256": "747586fbb59b0e8c95955e21237ae636a863a7b223cdedb47c849cbe6be55123",
+    "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/other/home/676-matron.png",
+    "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/home/furfrou-matron/normal.png",
+    "status": "present",
+    "sha256": "f078f04dda5ccc39a2e0339614dd608fd33c7cc900ac944a599824bbc024b8eb",
+    "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/other/home/shiny/676-matron.png",
+    "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/home/furfrou-matron/shiny.png",
+    "status": "present",
+    "sha256": "34a36a0482c258cfc9f2ae0e9a21c26a68580d0a932028649c499a28684b7145",
+    "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/versions/generation-vi/x-y/676-dandy.png",
+    "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/xy/furfrou-dandy/normal.png",
+    "status": "present",
+    "sha256": "3d27d503c24c7be8f81bc6c82ae19b1b984354307ce385e60721e38ee2029c9f",
+    "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/versions/generation-vi/x-y/shiny/676-dandy.png",
+    "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/xy/furfrou-dandy/shiny.png",
+    "status": "present",
+    "sha256": "bca3e7abcc5b32e31a3d094f301367b9d6b54304ce18706352cb3324f168bccb",
+    "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/other/home/676-dandy.png",
+    "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/home/furfrou-dandy/normal.png",
+    "status": "present",
+    "sha256": "6b4cfe287fa7cf71063b488037e0d4771bd53715e7244f00e8535ea6cf16b7ed",
+    "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/other/home/shiny/676-dandy.png",
+    "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/home/furfrou-dandy/shiny.png",
+    "status": "present",
+    "sha256": "90f5892dc9d455c8c81142d7fcf229c55ea072a8f4743045f7491fcb216d7c30",
+    "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/versions/generation-vi/x-y/676-la-reine.png",
+    "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/xy/furfrou-la-reine/normal.png",
+    "status": "present",
+    "sha256": "f4e7891d9b8225e7149e5f5c175e85dd0f6ce31e0a99897e6db7b8ad436d2a9e",
+    "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/versions/generation-vi/x-y/shiny/676-la-reine.png",
+    "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/xy/furfrou-la-reine/shiny.png",
+    "status": "present",
+    "sha256": "917073c0f349a63ec32cc3b7a98c8e430c7629cbb57958b58e09e5100d66d585",
+    "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/other/home/676-la-reine.png",
+    "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/home/furfrou-la-reine/normal.png",
+    "status": "present",
+    "sha256": "52d785fece788de0d181261d17c33a12784d6ba2a3b91136b2df1e8e615a707a",
+    "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/other/home/shiny/676-la-reine.png",
+    "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/home/furfrou-la-reine/shiny.png",
+    "status": "present",
+    "sha256": "9c3e8624dc5d80d9741e9d4ceb52769f1c81129046e7e3fd0df98b179d9a316e",
+    "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/versions/generation-vi/x-y/676-pharaoh.png",
+    "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/xy/furfrou-pharaoh/normal.png",
+    "status": "present",
+    "sha256": "82d59253377344f1c362b8c9c361c2d78a00905ecb507c3827ac349f079d29bf",
+    "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/versions/generation-vi/x-y/shiny/676-pharaoh.png",
+    "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/xy/furfrou-pharaoh/shiny.png",
+    "status": "present",
+    "sha256": "ad6a90b81a0b3da18173272512ff04e15e7b4f397d7d99f6d76c592cc093de57",
+    "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/other/home/676-pharaoh.png",
+    "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/home/furfrou-pharaoh/normal.png",
+    "status": "present",
+    "sha256": "0a1effce7c8811feafc75c72fdb9572b44f44e3708d31a8f460dfc8b9f884be6",
+    "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/PokeAPI/sprites/0dc105d5b12416932f29b594078282ab4be045f5/sprites/pokemon/other/home/shiny/676-pharaoh.png",
+    "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/home/furfrou-pharaoh/shiny.png",
+    "status": "present",
+    "sha256": "cb40664a443ddd3e73a19fc1e82d40f0fc421dc364e15b1e747bd9b2ee3eb629",
+    "context": "Game image mirror, not an official download or independent of Showdown; never official-artwork/shiny"
+  },
+  {
+    "url": "https://www.pokemon.co.jp/ex/xy/pokemon/new/25.html",
+    "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/official-xy/25.html",
+    "status": "present",
+    "sha256": "14164392199d4e4449aa9d80adcecbea313de9b04a6715c4e34673a49136da11",
+    "context": "Official X/Y species page"
+  },
+  {
+    "url": "https://www.pokemon.co.jp/ex/xy/pokemon/new/images/img_new_25.png",
+    "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/official-xy/25/image-1.png",
+    "status": "present",
+    "sha256": "7eb627806c11edb4472b982610db616705d5ae663362730c09ddaff349fa30f8",
+    "context": "Official page inline image: トリミアン"
+  },
+  {
+    "url": "https://www.pokemon.co.jp/ex/xy/pokemon/new/images/img_new_25_cap_01.jpg",
+    "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/official-xy/25/image-3.jpg",
+    "status": "present",
+    "sha256": "c33d9b8c61cbac174d32dae953bc2dbcd652075677d5cdbf176eb91ab66f7f00",
+    "context": "Official page inline image: ゲーム画面"
+  },
+  {
+    "url": "https://www.pokemon.co.jp/ex/xy/pokemon/new/images/img_new_25_cap_02.jpg",
+    "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/official-xy/25/image-4.jpg",
+    "status": "present",
+    "sha256": "7e70e800ab6a1ad58fe16f85976383f9263390627347e715d8547aa4d4f2a107",
+    "context": "Official page inline image: ゲーム画面"
+  },
+  {
+    "url": "https://www.pokemon.co.jp/ex/xy/pokemon/new/images/img_new_25_cap_03.jpg",
+    "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/official-xy/25/image-5.jpg",
+    "status": "present",
+    "sha256": "3817ed9e2f2ff897ec905cc58e674fed87d2c5a7711ba02b032a0ed96d1bd938",
+    "context": "Official page inline image: ゲーム画面"
+  },
+  {
+    "url": "https://www.pokemon.co.jp/ex/xy/pokemon/new/images/img_new_25_cap_04.png",
+    "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/official-xy/25/image-6.png",
+    "status": "present",
+    "sha256": "d428a63b60bbd932fc6d7575a99aa0a33d9beeb246daef63a3d97169acb0f959",
+    "context": "Official page inline image: ゲーム画面"
+  },
+  {
+    "url": "https://www.pokemon.co.jp/ex/xy/pokemon/new/images/img_new_25_cap_05.png",
+    "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/official-xy/25/image-7.png",
+    "status": "present",
+    "sha256": "985eec2db223fd5cde570f802d500b946c786c5b09953f5509c5a2f05d6bbada",
+    "context": "Official page inline image: ゲーム画面"
+  },
+  {
+    "url": "https://www.pokemon.co.jp/ex/xy/pokemon/new/images/img_new_25_cap_06.png",
+    "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/official-xy/25/image-8.png",
+    "status": "present",
+    "sha256": "c06c7a0c76881a11d0c1e0407916d402da7631002c69e3e6adb7bb65f973d6e4",
+    "context": "Official page inline image: ゲーム画面"
+  },
+  {
+    "url": "https://www.pokemon.co.jp/ex/xy/pokemon/new/29.html",
+    "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/official-xy/29.html",
+    "status": "present",
+    "sha256": "5b714e01b734d966df6ffc910866b1c92a8cdc6ab20238379b2fff40c8b47056",
+    "context": "Official X/Y species page"
+  },
+  {
+    "url": "https://www.pokemon.co.jp/ex/xy/pokemon/new/images/img_new_29m.png",
+    "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/official-xy/29/image-1.png",
+    "status": "present",
+    "sha256": "ca953f190f1c94bfeb946fda547f558c289337ab30a0c9e1b0d3ed30759221d1",
+    "context": "Official page inline image: カエンジシ オスのすがた"
+  },
+  {
+    "url": "https://www.pokemon.co.jp/ex/xy/pokemon/new/images/img_new_29f.png",
+    "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/official-xy/29/image-2.png",
+    "status": "present",
+    "sha256": "340aa783c48031babb19e5d966b35e0ba2586312d930055ecda6b2754bf976ca",
+    "context": "Official page inline image: カエンジシ メスのすがた"
+  },
+  {
+    "url": "https://www.pokemon.co.jp/ex/xy/pokemon/new/images/img_new_29_cap_01.jpg",
+    "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/official-xy/29/image-4.jpg",
+    "status": "present",
+    "sha256": "7a1ca58c93a9b80d208aec2a3742fa1ee47402b29987cad62d892453d956677a",
+    "context": "Official page inline image: ゲーム画面"
+  },
+  {
+    "url": "https://www.pokemon.co.jp/ex/xy/pokemon/new/images/img_new_29_cap_02.jpg",
+    "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/official-xy/29/image-5.jpg",
+    "status": "present",
+    "sha256": "21d6da447a6f0e466319e15172c3b31da1a5213fdce942c7bc262806ece6f57c",
+    "context": "Official page inline image: ゲーム画面"
+  },
+  {
+    "url": "https://www.pokemon.co.jp/ex/xy/pokemon/new/images/img_new_29_cap_03.jpg",
+    "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/official-xy/29/image-6.jpg",
+    "status": "present",
+    "sha256": "5d43ec8ab4d77825b8ca29c4b5476b60d42dd9377d4165a0749b1ebe5a971f63",
+    "context": "Official page inline image: ゲーム画面"
+  },
+  {
+    "url": "https://www.pokemon.co.jp/ex/xy/pokemon/new/images/img_new_29_cap_04.jpg",
+    "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/official-xy/29/image-7.jpg",
+    "status": "present",
+    "sha256": "32f563c7de19ba19f384750556290fb957d47f879a508514cb64fd05963f6c07",
+    "context": "Official page inline image: ゲーム画面"
+  },
+  {
+    "url": "https://www.pokemon.co.jp/ex/xy/pokemon/new/images/img_new_29_cap_05.jpg",
+    "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/official-xy/29/image-8.jpg",
+    "status": "present",
+    "sha256": "ad5997dda07858d92a6dd1a389907fc3e8dda43ea64000baa627847e784fbf63",
+    "context": "Official page inline image: ゲーム画面"
+  },
+  {
+    "url": "https://www.pokemon.co.jp/ex/xy/pokemon/new/images/img_new_29_cap_06.jpg",
+    "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/official-xy/29/image-9.jpg",
+    "status": "present",
+    "sha256": "1baa9ca504fd83bd564e69d66e30946e81d368d064d993c9ef7f464c87461957",
+    "context": "Official page inline image: ゲーム画面"
+  },
+  {
+    "url": "https://www.pokemon.co.jp/ex/xy/pokemon/new/33.html",
+    "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/official-xy/33.html",
+    "status": "present",
+    "sha256": "6121e5e702af8fdabbf978938229d09aab70c1bd1ecb06965a1f084648282be5",
+    "context": "Official X/Y species page"
+  },
+  {
+    "url": "https://www.pokemon.co.jp/ex/xy/pokemon/new/images/img_new_33_after.png",
+    "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/official-xy/33/image-3.png",
+    "status": "present",
+    "sha256": "2b94d4dc528eed07f35cc37e347500234c58c13baa26653e1381f345df15120c",
+    "context": "Official page inline image: フレフワン\r\n　分類：ほうこうポケモン、タイプ：フェアリー、特性：いやしのこころ、高さ：0.8m、重さ：15.5kg"
+  },
+  {
+    "url": "https://www.pokemon.co.jp/ex/xy/pokemon/new/images/img_new_33_cap_01.jpg",
+    "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/official-xy/33/image-4.jpg",
+    "status": "present",
+    "sha256": "2fd5a76882753124e125683f1f53dfaf84ad9ada0a8e444038eaf27f49bb8cd2",
+    "context": "Official page inline image: ゲーム画面"
+  },
+  {
+    "url": "https://www.pokemon.co.jp/ex/xy/pokemon/new/images/img_new_33_cap_02.jpg",
+    "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/official-xy/33/image-5.jpg",
+    "status": "present",
+    "sha256": "eff55af13911f57ad8798b2d82bedafa5247e2ec78281d2a08364b8f45dce955",
+    "context": "Official page inline image: ゲーム画面"
+  },
+  {
+    "url": "https://www.pokemon.co.jp/ex/xy/pokemon/new/images/img_new_33_cap_03.jpg",
+    "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/official-xy/33/image-6.jpg",
+    "status": "present",
+    "sha256": "5692197b163090fe40cf6bc6c22ab9220cf9d1ffbc8ba5ebc40c7c9d59a70f82",
+    "context": "Official page inline image: ゲーム画面"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/smogon/sprites/8d8d474e677e5a524f6564f2f208111d70cc3a4a/src/models/sfurfrou-ola_reine-b.gif",
+    "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/model-back/furfrou-la-reine/normal.gif",
+    "status": "present",
+    "sha256": "cf9f189837515af2fb3f8a7a0b8ea5972383c39350feb4b1ba51b7d100b15089",
+    "context": "Published back model reference; not an independent left-side or walking animation"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/smogon/sprites/8d8d474e677e5a524f6564f2f208111d70cc3a4a/src/models/sfurfrou-ola_reine-b-s.gif",
+    "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/model-back/furfrou-la-reine/shiny.gif",
+    "status": "present",
+    "sha256": "cd3c6929a36eb074f478abff719068b0099401f103e533d776e8c186b9f5ea96",
+    "context": "Published back model reference; not an independent left-side or walking animation"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/smogon/sprites/8d8d474e677e5a524f6564f2f208111d70cc3a4a/src/models/sfurfrou-opharaoh-b.gif",
+    "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/model-back/furfrou-pharaoh/normal.gif",
+    "status": "present",
+    "sha256": "29806578b57b806d29f254a9721394a3da7feb446de9261c03a16ab7d103e4b5",
+    "context": "Published back model reference; not an independent left-side or walking animation"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/smogon/sprites/8d8d474e677e5a524f6564f2f208111d70cc3a4a/src/models/sfurfrou-opharaoh-b-s.gif",
+    "file": "research/gen5-9-sprites/supplement-gen6-v4-20261012/references/model-back/furfrou-pharaoh/shiny.gif",
+    "status": "present",
+    "sha256": "7c99558057cd107dbe61ab9fa8f018c7de10bd4b5279dd856064a2a2aee45eac",
+    "context": "Published back model reference; not an independent left-side or walking animation"
+  }
+]

@@ -3,3 +3,16 @@ research/gen5-9-sprites/metadata/*.csv -text
 research/gen5-9-sprites/metadata/sprite-tracker.json -text
 research/gen5-9-sprites/forms/** -text
 research/gen5-9-sprites/pmd/gen5/**/credits.txt -text
+# Keep pinned Gen6 source and verification bytes identical across Windows clones.
+research/gen5-9-sprites/supplement-gen6*-20261012/** -text
+assets/pokemon-gen6-data.csv -text
+assets/pokemon-gen6-paths.csv -text
+assets/pokemon/gen6/provenance.json -text
+tools/CorrectGen6Appearance.py -text
+tools/CorrectGen6PumpkabooHighlight.py -text
+tools/ImproveGen6SourceCandidates.py -text
+tools/PromoteGen6Assets.py -text
+tools/ResolveGen6ReviewFindings.py -text
+tools/SupplementGen6Gaps.py -text
+tools/VerifyGen6Integration.py -text
+tools/VerifyGen6Supplement.py -text
