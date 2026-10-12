@@ -498,9 +498,28 @@ namespace PokechiDesktop
         [DllImport("kernel32.dll", CharSet = CharSet.Auto)] private static extern IntPtr GetModuleHandle(string name);
     }
 
+    internal static class PokemonNameLayout
+    {
+        internal static string[] Split(string name)
+        {
+            name = (name ?? "").Trim();
+            if (name.StartsWith("★ ", StringComparison.Ordinal)) name = name.Substring(2).TrimStart();
+            int opening = name.LastIndexOf('(');
+            return opening > 0 && name.EndsWith(")", StringComparison.Ordinal)
+                ? new[] { name.Substring(0, opening).TrimEnd(), name.Substring(opening + 1, name.Length - opening - 2) }
+                : new[] { name, "" };
+        }
+
+        // Union of opaque bounds across all 28 original Hoopa frames (both colors,
+        // idle and walk). A stable viewport retains motion offsets and source pixels.
+        internal static Rectangle SpriteViewport(string key)
+        { return key == "hoopa" ? new Rectangle(19, 36, 27, 26) : Rectangle.Empty; }
+    }
+
     internal sealed class PixelPictureBox : PictureBox
     {
         public bool FlipHorizontal { get; set; }
+        public Rectangle SourceViewport { get; set; }
 
         public PixelPictureBox()
         {
@@ -511,6 +530,19 @@ namespace PokechiDesktop
         {
             e.Graphics.InterpolationMode = InterpolationMode.NearestNeighbor;
             e.Graphics.PixelOffsetMode = PixelOffsetMode.Half;
+            if (Image != null && !SourceViewport.IsEmpty)
+            {
+                ImageAnimator.UpdateFrames(Image);
+                Rectangle source = SourceViewport;
+                float scale = Math.Min(Width / (float)source.Width, Height / (float)source.Height);
+                int width = (int)Math.Round(source.Width * scale), height = (int)Math.Round(source.Height * scale);
+                Rectangle target = new Rectangle((Width - width) / 2, (Height - height) / 2, width, height);
+                var saved = e.Graphics.Save();
+                if (FlipHorizontal) { e.Graphics.TranslateTransform(Width, 0); e.Graphics.ScaleTransform(-1, 1); }
+                e.Graphics.DrawImage(Image, target, source, GraphicsUnit.Pixel);
+                e.Graphics.Restore(saved);
+                return;
+            }
             if (!FlipHorizontal) { base.OnPaint(e); return; }
             // PictureBox's GIF frame updates stall when its painter receives a
             // mirrored Graphics transform. Paint normally, then mirror the result.
@@ -1256,7 +1288,7 @@ namespace PokechiDesktop
             base.OnPaint(e);
             PokemonSpecies activeSpecies = state.Stage == 0 ? null : catalog.Get(state.ActiveKey);
             int theme = activeSpecies == null ? 0 : activeSpecies.Generation;
-            string name = activeSpecies == null ? "알이 부화하는 중" : (state.ActiveShiny ? "★ " : "") + activeSpecies.Name;
+            string name = activeSpecies == null ? "알이 부화하는 중" : activeSpecies.Name;
             string stageText = state.Stage == 0 ? "알" : "성장 " + state.Stage + "단계";
             bool canEvolve = state.Stage == 0 || state.Stage < catalog.GetPath(state.ActivePath).Keys.Length;
             float ratio = state.CanGain == 0 || !canEvolve ? 1f : Math.Min(1f, state.Xp / (float)required[state.Stage]);
@@ -1308,14 +1340,21 @@ namespace PokechiDesktop
                     graphics.DrawRectangle(innerBorder, card.X + 1, card.Y + 1, card.Width - 3, card.Height - 3);
                 }
             }
-            using (var title = new Font("Malgun Gothic", name.Length > 6 ? 8f : 10.5f, FontStyle.Bold))
+            string[] nameLines = PokemonNameLayout.Split(name);
+            using (var title = new Font("Malgun Gothic", nameLines[0].Length > 6 ? 8f : 10.5f, FontStyle.Bold))
             using (var small = new Font("Malgun Gothic", 7.5f, FontStyle.Bold))
             using (var white = new SolidBrush(Color.White))
             using (var shinyGold = new SolidBrush(Color.FromArgb(255, 219, 93)))
             using (var gray = new SolidBrush(Color.FromArgb(174, 188, 211)))
             {
                 using (var format = new StringFormat { FormatFlags = StringFormatFlags.NoWrap, Trimming = StringTrimming.EllipsisCharacter })
-                    graphics.DrawString(name, title, shiny ? shinyGold : white, new RectangleF(19, 11, 104, 25), format);
+                {
+                    if (shiny) graphics.DrawString("★", small, shinyGold, new RectangleF(19, 10, 13, 17), format);
+                    graphics.DrawString(nameLines[0], title, shiny ? shinyGold : white,
+                        new RectangleF(shiny ? 32 : 19, nameLines[1].Length > 0 ? 9 : 11, shiny ? 91 : 104, 21), format);
+                    if (nameLines[1].Length > 0)
+                        graphics.DrawString(nameLines[1], small, shiny ? shinyGold : gray, new RectangleF(19, 26, 104, 12), format);
+                }
                 using (var format = new StringFormat { FormatFlags = StringFormatFlags.NoWrap, Trimming = StringTrimming.EllipsisCharacter })
                     graphics.DrawString(stageText + " · 누적 " + total.ToString("N0"), small, gray, new RectangleF(20, 38, 159, 16), format);
             }
@@ -1422,6 +1461,7 @@ namespace PokechiDesktop
                 : catalog.Sprite(state.ActiveKey, walking, state.ActiveShiny, walkDirection);
             if (sprite.Image != null) sprite.Image.Dispose();
             if (File.Exists(path)) sprite.Image = Image.FromFile(path);
+            sprite.SourceViewport = state.Stage == 0 ? Rectangle.Empty : PokemonNameLayout.SpriteViewport(state.ActiveKey);
             sprite.Invalidate();
         }
 
@@ -2368,23 +2408,33 @@ namespace PokechiDesktop
             if (discovered && sprite != null)
             {
                 ImageAnimator.UpdateFrames(sprite);
-                e.Graphics.DrawImage(sprite, new Rectangle(12, 30, 64, 64), 0, 0, sprite.Width, sprite.Height, GraphicsUnit.Pixel);
+                Rectangle source = PokemonNameLayout.SpriteViewport(Key);
+                if (source.IsEmpty) source = new Rectangle(0, 0, sprite.Width, sprite.Height);
+                float scale = Math.Min(64f / source.Width, 64f / source.Height);
+                int width = (int)Math.Round(source.Width * scale), height = (int)Math.Round(source.Height * scale);
+                e.Graphics.DrawImage(sprite, new Rectangle(12 + (64 - width) / 2, 30 + (64 - height) / 2, width, height), source, GraphicsUnit.Pixel);
             }
             else
             {
                 using (var lockFont = new Font("Consolas", 28, FontStyle.Bold))
                 using (var lockBrush = new SolidBrush(Color.FromArgb(85, 101, 119))) e.Graphics.DrawString("?", lockFont, lockBrush, 30, 41);
             }
+            string[] nameLines = PokemonNameLayout.Split(pokemonName);
+            bool hasForm = discovered && nameLines[1].Length > 0;
             using (var nameFont = new Font("Malgun Gothic", 10f, FontStyle.Bold))
+            using (var formFont = new Font("Malgun Gothic", 7.5f, FontStyle.Bold))
             using (var nameBrush = new SolidBrush(showingShiny ? Color.FromArgb(255, 219, 93) : discovered ? Color.White : Color.FromArgb(82, 94, 119)))
             using (var nameFormat = new StringFormat { FormatFlags = StringFormatFlags.NoWrap, Trimming = StringTrimming.EllipsisCharacter })
-                e.Graphics.DrawString(discovered ? pokemonName : "미발견", nameFont, nameBrush, new RectangleF(88, 39, Width - 102, 25),
-                    nameFormat);
+            {
+                e.Graphics.DrawString(discovered ? nameLines[0] : "미발견", nameFont, nameBrush,
+                    new RectangleF(88, hasForm ? 32 : 39, Width - 102, 22), nameFormat);
+                if (hasForm) e.Graphics.DrawString(nameLines[1], formFont, nameBrush, new RectangleF(88, 51, Width - 102, 14), nameFormat);
+            }
             if (discovered)
-                for (int i = 0; i < types.Length; i++) PokemonTypeDisplay.DrawBadge(e.Graphics, types[i], 88 + i * 70, 60);
+                for (int i = 0; i < types.Length; i++) PokemonTypeDisplay.DrawBadge(e.Graphics, types[i], 88 + i * 70, hasForm ? 66 : 60);
             using (var stageFont = new Font("Malgun Gothic", 7.5f, FontStyle.Bold))
             using (var stageBrush = new SolidBrush(discovered ? Color.FromArgb(255, 213, 69) : Color.FromArgb(66, 76, 98)))
-                e.Graphics.DrawString(shiny ? (showingShiny ? "이로치 모습" : "일반 모습") : discovered ? "등록 완료" : "미등록", stageFont, stageBrush, 89, 89);
+                e.Graphics.DrawString(shiny ? (showingShiny ? "이로치 모습" : "일반 모습") : discovered ? "등록 완료" : "미등록", stageFont, stageBrush, 89, hasForm ? 92 : 89);
         }
 
         protected override void Dispose(bool disposing)

@@ -19,16 +19,19 @@ namespace PokechiDesktop
             Directory.CreateDirectory(output);
             string save = Path.Combine(output, "ui-preview-state-" + Guid.NewGuid().ToString("N") + ".txt");
             var catalog = new PokemonCatalog(root);
-            int reviewPage = args.Length > 0 && args[0].StartsWith("--review-page=")
-                ? int.Parse(args[0].Substring("--review-page=".Length)) : -1;
-            var reviewSpecies = catalog.Species.Where(item => item.Generation == 5)
+            bool gen6Review = args.Length > 0 && args[0].StartsWith("--gen6-review-page=");
+            string pagePrefix = gen6Review ? "--gen6-review-page=" : "--review-page=";
+            int reviewPage = args.Length > 0 && args[0].StartsWith(pagePrefix)
+                ? int.Parse(args[0].Substring(pagePrefix.Length)) : -1;
+            var reviewSpecies = catalog.Species.Where(item => item.Generation == (gen6Review ? 6 : 5))
                 .OrderBy(item => item.Number).ThenBy(item => item.Key).Skip(Math.Max(0, reviewPage) * 6).Take(6).ToArray();
-            if (reviewPage >= 0 && reviewSpecies.Length == 0) throw new ArgumentException("Review page is outside Gen5 catalog");
+            if (reviewPage >= 0 && reviewSpecies.Length == 0) throw new ArgumentException("Review page is outside the selected generation catalog");
             string key = reviewPage >= 0 ? reviewSpecies[0].Key
                 : args.Length > 0 ? (args[0] == "auto" ? "ditto" : args[0]) : "snivy";
             if (catalog.Get(key) == null) throw new ArgumentException("Unknown preview Pokemon: " + key);
             var state = new PetState { Stage = 1, ActiveKey = key, HatchKey = key, ActivePath = catalog.PickPath(key, null).Id, Left = 600, Top = 360 };
             state.DiscoveredKeys.Add(key);
+            if (args.Contains("--shiny")) { state.ActiveShiny = true; state.ShinyKeys.Add(key); }
             if (reviewPage >= 0)
                 foreach (var species in reviewSpecies) { state.DiscoveredKeys.Add(species.Key); state.ShinyKeys.Add(species.Key); }
             state.Save(save);

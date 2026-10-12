@@ -25,6 +25,10 @@ namespace PokechiDesktop
             Check(gen6.All(species => species.Tier < int.MaxValue), "Unreachable evolution tier");
             Check(catalog.Get("sylveon").Tier == 1 &&
                   catalog.Paths.Any(path => path.Id == "eevee,sylveon"), "Eevee to Sylveon evolution missing");
+            Check(PokemonNameLayout.Split("★ 후파 (굴레를 벗어난 후파)").SequenceEqual(new[] { "후파", "굴레를 벗어난 후파" }), "Name/form/star separation");
+            Check(PokemonNameLayout.Split("피카츄").SequenceEqual(new[] { "피카츄", "" }), "Single-line name preservation");
+            Check(PokemonNameLayout.SpriteViewport("hoopa") == new System.Drawing.Rectangle(19, 36, 27, 26) &&
+                  gen6.Where(species => species.Key != "hoopa").All(species => PokemonNameLayout.SpriteViewport(species.Key).IsEmpty), "Only base Hoopa should use the opaque viewport");
             Check(gen6.Count(species => species.IsRare) == 7, "Legendary/mythical form count");
             Check(gen6.Where(species => species.IsRare).All(species =>
                 (species.Number <= 718 && species.Rarity == "legendary") ||

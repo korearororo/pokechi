@@ -25,7 +25,7 @@
 
 ## 다른 Windows PC에서 이어서 작업하기
 
-1. 6세대 작업을 이어가려면 `git clone --branch codex/gen6-v4-review-handoff https://github.com/korearororo/pokechi.git`으로 저장소와 현재 작업 브랜치를 받는다. 기존 클론에서는 `git fetch origin` 후 `git switch codex/gen6-v4-review-handoff`한다.
+1. 6세대 작업을 이어가려면 `git clone --branch codex/gen6-windows-final-review https://github.com/korearororo/pokechi.git`으로 저장소와 현재 작업 브랜치를 받는다. 기존 클론에서는 미커밋 작업을 먼저 확인한 뒤 `git fetch origin` 후 해당 작업 브랜치를 체크아웃한다.
 2. PowerShell에서 저장소 폴더로 이동해 `powershell -ExecutionPolicy Bypass -File .\build.ps1`을 실행한다. `build.ps1`은 `C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe`를 사용하므로 이 컴파일러가 있는 Windows 환경이 필요하다. 현재 빌드에는 Node.js 또는 .NET SDK가 필요 없다.
 3. 앱을 실행하려면 `run.cmd`를 열거나 `powershell -ExecutionPolicy Bypass -File .\run.ps1`을 실행한다. 코드·자산 변경 후에는 `run.ps1`만 호출하지 말고 먼저 `build.ps1`을 다시 실행한다.
 4. 빌드 결과는 `dist/Pokechi.exe`, `Pokechi-Windows.zip`, `Pokechi-Setup.exe`다. 이 파일들은 Git에 포함되지 않으며 새 PC에서 다시 생성한다.
@@ -52,7 +52,8 @@ WinForms UI 테스트가 포함되어 있으므로 Windows 데스크톱 세션�
 
 ## 2026-10-12 최신 체크포인트
 
-- 현재 작업 브랜치는 `codex/gen6-v4-review-handoff`다. 6세대 650~721번 72종/119모습을 앱에 연결했다. 펌킨인은 보통 크기만 등록하며, 이브이→님피아 진화 경로를 포함한다. XY 카드 배경과 716~721번 전설·환상 액자/파티클 분류를 연결했다.
+- 현재 작업 브랜치는 `codex/gen6-windows-final-review`다. 6세대 650~721번 72종/119모습을 앱에 연결했다. 펌킨인은 보통 크기만 등록하며, 이브이→님피아 진화 경로를 포함한다. XY 카드 배경과 716~721번 전설·환상 액자/파티클 분류를 연결했다.
+- 모든 공용 펫 정보창·도감 카드에서 명시적 이름/폼 표기를 두 줄로 표시하고 이로치 별은 분리한다. 사용자 승인된 후파 기본폼 표시 영역만 원본 28프레임의 불투명 경계로 확대하며 다른 폼과 원본 GIF는 보존한다. `tests/run.ps1`, `tests/gen6-windows.ps1`, `tests/gen5-mode.ps1`, `tests/cloud.ps1 -TestRoot <짧은 격리 자산 사본>`, 자산 감사 및 로컬 빌드가 통과했다. 상세 현재 결과와 남은 실화면 QA는 WORK_SUMMARY.md 최상단을 우선한다.
 - 작은 호바귀 이로치 대기·걷기의 털 하이라이트만 원본 팔레트 인덱스에 근거해 갈색에서 회색으로 보정했다. 원본은 `research/gen5-9-sprites/prepared/gen6/`에 유지된다. `assets/pokemon/gen6/provenance.json`에 원본과 결과 해시를 구분한다.
 - 952행 검수표의 idle-left 238행은 실제 앱처럼 정면 고정 출력이다. 구조·해시 검사는 통과했지만 실제 화면에서 전 모습 일반/이로치·걷기·카드 배치 검수는 계속 남아 있다. 외부 자산 권리도 미확인이다. 기존 5세대 전용 저장 모드 및 사용자 저장은 보존한다.
 - 당시의 `6세대 보류`, `1~5세대만 연결` 기록은 아래 날짜의 이력이다. 최신 범위 판단에는 이 체크포인트와 ROADMAP.md 최상단을 우선한다.
