@@ -1,0 +1,3446 @@
+{
+  "sourceRepository": "rh-hideout/pokeemerald-expansion",
+  "sourceCommit": "7b4344c7ee867c98c8fb9d6026791df4f8eaecf7",
+  "note": "Existing indexed follower frames and palettes only; no novel pixels or AI image generation.",
+  "sourceRecords": [
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/CREDITS.md",
+      "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/CREDITS.md",
+      "sha256": "fcbe3c3bdeb477a02d307c7b7a4437aadbd518b07392f679f07134dafd209a6e",
+      "bytes": 31586
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/README.md",
+      "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/README.md",
+      "sha256": "d582524c553dcc66c4dcb37dd02c6e1d639ff794aa7c90f4110f99857fe0d5eb",
+      "bytes": 4502
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/gumshoos/overworld.png",
+      "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/gumshoos/overworld.png",
+      "sha256": "9d4376bea771c56cffdc8b4fa5781f7d379f8d1a74f13f9d61a6a29a617e0d39",
+      "bytes": 1445
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/gumshoos/overworld_normal.pal",
+      "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/gumshoos/overworld_normal.pal",
+      "sha256": "b82463db99677977b91fbda052fb94c53f0f2b746dbb6fa499fe88b9874fbf6f",
+      "bytes": 189
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/gumshoos/overworld_shiny.pal",
+      "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/gumshoos/overworld_shiny.pal",
+      "sha256": "b8e8116b3cd1c6f106da16fd9bf81d2855c46f8ba849a45350985ecd35d4c002",
+      "bytes": 188
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/minior/core/overworld.png",
+      "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/minior/core/overworld.png",
+      "sha256": "4a7f43479e2ba8926c20987918ec638ff0834042e737b5c8400ac04f500592ee",
+      "bytes": 491
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/minior/core/overworld_shiny.pal",
+      "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/minior/core/overworld_shiny.pal",
+      "sha256": "c48bfe1276f47b104e25c1f0d131e3cb53904b1360706087642a086960992004",
+      "bytes": 176
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/necrozma/dawn_wings/overworld.png",
+      "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/necrozma/dawn_wings/overworld.png",
+      "sha256": "ef53c79755be9e5446a6b6b9094b6a8870e30d87ff12eebef439c61cab6299f6",
+      "bytes": 1819
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/necrozma/dawn_wings/overworld_normal.pal",
+      "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/necrozma/dawn_wings/overworld_normal.pal",
+      "sha256": "d94822500d1c71f0a17b58a8ab99c0d6302ef80fd7e36fd5cca02ecd9e69e9a9",
+      "bytes": 178
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/necrozma/dawn_wings/overworld_shiny.pal",
+      "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/necrozma/dawn_wings/overworld_shiny.pal",
+      "sha256": "30e32bb7e0738b1d9d31842cfaf24cc4ecc81d79f98292ef3f267fe4de465205",
+      "bytes": 177
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/necrozma/dusk_mane/overworld.png",
+      "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/necrozma/dusk_mane/overworld.png",
+      "sha256": "ee0bef9384b9754d57e247f6d343e2b7d0087138ea261f80177515884155ed17",
+      "bytes": 1705
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/necrozma/dusk_mane/overworld_normal.pal",
+      "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/necrozma/dusk_mane/overworld_normal.pal",
+      "sha256": "d37c4ff09c5b03f5eb124ec06f7aa0b16c74e9e2f6573cee0d08924544c16b23",
+      "bytes": 186
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/necrozma/dusk_mane/overworld_shiny.pal",
+      "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/necrozma/dusk_mane/overworld_shiny.pal",
+      "sha256": "95f1e89edd2d7357eeab86946c6c8896809ede0265cc1b8c3e096306a5d07e30",
+      "bytes": 189
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/oranguru/overworld.png",
+      "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/oranguru/overworld.png",
+      "sha256": "cd70565eadf676e6e4d4544a0cc99b688ee421ccf5539fd3556c69eb43a103b7",
+      "bytes": 1479
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/oranguru/overworld_normal.pal",
+      "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/oranguru/overworld_normal.pal",
+      "sha256": "0aede28ab4875f214997328080cfc31a36a3a9baef3a434390210c5708e0fcd3",
+      "bytes": 180
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/oranguru/overworld_shiny.pal",
+      "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/oranguru/overworld_shiny.pal",
+      "sha256": "85282fa864f3e543076dea9d3fc25797f8c7044d1795f98f0dcdd7e915d7fc09",
+      "bytes": 181
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/pikachu/alola/overworld.png",
+      "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/pikachu/alola/overworld.png",
+      "sha256": "196a2269f84e1f051c5da1eac9bd5f72f3eaab8b9643c3861c5b27f21e126e53",
+      "bytes": 842
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/pikachu/alola/overworld_normal.pal",
+      "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/pikachu/alola/overworld_normal.pal",
+      "sha256": "ce8d9431b4a46da7a83747a5feac5849f771c39385b67e2b68271ffcc0ec3c90",
+      "bytes": 183
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/pikachu/alola/overworld_shiny.pal",
+      "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/pikachu/alola/overworld_shiny.pal",
+      "sha256": "edddee407d532da3fd20a089302fa0238f3bb58f507a9ffe1a498e10ba5e06b4",
+      "bytes": 182
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/pikachu/hoenn/overworld.png",
+      "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/pikachu/hoenn/overworld.png",
+      "sha256": "7d2dcdb46e77fbf6bc15f348b572f3d8284387ff82d100920e8195b695645766",
+      "bytes": 895
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/pikachu/hoenn/overworld_normal.pal",
+      "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/pikachu/hoenn/overworld_normal.pal",
+      "sha256": "aac403e922eea3cd7a9f9cfea043d6a95eefad5a4a93e28e4696c59bee21db30",
+      "bytes": 183
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/pikachu/hoenn/overworld_shiny.pal",
+      "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/pikachu/hoenn/overworld_shiny.pal",
+      "sha256": "68f1f177ab1ed8321fbb9a94962ec21e7c2780a523b6d01b42d1797ce40f9644",
+      "bytes": 182
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/pikachu/kalos/overworld.png",
+      "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/pikachu/kalos/overworld.png",
+      "sha256": "74f91d9c3d1986e9b8997a381ef1948532b75f1b614f121ab75bac6b4fe8fe49",
+      "bytes": 849
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/pikachu/kalos/overworld_normal.pal",
+      "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/pikachu/kalos/overworld_normal.pal",
+      "sha256": "7d1aa2f078ff2cbfb8e865b41740825021876a5b3e40a2e5137963bf24e2f13d",
+      "bytes": 186
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/pikachu/kalos/overworld_shiny.pal",
+      "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/pikachu/kalos/overworld_shiny.pal",
+      "sha256": "4e5d84dc6f1534bfe076b62da9ca47b1262961acc56196065c0c6230020d8ca7",
+      "bytes": 185
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/pikachu/original/overworld.png",
+      "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/pikachu/original/overworld.png",
+      "sha256": "933add4e05603b6e7195bda91481d6fbe868dcdaab667bd385825540e1171372",
+      "bytes": 860
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/pikachu/original/overworld_normal.pal",
+      "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/pikachu/original/overworld_normal.pal",
+      "sha256": "639cd01c5f2a678de3d204d1407a271ec49d0690454fbc4751e3c789cd82e33f",
+      "bytes": 184
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/pikachu/original/overworld_shiny.pal",
+      "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/pikachu/original/overworld_shiny.pal",
+      "sha256": "c766c85c2bb1f5fcb78915e819b527e87ca39a0d6cf9ea47ce08f546728e820d",
+      "bytes": 183
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/pikachu/partner/overworld.png",
+      "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/pikachu/partner/overworld.png",
+      "sha256": "8a7d7dc8892ba505b019db95200a678b15c2706c948e54ece67ed894cea63d0a",
+      "bytes": 859
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/pikachu/partner/overworld_normal.pal",
+      "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/pikachu/partner/overworld_normal.pal",
+      "sha256": "cae3a3b30c767288bcc7c98b6b1b4ca6dce66d1cb9b92e58a44a1c8896f714e5",
+      "bytes": 184
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/pikachu/partner/overworld_shiny.pal",
+      "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/pikachu/partner/overworld_shiny.pal",
+      "sha256": "05106f35d4c2ea5e733519cb3d40c9b316afd5a30541f6eb71c77143c25ceb25",
+      "bytes": 183
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/pikachu/sinnoh/overworld.png",
+      "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/pikachu/sinnoh/overworld.png",
+      "sha256": "a46b455dc744c54fa8593730c69ec17f0fb41049b6d65e60fcca0348ff101741",
+      "bytes": 857
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/pikachu/sinnoh/overworld_normal.pal",
+      "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/pikachu/sinnoh/overworld_normal.pal",
+      "sha256": "dc2c0ea178867a95b80c9a1cefa685bbe976e00f660afd9a36b114918f668041",
+      "bytes": 180
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/pikachu/sinnoh/overworld_shiny.pal",
+      "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/pikachu/sinnoh/overworld_shiny.pal",
+      "sha256": "5d5f586faad3d647078cca14e6171fc35e881d2662f6b42351fce086f528f9bc",
+      "bytes": 178
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/pikachu/unova/overworld.png",
+      "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/pikachu/unova/overworld.png",
+      "sha256": "edae08a11b3af4dc7eccaa18a7ff3b5cd1f61ea97527a4ca20e85d579ce893e2",
+      "bytes": 859
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/pikachu/unova/overworld_normal.pal",
+      "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/pikachu/unova/overworld_normal.pal",
+      "sha256": "739736fce83a955661e0c14391df3d149e6843541c3f6591e14d1efe0424a7ae",
+      "bytes": 185
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/pikachu/unova/overworld_shiny.pal",
+      "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/pikachu/unova/overworld_shiny.pal",
+      "sha256": "570b846c4c0e46b1ead0e75e23b19b43db7b793a9ee8f853829334c76566d295",
+      "bytes": 184
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/shiinotic/overworld.png",
+      "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/shiinotic/overworld.png",
+      "sha256": "519510dcc9aad6785c887c19e804eba493fce5cabd9da3e8688666543a910e4b",
+      "bytes": 1372
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/shiinotic/overworld_normal.pal",
+      "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/shiinotic/overworld_normal.pal",
+      "sha256": "3e8ad4e6d89690f562fc142371735c3182b2ade2809dbc107312fae70bdb438a",
+      "bytes": 203
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/shiinotic/overworld_shiny.pal",
+      "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/shiinotic/overworld_shiny.pal",
+      "sha256": "c49028fb1adca3154980b9e04c5f7be8495acf86c6ada509bdfefd61a34ae591",
+      "bytes": 194
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/trumbeak/overworld.png",
+      "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/trumbeak/overworld.png",
+      "sha256": "bec59ae6d3c206ab55a36497b48c51ac6ddf628df94b18d8ae0ec1789ea6d93d",
+      "bytes": 1555
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/trumbeak/overworld_normal.pal",
+      "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/trumbeak/overworld_normal.pal",
+      "sha256": "b92723fc9a84a1f5ca0c1a578d07927dd74deff06335c32a7d1b21f5c7bf5df6",
+      "bytes": 175
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/trumbeak/overworld_shiny.pal",
+      "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/trumbeak/overworld_shiny.pal",
+      "sha256": "dfc08918f1f655820c16fee1ef812fee6c97b18c0fe8c45883506c45329ca811",
+      "bytes": 176
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/src/data/object_events/object_event_anims.h",
+      "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/src/data/object_events/object_event_anims.h",
+      "sha256": "ce0c726165d9f3e36cbc04df76e93c9e54e8e08f84c555f1593440d564d7e445",
+      "bytes": 45070
+    }
+  ],
+  "entries": [
+    {
+      "appKey": "gumshoos",
+      "color": "normal",
+      "sourceSheet": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/gumshoos/overworld.png",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/gumshoos/overworld.png",
+        "sha256": "9d4376bea771c56cffdc8b4fa5781f7d379f8d1a74f13f9d61a6a29a617e0d39",
+        "bytes": 1445
+      },
+      "sourcePalette": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/gumshoos/overworld_normal.pal",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/gumshoos/overworld_normal.pal",
+        "sha256": "b82463db99677977b91fbda052fb94c53f0f2b746dbb6fa499fe88b9874fbf6f",
+        "bytes": 189
+      },
+      "reference": {
+        "file": "research/gen5-9-sprites/references/gen7/gumshoos/normal.png",
+        "sha256": "a7abddfa8152f8b4712f1a56bd216203b64ef245d5b47b9b711fcb5aaa8409bf"
+      },
+      "canvas": [
+        192,
+        32
+      ],
+      "outputTile": [
+        34,
+        34
+      ],
+      "transparentPadding": 1,
+      "totemScaleNeeded": false,
+      "outputs": {
+        "idle": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/gumshoos/normal_idle.gif",
+          "sha256": "7513012f1bc4e44ce1ddc4f317ba34ae1cea2b31dbc75802897ef98768181b1b",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "durationsMs": [
+            1000
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 1000,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "walk": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/gumshoos/normal_walk.gif",
+          "sha256": "fff76276a1fce39b2e4d778de8c023cb965f8da8445ba232ae0cdbb555da4626",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        }
+      },
+      "visualReview": "pending-on-dot"
+    },
+    {
+      "appKey": "gumshoos",
+      "color": "shiny",
+      "sourceSheet": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/gumshoos/overworld.png",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/gumshoos/overworld.png",
+        "sha256": "9d4376bea771c56cffdc8b4fa5781f7d379f8d1a74f13f9d61a6a29a617e0d39",
+        "bytes": 1445
+      },
+      "sourcePalette": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/gumshoos/overworld_shiny.pal",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/gumshoos/overworld_shiny.pal",
+        "sha256": "b8e8116b3cd1c6f106da16fd9bf81d2855c46f8ba849a45350985ecd35d4c002",
+        "bytes": 188
+      },
+      "reference": {
+        "file": "research/gen5-9-sprites/references/gen7/gumshoos/shiny.png",
+        "sha256": "669d34fa7e39e6db7804fdad4f90d97086e0b1b8d0e7365c70cd067e32cf1210"
+      },
+      "canvas": [
+        192,
+        32
+      ],
+      "outputTile": [
+        34,
+        34
+      ],
+      "transparentPadding": 1,
+      "totemScaleNeeded": false,
+      "outputs": {
+        "idle": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/gumshoos/shiny_idle.gif",
+          "sha256": "b453940476218b2bf5ee5d0a497ca2bc1bdf1fe283bf16be963b4c3e94cbb91a",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "durationsMs": [
+            1000
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 1000,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "walk": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/gumshoos/shiny_walk.gif",
+          "sha256": "dc06ca707f992269a0ab85cc3d05a573befcd719671605f451ae097688e83316",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        }
+      },
+      "visualReview": "pending-on-dot"
+    },
+    {
+      "appKey": "gumshoos_totem",
+      "color": "normal",
+      "sourceSheet": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/gumshoos/overworld.png",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/gumshoos/overworld.png",
+        "sha256": "9d4376bea771c56cffdc8b4fa5781f7d379f8d1a74f13f9d61a6a29a617e0d39",
+        "bytes": 1445
+      },
+      "sourcePalette": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/gumshoos/overworld_normal.pal",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/gumshoos/overworld_normal.pal",
+        "sha256": "b82463db99677977b91fbda052fb94c53f0f2b746dbb6fa499fe88b9874fbf6f",
+        "bytes": 189
+      },
+      "reference": {
+        "file": "research/gen5-9-sprites/references/gen7/gumshoos_totem/normal.png",
+        "sha256": "a7abddfa8152f8b4712f1a56bd216203b64ef245d5b47b9b711fcb5aaa8409bf"
+      },
+      "canvas": [
+        192,
+        32
+      ],
+      "outputTile": [
+        34,
+        34
+      ],
+      "transparentPadding": 1,
+      "totemScaleNeeded": true,
+      "outputs": {
+        "idle": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/gumshoos_totem/normal_idle.gif",
+          "sha256": "7513012f1bc4e44ce1ddc4f317ba34ae1cea2b31dbc75802897ef98768181b1b",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "durationsMs": [
+            1000
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 1000,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "walk": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/gumshoos_totem/normal_walk.gif",
+          "sha256": "fff76276a1fce39b2e4d778de8c023cb965f8da8445ba232ae0cdbb555da4626",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        }
+      },
+      "visualReview": "pending-on-dot"
+    },
+    {
+      "appKey": "gumshoos_totem",
+      "color": "shiny",
+      "sourceSheet": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/gumshoos/overworld.png",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/gumshoos/overworld.png",
+        "sha256": "9d4376bea771c56cffdc8b4fa5781f7d379f8d1a74f13f9d61a6a29a617e0d39",
+        "bytes": 1445
+      },
+      "sourcePalette": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/gumshoos/overworld_shiny.pal",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/gumshoos/overworld_shiny.pal",
+        "sha256": "b8e8116b3cd1c6f106da16fd9bf81d2855c46f8ba849a45350985ecd35d4c002",
+        "bytes": 188
+      },
+      "reference": {
+        "file": "research/gen5-9-sprites/references/gen7/gumshoos_totem/shiny.png",
+        "sha256": "669d34fa7e39e6db7804fdad4f90d97086e0b1b8d0e7365c70cd067e32cf1210"
+      },
+      "canvas": [
+        192,
+        32
+      ],
+      "outputTile": [
+        34,
+        34
+      ],
+      "transparentPadding": 1,
+      "totemScaleNeeded": true,
+      "outputs": {
+        "idle": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/gumshoos_totem/shiny_idle.gif",
+          "sha256": "b453940476218b2bf5ee5d0a497ca2bc1bdf1fe283bf16be963b4c3e94cbb91a",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "durationsMs": [
+            1000
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 1000,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "walk": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/gumshoos_totem/shiny_walk.gif",
+          "sha256": "dc06ca707f992269a0ab85cc3d05a573befcd719671605f451ae097688e83316",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        }
+      },
+      "visualReview": "pending-on-dot"
+    },
+    {
+      "appKey": "minior_blue",
+      "color": "shiny",
+      "sourceSheet": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/minior/core/overworld.png",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/minior/core/overworld.png",
+        "sha256": "4a7f43479e2ba8926c20987918ec638ff0834042e737b5c8400ac04f500592ee",
+        "bytes": 491
+      },
+      "sourcePalette": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/minior/core/overworld_shiny.pal",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/minior/core/overworld_shiny.pal",
+        "sha256": "c48bfe1276f47b104e25c1f0d131e3cb53904b1360706087642a086960992004",
+        "bytes": 176
+      },
+      "reference": {
+        "file": "research/gen5-9-sprites/references/gen7/minior_blue/shiny.png",
+        "sha256": "250d6e388393ef8368b83e61adef82fce4d6cb62b8b98a65281894dea477a246"
+      },
+      "canvas": [
+        192,
+        32
+      ],
+      "outputTile": [
+        34,
+        34
+      ],
+      "transparentPadding": 1,
+      "totemScaleNeeded": false,
+      "outputs": {
+        "idle": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/minior_blue/shiny_idle.gif",
+          "sha256": "71e3035caaffee6ba90d2408b933132dab6d24208ad45748f34f8223d745de46",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "durationsMs": [
+            1000
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 1000,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "walk": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/minior_blue/shiny_walk.gif",
+          "sha256": "184037ed9ec39c2e74056ff4e76b5fddb186bac51c289032c829a6a4229c7f45",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 400,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0,
+            "sourceHoverTilesIdentical": true
+          }
+        }
+      },
+      "visualReview": "pending-on-dot"
+    },
+    {
+      "appKey": "minior_green",
+      "color": "shiny",
+      "sourceSheet": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/minior/core/overworld.png",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/minior/core/overworld.png",
+        "sha256": "4a7f43479e2ba8926c20987918ec638ff0834042e737b5c8400ac04f500592ee",
+        "bytes": 491
+      },
+      "sourcePalette": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/minior/core/overworld_shiny.pal",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/minior/core/overworld_shiny.pal",
+        "sha256": "c48bfe1276f47b104e25c1f0d131e3cb53904b1360706087642a086960992004",
+        "bytes": 176
+      },
+      "reference": {
+        "file": "research/gen5-9-sprites/references/gen7/minior_green/shiny.png",
+        "sha256": "100b37d688943984fff9a11bb2fe624d4b32faa925fbddfea6fd663aec67cb04"
+      },
+      "canvas": [
+        192,
+        32
+      ],
+      "outputTile": [
+        34,
+        34
+      ],
+      "transparentPadding": 1,
+      "totemScaleNeeded": false,
+      "outputs": {
+        "idle": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/minior_green/shiny_idle.gif",
+          "sha256": "71e3035caaffee6ba90d2408b933132dab6d24208ad45748f34f8223d745de46",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "durationsMs": [
+            1000
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 1000,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "walk": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/minior_green/shiny_walk.gif",
+          "sha256": "184037ed9ec39c2e74056ff4e76b5fddb186bac51c289032c829a6a4229c7f45",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 400,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0,
+            "sourceHoverTilesIdentical": true
+          }
+        }
+      },
+      "visualReview": "pending-on-dot"
+    },
+    {
+      "appKey": "minior_indigo",
+      "color": "shiny",
+      "sourceSheet": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/minior/core/overworld.png",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/minior/core/overworld.png",
+        "sha256": "4a7f43479e2ba8926c20987918ec638ff0834042e737b5c8400ac04f500592ee",
+        "bytes": 491
+      },
+      "sourcePalette": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/minior/core/overworld_shiny.pal",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/minior/core/overworld_shiny.pal",
+        "sha256": "c48bfe1276f47b104e25c1f0d131e3cb53904b1360706087642a086960992004",
+        "bytes": 176
+      },
+      "reference": {
+        "file": "research/gen5-9-sprites/references/gen7/minior_indigo/shiny.png",
+        "sha256": "7dd926f487d1a4e4befb5a6f9b994ea6d08133953617c88ae80473c8ece010df"
+      },
+      "canvas": [
+        192,
+        32
+      ],
+      "outputTile": [
+        34,
+        34
+      ],
+      "transparentPadding": 1,
+      "totemScaleNeeded": false,
+      "outputs": {
+        "idle": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/minior_indigo/shiny_idle.gif",
+          "sha256": "71e3035caaffee6ba90d2408b933132dab6d24208ad45748f34f8223d745de46",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "durationsMs": [
+            1000
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 1000,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "walk": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/minior_indigo/shiny_walk.gif",
+          "sha256": "184037ed9ec39c2e74056ff4e76b5fddb186bac51c289032c829a6a4229c7f45",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 400,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0,
+            "sourceHoverTilesIdentical": true
+          }
+        }
+      },
+      "visualReview": "pending-on-dot"
+    },
+    {
+      "appKey": "minior_orange",
+      "color": "shiny",
+      "sourceSheet": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/minior/core/overworld.png",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/minior/core/overworld.png",
+        "sha256": "4a7f43479e2ba8926c20987918ec638ff0834042e737b5c8400ac04f500592ee",
+        "bytes": 491
+      },
+      "sourcePalette": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/minior/core/overworld_shiny.pal",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/minior/core/overworld_shiny.pal",
+        "sha256": "c48bfe1276f47b104e25c1f0d131e3cb53904b1360706087642a086960992004",
+        "bytes": 176
+      },
+      "reference": {
+        "file": "research/gen5-9-sprites/references/gen7/minior_orange/shiny.png",
+        "sha256": "05de4eff4c459a98d019215fc6eb8454485fff3b5274d25a399b702ce7b66ffd"
+      },
+      "canvas": [
+        192,
+        32
+      ],
+      "outputTile": [
+        34,
+        34
+      ],
+      "transparentPadding": 1,
+      "totemScaleNeeded": false,
+      "outputs": {
+        "idle": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/minior_orange/shiny_idle.gif",
+          "sha256": "71e3035caaffee6ba90d2408b933132dab6d24208ad45748f34f8223d745de46",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "durationsMs": [
+            1000
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 1000,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "walk": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/minior_orange/shiny_walk.gif",
+          "sha256": "184037ed9ec39c2e74056ff4e76b5fddb186bac51c289032c829a6a4229c7f45",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 400,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0,
+            "sourceHoverTilesIdentical": true
+          }
+        }
+      },
+      "visualReview": "pending-on-dot"
+    },
+    {
+      "appKey": "minior_red",
+      "color": "shiny",
+      "sourceSheet": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/minior/core/overworld.png",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/minior/core/overworld.png",
+        "sha256": "4a7f43479e2ba8926c20987918ec638ff0834042e737b5c8400ac04f500592ee",
+        "bytes": 491
+      },
+      "sourcePalette": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/minior/core/overworld_shiny.pal",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/minior/core/overworld_shiny.pal",
+        "sha256": "c48bfe1276f47b104e25c1f0d131e3cb53904b1360706087642a086960992004",
+        "bytes": 176
+      },
+      "reference": {
+        "file": "research/gen5-9-sprites/references/gen7/minior_red/shiny.png",
+        "sha256": "54677e16a4298a152b238aa23b83b7a25ecd9055a074db300642f6b048ab1f5c"
+      },
+      "canvas": [
+        192,
+        32
+      ],
+      "outputTile": [
+        34,
+        34
+      ],
+      "transparentPadding": 1,
+      "totemScaleNeeded": false,
+      "outputs": {
+        "idle": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/minior_red/shiny_idle.gif",
+          "sha256": "71e3035caaffee6ba90d2408b933132dab6d24208ad45748f34f8223d745de46",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "durationsMs": [
+            1000
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 1000,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "walk": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/minior_red/shiny_walk.gif",
+          "sha256": "184037ed9ec39c2e74056ff4e76b5fddb186bac51c289032c829a6a4229c7f45",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 400,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0,
+            "sourceHoverTilesIdentical": true
+          }
+        }
+      },
+      "visualReview": "pending-on-dot"
+    },
+    {
+      "appKey": "minior_violet",
+      "color": "shiny",
+      "sourceSheet": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/minior/core/overworld.png",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/minior/core/overworld.png",
+        "sha256": "4a7f43479e2ba8926c20987918ec638ff0834042e737b5c8400ac04f500592ee",
+        "bytes": 491
+      },
+      "sourcePalette": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/minior/core/overworld_shiny.pal",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/minior/core/overworld_shiny.pal",
+        "sha256": "c48bfe1276f47b104e25c1f0d131e3cb53904b1360706087642a086960992004",
+        "bytes": 176
+      },
+      "reference": {
+        "file": "research/gen5-9-sprites/references/gen7/minior_violet/shiny.png",
+        "sha256": "2a6d2393143ac4854dc2492fefd44218c6a6ee23e4bba1376fcd8ec193fbfa2d"
+      },
+      "canvas": [
+        192,
+        32
+      ],
+      "outputTile": [
+        34,
+        34
+      ],
+      "transparentPadding": 1,
+      "totemScaleNeeded": false,
+      "outputs": {
+        "idle": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/minior_violet/shiny_idle.gif",
+          "sha256": "71e3035caaffee6ba90d2408b933132dab6d24208ad45748f34f8223d745de46",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "durationsMs": [
+            1000
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 1000,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "walk": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/minior_violet/shiny_walk.gif",
+          "sha256": "184037ed9ec39c2e74056ff4e76b5fddb186bac51c289032c829a6a4229c7f45",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 400,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0,
+            "sourceHoverTilesIdentical": true
+          }
+        }
+      },
+      "visualReview": "pending-on-dot"
+    },
+    {
+      "appKey": "minior_yellow",
+      "color": "shiny",
+      "sourceSheet": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/minior/core/overworld.png",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/minior/core/overworld.png",
+        "sha256": "4a7f43479e2ba8926c20987918ec638ff0834042e737b5c8400ac04f500592ee",
+        "bytes": 491
+      },
+      "sourcePalette": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/minior/core/overworld_shiny.pal",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/minior/core/overworld_shiny.pal",
+        "sha256": "c48bfe1276f47b104e25c1f0d131e3cb53904b1360706087642a086960992004",
+        "bytes": 176
+      },
+      "reference": {
+        "file": "research/gen5-9-sprites/references/gen7/minior_yellow/shiny.png",
+        "sha256": "cbecf1004318ecc6c40766928f77f8e53528ddf20cd4e27ec4619a7bfed32169"
+      },
+      "canvas": [
+        192,
+        32
+      ],
+      "outputTile": [
+        34,
+        34
+      ],
+      "transparentPadding": 1,
+      "totemScaleNeeded": false,
+      "outputs": {
+        "idle": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/minior_yellow/shiny_idle.gif",
+          "sha256": "71e3035caaffee6ba90d2408b933132dab6d24208ad45748f34f8223d745de46",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "durationsMs": [
+            1000
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 1000,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "walk": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/minior_yellow/shiny_walk.gif",
+          "sha256": "184037ed9ec39c2e74056ff4e76b5fddb186bac51c289032c829a6a4229c7f45",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 400,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0,
+            "sourceHoverTilesIdentical": true
+          }
+        }
+      },
+      "visualReview": "pending-on-dot"
+    },
+    {
+      "appKey": "necrozma_dawn",
+      "color": "normal",
+      "sourceSheet": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/necrozma/dawn_wings/overworld.png",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/necrozma/dawn_wings/overworld.png",
+        "sha256": "ef53c79755be9e5446a6b6b9094b6a8870e30d87ff12eebef439c61cab6299f6",
+        "bytes": 1819
+      },
+      "sourcePalette": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/necrozma/dawn_wings/overworld_normal.pal",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/necrozma/dawn_wings/overworld_normal.pal",
+        "sha256": "d94822500d1c71f0a17b58a8ab99c0d6302ef80fd7e36fd5cca02ecd9e69e9a9",
+        "bytes": 178
+      },
+      "reference": {
+        "file": "research/gen5-9-sprites/references/gen7/necrozma_dawn/normal.png",
+        "sha256": "d0e605138652e3787787de50c935bc6886c3f9ce360b06998cd8097074e6f28a"
+      },
+      "canvas": [
+        256,
+        32
+      ],
+      "outputTile": [
+        34,
+        34
+      ],
+      "transparentPadding": 1,
+      "totemScaleNeeded": false,
+      "outputs": {
+        "idle": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/necrozma_dawn/normal_idle.gif",
+          "sha256": "47be749a0ef74598d79663ae717b8449462a7aca6bf5fc1eccc603b2d216cb83",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "durationsMs": [
+            1000
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 1000,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "walk": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/necrozma_dawn/normal_walk.gif",
+          "sha256": "e9657797217111092d524fe3cb9f329ed8d79c245b8bd52e4adf0ad87835198b",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "walk_left": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/necrozma_dawn/normal_walk_left.gif",
+          "sha256": "59f00acdd6f4ab0ac2ee686d3b78485798d17136099e80899af8f10a6887be38",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        }
+      },
+      "visualReview": "pending-on-dot"
+    },
+    {
+      "appKey": "necrozma_dawn",
+      "color": "shiny",
+      "sourceSheet": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/necrozma/dawn_wings/overworld.png",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/necrozma/dawn_wings/overworld.png",
+        "sha256": "ef53c79755be9e5446a6b6b9094b6a8870e30d87ff12eebef439c61cab6299f6",
+        "bytes": 1819
+      },
+      "sourcePalette": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/necrozma/dawn_wings/overworld_shiny.pal",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/necrozma/dawn_wings/overworld_shiny.pal",
+        "sha256": "30e32bb7e0738b1d9d31842cfaf24cc4ecc81d79f98292ef3f267fe4de465205",
+        "bytes": 177
+      },
+      "reference": {
+        "file": "research/gen5-9-sprites/references/gen7/necrozma_dawn/shiny.png",
+        "sha256": "ec39d3a23d1ca195c19654ff324abc4e197c321d83b2bdd7376a055cfa9b6f50"
+      },
+      "canvas": [
+        256,
+        32
+      ],
+      "outputTile": [
+        34,
+        34
+      ],
+      "transparentPadding": 1,
+      "totemScaleNeeded": false,
+      "outputs": {
+        "idle": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/necrozma_dawn/shiny_idle.gif",
+          "sha256": "80ceda60d42016a5d93c10d39841a478a5a8e650cefcad18ed8756ae7364b4c9",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "durationsMs": [
+            1000
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 1000,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "walk": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/necrozma_dawn/shiny_walk.gif",
+          "sha256": "e0434b0759a1cc5f8dd25c5bbd2d03adf26d10316457512a9029459106f1bf30",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "walk_left": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/necrozma_dawn/shiny_walk_left.gif",
+          "sha256": "231809d7e23fc1a3ebc1286a6ddaf40c4a514c1ebdd40ff3b717f76f15f4d920",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        }
+      },
+      "visualReview": "pending-on-dot"
+    },
+    {
+      "appKey": "necrozma_dusk",
+      "color": "normal",
+      "sourceSheet": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/necrozma/dusk_mane/overworld.png",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/necrozma/dusk_mane/overworld.png",
+        "sha256": "ee0bef9384b9754d57e247f6d343e2b7d0087138ea261f80177515884155ed17",
+        "bytes": 1705
+      },
+      "sourcePalette": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/necrozma/dusk_mane/overworld_normal.pal",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/necrozma/dusk_mane/overworld_normal.pal",
+        "sha256": "d37c4ff09c5b03f5eb124ec06f7aa0b16c74e9e2f6573cee0d08924544c16b23",
+        "bytes": 186
+      },
+      "reference": {
+        "file": "research/gen5-9-sprites/references/gen7/necrozma_dusk/normal.png",
+        "sha256": "b4c1685b1f145389ab8eb73db3446cb8cbe2336bf1c1800738234b8a9f6d9d82"
+      },
+      "canvas": [
+        256,
+        32
+      ],
+      "outputTile": [
+        34,
+        34
+      ],
+      "transparentPadding": 1,
+      "totemScaleNeeded": false,
+      "outputs": {
+        "idle": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/necrozma_dusk/normal_idle.gif",
+          "sha256": "67fb2dd3b60123c63deab9b4c6fdfba069ba08d1a71f93af5a312b5870f27542",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "durationsMs": [
+            1000
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 1000,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "walk": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/necrozma_dusk/normal_walk.gif",
+          "sha256": "d75447758cc42ad1ff7acaf5ca04156bae15422a345834aa6ddd34b0532fe812",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "walk_left": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/necrozma_dusk/normal_walk_left.gif",
+          "sha256": "141d9681ca2abcfd760489e6fdab38fffe9aa5bb65390d8714a7b6687999f62b",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        }
+      },
+      "visualReview": "pending-on-dot"
+    },
+    {
+      "appKey": "necrozma_dusk",
+      "color": "shiny",
+      "sourceSheet": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/necrozma/dusk_mane/overworld.png",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/necrozma/dusk_mane/overworld.png",
+        "sha256": "ee0bef9384b9754d57e247f6d343e2b7d0087138ea261f80177515884155ed17",
+        "bytes": 1705
+      },
+      "sourcePalette": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/necrozma/dusk_mane/overworld_shiny.pal",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/necrozma/dusk_mane/overworld_shiny.pal",
+        "sha256": "95f1e89edd2d7357eeab86946c6c8896809ede0265cc1b8c3e096306a5d07e30",
+        "bytes": 189
+      },
+      "reference": {
+        "file": "research/gen5-9-sprites/references/gen7/necrozma_dusk/shiny.png",
+        "sha256": "53d3fdb29e28dfa999fca48064ad7110a8c3363e01c51cc9886398f82aa552d7"
+      },
+      "canvas": [
+        256,
+        32
+      ],
+      "outputTile": [
+        34,
+        34
+      ],
+      "transparentPadding": 1,
+      "totemScaleNeeded": false,
+      "outputs": {
+        "idle": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/necrozma_dusk/shiny_idle.gif",
+          "sha256": "d794f01e51456c1c9e3ee822dcb220952e2c075c7c4970a021451d28b88e4cbd",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "durationsMs": [
+            1000
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 1000,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "walk": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/necrozma_dusk/shiny_walk.gif",
+          "sha256": "07225cc70666730414b5c2398e23cfc349e4aabe3ea3dec37574c5d7918108c6",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "walk_left": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/necrozma_dusk/shiny_walk_left.gif",
+          "sha256": "61ccbfb7ea309c52e0e6716541e88d10d68eabd70cbae46812afaf296244d2b2",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        }
+      },
+      "visualReview": "pending-on-dot"
+    },
+    {
+      "appKey": "oranguru",
+      "color": "normal",
+      "sourceSheet": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/oranguru/overworld.png",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/oranguru/overworld.png",
+        "sha256": "cd70565eadf676e6e4d4544a0cc99b688ee421ccf5539fd3556c69eb43a103b7",
+        "bytes": 1479
+      },
+      "sourcePalette": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/oranguru/overworld_normal.pal",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/oranguru/overworld_normal.pal",
+        "sha256": "0aede28ab4875f214997328080cfc31a36a3a9baef3a434390210c5708e0fcd3",
+        "bytes": 180
+      },
+      "reference": {
+        "file": "research/gen5-9-sprites/references/gen7/oranguru/normal.png",
+        "sha256": "a9ee9be06ca549c4ad1c904cfc22be8d9bc5f286d311ac8c3151931faffc18a6"
+      },
+      "canvas": [
+        192,
+        32
+      ],
+      "outputTile": [
+        34,
+        34
+      ],
+      "transparentPadding": 1,
+      "totemScaleNeeded": false,
+      "outputs": {
+        "idle": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/oranguru/normal_idle.gif",
+          "sha256": "53f04f3ec98dfedc2d5c8f0a2754aadabe873235a0a53283dabc3777119a2cd4",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "durationsMs": [
+            1000
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 1000,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "walk": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/oranguru/normal_walk.gif",
+          "sha256": "68aa6648aa98c6943c70f73a407e5de0f4cdc459066aef82f0140fb20dcf9808",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        }
+      },
+      "visualReview": "pending-on-dot"
+    },
+    {
+      "appKey": "oranguru",
+      "color": "shiny",
+      "sourceSheet": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/oranguru/overworld.png",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/oranguru/overworld.png",
+        "sha256": "cd70565eadf676e6e4d4544a0cc99b688ee421ccf5539fd3556c69eb43a103b7",
+        "bytes": 1479
+      },
+      "sourcePalette": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/oranguru/overworld_shiny.pal",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/oranguru/overworld_shiny.pal",
+        "sha256": "85282fa864f3e543076dea9d3fc25797f8c7044d1795f98f0dcdd7e915d7fc09",
+        "bytes": 181
+      },
+      "reference": {
+        "file": "research/gen5-9-sprites/references/gen7/oranguru/shiny.png",
+        "sha256": "754a38c0727e71d1b61889ee341833f91844c39e5d5f67259c8aa88dc8074605"
+      },
+      "canvas": [
+        192,
+        32
+      ],
+      "outputTile": [
+        34,
+        34
+      ],
+      "transparentPadding": 1,
+      "totemScaleNeeded": false,
+      "outputs": {
+        "idle": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/oranguru/shiny_idle.gif",
+          "sha256": "29b697c4201e273eca6e1ce2af3f05350fe2a9fffa47a3bd79e97ad7b66e8cee",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "durationsMs": [
+            1000
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 1000,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "walk": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/oranguru/shiny_walk.gif",
+          "sha256": "8ad09a5612b3a6215efa9b6956b6a0fbbd67976a6b3a60a2ae32f47d49a6f31d",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        }
+      },
+      "visualReview": "pending-on-dot"
+    },
+    {
+      "appKey": "pikachu_alola_cap",
+      "color": "normal",
+      "sourceSheet": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/pikachu/alola/overworld.png",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/pikachu/alola/overworld.png",
+        "sha256": "196a2269f84e1f051c5da1eac9bd5f72f3eaab8b9643c3861c5b27f21e126e53",
+        "bytes": 842
+      },
+      "sourcePalette": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/pikachu/alola/overworld_normal.pal",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/pikachu/alola/overworld_normal.pal",
+        "sha256": "ce8d9431b4a46da7a83747a5feac5849f771c39385b67e2b68271ffcc0ec3c90",
+        "bytes": 183
+      },
+      "reference": {
+        "file": "research/gen5-9-sprites/references/gen7/pikachu_alola_cap/normal.png",
+        "sha256": "dd748551a4b7d492ba00d66f3645f19d7156b0f5cd1088f260468e9d69f179be"
+      },
+      "canvas": [
+        256,
+        32
+      ],
+      "outputTile": [
+        34,
+        34
+      ],
+      "transparentPadding": 1,
+      "totemScaleNeeded": false,
+      "outputs": {
+        "idle": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/pikachu_alola_cap/normal_idle.gif",
+          "sha256": "0cb0b3032429e25fbcafa95fc2e37ce94de5d407ae81f146b062157104a47f4e",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "durationsMs": [
+            1000
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 1000,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "walk": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/pikachu_alola_cap/normal_walk.gif",
+          "sha256": "9fb2f3386304777332a1112ef290338a78954eca69bec50739d452820aecae78",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "walk_left": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/pikachu_alola_cap/normal_walk_left.gif",
+          "sha256": "7a1374b08b2d2a5eaebc6cb65ca84a70439bb50bf87e8850af951ba83b87ff90",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        }
+      },
+      "visualReview": "pending-on-dot"
+    },
+    {
+      "appKey": "pikachu_alola_cap",
+      "color": "shiny",
+      "sourceSheet": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/pikachu/alola/overworld.png",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/pikachu/alola/overworld.png",
+        "sha256": "196a2269f84e1f051c5da1eac9bd5f72f3eaab8b9643c3861c5b27f21e126e53",
+        "bytes": 842
+      },
+      "sourcePalette": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/pikachu/alola/overworld_shiny.pal",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/pikachu/alola/overworld_shiny.pal",
+        "sha256": "edddee407d532da3fd20a089302fa0238f3bb58f507a9ffe1a498e10ba5e06b4",
+        "bytes": 182
+      },
+      "reference": {
+        "file": "research/gen5-9-sprites/references/gen7/pikachu_alola_cap/shiny.png",
+        "sha256": "8965c89ac1d508c66595303fe997684be0a6449a10fc3043d591a2d9a6a72d0a"
+      },
+      "canvas": [
+        256,
+        32
+      ],
+      "outputTile": [
+        34,
+        34
+      ],
+      "transparentPadding": 1,
+      "totemScaleNeeded": false,
+      "outputs": {
+        "idle": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/pikachu_alola_cap/shiny_idle.gif",
+          "sha256": "0fcc5191c5a04a616be3956c870c62e322a07921bc307e0adcbaa91018d22e67",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "durationsMs": [
+            1000
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 1000,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "walk": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/pikachu_alola_cap/shiny_walk.gif",
+          "sha256": "a9c51975c7f3d5f412fd187fc009801dfb2f3b4feff0268be60624bb24b041ff",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "walk_left": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/pikachu_alola_cap/shiny_walk_left.gif",
+          "sha256": "942fd2fe281373c067e841bd43f2070dee4c0027b81e2984eef464c7c2dfe8c3",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        }
+      },
+      "visualReview": "pending-on-dot"
+    },
+    {
+      "appKey": "pikachu_hoenn_cap",
+      "color": "normal",
+      "sourceSheet": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/pikachu/hoenn/overworld.png",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/pikachu/hoenn/overworld.png",
+        "sha256": "7d2dcdb46e77fbf6bc15f348b572f3d8284387ff82d100920e8195b695645766",
+        "bytes": 895
+      },
+      "sourcePalette": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/pikachu/hoenn/overworld_normal.pal",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/pikachu/hoenn/overworld_normal.pal",
+        "sha256": "aac403e922eea3cd7a9f9cfea043d6a95eefad5a4a93e28e4696c59bee21db30",
+        "bytes": 183
+      },
+      "reference": {
+        "file": "research/gen5-9-sprites/references/gen7/pikachu_hoenn_cap/normal.png",
+        "sha256": "f6c86380c765b5037a90cd42b9c6445399d69149c6be8a771113542d9187f378"
+      },
+      "canvas": [
+        256,
+        32
+      ],
+      "outputTile": [
+        34,
+        34
+      ],
+      "transparentPadding": 1,
+      "totemScaleNeeded": false,
+      "outputs": {
+        "idle": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/pikachu_hoenn_cap/normal_idle.gif",
+          "sha256": "ca2d7ea5e16060c68e5e894fbdbc4f24e004e94446f5b0ef8d97ad455836ec31",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "durationsMs": [
+            1000
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 1000,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "walk": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/pikachu_hoenn_cap/normal_walk.gif",
+          "sha256": "e496a5e823946230bd468fd5a57fe3247c56cbda091a7fc0a3d7c54f9dbbe92d",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "walk_left": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/pikachu_hoenn_cap/normal_walk_left.gif",
+          "sha256": "3ced2c6557f8df2367cebd8b1e523362500a66b653035f9e58f9ac223f591751",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        }
+      },
+      "visualReview": "pending-on-dot"
+    },
+    {
+      "appKey": "pikachu_hoenn_cap",
+      "color": "shiny",
+      "sourceSheet": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/pikachu/hoenn/overworld.png",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/pikachu/hoenn/overworld.png",
+        "sha256": "7d2dcdb46e77fbf6bc15f348b572f3d8284387ff82d100920e8195b695645766",
+        "bytes": 895
+      },
+      "sourcePalette": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/pikachu/hoenn/overworld_shiny.pal",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/pikachu/hoenn/overworld_shiny.pal",
+        "sha256": "68f1f177ab1ed8321fbb9a94962ec21e7c2780a523b6d01b42d1797ce40f9644",
+        "bytes": 182
+      },
+      "reference": {
+        "file": "research/gen5-9-sprites/references/gen7/pikachu_hoenn_cap/shiny.png",
+        "sha256": "5cf4007b9adb21add2b539460de650e72c7644637fa1976977caf0cd04cf0824"
+      },
+      "canvas": [
+        256,
+        32
+      ],
+      "outputTile": [
+        34,
+        34
+      ],
+      "transparentPadding": 1,
+      "totemScaleNeeded": false,
+      "outputs": {
+        "idle": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/pikachu_hoenn_cap/shiny_idle.gif",
+          "sha256": "97df731931f5927d952754f01809d3098d4ea2087c2dd28ec734c81c33fc8ed6",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "durationsMs": [
+            1000
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 1000,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "walk": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/pikachu_hoenn_cap/shiny_walk.gif",
+          "sha256": "dd7ccc31a3ca12b9bc95a4d230539747e0d98de3cc7f0a50212eae3c6f1b188d",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "walk_left": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/pikachu_hoenn_cap/shiny_walk_left.gif",
+          "sha256": "a8061eef12ee0bd674bc558a6265a7ba8514832f4b44f1d975b2637c7e7c502a",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        }
+      },
+      "visualReview": "pending-on-dot"
+    },
+    {
+      "appKey": "pikachu_kalos_cap",
+      "color": "normal",
+      "sourceSheet": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/pikachu/kalos/overworld.png",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/pikachu/kalos/overworld.png",
+        "sha256": "74f91d9c3d1986e9b8997a381ef1948532b75f1b614f121ab75bac6b4fe8fe49",
+        "bytes": 849
+      },
+      "sourcePalette": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/pikachu/kalos/overworld_normal.pal",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/pikachu/kalos/overworld_normal.pal",
+        "sha256": "7d1aa2f078ff2cbfb8e865b41740825021876a5b3e40a2e5137963bf24e2f13d",
+        "bytes": 186
+      },
+      "reference": {
+        "file": "research/gen5-9-sprites/references/gen7/pikachu_kalos_cap/normal.png",
+        "sha256": "3bf941b97f13e5f39491a9be1d38c9cf45329f40a323e53701bb6acc4e70b968"
+      },
+      "canvas": [
+        256,
+        32
+      ],
+      "outputTile": [
+        34,
+        34
+      ],
+      "transparentPadding": 1,
+      "totemScaleNeeded": false,
+      "outputs": {
+        "idle": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/pikachu_kalos_cap/normal_idle.gif",
+          "sha256": "356adf8fe5c0bc449d93b688283072d21f28783a593313ef5a46792a215cb92a",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "durationsMs": [
+            1000
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 1000,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "walk": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/pikachu_kalos_cap/normal_walk.gif",
+          "sha256": "16b917802bb1bd190096b9d7fad69b4a45945f2f5fa5686dde3c9787700ad5b2",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "walk_left": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/pikachu_kalos_cap/normal_walk_left.gif",
+          "sha256": "ee218a89e07fffa0fa2c40d5df33c3ae9e07a29c1e23c9572fbb7ee55be51e5f",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        }
+      },
+      "visualReview": "pending-on-dot"
+    },
+    {
+      "appKey": "pikachu_kalos_cap",
+      "color": "shiny",
+      "sourceSheet": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/pikachu/kalos/overworld.png",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/pikachu/kalos/overworld.png",
+        "sha256": "74f91d9c3d1986e9b8997a381ef1948532b75f1b614f121ab75bac6b4fe8fe49",
+        "bytes": 849
+      },
+      "sourcePalette": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/pikachu/kalos/overworld_shiny.pal",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/pikachu/kalos/overworld_shiny.pal",
+        "sha256": "4e5d84dc6f1534bfe076b62da9ca47b1262961acc56196065c0c6230020d8ca7",
+        "bytes": 185
+      },
+      "reference": {
+        "file": "research/gen5-9-sprites/references/gen7/pikachu_kalos_cap/shiny.png",
+        "sha256": "a9a659df3963e3caa8bfe92fcdf09963c02c86ab2b3077209c5a06ab7434cd1d"
+      },
+      "canvas": [
+        256,
+        32
+      ],
+      "outputTile": [
+        34,
+        34
+      ],
+      "transparentPadding": 1,
+      "totemScaleNeeded": false,
+      "outputs": {
+        "idle": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/pikachu_kalos_cap/shiny_idle.gif",
+          "sha256": "08a68897bb234eb145e8cfdfc7409513fe5baa87c94cf27ba31fb0ca592e1602",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "durationsMs": [
+            1000
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 1000,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "walk": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/pikachu_kalos_cap/shiny_walk.gif",
+          "sha256": "13940e6bd5e889ef703475dc7d285a9e2cd29d42d6eea3154c525357a44516de",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "walk_left": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/pikachu_kalos_cap/shiny_walk_left.gif",
+          "sha256": "245fcd0cade0a2ad68e5351da7ca2fc4003065fc258402235e4fe544c42093d4",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        }
+      },
+      "visualReview": "pending-on-dot"
+    },
+    {
+      "appKey": "pikachu_original_cap",
+      "color": "normal",
+      "sourceSheet": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/pikachu/original/overworld.png",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/pikachu/original/overworld.png",
+        "sha256": "933add4e05603b6e7195bda91481d6fbe868dcdaab667bd385825540e1171372",
+        "bytes": 860
+      },
+      "sourcePalette": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/pikachu/original/overworld_normal.pal",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/pikachu/original/overworld_normal.pal",
+        "sha256": "639cd01c5f2a678de3d204d1407a271ec49d0690454fbc4751e3c789cd82e33f",
+        "bytes": 184
+      },
+      "reference": {
+        "file": "research/gen5-9-sprites/references/gen7/pikachu_original_cap/normal.png",
+        "sha256": "dac32144e6b5db33aaa5ed7a4e91d3044af3ccd2754f6ef0251ac477532b3e40"
+      },
+      "canvas": [
+        256,
+        32
+      ],
+      "outputTile": [
+        34,
+        34
+      ],
+      "transparentPadding": 1,
+      "totemScaleNeeded": false,
+      "outputs": {
+        "idle": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/pikachu_original_cap/normal_idle.gif",
+          "sha256": "ee098ee0322f710445a59d89e4db4b70ca96a20448e4c811159c61646f49c5e8",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "durationsMs": [
+            1000
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 1000,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "walk": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/pikachu_original_cap/normal_walk.gif",
+          "sha256": "568413796fbf8033239014cc418d2aba5bf1df7167f5b4de828ca70fa051094b",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "walk_left": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/pikachu_original_cap/normal_walk_left.gif",
+          "sha256": "23b14f112aaa1b758f81779378e0395153df6f6769cb20c1278647e0a12d086f",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        }
+      },
+      "visualReview": "pending-on-dot"
+    },
+    {
+      "appKey": "pikachu_original_cap",
+      "color": "shiny",
+      "sourceSheet": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/pikachu/original/overworld.png",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/pikachu/original/overworld.png",
+        "sha256": "933add4e05603b6e7195bda91481d6fbe868dcdaab667bd385825540e1171372",
+        "bytes": 860
+      },
+      "sourcePalette": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/pikachu/original/overworld_shiny.pal",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/pikachu/original/overworld_shiny.pal",
+        "sha256": "c766c85c2bb1f5fcb78915e819b527e87ca39a0d6cf9ea47ce08f546728e820d",
+        "bytes": 183
+      },
+      "reference": {
+        "file": "research/gen5-9-sprites/references/gen7/pikachu_original_cap/shiny.png",
+        "sha256": "ad6de0c02ebab8d286ef2308c8ea1b99fe6a7808b82ae8a60a27bce2bde48c73"
+      },
+      "canvas": [
+        256,
+        32
+      ],
+      "outputTile": [
+        34,
+        34
+      ],
+      "transparentPadding": 1,
+      "totemScaleNeeded": false,
+      "outputs": {
+        "idle": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/pikachu_original_cap/shiny_idle.gif",
+          "sha256": "cbf90398c856975c181c5747d390dfe3403d645af09fbf5a1576dd336a31f4e0",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "durationsMs": [
+            1000
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 1000,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "walk": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/pikachu_original_cap/shiny_walk.gif",
+          "sha256": "1bd8d0db6c810ae61e3386c1cac232ff5aede73e605b53fa9417d2fb7fdfe86a",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "walk_left": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/pikachu_original_cap/shiny_walk_left.gif",
+          "sha256": "dba39ce664b831ce56ba13e22a202b7f3cad1401d22b101008508c1804a0134b",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        }
+      },
+      "visualReview": "pending-on-dot"
+    },
+    {
+      "appKey": "pikachu_partner_cap",
+      "color": "normal",
+      "sourceSheet": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/pikachu/partner/overworld.png",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/pikachu/partner/overworld.png",
+        "sha256": "8a7d7dc8892ba505b019db95200a678b15c2706c948e54ece67ed894cea63d0a",
+        "bytes": 859
+      },
+      "sourcePalette": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/pikachu/partner/overworld_normal.pal",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/pikachu/partner/overworld_normal.pal",
+        "sha256": "cae3a3b30c767288bcc7c98b6b1b4ca6dce66d1cb9b92e58a44a1c8896f714e5",
+        "bytes": 184
+      },
+      "reference": {
+        "file": "research/gen5-9-sprites/references/gen7/pikachu_partner_cap/normal.png",
+        "sha256": "75c1fd29e35b1b6ad434ad59d6f650766b330594dda763dde9044043c0f5db9a"
+      },
+      "canvas": [
+        256,
+        32
+      ],
+      "outputTile": [
+        34,
+        34
+      ],
+      "transparentPadding": 1,
+      "totemScaleNeeded": false,
+      "outputs": {
+        "idle": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/pikachu_partner_cap/normal_idle.gif",
+          "sha256": "77535bcc99601fc250aa67815165bbfe2840b3fcc3dffed5f7e0cf9548cc2994",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "durationsMs": [
+            1000
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 1000,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "walk": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/pikachu_partner_cap/normal_walk.gif",
+          "sha256": "56e80fcda8c9ed4167c228eef2ddf4f8f6883a050b3eee9d21aa3ff1b4729443",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "walk_left": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/pikachu_partner_cap/normal_walk_left.gif",
+          "sha256": "7717ffcd21fbb4c5f09a96e149b622f42f044a8c833c5155615b92e6593add12",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        }
+      },
+      "visualReview": "pending-on-dot"
+    },
+    {
+      "appKey": "pikachu_partner_cap",
+      "color": "shiny",
+      "sourceSheet": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/pikachu/partner/overworld.png",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/pikachu/partner/overworld.png",
+        "sha256": "8a7d7dc8892ba505b019db95200a678b15c2706c948e54ece67ed894cea63d0a",
+        "bytes": 859
+      },
+      "sourcePalette": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/pikachu/partner/overworld_shiny.pal",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/pikachu/partner/overworld_shiny.pal",
+        "sha256": "05106f35d4c2ea5e733519cb3d40c9b316afd5a30541f6eb71c77143c25ceb25",
+        "bytes": 183
+      },
+      "reference": {
+        "file": "research/gen5-9-sprites/references/gen7/pikachu_partner_cap/shiny.png",
+        "sha256": "9c3be9912750f5838e630b6ce83d6c80b54d564971a5a451f71eec6ff112a3a6"
+      },
+      "canvas": [
+        256,
+        32
+      ],
+      "outputTile": [
+        34,
+        34
+      ],
+      "transparentPadding": 1,
+      "totemScaleNeeded": false,
+      "outputs": {
+        "idle": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/pikachu_partner_cap/shiny_idle.gif",
+          "sha256": "d8ed6ae4c3a53e713119606743feac90045c48181db5c7ac02372587ee6222b9",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "durationsMs": [
+            1000
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 1000,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "walk": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/pikachu_partner_cap/shiny_walk.gif",
+          "sha256": "ecef7baa5d8d05adf9e788eee3866d27f7cd061bf7e71a487c93692da96e96e6",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "walk_left": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/pikachu_partner_cap/shiny_walk_left.gif",
+          "sha256": "c342081eb7e65a5b78e6f381a252895bd4b388790367ec9e365dca55a6912721",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        }
+      },
+      "visualReview": "pending-on-dot"
+    },
+    {
+      "appKey": "pikachu_sinnoh_cap",
+      "color": "normal",
+      "sourceSheet": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/pikachu/sinnoh/overworld.png",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/pikachu/sinnoh/overworld.png",
+        "sha256": "a46b455dc744c54fa8593730c69ec17f0fb41049b6d65e60fcca0348ff101741",
+        "bytes": 857
+      },
+      "sourcePalette": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/pikachu/sinnoh/overworld_normal.pal",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/pikachu/sinnoh/overworld_normal.pal",
+        "sha256": "dc2c0ea178867a95b80c9a1cefa685bbe976e00f660afd9a36b114918f668041",
+        "bytes": 180
+      },
+      "reference": {
+        "file": "research/gen5-9-sprites/references/gen7/pikachu_sinnoh_cap/normal.png",
+        "sha256": "e0b8dfcab4d9e9625b13e79593960d4e2c284c5c552e542407c92afc3f08accd"
+      },
+      "canvas": [
+        256,
+        32
+      ],
+      "outputTile": [
+        34,
+        34
+      ],
+      "transparentPadding": 1,
+      "totemScaleNeeded": false,
+      "outputs": {
+        "idle": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/pikachu_sinnoh_cap/normal_idle.gif",
+          "sha256": "3026841ffb299747725eb1dd547cdf7be963a424f4c1437f5efab387ea35fb20",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "durationsMs": [
+            1000
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 1000,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "walk": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/pikachu_sinnoh_cap/normal_walk.gif",
+          "sha256": "59b7677f6cf04ff528ba8a6c2081590eced4500f697a928dd3d4e09ae9d4553d",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "walk_left": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/pikachu_sinnoh_cap/normal_walk_left.gif",
+          "sha256": "38b2df5676655f54468c80597b671c554848453c620dd52ea825ee2cd18ec3c3",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        }
+      },
+      "visualReview": "pending-on-dot"
+    },
+    {
+      "appKey": "pikachu_sinnoh_cap",
+      "color": "shiny",
+      "sourceSheet": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/pikachu/sinnoh/overworld.png",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/pikachu/sinnoh/overworld.png",
+        "sha256": "a46b455dc744c54fa8593730c69ec17f0fb41049b6d65e60fcca0348ff101741",
+        "bytes": 857
+      },
+      "sourcePalette": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/pikachu/sinnoh/overworld_shiny.pal",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/pikachu/sinnoh/overworld_shiny.pal",
+        "sha256": "5d5f586faad3d647078cca14e6171fc35e881d2662f6b42351fce086f528f9bc",
+        "bytes": 178
+      },
+      "reference": {
+        "file": "research/gen5-9-sprites/references/gen7/pikachu_sinnoh_cap/shiny.png",
+        "sha256": "1a06e32c6f28b27f82c0a11e9132dc4be62f95a8963674a8fb742cbe73fec67e"
+      },
+      "canvas": [
+        256,
+        32
+      ],
+      "outputTile": [
+        34,
+        34
+      ],
+      "transparentPadding": 1,
+      "totemScaleNeeded": false,
+      "outputs": {
+        "idle": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/pikachu_sinnoh_cap/shiny_idle.gif",
+          "sha256": "c05d5d5b3a3a9ba5ec3cde9a9b5d9967740ffd347a2eb4421cae2a5ff7d758ed",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "durationsMs": [
+            1000
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 1000,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "walk": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/pikachu_sinnoh_cap/shiny_walk.gif",
+          "sha256": "eee7686683d978d473bddcf3b724376a7443482218bbd2a0b47c4b7ccd9178ec",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "walk_left": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/pikachu_sinnoh_cap/shiny_walk_left.gif",
+          "sha256": "16e7ab4b11d68a899e3f4a5fa6778e2df361261c313b0c59af19df23ecb564da",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        }
+      },
+      "visualReview": "pending-on-dot"
+    },
+    {
+      "appKey": "pikachu_unova_cap",
+      "color": "normal",
+      "sourceSheet": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/pikachu/unova/overworld.png",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/pikachu/unova/overworld.png",
+        "sha256": "edae08a11b3af4dc7eccaa18a7ff3b5cd1f61ea97527a4ca20e85d579ce893e2",
+        "bytes": 859
+      },
+      "sourcePalette": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/pikachu/unova/overworld_normal.pal",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/pikachu/unova/overworld_normal.pal",
+        "sha256": "739736fce83a955661e0c14391df3d149e6843541c3f6591e14d1efe0424a7ae",
+        "bytes": 185
+      },
+      "reference": {
+        "file": "research/gen5-9-sprites/references/gen7/pikachu_unova_cap/normal.png",
+        "sha256": "21bd1e542c778d215fea4e4b84280808841d071f5bb1a70cfa5dcfa449585cda"
+      },
+      "canvas": [
+        256,
+        32
+      ],
+      "outputTile": [
+        34,
+        34
+      ],
+      "transparentPadding": 1,
+      "totemScaleNeeded": false,
+      "outputs": {
+        "idle": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/pikachu_unova_cap/normal_idle.gif",
+          "sha256": "2459c9f8d6dbc212b23883e6f655f8b583a11134ace9675b0ad43d253a9ac47a",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "durationsMs": [
+            1000
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 1000,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "walk": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/pikachu_unova_cap/normal_walk.gif",
+          "sha256": "afe49f1ce436f36fec74d754e25732ccc8350925ad7d25f764989bb6f8e4570d",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "walk_left": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/pikachu_unova_cap/normal_walk_left.gif",
+          "sha256": "2bd6d227ac1989a4dd18b82351450fc2559a893de04ee9d4f0880a8736d9c9e2",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        }
+      },
+      "visualReview": "pending-on-dot"
+    },
+    {
+      "appKey": "pikachu_unova_cap",
+      "color": "shiny",
+      "sourceSheet": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/pikachu/unova/overworld.png",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/pikachu/unova/overworld.png",
+        "sha256": "edae08a11b3af4dc7eccaa18a7ff3b5cd1f61ea97527a4ca20e85d579ce893e2",
+        "bytes": 859
+      },
+      "sourcePalette": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/pikachu/unova/overworld_shiny.pal",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/pikachu/unova/overworld_shiny.pal",
+        "sha256": "570b846c4c0e46b1ead0e75e23b19b43db7b793a9ee8f853829334c76566d295",
+        "bytes": 184
+      },
+      "reference": {
+        "file": "research/gen5-9-sprites/references/gen7/pikachu_unova_cap/shiny.png",
+        "sha256": "1a9c82cbb83ad94e540644c209edd878ed7247acb0d6c7a8007c4a1790de1ab9"
+      },
+      "canvas": [
+        256,
+        32
+      ],
+      "outputTile": [
+        34,
+        34
+      ],
+      "transparentPadding": 1,
+      "totemScaleNeeded": false,
+      "outputs": {
+        "idle": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/pikachu_unova_cap/shiny_idle.gif",
+          "sha256": "658b3419dd5a46380d2a989bb42108781fdc0718f97a8addad6b5b7adf07fe61",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "durationsMs": [
+            1000
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 1000,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "walk": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/pikachu_unova_cap/shiny_walk.gif",
+          "sha256": "52d4cdf1d5291523146a4b50a0c0426d29d10e117af9fdb9831c3c8a7039da22",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "walk_left": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/pikachu_unova_cap/shiny_walk_left.gif",
+          "sha256": "4293011a26005d69a630837570e77528c09523756ea5680c1aae133e9d26282b",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        }
+      },
+      "visualReview": "pending-on-dot"
+    },
+    {
+      "appKey": "shiinotic",
+      "color": "normal",
+      "sourceSheet": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/shiinotic/overworld.png",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/shiinotic/overworld.png",
+        "sha256": "519510dcc9aad6785c887c19e804eba493fce5cabd9da3e8688666543a910e4b",
+        "bytes": 1372
+      },
+      "sourcePalette": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/shiinotic/overworld_normal.pal",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/shiinotic/overworld_normal.pal",
+        "sha256": "3e8ad4e6d89690f562fc142371735c3182b2ade2809dbc107312fae70bdb438a",
+        "bytes": 203
+      },
+      "reference": {
+        "file": "research/gen5-9-sprites/references/gen7/shiinotic/normal.png",
+        "sha256": "1ff4fed81bb47eeb2c6c623c78ef0ce6de478363064185a40ff33721ec03a6a0"
+      },
+      "canvas": [
+        192,
+        32
+      ],
+      "outputTile": [
+        34,
+        34
+      ],
+      "transparentPadding": 1,
+      "totemScaleNeeded": false,
+      "outputs": {
+        "idle": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/shiinotic/normal_idle.gif",
+          "sha256": "c0e8725ea95a32f222aa81dd76d8db051c540a2e74327c9aca9d22bdfb549782",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "durationsMs": [
+            1000
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 1000,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "walk": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/shiinotic/normal_walk.gif",
+          "sha256": "0bf156a6920f24da4330fa1221710380869b4c067a17e8c461b23a34003cfc76",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        }
+      },
+      "visualReview": "pending-on-dot"
+    },
+    {
+      "appKey": "shiinotic",
+      "color": "shiny",
+      "sourceSheet": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/shiinotic/overworld.png",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/shiinotic/overworld.png",
+        "sha256": "519510dcc9aad6785c887c19e804eba493fce5cabd9da3e8688666543a910e4b",
+        "bytes": 1372
+      },
+      "sourcePalette": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/shiinotic/overworld_shiny.pal",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/shiinotic/overworld_shiny.pal",
+        "sha256": "c49028fb1adca3154980b9e04c5f7be8495acf86c6ada509bdfefd61a34ae591",
+        "bytes": 194
+      },
+      "reference": {
+        "file": "research/gen5-9-sprites/references/gen7/shiinotic/shiny.png",
+        "sha256": "a46872e5ec7d4b0694f6ab2c1289143a7e09cb4d519987c2181c463ec3d7f8cd"
+      },
+      "canvas": [
+        192,
+        32
+      ],
+      "outputTile": [
+        34,
+        34
+      ],
+      "transparentPadding": 1,
+      "totemScaleNeeded": false,
+      "outputs": {
+        "idle": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/shiinotic/shiny_idle.gif",
+          "sha256": "9e25d52fb63fa5f3b5bb8aee868a197d5bcd9ba5c208fbe420ac7945ceb8892f",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "durationsMs": [
+            1000
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 1000,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "walk": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/shiinotic/shiny_walk.gif",
+          "sha256": "7dee830334d6f1c2bf837af9f78515349176ff503929fe184a3030ba59c26785",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        }
+      },
+      "visualReview": "pending-on-dot"
+    },
+    {
+      "appKey": "trumbeak",
+      "color": "normal",
+      "sourceSheet": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/trumbeak/overworld.png",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/trumbeak/overworld.png",
+        "sha256": "bec59ae6d3c206ab55a36497b48c51ac6ddf628df94b18d8ae0ec1789ea6d93d",
+        "bytes": 1555
+      },
+      "sourcePalette": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/trumbeak/overworld_normal.pal",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/trumbeak/overworld_normal.pal",
+        "sha256": "b92723fc9a84a1f5ca0c1a578d07927dd74deff06335c32a7d1b21f5c7bf5df6",
+        "bytes": 175
+      },
+      "reference": {
+        "file": "research/gen5-9-sprites/references/gen7/trumbeak/normal.png",
+        "sha256": "7e7b125267e4b5b4b7a12c5d27e196927bf65e769377c68ab50c8a7cb86a613b"
+      },
+      "canvas": [
+        192,
+        32
+      ],
+      "outputTile": [
+        34,
+        34
+      ],
+      "transparentPadding": 1,
+      "totemScaleNeeded": false,
+      "outputs": {
+        "idle": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/trumbeak/normal_idle.gif",
+          "sha256": "999c61c6fa0be9f5ede6cdf7a2ab3283af85bf9f71efa519e505c7741746574d",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "durationsMs": [
+            1000
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 1000,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "walk": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/trumbeak/normal_walk.gif",
+          "sha256": "9e34e92e2ae9d186c001c6b2c081a199ce88cc06b13e8028ce41d646d6d73497",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        }
+      },
+      "visualReview": "pending-on-dot"
+    },
+    {
+      "appKey": "trumbeak",
+      "color": "shiny",
+      "sourceSheet": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/trumbeak/overworld.png",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/trumbeak/overworld.png",
+        "sha256": "bec59ae6d3c206ab55a36497b48c51ac6ddf628df94b18d8ae0ec1789ea6d93d",
+        "bytes": 1555
+      },
+      "sourcePalette": {
+        "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/trumbeak/overworld_shiny.pal",
+        "file": "research/gen5-9-sprites/supplement-gen7-20261016/sources/graphics/pokemon/trumbeak/overworld_shiny.pal",
+        "sha256": "dfc08918f1f655820c16fee1ef812fee6c97b18c0fe8c45883506c45329ca811",
+        "bytes": 176
+      },
+      "reference": {
+        "file": "research/gen5-9-sprites/references/gen7/trumbeak/shiny.png",
+        "sha256": "cdbc47655592515c94ee544176901710f9bbd6c94c88d45f99801bde5200a0ae"
+      },
+      "canvas": [
+        192,
+        32
+      ],
+      "outputTile": [
+        34,
+        34
+      ],
+      "transparentPadding": 1,
+      "totemScaleNeeded": false,
+      "outputs": {
+        "idle": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/trumbeak/shiny_idle.gif",
+          "sha256": "547bd40aad690aebb40593e42ccf789484f9bdbc7f92f59f21d36ff03e7a2826",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "durationsMs": [
+            1000
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 1000,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        },
+        "walk": {
+          "file": "research/gen5-9-sprites/supplement-gen7-20261016/candidates/trumbeak/shiny_walk.gif",
+          "sha256": "26a74198a4e1a0cdf3612be6d93b2e9ce561020488c74df481e58037f7cf60b8",
+          "size": [
+            34,
+            34
+          ],
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          }
+        }
+      },
+      "visualReview": "pending-on-dot"
+    }
+  ],
+  "gapCases": 105,
+  "gapAnimations": 88,
+  "appIntegrated": false,
+  "visualReview": "pending-on-dot"
+}

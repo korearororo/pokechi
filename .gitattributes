@@ -6,10 +6,16 @@ research/gen5-9-sprites/pmd/gen5/**/credits.txt -text
 research/gen5-9-sprites/pmd/gen7/**/credits.txt -text
 research/gen5-9-sprites/gen7-*.csv -text
 research/gen5-9-sprites/gen7-*.json -text
+research/gen5-9-sprites/gen7-prepared-manifest.json -text
+research/gen5-9-sprites/supplement-gen7-20261016/** -text
 tools/PlanGen7Scope.py -text
 tools/AuditGen7Assets.py -text
 tools/CollectGen7References.py -text
 tools/CollectGen7UpdatedSources.py -text
+tools/MakeGen7GapReview.py -text
+tools/PrepareGen7Sprites.py -text
+tools/SupplementGen7Gaps.py -text
+tools/VerifyGen7Prepared.py -text
 # Keep pinned Gen6 source and verification bytes identical across Windows clones.
 research/gen5-9-sprites/supplement-gen6*-20261012/** -text
 assets/pokemon-gen6-data.csv -text
