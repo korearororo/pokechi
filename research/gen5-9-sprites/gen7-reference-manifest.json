@@ -1,0 +1,4088 @@
+{
+  "source": "https://github.com/PokeAPI/sprites/tree/ba403973fdf9d0ac59175813861e6a1f8ed5020c",
+  "note": "Form reference only; still image is not an idle/walk animation.",
+  "results": [
+    {
+      "appKey": "rattata_alola",
+      "color": "normal",
+      "pokemonId": 10091,
+      "status": "available",
+      "file": "references/gen7/rattata_alola/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/10091.png",
+      "sha256": "5bd8f5231ce7892f8e60312842ecff5595d04053cb55793a83d1a950cfd8e765",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "rattata_alola",
+      "color": "shiny",
+      "pokemonId": 10091,
+      "status": "available",
+      "file": "references/gen7/rattata_alola/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/10091.png",
+      "sha256": "660383a190388050eae1b9e30cd919adba51100dd173038a46666e938ad37d83",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "raticate_alola",
+      "color": "normal",
+      "pokemonId": 10092,
+      "status": "available",
+      "file": "references/gen7/raticate_alola/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/10092.png",
+      "sha256": "78624a1005a8059355cba5d251e81256091235b173d812fe3c7fbd48d963d5b8",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "raticate_alola",
+      "color": "shiny",
+      "pokemonId": 10092,
+      "status": "available",
+      "file": "references/gen7/raticate_alola/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/10092.png",
+      "sha256": "98a4fffa0ee81e8dd9ea4dec956b8dc11da867a93da1f0e6cbddafbcea9a2942",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "raticate_totem_alola",
+      "color": "normal",
+      "pokemonId": 10093,
+      "status": "available",
+      "file": "references/gen7/raticate_totem_alola/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/10093.png",
+      "sha256": "78624a1005a8059355cba5d251e81256091235b173d812fe3c7fbd48d963d5b8",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "raticate_totem_alola",
+      "color": "shiny",
+      "pokemonId": 10093,
+      "status": "available",
+      "file": "references/gen7/raticate_totem_alola/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/10093.png",
+      "sha256": "98a4fffa0ee81e8dd9ea4dec956b8dc11da867a93da1f0e6cbddafbcea9a2942",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "pikachu_original_cap",
+      "color": "normal",
+      "pokemonId": 10094,
+      "status": "available",
+      "file": "references/gen7/pikachu_original_cap/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/10094.png",
+      "sha256": "dac32144e6b5db33aaa5ed7a4e91d3044af3ccd2754f6ef0251ac477532b3e40",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "pikachu_original_cap",
+      "color": "shiny",
+      "pokemonId": 10094,
+      "status": "available",
+      "file": "references/gen7/pikachu_original_cap/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/10094.png",
+      "sha256": "ad6de0c02ebab8d286ef2308c8ea1b99fe6a7808b82ae8a60a27bce2bde48c73",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "pikachu_hoenn_cap",
+      "color": "normal",
+      "pokemonId": 10095,
+      "status": "available",
+      "file": "references/gen7/pikachu_hoenn_cap/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/10095.png",
+      "sha256": "f6c86380c765b5037a90cd42b9c6445399d69149c6be8a771113542d9187f378",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "pikachu_hoenn_cap",
+      "color": "shiny",
+      "pokemonId": 10095,
+      "status": "available",
+      "file": "references/gen7/pikachu_hoenn_cap/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/10095.png",
+      "sha256": "5cf4007b9adb21add2b539460de650e72c7644637fa1976977caf0cd04cf0824",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "pikachu_sinnoh_cap",
+      "color": "normal",
+      "pokemonId": 10096,
+      "status": "available",
+      "file": "references/gen7/pikachu_sinnoh_cap/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/10096.png",
+      "sha256": "e0b8dfcab4d9e9625b13e79593960d4e2c284c5c552e542407c92afc3f08accd",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "pikachu_sinnoh_cap",
+      "color": "shiny",
+      "pokemonId": 10096,
+      "status": "available",
+      "file": "references/gen7/pikachu_sinnoh_cap/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/10096.png",
+      "sha256": "1a06e32c6f28b27f82c0a11e9132dc4be62f95a8963674a8fb742cbe73fec67e",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "pikachu_unova_cap",
+      "color": "normal",
+      "pokemonId": 10097,
+      "status": "available",
+      "file": "references/gen7/pikachu_unova_cap/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/10097.png",
+      "sha256": "21bd1e542c778d215fea4e4b84280808841d071f5bb1a70cfa5dcfa449585cda",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "pikachu_unova_cap",
+      "color": "shiny",
+      "pokemonId": 10097,
+      "status": "available",
+      "file": "references/gen7/pikachu_unova_cap/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/10097.png",
+      "sha256": "1a9c82cbb83ad94e540644c209edd878ed7247acb0d6c7a8007c4a1790de1ab9",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "pikachu_kalos_cap",
+      "color": "normal",
+      "pokemonId": 10098,
+      "status": "available",
+      "file": "references/gen7/pikachu_kalos_cap/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/10098.png",
+      "sha256": "3bf941b97f13e5f39491a9be1d38c9cf45329f40a323e53701bb6acc4e70b968",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "pikachu_kalos_cap",
+      "color": "shiny",
+      "pokemonId": 10098,
+      "status": "available",
+      "file": "references/gen7/pikachu_kalos_cap/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/10098.png",
+      "sha256": "a9a659df3963e3caa8bfe92fcdf09963c02c86ab2b3077209c5a06ab7434cd1d",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "pikachu_alola_cap",
+      "color": "normal",
+      "pokemonId": 10099,
+      "status": "available",
+      "file": "references/gen7/pikachu_alola_cap/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/10099.png",
+      "sha256": "dd748551a4b7d492ba00d66f3645f19d7156b0f5cd1088f260468e9d69f179be",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "pikachu_alola_cap",
+      "color": "shiny",
+      "pokemonId": 10099,
+      "status": "available",
+      "file": "references/gen7/pikachu_alola_cap/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/10099.png",
+      "sha256": "8965c89ac1d508c66595303fe997684be0a6449a10fc3043d591a2d9a6a72d0a",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "pikachu_partner_cap",
+      "color": "normal",
+      "pokemonId": 10148,
+      "status": "available",
+      "file": "references/gen7/pikachu_partner_cap/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/10148.png",
+      "sha256": "75c1fd29e35b1b6ad434ad59d6f650766b330594dda763dde9044043c0f5db9a",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "pikachu_partner_cap",
+      "color": "shiny",
+      "pokemonId": 10148,
+      "status": "available",
+      "file": "references/gen7/pikachu_partner_cap/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/10148.png",
+      "sha256": "9c3be9912750f5838e630b6ce83d6c80b54d564971a5a451f71eec6ff112a3a6",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "raichu_alola",
+      "color": "normal",
+      "pokemonId": 10100,
+      "status": "available",
+      "file": "references/gen7/raichu_alola/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/10100.png",
+      "sha256": "a14f82a686a62a7e39820554a8b6ec585e7e7534adaf70d2ac48969335d224c5",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "raichu_alola",
+      "color": "shiny",
+      "pokemonId": 10100,
+      "status": "available",
+      "file": "references/gen7/raichu_alola/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/10100.png",
+      "sha256": "e71c017cc7d05d4cfa777e269f858f8b1bb132a7ad71166cbeeea4ecad3eb115",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "sandshrew_alola",
+      "color": "normal",
+      "pokemonId": 10101,
+      "status": "available",
+      "file": "references/gen7/sandshrew_alola/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/10101.png",
+      "sha256": "f303e0b1499e53b5fd65416713fb2b06530b8a2ac360d71e4d35bc44985460da",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "sandshrew_alola",
+      "color": "shiny",
+      "pokemonId": 10101,
+      "status": "available",
+      "file": "references/gen7/sandshrew_alola/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/10101.png",
+      "sha256": "f0c95a87fcd6c06ae93264c4d5602cf6116e0deb16e96fa76e392540800df37d",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "sandslash_alola",
+      "color": "normal",
+      "pokemonId": 10102,
+      "status": "available",
+      "file": "references/gen7/sandslash_alola/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/10102.png",
+      "sha256": "a28b2fc789e2a32e04086d58d480e764755d32ec32d5b91047395e95dd5e46c2",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "sandslash_alola",
+      "color": "shiny",
+      "pokemonId": 10102,
+      "status": "available",
+      "file": "references/gen7/sandslash_alola/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/10102.png",
+      "sha256": "362f4c40d7d60f08a93ac8027b460b8d257700ed3cd167b49af84019237c79e7",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "vulpix_alola",
+      "color": "normal",
+      "pokemonId": 10103,
+      "status": "available",
+      "file": "references/gen7/vulpix_alola/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/10103.png",
+      "sha256": "c7ce3bba391b338f372d798608b573bbb9c2263e030de480bdd3f8806ee0d3b4",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "vulpix_alola",
+      "color": "shiny",
+      "pokemonId": 10103,
+      "status": "available",
+      "file": "references/gen7/vulpix_alola/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/10103.png",
+      "sha256": "840c630f722a7caa76a8b081b14afa47c1cafde0075f40bc9b5e60d08f11b181",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "ninetales_alola",
+      "color": "normal",
+      "pokemonId": 10104,
+      "status": "available",
+      "file": "references/gen7/ninetales_alola/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/10104.png",
+      "sha256": "bc942caae47bdf38f21f0f7322f2d685720c1e3810851a2ef4dfb6bc19949af0",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "ninetales_alola",
+      "color": "shiny",
+      "pokemonId": 10104,
+      "status": "available",
+      "file": "references/gen7/ninetales_alola/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/10104.png",
+      "sha256": "e7138275c3c4b0238a2b53dfce003674a30bfaee3de2a513a2d114cfb971458f",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "diglett_alola",
+      "color": "normal",
+      "pokemonId": 10105,
+      "status": "available",
+      "file": "references/gen7/diglett_alola/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/10105.png",
+      "sha256": "5b74a7e112e8d7bdbb046f3b6e7dab6af909bc9691d1df64395c20ac7d6d311d",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "diglett_alola",
+      "color": "shiny",
+      "pokemonId": 10105,
+      "status": "available",
+      "file": "references/gen7/diglett_alola/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/10105.png",
+      "sha256": "78f9ebc0fa83db7424c152bcf09975fbca03391fed692355e678498954eb3c3c",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "dugtrio_alola",
+      "color": "normal",
+      "pokemonId": 10106,
+      "status": "available",
+      "file": "references/gen7/dugtrio_alola/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/10106.png",
+      "sha256": "3885c936e6a4b6b34a14b0fbe87b2cb7f5b9d782cb47b2ff40f2b8578793c525",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "dugtrio_alola",
+      "color": "shiny",
+      "pokemonId": 10106,
+      "status": "available",
+      "file": "references/gen7/dugtrio_alola/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/10106.png",
+      "sha256": "3fcf7074e80cf5ec565ed92f4fdd0a1cfa4a9c04dec215ecf863fe6c80b77cec",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "meowth_alola",
+      "color": "normal",
+      "pokemonId": 10107,
+      "status": "available",
+      "file": "references/gen7/meowth_alola/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/10107.png",
+      "sha256": "677baba3a683c9087c54c63811f5f4f7bda5c316b64694f01c075c829c3fe7b2",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "meowth_alola",
+      "color": "shiny",
+      "pokemonId": 10107,
+      "status": "available",
+      "file": "references/gen7/meowth_alola/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/10107.png",
+      "sha256": "8d1ab2839c0c6b51b546ebe5de082168bcd8641bd15c770fe19a042ec823f11f",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "persian_alola",
+      "color": "normal",
+      "pokemonId": 10108,
+      "status": "available",
+      "file": "references/gen7/persian_alola/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/10108.png",
+      "sha256": "cf1641db8e3648a0a37b29a2ced5a316d0862484613f0020548e5c5dd2f1094a",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "persian_alola",
+      "color": "shiny",
+      "pokemonId": 10108,
+      "status": "available",
+      "file": "references/gen7/persian_alola/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/10108.png",
+      "sha256": "4924c0198a319b581c76ffc1b4cc5f75b24372c0cfc584712f3f41cceab791c4",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "geodude_alola",
+      "color": "normal",
+      "pokemonId": 10109,
+      "status": "available",
+      "file": "references/gen7/geodude_alola/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/10109.png",
+      "sha256": "1d49daceec7ccfaff81213c877d48aba4fad03fd95442ebdeb0d7133e072748d",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "geodude_alola",
+      "color": "shiny",
+      "pokemonId": 10109,
+      "status": "available",
+      "file": "references/gen7/geodude_alola/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/10109.png",
+      "sha256": "f290db851970d4743880ae1119c54fc6c92e73528d034e69fff394335014acca",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "graveler_alola",
+      "color": "normal",
+      "pokemonId": 10110,
+      "status": "available",
+      "file": "references/gen7/graveler_alola/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/10110.png",
+      "sha256": "a4be909a3896fa298ffb094262b0fe36852679fd017d620a4356754f86ac16fd",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "graveler_alola",
+      "color": "shiny",
+      "pokemonId": 10110,
+      "status": "available",
+      "file": "references/gen7/graveler_alola/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/10110.png",
+      "sha256": "ed1c6bde2be171998ddb26799a793e764aa55d5a30647f2836f2e53c577fa240",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "golem_alola",
+      "color": "normal",
+      "pokemonId": 10111,
+      "status": "available",
+      "file": "references/gen7/golem_alola/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/10111.png",
+      "sha256": "9f92651be32757506ca7c956510cefdec46533329eb8af0dd7f4f02e026204a9",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "golem_alola",
+      "color": "shiny",
+      "pokemonId": 10111,
+      "status": "available",
+      "file": "references/gen7/golem_alola/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/10111.png",
+      "sha256": "a4905b130c9cf52f876941449fbc1190e4dcf9a63b8d41d8b2cfa56089c1a8e0",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "grimer_alola",
+      "color": "normal",
+      "pokemonId": 10112,
+      "status": "available",
+      "file": "references/gen7/grimer_alola/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/10112.png",
+      "sha256": "6ebaf73473e1525b9a9306d4adfdd19c6093cadc16aa04282c83594b3d499816",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "grimer_alola",
+      "color": "shiny",
+      "pokemonId": 10112,
+      "status": "available",
+      "file": "references/gen7/grimer_alola/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/10112.png",
+      "sha256": "69e103250210d1d0990dc86854e23201c7521bfb9dfb1691fe5f037c4669e6a9",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "muk_alola",
+      "color": "normal",
+      "pokemonId": 10113,
+      "status": "available",
+      "file": "references/gen7/muk_alola/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/10113.png",
+      "sha256": "783a6c37f1a116da5593fec3f1db8d77d6939cc98adc5080df451520ea2a21ab",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "muk_alola",
+      "color": "shiny",
+      "pokemonId": 10113,
+      "status": "available",
+      "file": "references/gen7/muk_alola/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/10113.png",
+      "sha256": "ed6983125c0b74671009659e2dc3a992f29d5d52e4ec96c4545bfff9c639ac22",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "exeggutor_alola",
+      "color": "normal",
+      "pokemonId": 10114,
+      "status": "available",
+      "file": "references/gen7/exeggutor_alola/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/10114.png",
+      "sha256": "0faeb1094e546556cf525978169f05a360c1fd8298b866685f679a5d74b28af6",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "exeggutor_alola",
+      "color": "shiny",
+      "pokemonId": 10114,
+      "status": "available",
+      "file": "references/gen7/exeggutor_alola/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/10114.png",
+      "sha256": "ec19b21d4e34326057b1ed126bfeea72734eb6dd262caf79a72ff81ee324ec37",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "marowak_alola",
+      "color": "normal",
+      "pokemonId": 10115,
+      "status": "available",
+      "file": "references/gen7/marowak_alola/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/10115.png",
+      "sha256": "8014169a429d86175eb71fef867bcbf6a7aa5a405e31caa5d14745d1d22613de",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "marowak_alola",
+      "color": "shiny",
+      "pokemonId": 10115,
+      "status": "available",
+      "file": "references/gen7/marowak_alola/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/10115.png",
+      "sha256": "421c1f58bc567f6ff234c9791e7ceb9424bbbc79aff8b9a3face58dc38c857a7",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "marowak_totem",
+      "color": "normal",
+      "pokemonId": 10149,
+      "status": "available",
+      "file": "references/gen7/marowak_totem/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/10149.png",
+      "sha256": "8014169a429d86175eb71fef867bcbf6a7aa5a405e31caa5d14745d1d22613de",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "marowak_totem",
+      "color": "shiny",
+      "pokemonId": 10149,
+      "status": "available",
+      "file": "references/gen7/marowak_totem/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/10149.png",
+      "sha256": "421c1f58bc567f6ff234c9791e7ceb9424bbbc79aff8b9a3face58dc38c857a7",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "zygarde_10",
+      "color": "normal",
+      "pokemonId": 10181,
+      "status": "available",
+      "file": "references/gen7/zygarde_10/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/10181.png",
+      "sha256": "3923077a64e9098799087000c4abfe6ba4809fc75908cb12ad9a61b790c92382",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "zygarde_10",
+      "color": "shiny",
+      "pokemonId": 10181,
+      "status": "available",
+      "file": "references/gen7/zygarde_10/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/10181.png",
+      "sha256": "c33370f9025e3f2e8e3e7c0f68ba0eae76f677975b33d03f2b197a716c514fef",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "rowlet",
+      "color": "normal",
+      "pokemonId": 722,
+      "status": "available",
+      "file": "references/gen7/rowlet/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/722.png",
+      "sha256": "c1f0dbcf698b3e866161a90ea106e0dbee7b147875bb3e3874bd4677f82bee97",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "rowlet",
+      "color": "shiny",
+      "pokemonId": 722,
+      "status": "available",
+      "file": "references/gen7/rowlet/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/722.png",
+      "sha256": "c077871f09a7899b8d7bcda9c76fe0779775bd79b673a60fdeec8a8ec7143ee5",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "dartrix",
+      "color": "normal",
+      "pokemonId": 723,
+      "status": "available",
+      "file": "references/gen7/dartrix/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/723.png",
+      "sha256": "5827239abdac1874627d721ca865062331da31b2c220bfdfff6435178095278e",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "dartrix",
+      "color": "shiny",
+      "pokemonId": 723,
+      "status": "available",
+      "file": "references/gen7/dartrix/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/723.png",
+      "sha256": "e49da3f331a5518c26c88a575fded5359f66159594988ba3a766a929df728048",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "decidueye",
+      "color": "normal",
+      "pokemonId": 724,
+      "status": "available",
+      "file": "references/gen7/decidueye/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/724.png",
+      "sha256": "db9427e4100de0d073fcf3cdc3a53907bb138eb1a96d26d650232472c4df8cb0",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "decidueye",
+      "color": "shiny",
+      "pokemonId": 724,
+      "status": "available",
+      "file": "references/gen7/decidueye/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/724.png",
+      "sha256": "4d0f25352ad8df06b0c9232368d6affcbb6478d733db03760a07a9b9bdf0c270",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "litten",
+      "color": "normal",
+      "pokemonId": 725,
+      "status": "available",
+      "file": "references/gen7/litten/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/725.png",
+      "sha256": "e6e3db9d3a7597725149b398dfb6504fb45a407cb1f6f42cf4b4be33e007e54f",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "litten",
+      "color": "shiny",
+      "pokemonId": 725,
+      "status": "available",
+      "file": "references/gen7/litten/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/725.png",
+      "sha256": "f4a47feda076a9b207f75251ad5b7d10b8db5b8d48c8ae4d3c1742fcfffd468c",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "torracat",
+      "color": "normal",
+      "pokemonId": 726,
+      "status": "available",
+      "file": "references/gen7/torracat/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/726.png",
+      "sha256": "21a0447db6bb28b05eb26d3760ae80d63d3da29fd96dab518ef44fb7c6e4bff2",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "torracat",
+      "color": "shiny",
+      "pokemonId": 726,
+      "status": "available",
+      "file": "references/gen7/torracat/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/726.png",
+      "sha256": "e6097306800e0b0dad14f731985223a28acd198117744934f68e34aace4e4fdc",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "incineroar",
+      "color": "normal",
+      "pokemonId": 727,
+      "status": "available",
+      "file": "references/gen7/incineroar/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/727.png",
+      "sha256": "b266476a6c711d6edcdcd31766e3bf146c9703b635b08bf1628da47ae4b5c945",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "incineroar",
+      "color": "shiny",
+      "pokemonId": 727,
+      "status": "available",
+      "file": "references/gen7/incineroar/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/727.png",
+      "sha256": "48830f527647b4c7238a6f76f0ca79292ee6e04a33483af553c74cd48dc2d6a2",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "popplio",
+      "color": "normal",
+      "pokemonId": 728,
+      "status": "available",
+      "file": "references/gen7/popplio/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/728.png",
+      "sha256": "8c560c3cb7a6ee4459091021687756b554ff40287c51a2ce6d46dd528d81813c",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "popplio",
+      "color": "shiny",
+      "pokemonId": 728,
+      "status": "available",
+      "file": "references/gen7/popplio/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/728.png",
+      "sha256": "256844b44b55385034b59b057ebadfcde4f6c6e126d11f933c5d839eaa2c5162",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "brionne",
+      "color": "normal",
+      "pokemonId": 729,
+      "status": "available",
+      "file": "references/gen7/brionne/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/729.png",
+      "sha256": "dca506017d310d6920d2d493bc2bb611dce0382436059938ecc2f46790b24fd9",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "brionne",
+      "color": "shiny",
+      "pokemonId": 729,
+      "status": "available",
+      "file": "references/gen7/brionne/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/729.png",
+      "sha256": "faed82b08de9d8287fc14e28344f0bfb0c13937b92c0eff58314ccb4a3d7b77d",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "primarina",
+      "color": "normal",
+      "pokemonId": 730,
+      "status": "available",
+      "file": "references/gen7/primarina/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/730.png",
+      "sha256": "cc92a8012359510cfae1c144c3179cb58020663977e9258cab5e48fc083f640f",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "primarina",
+      "color": "shiny",
+      "pokemonId": 730,
+      "status": "available",
+      "file": "references/gen7/primarina/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/730.png",
+      "sha256": "198c0478e142e96c5cba0af90759939c141c96fade0707b02ed52ea8dca64b7d",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "pikipek",
+      "color": "normal",
+      "pokemonId": 731,
+      "status": "available",
+      "file": "references/gen7/pikipek/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/731.png",
+      "sha256": "8bdf1d2bd72e5e049ab7d4814abc9de6894a75f28b2c606d01fee2a4ea49a4f7",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "pikipek",
+      "color": "shiny",
+      "pokemonId": 731,
+      "status": "available",
+      "file": "references/gen7/pikipek/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/731.png",
+      "sha256": "df01b1b5bd62a5fbf2d301bd20aa5be263255a850e4de4c01fa23e2d96f02106",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "trumbeak",
+      "color": "normal",
+      "pokemonId": 732,
+      "status": "available",
+      "file": "references/gen7/trumbeak/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/732.png",
+      "sha256": "7e7b125267e4b5b4b7a12c5d27e196927bf65e769377c68ab50c8a7cb86a613b",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "trumbeak",
+      "color": "shiny",
+      "pokemonId": 732,
+      "status": "available",
+      "file": "references/gen7/trumbeak/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/732.png",
+      "sha256": "cdbc47655592515c94ee544176901710f9bbd6c94c88d45f99801bde5200a0ae",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "toucannon",
+      "color": "normal",
+      "pokemonId": 733,
+      "status": "available",
+      "file": "references/gen7/toucannon/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/733.png",
+      "sha256": "666eb8cb8dbd901af11f73f1b71769610bfe9630ea332fa739005a840d993dff",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "toucannon",
+      "color": "shiny",
+      "pokemonId": 733,
+      "status": "available",
+      "file": "references/gen7/toucannon/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/733.png",
+      "sha256": "c9554e667a15b40d97a954159e6a134ffe11c81d7eb6fe5a7ba52482777dcee4",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "yungoos",
+      "color": "normal",
+      "pokemonId": 734,
+      "status": "available",
+      "file": "references/gen7/yungoos/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/734.png",
+      "sha256": "dc613b0136a610100661a3c72a508287a415ddfdcde6553d5b239d4e6d3293d0",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "yungoos",
+      "color": "shiny",
+      "pokemonId": 734,
+      "status": "available",
+      "file": "references/gen7/yungoos/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/734.png",
+      "sha256": "ab8a658c4ff9cf6b9dc6edf1d4da087320fa8f272a8d2156612ec6a51a520a0d",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "gumshoos",
+      "color": "normal",
+      "pokemonId": 735,
+      "status": "available",
+      "file": "references/gen7/gumshoos/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/735.png",
+      "sha256": "a7abddfa8152f8b4712f1a56bd216203b64ef245d5b47b9b711fcb5aaa8409bf",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "gumshoos",
+      "color": "shiny",
+      "pokemonId": 735,
+      "status": "available",
+      "file": "references/gen7/gumshoos/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/735.png",
+      "sha256": "669d34fa7e39e6db7804fdad4f90d97086e0b1b8d0e7365c70cd067e32cf1210",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "gumshoos_totem",
+      "color": "normal",
+      "pokemonId": 10121,
+      "status": "available",
+      "file": "references/gen7/gumshoos_totem/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/10121.png",
+      "sha256": "a7abddfa8152f8b4712f1a56bd216203b64ef245d5b47b9b711fcb5aaa8409bf",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "gumshoos_totem",
+      "color": "shiny",
+      "pokemonId": 10121,
+      "status": "available",
+      "file": "references/gen7/gumshoos_totem/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/10121.png",
+      "sha256": "669d34fa7e39e6db7804fdad4f90d97086e0b1b8d0e7365c70cd067e32cf1210",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "grubbin",
+      "color": "normal",
+      "pokemonId": 736,
+      "status": "available",
+      "file": "references/gen7/grubbin/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/736.png",
+      "sha256": "52d3e9d763a06605c36c500e77f105276bf04a07f08c785520862bc3aa0d8c34",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "grubbin",
+      "color": "shiny",
+      "pokemonId": 736,
+      "status": "available",
+      "file": "references/gen7/grubbin/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/736.png",
+      "sha256": "a8784d8b482f70ec78301bdb50152a5bbe439cfa8d5f4c87a957cff76ad57b31",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "charjabug",
+      "color": "normal",
+      "pokemonId": 737,
+      "status": "available",
+      "file": "references/gen7/charjabug/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/737.png",
+      "sha256": "d4c6eb95cf3e152efc6899cde5d539aa0e9bc929baf7bde05e03ce812f814698",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "charjabug",
+      "color": "shiny",
+      "pokemonId": 737,
+      "status": "available",
+      "file": "references/gen7/charjabug/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/737.png",
+      "sha256": "bcbc7d71d2c73d3a0789444f17b6adb82a2798d83f23c2b4fca825e0c06f2b74",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "vikavolt",
+      "color": "normal",
+      "pokemonId": 738,
+      "status": "available",
+      "file": "references/gen7/vikavolt/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/738.png",
+      "sha256": "4a503c19ab6702ca3de995455edf1e26f21a0222bceb7abccc2adaa56c648010",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "vikavolt",
+      "color": "shiny",
+      "pokemonId": 738,
+      "status": "available",
+      "file": "references/gen7/vikavolt/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/738.png",
+      "sha256": "1f705514790e0dbe967f8bc8673fd51571a1c4ddeb939614b2fbfc9713baffca",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "vikavolt_totem",
+      "color": "normal",
+      "pokemonId": 10122,
+      "status": "available",
+      "file": "references/gen7/vikavolt_totem/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/10122.png",
+      "sha256": "4a503c19ab6702ca3de995455edf1e26f21a0222bceb7abccc2adaa56c648010",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "vikavolt_totem",
+      "color": "shiny",
+      "pokemonId": 10122,
+      "status": "available",
+      "file": "references/gen7/vikavolt_totem/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/10122.png",
+      "sha256": "1f705514790e0dbe967f8bc8673fd51571a1c4ddeb939614b2fbfc9713baffca",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "crabrawler",
+      "color": "normal",
+      "pokemonId": 739,
+      "status": "available",
+      "file": "references/gen7/crabrawler/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/739.png",
+      "sha256": "4fc2f565afcb53f6b78e9045c996741a9ba46f70a0fc7deed8fed8f6fe28877b",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "crabrawler",
+      "color": "shiny",
+      "pokemonId": 739,
+      "status": "available",
+      "file": "references/gen7/crabrawler/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/739.png",
+      "sha256": "3b9e84036ec52dd63f0f06c3e8eb0a7093530fe2ff1461c329790aa345ddc3cf",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "crabominable",
+      "color": "normal",
+      "pokemonId": 740,
+      "status": "available",
+      "file": "references/gen7/crabominable/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/740.png",
+      "sha256": "7f73f04cbd6f1b35f834e4f7ab1f2556d712df341b63b90c36645ef10c4b1cbd",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "crabominable",
+      "color": "shiny",
+      "pokemonId": 740,
+      "status": "available",
+      "file": "references/gen7/crabominable/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/740.png",
+      "sha256": "24cb4a67305309173787059306d7846d4bb84ca7c2484b12fa981d79b355e6bc",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "oricorio_baile",
+      "color": "normal",
+      "pokemonId": 741,
+      "status": "available",
+      "file": "references/gen7/oricorio_baile/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/741.png",
+      "sha256": "9bdec6fd877232665198d01f53c4e65555fc2610f764e4bfc1c23902de3ebc81",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "oricorio_baile",
+      "color": "shiny",
+      "pokemonId": 741,
+      "status": "available",
+      "file": "references/gen7/oricorio_baile/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/741.png",
+      "sha256": "8df71e7753849fbb038eccb9fb51ccc767f0bf5ec2f29b3bf867e64f8b838ef9",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "oricorio_pom_pom",
+      "color": "normal",
+      "pokemonId": 10123,
+      "status": "available",
+      "file": "references/gen7/oricorio_pom_pom/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/10123.png",
+      "sha256": "89a971b286e9b2aec349d6676a3c7232133a41924c3e2b2c751ce568d1c92015",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "oricorio_pom_pom",
+      "color": "shiny",
+      "pokemonId": 10123,
+      "status": "available",
+      "file": "references/gen7/oricorio_pom_pom/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/10123.png",
+      "sha256": "85a389c3aa97491f1e9dd7af99dfe54b12c0161364c9f117efe75ed591222fe6",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "oricorio_pau",
+      "color": "normal",
+      "pokemonId": 10124,
+      "status": "available",
+      "file": "references/gen7/oricorio_pau/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/10124.png",
+      "sha256": "5442a8db7b616e305861188abf33421d7c70af56c2fec6d892ad555f80c7ec55",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "oricorio_pau",
+      "color": "shiny",
+      "pokemonId": 10124,
+      "status": "available",
+      "file": "references/gen7/oricorio_pau/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/10124.png",
+      "sha256": "554773ba6134a857aebcd4d392ca4ca23bb6d9a9493cd49f31a4c4966934acd9",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "oricorio_sensu",
+      "color": "normal",
+      "pokemonId": 10125,
+      "status": "available",
+      "file": "references/gen7/oricorio_sensu/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/10125.png",
+      "sha256": "2d1fa3ac24e89b21a2e79b70ab33efe1db938f0fa9a3b3868b29c4108126d3ab",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "oricorio_sensu",
+      "color": "shiny",
+      "pokemonId": 10125,
+      "status": "available",
+      "file": "references/gen7/oricorio_sensu/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/10125.png",
+      "sha256": "66850888188bbb5a2a79a7fa9c730034fbd4e31e19ff5241714df73eeb6416d6",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "cutiefly",
+      "color": "normal",
+      "pokemonId": 742,
+      "status": "available",
+      "file": "references/gen7/cutiefly/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/742.png",
+      "sha256": "ed83984f20cb2e0a4342198b114c4c9ff5c1252256e921b2de428aaa2f2ea1cb",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "cutiefly",
+      "color": "shiny",
+      "pokemonId": 742,
+      "status": "available",
+      "file": "references/gen7/cutiefly/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/742.png",
+      "sha256": "76017bb5e39f195c64f1303ab569fb9217e38953936b1264feecd5d7ba3f391c",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "ribombee",
+      "color": "normal",
+      "pokemonId": 743,
+      "status": "available",
+      "file": "references/gen7/ribombee/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/743.png",
+      "sha256": "f48a0d49fb21130d5b331d5fb2fa9c16416752b442927f5e35df2634c935b76b",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "ribombee",
+      "color": "shiny",
+      "pokemonId": 743,
+      "status": "available",
+      "file": "references/gen7/ribombee/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/743.png",
+      "sha256": "68994c4756b2fc304c39830bf45a2f46e3a1610a4dbafcfdb757779505d41b0d",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "ribombee_totem",
+      "color": "normal",
+      "pokemonId": 10150,
+      "status": "available",
+      "file": "references/gen7/ribombee_totem/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/10150.png",
+      "sha256": "f48a0d49fb21130d5b331d5fb2fa9c16416752b442927f5e35df2634c935b76b",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "ribombee_totem",
+      "color": "shiny",
+      "pokemonId": 10150,
+      "status": "available",
+      "file": "references/gen7/ribombee_totem/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/10150.png",
+      "sha256": "68994c4756b2fc304c39830bf45a2f46e3a1610a4dbafcfdb757779505d41b0d",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "rockruff",
+      "color": "normal",
+      "pokemonId": 744,
+      "status": "available",
+      "file": "references/gen7/rockruff/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/744.png",
+      "sha256": "c7f6e7694a4490b8b7b69a7b4326a6c0b8629b6b018a01abfd5d7391cce5ca31",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "rockruff",
+      "color": "shiny",
+      "pokemonId": 744,
+      "status": "available",
+      "file": "references/gen7/rockruff/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/744.png",
+      "sha256": "5096170e1e89c6ae42a4b85b3d2939d933a21f238ea3cc0c9fd1b22ca135f69e",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "lycanroc_midday",
+      "color": "normal",
+      "pokemonId": 745,
+      "status": "available",
+      "file": "references/gen7/lycanroc_midday/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/745.png",
+      "sha256": "53aca88008f9cb80136d78cbb7e4e8f1fc3df0853964434ddea6c5f71443fc71",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "lycanroc_midday",
+      "color": "shiny",
+      "pokemonId": 745,
+      "status": "available",
+      "file": "references/gen7/lycanroc_midday/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/745.png",
+      "sha256": "42e657d180dedfcdb606aca377001f86582baa1a0ee55060f6d874bae3edadf8",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "lycanroc_midnight",
+      "color": "normal",
+      "pokemonId": 10126,
+      "status": "available",
+      "file": "references/gen7/lycanroc_midnight/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/10126.png",
+      "sha256": "a7f4865abf4f1ff9f1bc3b87cf5f46f459211d91fb44985ffc0a44437d138f84",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "lycanroc_midnight",
+      "color": "shiny",
+      "pokemonId": 10126,
+      "status": "available",
+      "file": "references/gen7/lycanroc_midnight/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/10126.png",
+      "sha256": "ecfe54d19976a994d86b4ff227596047489ea65c9283d5479cc282a8474a67a4",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "lycanroc_dusk",
+      "color": "normal",
+      "pokemonId": 10152,
+      "status": "available",
+      "file": "references/gen7/lycanroc_dusk/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/10152.png",
+      "sha256": "6ef4422d04014809e2cfdea54ff4fd75f8985403ea1f0fe90f3ebc0c4f5fefb7",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "lycanroc_dusk",
+      "color": "shiny",
+      "pokemonId": 10152,
+      "status": "available",
+      "file": "references/gen7/lycanroc_dusk/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/10152.png",
+      "sha256": "6a78e028237b8f3422e03d2ebaf3db8c27c7d9d1f9e61cb1d17f5e7476d48d7f",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "wishiwashi_solo",
+      "color": "normal",
+      "pokemonId": 746,
+      "status": "available",
+      "file": "references/gen7/wishiwashi_solo/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/746.png",
+      "sha256": "4fe530cbae83cc6bcec78e4ba7fba337894e856a402323e09d303e536710d973",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "wishiwashi_solo",
+      "color": "shiny",
+      "pokemonId": 746,
+      "status": "available",
+      "file": "references/gen7/wishiwashi_solo/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/746.png",
+      "sha256": "2cd97e4075191aac5a88b26ecb2a061c1ac0c7eabb578361af1520605df21a87",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "mareanie",
+      "color": "normal",
+      "pokemonId": 747,
+      "status": "available",
+      "file": "references/gen7/mareanie/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/747.png",
+      "sha256": "6a125a3c9ff2e6f22196aa5056c77842433c4a7a0e48dc6aa1bb99f56b666729",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "mareanie",
+      "color": "shiny",
+      "pokemonId": 747,
+      "status": "available",
+      "file": "references/gen7/mareanie/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/747.png",
+      "sha256": "807cd445a0e3653548f72f38b6ff514b068e8f51762ae655e9a7cbd46e7ee026",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "toxapex",
+      "color": "normal",
+      "pokemonId": 748,
+      "status": "available",
+      "file": "references/gen7/toxapex/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/748.png",
+      "sha256": "7bf89232e6edcddab08631a5b76aad586dbf404bbd62ee1c962e3a550dcd5875",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "toxapex",
+      "color": "shiny",
+      "pokemonId": 748,
+      "status": "available",
+      "file": "references/gen7/toxapex/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/748.png",
+      "sha256": "b44090e62b593ae93eb784b97a7bbfcce3f468ac3ac3b82f4ec8998362b9c520",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "mudbray",
+      "color": "normal",
+      "pokemonId": 749,
+      "status": "available",
+      "file": "references/gen7/mudbray/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/749.png",
+      "sha256": "4949deb765992ed308deae08e37dc45769045861cbb6b6ab2ca8f01fa37e5244",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "mudbray",
+      "color": "shiny",
+      "pokemonId": 749,
+      "status": "available",
+      "file": "references/gen7/mudbray/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/749.png",
+      "sha256": "c3a64d83c09598ebb442f88d92d43f98176ba66f69510881b72223acb879f2cc",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "mudsdale",
+      "color": "normal",
+      "pokemonId": 750,
+      "status": "available",
+      "file": "references/gen7/mudsdale/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/750.png",
+      "sha256": "1a7bb40cfef6f18c9e51c10098c89216ce14539f4885cd0de09c47f1d7b59110",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "mudsdale",
+      "color": "shiny",
+      "pokemonId": 750,
+      "status": "available",
+      "file": "references/gen7/mudsdale/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/750.png",
+      "sha256": "c1c20c8570f2aa42db1591c9b92f011a4019bd3cf5632a3d6e946f46214b85e0",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "dewpider",
+      "color": "normal",
+      "pokemonId": 751,
+      "status": "available",
+      "file": "references/gen7/dewpider/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/751.png",
+      "sha256": "9a7ffb3856c551a01fa74e5f74eb2cadd88014699328710e1df904e7abf3e35a",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "dewpider",
+      "color": "shiny",
+      "pokemonId": 751,
+      "status": "available",
+      "file": "references/gen7/dewpider/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/751.png",
+      "sha256": "358db4b8d9bb4b29a43c563d426d1f5c7f699dd50a955b04fbd81cd2dc4afce6",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "araquanid",
+      "color": "normal",
+      "pokemonId": 752,
+      "status": "available",
+      "file": "references/gen7/araquanid/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/752.png",
+      "sha256": "ff48f5fba49864b1a27ea928c5e68e8121759f2defbb90bb419b103d858a48d2",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "araquanid",
+      "color": "shiny",
+      "pokemonId": 752,
+      "status": "available",
+      "file": "references/gen7/araquanid/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/752.png",
+      "sha256": "cd430ded30a063037e4a2c182f00ef0b1b7be1e5942d458827097a400821453d",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "araquanid_totem",
+      "color": "normal",
+      "pokemonId": 10153,
+      "status": "available",
+      "file": "references/gen7/araquanid_totem/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/10153.png",
+      "sha256": "ff48f5fba49864b1a27ea928c5e68e8121759f2defbb90bb419b103d858a48d2",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "araquanid_totem",
+      "color": "shiny",
+      "pokemonId": 10153,
+      "status": "available",
+      "file": "references/gen7/araquanid_totem/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/10153.png",
+      "sha256": "cd430ded30a063037e4a2c182f00ef0b1b7be1e5942d458827097a400821453d",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "fomantis",
+      "color": "normal",
+      "pokemonId": 753,
+      "status": "available",
+      "file": "references/gen7/fomantis/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/753.png",
+      "sha256": "8bd4e0fd140e2b834582f125b50701786eaeccd62d5cfdaab1ea27323a21abf9",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "fomantis",
+      "color": "shiny",
+      "pokemonId": 753,
+      "status": "available",
+      "file": "references/gen7/fomantis/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/753.png",
+      "sha256": "7f2b4d3bd9c9418734cfb90beccd7d1faec56c5476dc95512f2634dd5fadd798",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "lurantis",
+      "color": "normal",
+      "pokemonId": 754,
+      "status": "available",
+      "file": "references/gen7/lurantis/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/754.png",
+      "sha256": "2b14d1bbd1994b3623ccde5144a403a49e9856d2d977dd35609a6862d6ecbbd2",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "lurantis",
+      "color": "shiny",
+      "pokemonId": 754,
+      "status": "available",
+      "file": "references/gen7/lurantis/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/754.png",
+      "sha256": "e5ec25e07c665dd84140d6bf1179907c15320263b15a7d2f545acfb4e927a9dc",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "lurantis_totem",
+      "color": "normal",
+      "pokemonId": 10128,
+      "status": "available",
+      "file": "references/gen7/lurantis_totem/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/10128.png",
+      "sha256": "2b14d1bbd1994b3623ccde5144a403a49e9856d2d977dd35609a6862d6ecbbd2",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "lurantis_totem",
+      "color": "shiny",
+      "pokemonId": 10128,
+      "status": "available",
+      "file": "references/gen7/lurantis_totem/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/10128.png",
+      "sha256": "e5ec25e07c665dd84140d6bf1179907c15320263b15a7d2f545acfb4e927a9dc",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "morelull",
+      "color": "normal",
+      "pokemonId": 755,
+      "status": "available",
+      "file": "references/gen7/morelull/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/755.png",
+      "sha256": "3b1e358cfd1d48f991c93bc81461d880e6ee19206c3bb40babfca3e4c702e713",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "morelull",
+      "color": "shiny",
+      "pokemonId": 755,
+      "status": "available",
+      "file": "references/gen7/morelull/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/755.png",
+      "sha256": "013ad8143be9fddbb3c27628930ed6398cd6a862d200203ff7557c70d95214d6",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "shiinotic",
+      "color": "normal",
+      "pokemonId": 756,
+      "status": "available",
+      "file": "references/gen7/shiinotic/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/756.png",
+      "sha256": "1ff4fed81bb47eeb2c6c623c78ef0ce6de478363064185a40ff33721ec03a6a0",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "shiinotic",
+      "color": "shiny",
+      "pokemonId": 756,
+      "status": "available",
+      "file": "references/gen7/shiinotic/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/756.png",
+      "sha256": "a46872e5ec7d4b0694f6ab2c1289143a7e09cb4d519987c2181c463ec3d7f8cd",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "salandit",
+      "color": "normal",
+      "pokemonId": 757,
+      "status": "available",
+      "file": "references/gen7/salandit/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/757.png",
+      "sha256": "eb7e51dcbae2fdc1784213271065b5b7bf71078271b1c030a30dbb2d10cc2f34",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "salandit",
+      "color": "shiny",
+      "pokemonId": 757,
+      "status": "available",
+      "file": "references/gen7/salandit/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/757.png",
+      "sha256": "2e88e5778203463eb937b7f76747e01874971017ab2a99375dc131d5589a72db",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "salazzle",
+      "color": "normal",
+      "pokemonId": 758,
+      "status": "available",
+      "file": "references/gen7/salazzle/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/758.png",
+      "sha256": "a243dd973240dd26e9e3b960a8f7dec427879754c3b4fdd6bb0b361c70359713",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "salazzle",
+      "color": "shiny",
+      "pokemonId": 758,
+      "status": "available",
+      "file": "references/gen7/salazzle/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/758.png",
+      "sha256": "eae8861ba6446aa12f5f63f2d8f40010ab761fc6061628b7c699e4e8f69043c7",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "salazzle_totem",
+      "color": "normal",
+      "pokemonId": 10129,
+      "status": "available",
+      "file": "references/gen7/salazzle_totem/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/10129.png",
+      "sha256": "a243dd973240dd26e9e3b960a8f7dec427879754c3b4fdd6bb0b361c70359713",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "salazzle_totem",
+      "color": "shiny",
+      "pokemonId": 10129,
+      "status": "available",
+      "file": "references/gen7/salazzle_totem/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/10129.png",
+      "sha256": "eae8861ba6446aa12f5f63f2d8f40010ab761fc6061628b7c699e4e8f69043c7",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "stufful",
+      "color": "normal",
+      "pokemonId": 759,
+      "status": "available",
+      "file": "references/gen7/stufful/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/759.png",
+      "sha256": "c1e74d1700152a5073bb419a636002894e7b4fc77d32091e9cda7233b2a48028",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "stufful",
+      "color": "shiny",
+      "pokemonId": 759,
+      "status": "available",
+      "file": "references/gen7/stufful/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/759.png",
+      "sha256": "41822d506a3d22edb40c86e1b58830316f020003054452c70ce47b5b3ce27900",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "bewear",
+      "color": "normal",
+      "pokemonId": 760,
+      "status": "available",
+      "file": "references/gen7/bewear/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/760.png",
+      "sha256": "a6bab767e2bbd5fc38ddfff3979db78d73bba234f2c23f5fcfff2e2a5ae9f1ae",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "bewear",
+      "color": "shiny",
+      "pokemonId": 760,
+      "status": "available",
+      "file": "references/gen7/bewear/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/760.png",
+      "sha256": "68b10fdf94ade533d61299d157659d7ea674603319800b89795c4b5bc69f3a39",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "bounsweet",
+      "color": "normal",
+      "pokemonId": 761,
+      "status": "available",
+      "file": "references/gen7/bounsweet/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/761.png",
+      "sha256": "444f90402df832c747ec96d967508c484093e8fb3617d1e9c00246f25b98982e",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "bounsweet",
+      "color": "shiny",
+      "pokemonId": 761,
+      "status": "available",
+      "file": "references/gen7/bounsweet/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/761.png",
+      "sha256": "30c78f88a48ea8407b4b1c766ead96d1ac72d3429fadb0b08a829f637b9c071b",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "steenee",
+      "color": "normal",
+      "pokemonId": 762,
+      "status": "available",
+      "file": "references/gen7/steenee/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/762.png",
+      "sha256": "ce6d0f5c87fcbe359952c67290365f39e3a33eb4f0bc0a06dd926c2aedea4804",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "steenee",
+      "color": "shiny",
+      "pokemonId": 762,
+      "status": "available",
+      "file": "references/gen7/steenee/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/762.png",
+      "sha256": "53d50daf2fd19125e3b2f97644f9a4c84ed09ee0a6e5c05e8167ed76aab7cb75",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "tsareena",
+      "color": "normal",
+      "pokemonId": 763,
+      "status": "available",
+      "file": "references/gen7/tsareena/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/763.png",
+      "sha256": "b839515816e5a77970bfb747a8de5f13232dbe3e94609347b13066d0ce1cf860",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "tsareena",
+      "color": "shiny",
+      "pokemonId": 763,
+      "status": "available",
+      "file": "references/gen7/tsareena/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/763.png",
+      "sha256": "e2f87de367e2487d04d08d7a28645e345ec65bc9a8fb9826cc665098d64cf64d",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "comfey",
+      "color": "normal",
+      "pokemonId": 764,
+      "status": "available",
+      "file": "references/gen7/comfey/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/764.png",
+      "sha256": "d2b1a6aa36be449f4e37fdcf401bcb05fd702f637d5227d9b61e20c9dd15ef9c",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "comfey",
+      "color": "shiny",
+      "pokemonId": 764,
+      "status": "available",
+      "file": "references/gen7/comfey/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/764.png",
+      "sha256": "7c1cfc0f54c2d3edd0fcfea2a548db288d17ef2d31e98c45cbfac5bed92be2c1",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "oranguru",
+      "color": "normal",
+      "pokemonId": 765,
+      "status": "available",
+      "file": "references/gen7/oranguru/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/765.png",
+      "sha256": "a9ee9be06ca549c4ad1c904cfc22be8d9bc5f286d311ac8c3151931faffc18a6",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "oranguru",
+      "color": "shiny",
+      "pokemonId": 765,
+      "status": "available",
+      "file": "references/gen7/oranguru/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/765.png",
+      "sha256": "754a38c0727e71d1b61889ee341833f91844c39e5d5f67259c8aa88dc8074605",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "passimian",
+      "color": "normal",
+      "pokemonId": 766,
+      "status": "available",
+      "file": "references/gen7/passimian/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/766.png",
+      "sha256": "fd4b14938fa0b93b971856f34f5944562c579b62fcfc12c53e53a16aecb7890d",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "passimian",
+      "color": "shiny",
+      "pokemonId": 766,
+      "status": "available",
+      "file": "references/gen7/passimian/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/766.png",
+      "sha256": "05b4b7c74050a67d4895f465a1766f2d9614fca17c1b2dddf4398a6f5f84b166",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "wimpod",
+      "color": "normal",
+      "pokemonId": 767,
+      "status": "available",
+      "file": "references/gen7/wimpod/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/767.png",
+      "sha256": "5acc3f5d63a03c512c8ee220028b79575ffe7ab2b9b2da0cafdd9c3c6c85080d",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "wimpod",
+      "color": "shiny",
+      "pokemonId": 767,
+      "status": "available",
+      "file": "references/gen7/wimpod/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/767.png",
+      "sha256": "3296e6808a3a7c1f61e2508d82cd4b49e598cc2e3ef31a8bc8234a01e4c7565c",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "golisopod",
+      "color": "normal",
+      "pokemonId": 768,
+      "status": "available",
+      "file": "references/gen7/golisopod/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/768.png",
+      "sha256": "496e677ed951fe992abda65bf039256173e058de793a2f628bd5134cda65cb9e",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "golisopod",
+      "color": "shiny",
+      "pokemonId": 768,
+      "status": "available",
+      "file": "references/gen7/golisopod/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/768.png",
+      "sha256": "29be4012f38606ef6964ed90c3ba359355b995c7a6a31de90eb0b652a13df145",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "sandygast",
+      "color": "normal",
+      "pokemonId": 769,
+      "status": "available",
+      "file": "references/gen7/sandygast/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/769.png",
+      "sha256": "bba39c79c45075f45c91b644eec2dbc8cd02242323c499b78c413532f12cc388",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "sandygast",
+      "color": "shiny",
+      "pokemonId": 769,
+      "status": "available",
+      "file": "references/gen7/sandygast/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/769.png",
+      "sha256": "ed0cc05fd65f4f013adfd2af2e61c0ab8334577dd423d46167465a333604ddc5",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "palossand",
+      "color": "normal",
+      "pokemonId": 770,
+      "status": "available",
+      "file": "references/gen7/palossand/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/770.png",
+      "sha256": "8cce9ece249bbea12cfdb43f54bcbc538cef59c65b0431b52b93f0903d32cb1b",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "palossand",
+      "color": "shiny",
+      "pokemonId": 770,
+      "status": "available",
+      "file": "references/gen7/palossand/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/770.png",
+      "sha256": "b2ec687293cd35a86595d2cfed4d95ff9b518e0806c029742f25f1f41461e014",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "pyukumuku",
+      "color": "normal",
+      "pokemonId": 771,
+      "status": "available",
+      "file": "references/gen7/pyukumuku/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/771.png",
+      "sha256": "f563ff11cd9964ffe51d4bb5f06efc466d1523e7183b53b2621ddf79a9234d07",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "pyukumuku",
+      "color": "shiny",
+      "pokemonId": 771,
+      "status": "available",
+      "file": "references/gen7/pyukumuku/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/771.png",
+      "sha256": "ecc5e16a4725dcf1e4a8151d6adfec84c4fc07aad5b22afdc32273ddb69cb15e",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "type_null",
+      "color": "normal",
+      "pokemonId": 772,
+      "status": "available",
+      "file": "references/gen7/type_null/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/772.png",
+      "sha256": "63aa99ce8d5392109f06daaa2c4d8149bb1b014976bee6889cb91544d58498dc",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "type_null",
+      "color": "shiny",
+      "pokemonId": 772,
+      "status": "available",
+      "file": "references/gen7/type_null/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/772.png",
+      "sha256": "b16dfad3660d2e2d8cd9367a94a03374d0a300fad789d7adbe54cdc88807cb95",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "silvally_normal",
+      "color": "normal",
+      "pokemonId": 773,
+      "status": "available",
+      "file": "references/gen7/silvally_normal/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/773.png",
+      "sha256": "97cac4c08cdc9264b0a3afe26968c5d29ea183ca532adbf7bfaf2b07fd02ecc8",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "silvally_normal",
+      "color": "shiny",
+      "pokemonId": 773,
+      "status": "available",
+      "file": "references/gen7/silvally_normal/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/773.png",
+      "sha256": "a95138cbd40889f3d554a3ed4be909b650d659df0ca066b71cfbf9ddd10302ab",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "silvally_fighting",
+      "color": "normal",
+      "pokemonId": 773,
+      "status": "available",
+      "file": "references/gen7/silvally_fighting/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/773.png",
+      "sha256": "97cac4c08cdc9264b0a3afe26968c5d29ea183ca532adbf7bfaf2b07fd02ecc8",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "silvally_fighting",
+      "color": "shiny",
+      "pokemonId": 773,
+      "status": "available",
+      "file": "references/gen7/silvally_fighting/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/773.png",
+      "sha256": "a95138cbd40889f3d554a3ed4be909b650d659df0ca066b71cfbf9ddd10302ab",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "silvally_flying",
+      "color": "normal",
+      "pokemonId": 773,
+      "status": "available",
+      "file": "references/gen7/silvally_flying/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/773.png",
+      "sha256": "97cac4c08cdc9264b0a3afe26968c5d29ea183ca532adbf7bfaf2b07fd02ecc8",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "silvally_flying",
+      "color": "shiny",
+      "pokemonId": 773,
+      "status": "available",
+      "file": "references/gen7/silvally_flying/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/773.png",
+      "sha256": "a95138cbd40889f3d554a3ed4be909b650d659df0ca066b71cfbf9ddd10302ab",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "silvally_poison",
+      "color": "normal",
+      "pokemonId": 773,
+      "status": "available",
+      "file": "references/gen7/silvally_poison/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/773.png",
+      "sha256": "97cac4c08cdc9264b0a3afe26968c5d29ea183ca532adbf7bfaf2b07fd02ecc8",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "silvally_poison",
+      "color": "shiny",
+      "pokemonId": 773,
+      "status": "available",
+      "file": "references/gen7/silvally_poison/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/773.png",
+      "sha256": "a95138cbd40889f3d554a3ed4be909b650d659df0ca066b71cfbf9ddd10302ab",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "silvally_ground",
+      "color": "normal",
+      "pokemonId": 773,
+      "status": "available",
+      "file": "references/gen7/silvally_ground/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/773.png",
+      "sha256": "97cac4c08cdc9264b0a3afe26968c5d29ea183ca532adbf7bfaf2b07fd02ecc8",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "silvally_ground",
+      "color": "shiny",
+      "pokemonId": 773,
+      "status": "available",
+      "file": "references/gen7/silvally_ground/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/773.png",
+      "sha256": "a95138cbd40889f3d554a3ed4be909b650d659df0ca066b71cfbf9ddd10302ab",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "silvally_rock",
+      "color": "normal",
+      "pokemonId": 773,
+      "status": "available",
+      "file": "references/gen7/silvally_rock/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/773.png",
+      "sha256": "97cac4c08cdc9264b0a3afe26968c5d29ea183ca532adbf7bfaf2b07fd02ecc8",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "silvally_rock",
+      "color": "shiny",
+      "pokemonId": 773,
+      "status": "available",
+      "file": "references/gen7/silvally_rock/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/773.png",
+      "sha256": "a95138cbd40889f3d554a3ed4be909b650d659df0ca066b71cfbf9ddd10302ab",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "silvally_bug",
+      "color": "normal",
+      "pokemonId": 773,
+      "status": "available",
+      "file": "references/gen7/silvally_bug/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/773.png",
+      "sha256": "97cac4c08cdc9264b0a3afe26968c5d29ea183ca532adbf7bfaf2b07fd02ecc8",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "silvally_bug",
+      "color": "shiny",
+      "pokemonId": 773,
+      "status": "available",
+      "file": "references/gen7/silvally_bug/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/773.png",
+      "sha256": "a95138cbd40889f3d554a3ed4be909b650d659df0ca066b71cfbf9ddd10302ab",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "silvally_ghost",
+      "color": "normal",
+      "pokemonId": 773,
+      "status": "available",
+      "file": "references/gen7/silvally_ghost/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/773.png",
+      "sha256": "97cac4c08cdc9264b0a3afe26968c5d29ea183ca532adbf7bfaf2b07fd02ecc8",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "silvally_ghost",
+      "color": "shiny",
+      "pokemonId": 773,
+      "status": "available",
+      "file": "references/gen7/silvally_ghost/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/773.png",
+      "sha256": "a95138cbd40889f3d554a3ed4be909b650d659df0ca066b71cfbf9ddd10302ab",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "silvally_steel",
+      "color": "normal",
+      "pokemonId": 773,
+      "status": "available",
+      "file": "references/gen7/silvally_steel/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/773.png",
+      "sha256": "97cac4c08cdc9264b0a3afe26968c5d29ea183ca532adbf7bfaf2b07fd02ecc8",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "silvally_steel",
+      "color": "shiny",
+      "pokemonId": 773,
+      "status": "available",
+      "file": "references/gen7/silvally_steel/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/773.png",
+      "sha256": "a95138cbd40889f3d554a3ed4be909b650d659df0ca066b71cfbf9ddd10302ab",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "silvally_fire",
+      "color": "normal",
+      "pokemonId": 773,
+      "status": "available",
+      "file": "references/gen7/silvally_fire/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/773.png",
+      "sha256": "97cac4c08cdc9264b0a3afe26968c5d29ea183ca532adbf7bfaf2b07fd02ecc8",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "silvally_fire",
+      "color": "shiny",
+      "pokemonId": 773,
+      "status": "available",
+      "file": "references/gen7/silvally_fire/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/773.png",
+      "sha256": "a95138cbd40889f3d554a3ed4be909b650d659df0ca066b71cfbf9ddd10302ab",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "silvally_water",
+      "color": "normal",
+      "pokemonId": 773,
+      "status": "available",
+      "file": "references/gen7/silvally_water/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/773.png",
+      "sha256": "97cac4c08cdc9264b0a3afe26968c5d29ea183ca532adbf7bfaf2b07fd02ecc8",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "silvally_water",
+      "color": "shiny",
+      "pokemonId": 773,
+      "status": "available",
+      "file": "references/gen7/silvally_water/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/773.png",
+      "sha256": "a95138cbd40889f3d554a3ed4be909b650d659df0ca066b71cfbf9ddd10302ab",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "silvally_grass",
+      "color": "normal",
+      "pokemonId": 773,
+      "status": "available",
+      "file": "references/gen7/silvally_grass/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/773.png",
+      "sha256": "97cac4c08cdc9264b0a3afe26968c5d29ea183ca532adbf7bfaf2b07fd02ecc8",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "silvally_grass",
+      "color": "shiny",
+      "pokemonId": 773,
+      "status": "available",
+      "file": "references/gen7/silvally_grass/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/773.png",
+      "sha256": "a95138cbd40889f3d554a3ed4be909b650d659df0ca066b71cfbf9ddd10302ab",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "silvally_electric",
+      "color": "normal",
+      "pokemonId": 773,
+      "status": "available",
+      "file": "references/gen7/silvally_electric/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/773.png",
+      "sha256": "97cac4c08cdc9264b0a3afe26968c5d29ea183ca532adbf7bfaf2b07fd02ecc8",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "silvally_electric",
+      "color": "shiny",
+      "pokemonId": 773,
+      "status": "available",
+      "file": "references/gen7/silvally_electric/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/773.png",
+      "sha256": "a95138cbd40889f3d554a3ed4be909b650d659df0ca066b71cfbf9ddd10302ab",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "silvally_psychic",
+      "color": "normal",
+      "pokemonId": 773,
+      "status": "available",
+      "file": "references/gen7/silvally_psychic/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/773.png",
+      "sha256": "97cac4c08cdc9264b0a3afe26968c5d29ea183ca532adbf7bfaf2b07fd02ecc8",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "silvally_psychic",
+      "color": "shiny",
+      "pokemonId": 773,
+      "status": "available",
+      "file": "references/gen7/silvally_psychic/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/773.png",
+      "sha256": "a95138cbd40889f3d554a3ed4be909b650d659df0ca066b71cfbf9ddd10302ab",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "silvally_ice",
+      "color": "normal",
+      "pokemonId": 773,
+      "status": "available",
+      "file": "references/gen7/silvally_ice/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/773.png",
+      "sha256": "97cac4c08cdc9264b0a3afe26968c5d29ea183ca532adbf7bfaf2b07fd02ecc8",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "silvally_ice",
+      "color": "shiny",
+      "pokemonId": 773,
+      "status": "available",
+      "file": "references/gen7/silvally_ice/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/773.png",
+      "sha256": "a95138cbd40889f3d554a3ed4be909b650d659df0ca066b71cfbf9ddd10302ab",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "silvally_dragon",
+      "color": "normal",
+      "pokemonId": 773,
+      "status": "available",
+      "file": "references/gen7/silvally_dragon/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/773.png",
+      "sha256": "97cac4c08cdc9264b0a3afe26968c5d29ea183ca532adbf7bfaf2b07fd02ecc8",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "silvally_dragon",
+      "color": "shiny",
+      "pokemonId": 773,
+      "status": "available",
+      "file": "references/gen7/silvally_dragon/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/773.png",
+      "sha256": "a95138cbd40889f3d554a3ed4be909b650d659df0ca066b71cfbf9ddd10302ab",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "silvally_dark",
+      "color": "normal",
+      "pokemonId": 773,
+      "status": "available",
+      "file": "references/gen7/silvally_dark/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/773.png",
+      "sha256": "97cac4c08cdc9264b0a3afe26968c5d29ea183ca532adbf7bfaf2b07fd02ecc8",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "silvally_dark",
+      "color": "shiny",
+      "pokemonId": 773,
+      "status": "available",
+      "file": "references/gen7/silvally_dark/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/773.png",
+      "sha256": "a95138cbd40889f3d554a3ed4be909b650d659df0ca066b71cfbf9ddd10302ab",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "silvally_fairy",
+      "color": "normal",
+      "pokemonId": 773,
+      "status": "available",
+      "file": "references/gen7/silvally_fairy/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/773.png",
+      "sha256": "97cac4c08cdc9264b0a3afe26968c5d29ea183ca532adbf7bfaf2b07fd02ecc8",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "silvally_fairy",
+      "color": "shiny",
+      "pokemonId": 773,
+      "status": "available",
+      "file": "references/gen7/silvally_fairy/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/773.png",
+      "sha256": "a95138cbd40889f3d554a3ed4be909b650d659df0ca066b71cfbf9ddd10302ab",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "minior_meteor",
+      "color": "normal",
+      "pokemonId": 774,
+      "status": "available",
+      "file": "references/gen7/minior_meteor/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/774.png",
+      "sha256": "cc651df0697f9d94a86dd2704b00a46c17bf86b5f8770f71303d63a01674620b",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "minior_meteor",
+      "color": "shiny",
+      "pokemonId": 774,
+      "status": "available",
+      "file": "references/gen7/minior_meteor/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/774.png",
+      "sha256": "13b4b7a29fceba3f7f6ae25027cd19121196c4ac21706a8a34e25291f0aa5e28",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "minior_red",
+      "color": "normal",
+      "pokemonId": 10136,
+      "status": "available",
+      "file": "references/gen7/minior_red/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/10136.png",
+      "sha256": "67d2116e94943ca0a97df4423a4b038f1887b0c66b19b67c93cd7f33eccdc0af",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "minior_red",
+      "color": "shiny",
+      "pokemonId": 10136,
+      "status": "available",
+      "file": "references/gen7/minior_red/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/10136.png",
+      "sha256": "54677e16a4298a152b238aa23b83b7a25ecd9055a074db300642f6b048ab1f5c",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "minior_orange",
+      "color": "normal",
+      "pokemonId": 10137,
+      "status": "available",
+      "file": "references/gen7/minior_orange/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/10137.png",
+      "sha256": "9d2cd1048e50c9e22f6dfe0cda4034b876771be8b261e20198b7f8fcf2a89c3c",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "minior_orange",
+      "color": "shiny",
+      "pokemonId": 10137,
+      "status": "available",
+      "file": "references/gen7/minior_orange/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/10137.png",
+      "sha256": "05de4eff4c459a98d019215fc6eb8454485fff3b5274d25a399b702ce7b66ffd",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "minior_yellow",
+      "color": "normal",
+      "pokemonId": 10138,
+      "status": "available",
+      "file": "references/gen7/minior_yellow/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/10138.png",
+      "sha256": "e6dede19cafbc99d3c7c1222d6d966fc142c2a601c92f9470d003b2bdceae864",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "minior_yellow",
+      "color": "shiny",
+      "pokemonId": 10138,
+      "status": "available",
+      "file": "references/gen7/minior_yellow/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/10138.png",
+      "sha256": "cbecf1004318ecc6c40766928f77f8e53528ddf20cd4e27ec4619a7bfed32169",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "minior_green",
+      "color": "normal",
+      "pokemonId": 10139,
+      "status": "available",
+      "file": "references/gen7/minior_green/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/10139.png",
+      "sha256": "e1585617ce661049e78c73ddc1d4b776bda6f339febc1c55e9fa4223e4a6c80d",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "minior_green",
+      "color": "shiny",
+      "pokemonId": 10139,
+      "status": "available",
+      "file": "references/gen7/minior_green/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/10139.png",
+      "sha256": "100b37d688943984fff9a11bb2fe624d4b32faa925fbddfea6fd663aec67cb04",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "minior_blue",
+      "color": "normal",
+      "pokemonId": 10140,
+      "status": "available",
+      "file": "references/gen7/minior_blue/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/10140.png",
+      "sha256": "e53a634e329c6fa4ad3685a69d6192509fc1eacb614a0d9cbb7f05f22f8a28c5",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "minior_blue",
+      "color": "shiny",
+      "pokemonId": 10140,
+      "status": "available",
+      "file": "references/gen7/minior_blue/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/10140.png",
+      "sha256": "250d6e388393ef8368b83e61adef82fce4d6cb62b8b98a65281894dea477a246",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "minior_indigo",
+      "color": "normal",
+      "pokemonId": 10141,
+      "status": "available",
+      "file": "references/gen7/minior_indigo/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/10141.png",
+      "sha256": "ed3f9836eea15e46a9cc31fdf719ec9486f7f63ee7f90866a5be27e7f806a7cf",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "minior_indigo",
+      "color": "shiny",
+      "pokemonId": 10141,
+      "status": "available",
+      "file": "references/gen7/minior_indigo/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/10141.png",
+      "sha256": "7dd926f487d1a4e4befb5a6f9b994ea6d08133953617c88ae80473c8ece010df",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "minior_violet",
+      "color": "normal",
+      "pokemonId": 10142,
+      "status": "available",
+      "file": "references/gen7/minior_violet/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/10142.png",
+      "sha256": "1d474750208dc42ca2c0cb5aba8c6735745d1a55ab510b9646b42bd05c9ca4bd",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "minior_violet",
+      "color": "shiny",
+      "pokemonId": 10142,
+      "status": "available",
+      "file": "references/gen7/minior_violet/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/10142.png",
+      "sha256": "2a6d2393143ac4854dc2492fefd44218c6a6ee23e4bba1376fcd8ec193fbfa2d",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "komala",
+      "color": "normal",
+      "pokemonId": 775,
+      "status": "available",
+      "file": "references/gen7/komala/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/775.png",
+      "sha256": "c9b1eca5eb4c22c12b9190194641c85a26d04b03ad99fd051e21f7849f1c8489",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "komala",
+      "color": "shiny",
+      "pokemonId": 775,
+      "status": "available",
+      "file": "references/gen7/komala/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/775.png",
+      "sha256": "721b2e8be8f74d2ae46cf71676569becd4116b0562c0d4225d74249419fc2828",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "turtonator",
+      "color": "normal",
+      "pokemonId": 776,
+      "status": "available",
+      "file": "references/gen7/turtonator/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/776.png",
+      "sha256": "ffb4cae866a3e70692864fc11936a8d5512fa4a5a685819853409aac81d1e24c",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "turtonator",
+      "color": "shiny",
+      "pokemonId": 776,
+      "status": "available",
+      "file": "references/gen7/turtonator/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/776.png",
+      "sha256": "73b6a6ac981fa7b87b5652c31e3dad646d00215217542f055cec76168eac6bf4",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "togedemaru",
+      "color": "normal",
+      "pokemonId": 777,
+      "status": "available",
+      "file": "references/gen7/togedemaru/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/777.png",
+      "sha256": "a616979dc6748985d1e9fe3663640e5143ffc10769bc380fe25a8b7875340daf",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "togedemaru",
+      "color": "shiny",
+      "pokemonId": 777,
+      "status": "available",
+      "file": "references/gen7/togedemaru/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/777.png",
+      "sha256": "4361c49a6a21e3a5e62cd294fe1bc3bc7574a8a5fcc7230391b55a205ff9a508",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "togedemaru_totem",
+      "color": "normal",
+      "pokemonId": 10154,
+      "status": "available",
+      "file": "references/gen7/togedemaru_totem/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/10154.png",
+      "sha256": "a616979dc6748985d1e9fe3663640e5143ffc10769bc380fe25a8b7875340daf",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "togedemaru_totem",
+      "color": "shiny",
+      "pokemonId": 10154,
+      "status": "available",
+      "file": "references/gen7/togedemaru_totem/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/10154.png",
+      "sha256": "4361c49a6a21e3a5e62cd294fe1bc3bc7574a8a5fcc7230391b55a205ff9a508",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "mimikyu_disguised",
+      "color": "normal",
+      "pokemonId": 778,
+      "status": "available",
+      "file": "references/gen7/mimikyu_disguised/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/778.png",
+      "sha256": "6207835e48f86fdeded3d90932b22562c889375b13e532c6b0a40e270a6a0a6a",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "mimikyu_disguised",
+      "color": "shiny",
+      "pokemonId": 778,
+      "status": "available",
+      "file": "references/gen7/mimikyu_disguised/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/778.png",
+      "sha256": "a956676ab551456a33545c9d11525f722cf4ee4ae1bd0a5e74bdddb62642b476",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "mimikyu_totem_disguised",
+      "color": "normal",
+      "pokemonId": 10144,
+      "status": "available",
+      "file": "references/gen7/mimikyu_totem_disguised/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/10144.png",
+      "sha256": "6207835e48f86fdeded3d90932b22562c889375b13e532c6b0a40e270a6a0a6a",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "mimikyu_totem_disguised",
+      "color": "shiny",
+      "pokemonId": 10144,
+      "status": "available",
+      "file": "references/gen7/mimikyu_totem_disguised/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/10144.png",
+      "sha256": "a956676ab551456a33545c9d11525f722cf4ee4ae1bd0a5e74bdddb62642b476",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "bruxish",
+      "color": "normal",
+      "pokemonId": 779,
+      "status": "available",
+      "file": "references/gen7/bruxish/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/779.png",
+      "sha256": "4c374ae577303114da579b0754cddab09565784aadf7e1285b9b3b154a57d973",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "bruxish",
+      "color": "shiny",
+      "pokemonId": 779,
+      "status": "available",
+      "file": "references/gen7/bruxish/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/779.png",
+      "sha256": "ea73f55bfc38e8eff6a677b9dbc61874ef2befb192b176340db17ea2e41d9aa3",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "drampa",
+      "color": "normal",
+      "pokemonId": 780,
+      "status": "available",
+      "file": "references/gen7/drampa/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/780.png",
+      "sha256": "51aa4712e71660fa945eefdc033effacb6fc39e226eb047483b66073b226ab87",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "drampa",
+      "color": "shiny",
+      "pokemonId": 780,
+      "status": "available",
+      "file": "references/gen7/drampa/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/780.png",
+      "sha256": "37927132cdb9313b2f329336c2902f3f49ad449887cfc8a6799de4225a7941cf",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "dhelmise",
+      "color": "normal",
+      "pokemonId": 781,
+      "status": "available",
+      "file": "references/gen7/dhelmise/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/781.png",
+      "sha256": "b63fcf4e5c4189bfe4623b7681d410a2c3e07f863b7fcbc567f775883035ba7e",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "dhelmise",
+      "color": "shiny",
+      "pokemonId": 781,
+      "status": "available",
+      "file": "references/gen7/dhelmise/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/781.png",
+      "sha256": "2e480ac87e8063227f7ade3daa7e65977b3d6541e955018467e27d01a5edb591",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "jangmo_o",
+      "color": "normal",
+      "pokemonId": 782,
+      "status": "available",
+      "file": "references/gen7/jangmo_o/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/782.png",
+      "sha256": "b05cbcc3636909726adcc548189013014cde861167f5078e90b8dda397f4bef4",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "jangmo_o",
+      "color": "shiny",
+      "pokemonId": 782,
+      "status": "available",
+      "file": "references/gen7/jangmo_o/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/782.png",
+      "sha256": "0d691622bc485587f44a3d708014554ad9051ec8e7a7a9ff1a4f4c563030574d",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "hakamo_o",
+      "color": "normal",
+      "pokemonId": 783,
+      "status": "available",
+      "file": "references/gen7/hakamo_o/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/783.png",
+      "sha256": "0fb021142326c37d147da91b111b75f9f4d643a55ba822b07b59ecb31e50e37b",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "hakamo_o",
+      "color": "shiny",
+      "pokemonId": 783,
+      "status": "available",
+      "file": "references/gen7/hakamo_o/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/783.png",
+      "sha256": "d55971f6b25edee99a2ecb7170dd9c546795c070117301d1a572a6a5dec1b923",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "kommo_o",
+      "color": "normal",
+      "pokemonId": 784,
+      "status": "available",
+      "file": "references/gen7/kommo_o/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/784.png",
+      "sha256": "5946d10cd513ff649109a76fd20bf8a663174c2a92660ebd2fd659a1d9ddc25c",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "kommo_o",
+      "color": "shiny",
+      "pokemonId": 784,
+      "status": "available",
+      "file": "references/gen7/kommo_o/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/784.png",
+      "sha256": "b0930768503fe52e0ffa504e6a32c67354553e052d17cb062d690468a6592e59",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "kommo_o_totem",
+      "color": "normal",
+      "pokemonId": 10146,
+      "status": "available",
+      "file": "references/gen7/kommo_o_totem/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/10146.png",
+      "sha256": "5946d10cd513ff649109a76fd20bf8a663174c2a92660ebd2fd659a1d9ddc25c",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "kommo_o_totem",
+      "color": "shiny",
+      "pokemonId": 10146,
+      "status": "available",
+      "file": "references/gen7/kommo_o_totem/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/10146.png",
+      "sha256": "b0930768503fe52e0ffa504e6a32c67354553e052d17cb062d690468a6592e59",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "tapu_koko",
+      "color": "normal",
+      "pokemonId": 785,
+      "status": "available",
+      "file": "references/gen7/tapu_koko/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/785.png",
+      "sha256": "804976eeab8ab5cbaf550175d8536f74ae5d1ac1f21746030cd096b8962f77db",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "tapu_koko",
+      "color": "shiny",
+      "pokemonId": 785,
+      "status": "available",
+      "file": "references/gen7/tapu_koko/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/785.png",
+      "sha256": "567c5a23fcbdf0c15fb1322d3d32c1a14817b04a549f4952c6fc9dff7f674ac3",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "tapu_lele",
+      "color": "normal",
+      "pokemonId": 786,
+      "status": "available",
+      "file": "references/gen7/tapu_lele/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/786.png",
+      "sha256": "6a6a85b6e81ec08b83a8c9a7a899666805838768e52f9371d2302c6896ae96c6",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "tapu_lele",
+      "color": "shiny",
+      "pokemonId": 786,
+      "status": "available",
+      "file": "references/gen7/tapu_lele/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/786.png",
+      "sha256": "867c0f199fe89666b763965a993e056a62698cd8d80b5cdaf18d581eef827d78",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "tapu_bulu",
+      "color": "normal",
+      "pokemonId": 787,
+      "status": "available",
+      "file": "references/gen7/tapu_bulu/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/787.png",
+      "sha256": "dd31a3a52ce3cc0dc0687dde7176611ced76c70af4c677a46a0b66fb3a9256f2",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "tapu_bulu",
+      "color": "shiny",
+      "pokemonId": 787,
+      "status": "available",
+      "file": "references/gen7/tapu_bulu/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/787.png",
+      "sha256": "9f850cf103387e3ce12576b76e3b57947409179548ed8430a1d5aa032ca8388b",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "tapu_fini",
+      "color": "normal",
+      "pokemonId": 788,
+      "status": "available",
+      "file": "references/gen7/tapu_fini/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/788.png",
+      "sha256": "d1878402d77458d133fc92b914c1220f7a59d78da28827c5c33f95e204d8eb54",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "tapu_fini",
+      "color": "shiny",
+      "pokemonId": 788,
+      "status": "available",
+      "file": "references/gen7/tapu_fini/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/788.png",
+      "sha256": "83a38d884a75f90aa25eab14d6ffd643eb9eb92a601344692f9fab4891831342",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "cosmog",
+      "color": "normal",
+      "pokemonId": 789,
+      "status": "available",
+      "file": "references/gen7/cosmog/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/789.png",
+      "sha256": "b632a746d7f712f0a0a05240b9933b633634e2b1125040f72375ab8c25afb39b",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "cosmog",
+      "color": "shiny",
+      "pokemonId": 789,
+      "status": "available",
+      "file": "references/gen7/cosmog/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/789.png",
+      "sha256": "8b085bdb730fc33d42b026b50970496f1ca5a7d74c232927de77846b430c9851",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "cosmoem",
+      "color": "normal",
+      "pokemonId": 790,
+      "status": "available",
+      "file": "references/gen7/cosmoem/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/790.png",
+      "sha256": "552cf9aaff090f3abfa0afa78a6c44ef3699261dc9381109f6f48eb57cc1446e",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "cosmoem",
+      "color": "shiny",
+      "pokemonId": 790,
+      "status": "available",
+      "file": "references/gen7/cosmoem/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/790.png",
+      "sha256": "f3814cca20ab7a3616c7ee14757c0d5dc3656d344b533981bfc57c555f2fd613",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "solgaleo",
+      "color": "normal",
+      "pokemonId": 791,
+      "status": "available",
+      "file": "references/gen7/solgaleo/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/791.png",
+      "sha256": "e8209db5f493b4345ec5f921f521a497c21b87ed889a7390bd1eaaccb934e312",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "solgaleo",
+      "color": "shiny",
+      "pokemonId": 791,
+      "status": "available",
+      "file": "references/gen7/solgaleo/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/791.png",
+      "sha256": "a97b10cc4b062f744ca07567f9ba9f0720ccb1662986261d2a38e33988994794",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "lunala",
+      "color": "normal",
+      "pokemonId": 792,
+      "status": "available",
+      "file": "references/gen7/lunala/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/792.png",
+      "sha256": "17ab0fa9bbd458fb2f2b400e66bf2f0e45456a5790cff2346307e5b2659d1141",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "lunala",
+      "color": "shiny",
+      "pokemonId": 792,
+      "status": "available",
+      "file": "references/gen7/lunala/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/792.png",
+      "sha256": "a59137ad0119ed2635641b33b2eff3ddce8c31b01319d0c0ceaa83f9d1f1ca5f",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "nihilego",
+      "color": "normal",
+      "pokemonId": 793,
+      "status": "available",
+      "file": "references/gen7/nihilego/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/793.png",
+      "sha256": "15a7b2fd36a981d3f5a41e00fe1612bf03e88faf8413760dd2e0100ed1ea3cdf",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "nihilego",
+      "color": "shiny",
+      "pokemonId": 793,
+      "status": "available",
+      "file": "references/gen7/nihilego/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/793.png",
+      "sha256": "e70637bcea29282be9d32476cd65ada1e6983725914655108a028e6611196346",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "buzzwole",
+      "color": "normal",
+      "pokemonId": 794,
+      "status": "available",
+      "file": "references/gen7/buzzwole/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/794.png",
+      "sha256": "2cf436a75b2ff044cb30256f0452eadba7b2414476064dde8949c3a44be29097",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "buzzwole",
+      "color": "shiny",
+      "pokemonId": 794,
+      "status": "available",
+      "file": "references/gen7/buzzwole/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/794.png",
+      "sha256": "af2828bdfc8b4f1c75ba22a6099bf9be428331a897338377777ebace8ac5d3b1",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "pheromosa",
+      "color": "normal",
+      "pokemonId": 795,
+      "status": "available",
+      "file": "references/gen7/pheromosa/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/795.png",
+      "sha256": "10bd91dd72844a95e9b2b3143a5c08ea333a1c76bcff5d51de6c0d9710c1663e",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "pheromosa",
+      "color": "shiny",
+      "pokemonId": 795,
+      "status": "available",
+      "file": "references/gen7/pheromosa/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/795.png",
+      "sha256": "090f6fddd6819ce0e7eb05d41cdf0bd209777357637f47a102f0ea199e0bb1de",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "xurkitree",
+      "color": "normal",
+      "pokemonId": 796,
+      "status": "available",
+      "file": "references/gen7/xurkitree/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/796.png",
+      "sha256": "d9342125102863c64e81325dfd76b74c47741d5461b28b890e3cf8ee731f20c4",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "xurkitree",
+      "color": "shiny",
+      "pokemonId": 796,
+      "status": "available",
+      "file": "references/gen7/xurkitree/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/796.png",
+      "sha256": "bf6084ecbe288d6bdf90b615bd09e9f7788315065961ea935ba9543b438aec98",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "celesteela",
+      "color": "normal",
+      "pokemonId": 797,
+      "status": "available",
+      "file": "references/gen7/celesteela/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/797.png",
+      "sha256": "052b1c00208a085092bd8bfe2dd4a2f63c3535ad7a66c31dae27cd7832e06b4a",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "celesteela",
+      "color": "shiny",
+      "pokemonId": 797,
+      "status": "available",
+      "file": "references/gen7/celesteela/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/797.png",
+      "sha256": "f10b4792e0adfb62e7eadaa8165cbb4eac6bcac1c72d42fad32983a2767b674c",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "kartana",
+      "color": "normal",
+      "pokemonId": 798,
+      "status": "available",
+      "file": "references/gen7/kartana/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/798.png",
+      "sha256": "2687dcc0168f4159cb88b5939b815c851bb086433da62cb0c39c475583934cd2",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "kartana",
+      "color": "shiny",
+      "pokemonId": 798,
+      "status": "available",
+      "file": "references/gen7/kartana/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/798.png",
+      "sha256": "14f622341d400927e5a89e72d91facaa26558376112d889dedcdcd4ecfc5f2cb",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "guzzlord",
+      "color": "normal",
+      "pokemonId": 799,
+      "status": "available",
+      "file": "references/gen7/guzzlord/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/799.png",
+      "sha256": "50f5aae2667a925cff12bda70fd5f5609e068bd2b3f22686051189786aaf963b",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "guzzlord",
+      "color": "shiny",
+      "pokemonId": 799,
+      "status": "available",
+      "file": "references/gen7/guzzlord/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/799.png",
+      "sha256": "71e3f8ce2a6d59aa34184f860801f3dea1e0baa7a9b54d24ac194fbea42514aa",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "necrozma",
+      "color": "normal",
+      "pokemonId": 800,
+      "status": "available",
+      "file": "references/gen7/necrozma/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/800.png",
+      "sha256": "186a791944e119f3d012b800d4dd2b8d54548bd7d11e7eba3351725792666f64",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "necrozma",
+      "color": "shiny",
+      "pokemonId": 800,
+      "status": "available",
+      "file": "references/gen7/necrozma/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/800.png",
+      "sha256": "b5f9b3eb101093a1303752d81635c6b80aef0cc4436fbfec2bf1e4cfe456490c",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "necrozma_dusk",
+      "color": "normal",
+      "pokemonId": 10155,
+      "status": "available",
+      "file": "references/gen7/necrozma_dusk/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/10155.png",
+      "sha256": "b4c1685b1f145389ab8eb73db3446cb8cbe2336bf1c1800738234b8a9f6d9d82",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "necrozma_dusk",
+      "color": "shiny",
+      "pokemonId": 10155,
+      "status": "available",
+      "file": "references/gen7/necrozma_dusk/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/10155.png",
+      "sha256": "53d3fdb29e28dfa999fca48064ad7110a8c3363e01c51cc9886398f82aa552d7",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "necrozma_dawn",
+      "color": "normal",
+      "pokemonId": 10156,
+      "status": "available",
+      "file": "references/gen7/necrozma_dawn/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/10156.png",
+      "sha256": "d0e605138652e3787787de50c935bc6886c3f9ce360b06998cd8097074e6f28a",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "necrozma_dawn",
+      "color": "shiny",
+      "pokemonId": 10156,
+      "status": "available",
+      "file": "references/gen7/necrozma_dawn/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/10156.png",
+      "sha256": "ec39d3a23d1ca195c19654ff324abc4e197c321d83b2bdd7376a055cfa9b6f50",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "magearna",
+      "color": "normal",
+      "pokemonId": 801,
+      "status": "available",
+      "file": "references/gen7/magearna/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/801.png",
+      "sha256": "aa251d82453c2a0109ed01d041c5d1a76b1e055952b33bc1c619f0c754bf89d3",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "magearna",
+      "color": "shiny",
+      "pokemonId": 801,
+      "status": "available",
+      "file": "references/gen7/magearna/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/801.png",
+      "sha256": "77882acaf2c46125fbe9697e93abf8c5ff9e2944a153b8947ee04f9a4ca6ce4d",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "magearna_original",
+      "color": "normal",
+      "pokemonId": 10147,
+      "status": "available",
+      "file": "references/gen7/magearna_original/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/10147.png",
+      "sha256": "85d2be8ab448dacf2fb89fab0fb66693a8acf8143451ed9e8c2fe06f9f6d98a1",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "magearna_original",
+      "color": "shiny",
+      "pokemonId": 10147,
+      "status": "available",
+      "file": "references/gen7/magearna_original/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/10147.png",
+      "sha256": "2e4d311dbe1b0f5f9e505cc5be92c56319d933f377889d69b0f354bdae1cd5e9",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "marshadow",
+      "color": "normal",
+      "pokemonId": 802,
+      "status": "available",
+      "file": "references/gen7/marshadow/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/802.png",
+      "sha256": "81a77ad861b1ee6f0ae7930b3b96dfc71cf5d845364465285aba50cf3383e89b",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "marshadow",
+      "color": "shiny",
+      "pokemonId": 802,
+      "status": "available",
+      "file": "references/gen7/marshadow/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/802.png",
+      "sha256": "ec65bc21dba5d1b0fdef93d12829eb9917c220fca4c13361fe44a41a93f7753f",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "poipole",
+      "color": "normal",
+      "pokemonId": 803,
+      "status": "available",
+      "file": "references/gen7/poipole/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/803.png",
+      "sha256": "ed13df50fd085bac51b91b19527fb893485fb73322f1c30b66420a5053d9ab0f",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "poipole",
+      "color": "shiny",
+      "pokemonId": 803,
+      "status": "available",
+      "file": "references/gen7/poipole/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/803.png",
+      "sha256": "25dd8c33ad8c44ec6343d9d078182da0f883451b440bec1cab30c2ad35329f92",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "naganadel",
+      "color": "normal",
+      "pokemonId": 804,
+      "status": "available",
+      "file": "references/gen7/naganadel/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/804.png",
+      "sha256": "98c08624e6a1721ec5b93c664294b997fd4271321dbc98a8ef2b4e6e2ebd4595",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "naganadel",
+      "color": "shiny",
+      "pokemonId": 804,
+      "status": "available",
+      "file": "references/gen7/naganadel/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/804.png",
+      "sha256": "0dfa8235c03596b861ec31ea7186dbe10db4d4bba813ff30670491c5912b97b2",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "stakataka",
+      "color": "normal",
+      "pokemonId": 805,
+      "status": "available",
+      "file": "references/gen7/stakataka/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/805.png",
+      "sha256": "48a317000c8f5b687ebbd78a8dccea8456e42a0c4a3992d2730f562d3e8a03f8",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "stakataka",
+      "color": "shiny",
+      "pokemonId": 805,
+      "status": "available",
+      "file": "references/gen7/stakataka/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/805.png",
+      "sha256": "65da4062025b43b05c24dee6467a435fd0fa3a14ae23fdb1b4cba5bfee6304df",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "blacephalon",
+      "color": "normal",
+      "pokemonId": 806,
+      "status": "available",
+      "file": "references/gen7/blacephalon/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/806.png",
+      "sha256": "150fada8048fc033c14458e735a98ae19c58befc8cd30a4acc842c38e2356cc4",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "blacephalon",
+      "color": "shiny",
+      "pokemonId": 806,
+      "status": "available",
+      "file": "references/gen7/blacephalon/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/806.png",
+      "sha256": "11d4da16aaae4ac1e9570b6274c5a9456feb495ea4db5992124990716d1ea31e",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "zeraora",
+      "color": "normal",
+      "pokemonId": 807,
+      "status": "available",
+      "file": "references/gen7/zeraora/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/807.png",
+      "sha256": "e7611583cb39e5402cccc753c2a2ff73232d85f9ce0d5b4bc8f21c6c043a5e97",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "zeraora",
+      "color": "shiny",
+      "pokemonId": 807,
+      "status": "available",
+      "file": "references/gen7/zeraora/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/807.png",
+      "sha256": "f30348a9a3381b06c824182073d1c6ba29e2e30d6e6d3d7e9931554d950c1845",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "meltan",
+      "color": "normal",
+      "pokemonId": 808,
+      "status": "available",
+      "file": "references/gen7/meltan/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/808.png",
+      "sha256": "badd978b48e025d7f29c94800125ea0e38bd500bf6c1809c367eeb4f2105a1cc",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "meltan",
+      "color": "shiny",
+      "pokemonId": 808,
+      "status": "available",
+      "file": "references/gen7/meltan/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/808.png",
+      "sha256": "8e63fd9e5cd0c53b594f205f96301eda2a0e9676635de1064f07ade26e6ec2e6",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "melmetal",
+      "color": "normal",
+      "pokemonId": 809,
+      "status": "available",
+      "file": "references/gen7/melmetal/normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/809.png",
+      "sha256": "fe14c6ec56a61616fb2f59c0c495398f3e8b8596b74d2b5f0f52be0dcb875161",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "appKey": "melmetal",
+      "color": "shiny",
+      "pokemonId": 809,
+      "status": "available",
+      "file": "references/gen7/melmetal/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/shiny/809.png",
+      "sha256": "492cc79dcad941277c68c4e7e41142cf682c77a7eeb9b666cf542efae3582528",
+      "size": [
+        96,
+        96
+      ]
+    }
+  ]
+}

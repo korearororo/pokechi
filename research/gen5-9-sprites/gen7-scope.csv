@@ -1,0 +1,216 @@
+decision,number,species_generation,introduced_generation,source_identifier,pokemon_form_id,app_key,korean_species_name,korean_form_name,evolution_from,evolution_to,selection_rule,color_rule,reason
+include,19,1,7,rattata-alola,10193,rattata_alola,꼬렛,알로라의 모습,,raticate_alola,egg,normal-and-shiny-independent,Persistent visible appearance
+include,20,1,7,raticate-alola,10194,raticate_alola,레트라,알로라의 모습,rattata_alola,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,20,1,7,raticate-totem-alola,10195,raticate_totem_alola,레트라,주인 포켓몬,,,independent-form,normal-and-shiny-independent,Persistent visible appearance
+include,25,1,7,pikachu-original-cap,10196,pikachu_original_cap,피카츄,오리지널캡,,,independent-form,normal-and-shiny-independent,Persistent visible appearance
+include,25,1,7,pikachu-hoenn-cap,10197,pikachu_hoenn_cap,피카츄,호연캡,,,independent-form,normal-and-shiny-independent,Persistent visible appearance
+include,25,1,7,pikachu-sinnoh-cap,10198,pikachu_sinnoh_cap,피카츄,신오캡,,,independent-form,normal-and-shiny-independent,Persistent visible appearance
+include,25,1,7,pikachu-unova-cap,10199,pikachu_unova_cap,피카츄,하나캡,,,independent-form,normal-and-shiny-independent,Persistent visible appearance
+include,25,1,7,pikachu-kalos-cap,10200,pikachu_kalos_cap,피카츄,칼로스캡,,,independent-form,normal-and-shiny-independent,Persistent visible appearance
+include,25,1,7,pikachu-alola-cap,10201,pikachu_alola_cap,피카츄,알로라캡,,,independent-form,normal-and-shiny-independent,Persistent visible appearance
+include,25,1,7,pikachu-partner-cap,10267,pikachu_partner_cap,피카츄,너로정했다캡,,,independent-form,normal-and-shiny-independent,Persistent visible appearance
+exclude,25,1,7,pikachu-starter,10317,,피카츄,,,,,,No separately visible persistent appearance
+include,26,1,7,raichu-alola,10202,raichu_alola,라이츄,알로라의 모습,pikachu,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,27,1,7,sandshrew-alola,10203,sandshrew_alola,모래두지,알로라의 모습,,sandslash_alola,egg,normal-and-shiny-independent,Persistent visible appearance
+include,28,1,7,sandslash-alola,10204,sandslash_alola,고지,알로라의 모습,sandshrew_alola,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,37,1,7,vulpix-alola,10205,vulpix_alola,식스테일,알로라의 모습,,ninetales_alola,egg,normal-and-shiny-independent,Persistent visible appearance
+include,38,1,7,ninetales-alola,10206,ninetales_alola,나인테일,알로라의 모습,vulpix_alola,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,50,1,7,diglett-alola,10207,diglett_alola,디그다,알로라의 모습,,dugtrio_alola,egg,normal-and-shiny-independent,Persistent visible appearance
+include,51,1,7,dugtrio-alola,10208,dugtrio_alola,닥트리오,알로라의 모습,diglett_alola,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,52,1,7,meowth-alola,10209,meowth_alola,나옹,알로라의 모습,,persian_alola,egg,normal-and-shiny-independent,Persistent visible appearance
+include,53,1,7,persian-alola,10210,persian_alola,페르시온,알로라의 모습,meowth_alola,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,74,1,7,geodude-alola,10211,geodude_alola,꼬마돌,알로라의 모습,,graveler_alola,egg,normal-and-shiny-independent,Persistent visible appearance
+include,75,1,7,graveler-alola,10212,graveler_alola,데구리,알로라의 모습,geodude_alola,golem_alola,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,76,1,7,golem-alola,10213,golem_alola,딱구리,알로라의 모습,graveler_alola,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,88,1,7,grimer-alola,10214,grimer_alola,질퍽이,알로라의 모습,,muk_alola,egg,normal-and-shiny-independent,Persistent visible appearance
+include,89,1,7,muk-alola,10215,muk_alola,질뻐기,알로라의 모습,grimer_alola,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,103,1,7,exeggutor-alola,10216,exeggutor_alola,나시,알로라의 모습,exeggcute,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,105,1,7,marowak-alola,10217,marowak_alola,텅구리,알로라의 모습,cubone,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,105,1,7,marowak-totem,10268,marowak_totem,텅구리,알로라의 모습 · 주인 포켓몬,,,independent-form,normal-and-shiny-independent,Persistent visible appearance
+exclude,133,1,7,eevee-starter,10318,,이브이,,,,,,No separately visible persistent appearance
+exclude,414,4,7,mothim-sandy,10269,,나메일,,,,,,No separately visible persistent appearance
+exclude,414,4,7,mothim-trash,10270,,나메일,,,,,,No separately visible persistent appearance
+exclude,658,6,7,greninja-battle-bond,10218,,개굴닌자,,,,,,No separately visible persistent appearance
+exclude,658,6,7,greninja-ash,10219,,개굴닌자,지우개굴닌자,,,,,Temporary battle transformation
+exclude,664,6,7,scatterbug-polar,10271,,분이벌레,,,,,,Inherited Vivillon pattern is not visible before evolution
+exclude,664,6,7,scatterbug-tundra,10272,,분이벌레,,,,,,Inherited Vivillon pattern is not visible before evolution
+exclude,664,6,7,scatterbug-continental,10273,,분이벌레,,,,,,Inherited Vivillon pattern is not visible before evolution
+exclude,664,6,7,scatterbug-garden,10274,,분이벌레,,,,,,Inherited Vivillon pattern is not visible before evolution
+exclude,664,6,7,scatterbug-elegant,10275,,분이벌레,,,,,,Inherited Vivillon pattern is not visible before evolution
+exclude,664,6,7,scatterbug-meadow,10276,,분이벌레,,,,,,Inherited Vivillon pattern is not visible before evolution
+exclude,664,6,7,scatterbug-modern,10277,,분이벌레,,,,,,Inherited Vivillon pattern is not visible before evolution
+exclude,664,6,7,scatterbug-marine,10278,,분이벌레,,,,,,Inherited Vivillon pattern is not visible before evolution
+exclude,664,6,7,scatterbug-archipelago,10279,,분이벌레,,,,,,Inherited Vivillon pattern is not visible before evolution
+exclude,664,6,7,scatterbug-high-plains,10280,,분이벌레,,,,,,Inherited Vivillon pattern is not visible before evolution
+exclude,664,6,7,scatterbug-sandstorm,10281,,분이벌레,,,,,,Inherited Vivillon pattern is not visible before evolution
+exclude,664,6,7,scatterbug-river,10282,,분이벌레,,,,,,Inherited Vivillon pattern is not visible before evolution
+exclude,664,6,7,scatterbug-monsoon,10283,,분이벌레,,,,,,Inherited Vivillon pattern is not visible before evolution
+exclude,664,6,7,scatterbug-savanna,10284,,분이벌레,,,,,,Inherited Vivillon pattern is not visible before evolution
+exclude,664,6,7,scatterbug-sun,10285,,분이벌레,,,,,,Inherited Vivillon pattern is not visible before evolution
+exclude,664,6,7,scatterbug-ocean,10286,,분이벌레,,,,,,Inherited Vivillon pattern is not visible before evolution
+exclude,664,6,7,scatterbug-jungle,10287,,분이벌레,,,,,,Inherited Vivillon pattern is not visible before evolution
+exclude,664,6,7,scatterbug-fancy,10288,,분이벌레,,,,,,Inherited Vivillon pattern is not visible before evolution
+exclude,664,6,7,scatterbug-poke-ball,10289,,분이벌레,,,,,,Inherited Vivillon pattern is not visible before evolution
+exclude,665,6,7,spewpa-polar,10290,,분떠도리,,,,,,Inherited Vivillon pattern is not visible before evolution
+exclude,665,6,7,spewpa-tundra,10291,,분떠도리,,,,,,Inherited Vivillon pattern is not visible before evolution
+exclude,665,6,7,spewpa-continental,10292,,분떠도리,,,,,,Inherited Vivillon pattern is not visible before evolution
+exclude,665,6,7,spewpa-garden,10293,,분떠도리,,,,,,Inherited Vivillon pattern is not visible before evolution
+exclude,665,6,7,spewpa-elegant,10294,,분떠도리,,,,,,Inherited Vivillon pattern is not visible before evolution
+exclude,665,6,7,spewpa-meadow,10295,,분떠도리,,,,,,Inherited Vivillon pattern is not visible before evolution
+exclude,665,6,7,spewpa-modern,10296,,분떠도리,,,,,,Inherited Vivillon pattern is not visible before evolution
+exclude,665,6,7,spewpa-marine,10297,,분떠도리,,,,,,Inherited Vivillon pattern is not visible before evolution
+exclude,665,6,7,spewpa-archipelago,10298,,분떠도리,,,,,,Inherited Vivillon pattern is not visible before evolution
+exclude,665,6,7,spewpa-high-plains,10299,,분떠도리,,,,,,Inherited Vivillon pattern is not visible before evolution
+exclude,665,6,7,spewpa-sandstorm,10300,,분떠도리,,,,,,Inherited Vivillon pattern is not visible before evolution
+exclude,665,6,7,spewpa-river,10301,,분떠도리,,,,,,Inherited Vivillon pattern is not visible before evolution
+exclude,665,6,7,spewpa-monsoon,10302,,분떠도리,,,,,,Inherited Vivillon pattern is not visible before evolution
+exclude,665,6,7,spewpa-savanna,10303,,분떠도리,,,,,,Inherited Vivillon pattern is not visible before evolution
+exclude,665,6,7,spewpa-sun,10304,,분떠도리,,,,,,Inherited Vivillon pattern is not visible before evolution
+exclude,665,6,7,spewpa-ocean,10305,,분떠도리,,,,,,Inherited Vivillon pattern is not visible before evolution
+exclude,665,6,7,spewpa-jungle,10306,,분떠도리,,,,,,Inherited Vivillon pattern is not visible before evolution
+exclude,665,6,7,spewpa-fancy,10307,,분떠도리,,,,,,Inherited Vivillon pattern is not visible before evolution
+exclude,665,6,7,spewpa-poke-ball,10308,,분떠도리,,,,,,Inherited Vivillon pattern is not visible before evolution
+exclude,718,6,7,zygarde-10-power-construct,10220,,지가르데,10%폼,,,,,No separately visible persistent appearance
+exclude,718,6,7,zygarde-50-power-construct,10221,,지가르데,50%폼,,,,,No separately visible persistent appearance
+exclude,718,6,7,zygarde-complete,10222,,지가르데,퍼펙트폼,,,,,Temporary battle transformation
+include,718,6,7,zygarde-10,10340,zygarde_10,지가르데,10%폼,,,independent-form,normal-and-shiny-independent,Persistent visible appearance
+include,722,7,7,rowlet,722,rowlet,나몰빼미,,,dartrix,egg,normal-and-shiny-independent,Persistent visible appearance
+include,723,7,7,dartrix,723,dartrix,빼미스로우,,rowlet,decidueye,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,724,7,7,decidueye,724,decidueye,모크나이퍼,,dartrix,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,725,7,7,litten,725,litten,냐오불,,,torracat,egg,normal-and-shiny-independent,Persistent visible appearance
+include,726,7,7,torracat,726,torracat,냐오히트,,litten,incineroar,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,727,7,7,incineroar,727,incineroar,어흥염,,torracat,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,728,7,7,popplio,728,popplio,누리공,,,brionne,egg,normal-and-shiny-independent,Persistent visible appearance
+include,729,7,7,brionne,729,brionne,키요공,,popplio,primarina,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,730,7,7,primarina,730,primarina,누리레느,,brionne,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,731,7,7,pikipek,731,pikipek,콕코구리,,,trumbeak,egg,normal-and-shiny-independent,Persistent visible appearance
+include,732,7,7,trumbeak,732,trumbeak,크라파,,pikipek,toucannon,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,733,7,7,toucannon,733,toucannon,왕큰부리,,trumbeak,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,734,7,7,yungoos,734,yungoos,영구스,,,gumshoos,egg,normal-and-shiny-independent,Persistent visible appearance
+include,735,7,7,gumshoos,735,gumshoos,형사구스,,yungoos,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,735,7,7,gumshoos-totem,10223,gumshoos_totem,형사구스,주인 포켓몬,,,independent-form,normal-and-shiny-independent,Persistent visible appearance
+include,736,7,7,grubbin,736,grubbin,턱지충이,,,charjabug,egg,normal-and-shiny-independent,Persistent visible appearance
+include,737,7,7,charjabug,737,charjabug,전지충이,,grubbin,vikavolt,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,738,7,7,vikavolt,738,vikavolt,투구뿌논,,charjabug,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,738,7,7,vikavolt-totem,10224,vikavolt_totem,투구뿌논,주인 포켓몬,,,independent-form,normal-and-shiny-independent,Persistent visible appearance
+include,739,7,7,crabrawler,739,crabrawler,오기지게,,,crabominable,egg,normal-and-shiny-independent,Persistent visible appearance
+include,740,7,7,crabominable,740,crabominable,모단단게,,crabrawler,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,741,7,7,oricorio-baile,741,oricorio_baile,춤추새,이글이글스타일,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,741,7,7,oricorio-pom-pom,10225,oricorio_pom_pom,춤추새,파칙파칙스타일,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,741,7,7,oricorio-pau,10226,oricorio_pau,춤추새,훌라훌라스타일,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,741,7,7,oricorio-sensu,10227,oricorio_sensu,춤추새,하늘하늘스타일,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,742,7,7,cutiefly,742,cutiefly,에블리,,,ribombee,egg,normal-and-shiny-independent,Persistent visible appearance
+include,743,7,7,ribombee,743,ribombee,에리본,,cutiefly,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,743,7,7,ribombee-totem,10309,ribombee_totem,에리본,주인 포켓몬,,,independent-form,normal-and-shiny-independent,Persistent visible appearance
+include,744,7,7,rockruff,744,rockruff,암멍이,,,lycanroc_midday|lycanroc_midnight|lycanroc_dusk,egg,normal-and-shiny-independent,Persistent visible appearance
+exclude,744,7,7,rockruff-own-tempo,10310,,암멍이,,,,,,No separately visible persistent appearance
+include,745,7,7,lycanroc-midday,745,lycanroc_midday,루가루암,한낮의 모습,rockruff,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,745,7,7,lycanroc-midnight,10228,lycanroc_midnight,루가루암,한밤중의 모습,rockruff,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,745,7,7,lycanroc-dusk,10311,lycanroc_dusk,루가루암,황혼의 모습,rockruff,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,746,7,7,wishiwashi-solo,746,wishiwashi_solo,약어리,단독의 모습,,,egg,normal-and-shiny-independent,Persistent visible appearance
+exclude,746,7,7,wishiwashi-school,10229,,약어리,군집의 모습,,,,,Temporary battle transformation
+include,747,7,7,mareanie,747,mareanie,시마사리,,,toxapex,egg,normal-and-shiny-independent,Persistent visible appearance
+include,748,7,7,toxapex,748,toxapex,더시마사리,,mareanie,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,749,7,7,mudbray,749,mudbray,머드나기,,,mudsdale,egg,normal-and-shiny-independent,Persistent visible appearance
+include,750,7,7,mudsdale,750,mudsdale,만마드,,mudbray,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,751,7,7,dewpider,751,dewpider,물거미,,,araquanid,egg,normal-and-shiny-independent,Persistent visible appearance
+include,752,7,7,araquanid,752,araquanid,깨비물거미,,dewpider,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,752,7,7,araquanid-totem,10312,araquanid_totem,깨비물거미,주인 포켓몬,,,independent-form,normal-and-shiny-independent,Persistent visible appearance
+include,753,7,7,fomantis,753,fomantis,짜랑랑,,,lurantis,egg,normal-and-shiny-independent,Persistent visible appearance
+include,754,7,7,lurantis,754,lurantis,라란티스,,fomantis,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,754,7,7,lurantis-totem,10230,lurantis_totem,라란티스,주인 포켓몬,,,independent-form,normal-and-shiny-independent,Persistent visible appearance
+include,755,7,7,morelull,755,morelull,자마슈,,,shiinotic,egg,normal-and-shiny-independent,Persistent visible appearance
+include,756,7,7,shiinotic,756,shiinotic,마셰이드,,morelull,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,757,7,7,salandit,757,salandit,야도뇽,,,salazzle,egg,normal-and-shiny-independent,Persistent visible appearance
+include,758,7,7,salazzle,758,salazzle,염뉴트,,salandit,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,758,7,7,salazzle-totem,10231,salazzle_totem,염뉴트,주인 포켓몬,,,independent-form,normal-and-shiny-independent,Persistent visible appearance
+include,759,7,7,stufful,759,stufful,포곰곰,,,bewear,egg,normal-and-shiny-independent,Persistent visible appearance
+include,760,7,7,bewear,760,bewear,이븐곰,,stufful,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,761,7,7,bounsweet,761,bounsweet,달콤아,,,steenee,egg,normal-and-shiny-independent,Persistent visible appearance
+include,762,7,7,steenee,762,steenee,달무리나,,bounsweet,tsareena,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,763,7,7,tsareena,763,tsareena,달코퀸,,steenee,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,764,7,7,comfey,764,comfey,큐아링,,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,765,7,7,oranguru,765,oranguru,하랑우탄,,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,766,7,7,passimian,766,passimian,내던숭이,,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,767,7,7,wimpod,767,wimpod,꼬시레,,,golisopod,egg,normal-and-shiny-independent,Persistent visible appearance
+include,768,7,7,golisopod,768,golisopod,갑주무사,,wimpod,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,769,7,7,sandygast,769,sandygast,모래꿍,,,palossand,egg,normal-and-shiny-independent,Persistent visible appearance
+include,770,7,7,palossand,770,palossand,모래성이당,,sandygast,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,771,7,7,pyukumuku,771,pyukumuku,해무기,,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,772,7,7,type-null,772,type_null,타입:널,,,silvally_normal|silvally_fighting|silvally_flying|silvally_poison|silvally_ground|silvally_rock|silvally_bug|silvally_ghost|silvally_steel|silvally_fire|silvally_water|silvally_grass|silvally_electric|silvally_psychic|silvally_ice|silvally_dragon|silvally_dark|silvally_fairy,egg,normal-and-shiny-independent,Persistent visible appearance
+include,773,7,7,silvally-normal,773,silvally_normal,실버디,타입:노말,type_null,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,773,7,7,silvally-fighting,10232,silvally_fighting,실버디,타입:파이팅,type_null,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,773,7,7,silvally-flying,10233,silvally_flying,실버디,타입:플라잉,type_null,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,773,7,7,silvally-poison,10234,silvally_poison,실버디,타입:포이즌,type_null,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,773,7,7,silvally-ground,10235,silvally_ground,실버디,타입:그라운드,type_null,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,773,7,7,silvally-rock,10236,silvally_rock,실버디,타입:락,type_null,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,773,7,7,silvally-bug,10237,silvally_bug,실버디,타입:버그,type_null,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,773,7,7,silvally-ghost,10238,silvally_ghost,실버디,타입:고스트,type_null,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,773,7,7,silvally-steel,10239,silvally_steel,실버디,타입:스틸,type_null,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,773,7,7,silvally-fire,10240,silvally_fire,실버디,타입:파이어,type_null,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,773,7,7,silvally-water,10241,silvally_water,실버디,타입:워터,type_null,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,773,7,7,silvally-grass,10242,silvally_grass,실버디,타입:그래스,type_null,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,773,7,7,silvally-electric,10243,silvally_electric,실버디,타입:일렉트릭,type_null,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,773,7,7,silvally-psychic,10244,silvally_psychic,실버디,타입:사이킥,type_null,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,773,7,7,silvally-ice,10245,silvally_ice,실버디,타입:아이스,type_null,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,773,7,7,silvally-dragon,10246,silvally_dragon,실버디,타입:드래곤,type_null,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,773,7,7,silvally-dark,10247,silvally_dark,실버디,타입:다크,type_null,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,773,7,7,silvally-fairy,10248,silvally_fairy,실버디,타입:페어리,type_null,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,774,7,7,minior-red-meteor,774,minior_meteor,메테노,유성의 모습,,,egg,normal-and-shiny-independent,Persistent visible appearance
+exclude,774,7,7,minior-orange-meteor,10249,,메테노,유성의 모습,,,,,Meteor colors share one visible shell; keep one display key
+exclude,774,7,7,minior-yellow-meteor,10250,,메테노,유성의 모습,,,,,Meteor colors share one visible shell; keep one display key
+exclude,774,7,7,minior-green-meteor,10251,,메테노,유성의 모습,,,,,Meteor colors share one visible shell; keep one display key
+exclude,774,7,7,minior-blue-meteor,10252,,메테노,유성의 모습,,,,,Meteor colors share one visible shell; keep one display key
+exclude,774,7,7,minior-indigo-meteor,10253,,메테노,유성의 모습,,,,,Meteor colors share one visible shell; keep one display key
+exclude,774,7,7,minior-violet-meteor,10254,,메테노,유성의 모습,,,,,Meteor colors share one visible shell; keep one display key
+include,774,7,7,minior-red,10255,minior_red,메테노,빨간색 코어,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,774,7,7,minior-orange,10256,minior_orange,메테노,주황색 코어,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,774,7,7,minior-yellow,10257,minior_yellow,메테노,노란색 코어,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,774,7,7,minior-green,10258,minior_green,메테노,초록색 코어,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,774,7,7,minior-blue,10259,minior_blue,메테노,옥색 코어,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,774,7,7,minior-indigo,10260,minior_indigo,메테노,파란색 코어,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,774,7,7,minior-violet,10261,minior_violet,메테노,보라색 코어,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,775,7,7,komala,775,komala,자말라,,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,776,7,7,turtonator,776,turtonator,폭거북스,,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,777,7,7,togedemaru,777,togedemaru,토게데마루,,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,777,7,7,togedemaru-totem,10313,togedemaru_totem,토게데마루,주인 포켓몬,,,independent-form,normal-and-shiny-independent,Persistent visible appearance
+include,778,7,7,mimikyu-disguised,778,mimikyu_disguised,따라큐,둔갑한 모습,,,egg,normal-and-shiny-independent,Persistent visible appearance
+exclude,778,7,7,mimikyu-busted,10262,,따라큐,들킨 모습,,,,,Temporary battle transformation
+include,778,7,7,mimikyu-totem-disguised,10263,mimikyu_totem_disguised,따라큐,주인 포켓몬,,,independent-form,normal-and-shiny-independent,Persistent visible appearance
+exclude,778,7,7,mimikyu-totem-busted,10264,,따라큐,,,,,,Temporary battle transformation
+include,779,7,7,bruxish,779,bruxish,치갈기,,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,780,7,7,drampa,780,drampa,할비롱,,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,781,7,7,dhelmise,781,dhelmise,타타륜,,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,782,7,7,jangmo-o,782,jangmo_o,짜랑꼬,,,hakamo_o,egg,normal-and-shiny-independent,Persistent visible appearance
+include,783,7,7,hakamo-o,783,hakamo_o,짜랑고우,,jangmo_o,kommo_o,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,784,7,7,kommo-o,784,kommo_o,짜랑고우거,,hakamo_o,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,784,7,7,kommo-o-totem,10265,kommo_o_totem,짜랑고우거,주인 포켓몬,,,independent-form,normal-and-shiny-independent,Persistent visible appearance
+include,785,7,7,tapu-koko,785,tapu_koko,카푸꼬꼬꼭,,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,786,7,7,tapu-lele,786,tapu_lele,카푸나비나,,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,787,7,7,tapu-bulu,787,tapu_bulu,카푸브루루,,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,788,7,7,tapu-fini,788,tapu_fini,카푸느지느,,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,789,7,7,cosmog,789,cosmog,코스모그,,,cosmoem,egg,normal-and-shiny-independent,Persistent visible appearance
+include,790,7,7,cosmoem,790,cosmoem,코스모움,,cosmog,solgaleo|lunala,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,791,7,7,solgaleo,791,solgaleo,솔가레오,,cosmoem,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,792,7,7,lunala,792,lunala,루나아라,,cosmoem,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,793,7,7,nihilego,793,nihilego,텅비드,,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,794,7,7,buzzwole,794,buzzwole,매시붕,,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,795,7,7,pheromosa,795,pheromosa,페로코체,,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,796,7,7,xurkitree,796,xurkitree,전수목,,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,797,7,7,celesteela,797,celesteela,철화구야,,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,798,7,7,kartana,798,kartana,종이신도,,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,799,7,7,guzzlord,799,guzzlord,악식킹,,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,800,7,7,necrozma,800,necrozma,네크로즈마,,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,800,7,7,necrozma-dusk,10314,necrozma_dusk,네크로즈마,황혼의 갈기,,,independent-form,normal-and-shiny-independent,Persistent visible appearance
+include,800,7,7,necrozma-dawn,10315,necrozma_dawn,네크로즈마,새벽의 날개,,,independent-form,normal-and-shiny-independent,Persistent visible appearance
+exclude,800,7,7,necrozma-ultra,10316,,네크로즈마,울트라네크로즈마,,,,,Temporary battle transformation
+include,801,7,7,magearna,801,magearna,마기아나,,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,801,7,7,magearna-original,10266,magearna_original,마기아나,500년 전의 색,,,independent-form,normal-and-shiny-independent,Persistent visible appearance
+include,802,7,7,marshadow,802,marshadow,마샤도,,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,803,7,7,poipole,803,poipole,베베놈,,,naganadel,egg,normal-and-shiny-independent,Persistent visible appearance
+include,804,7,7,naganadel,804,naganadel,아고용,,poipole,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,805,7,7,stakataka,805,stakataka,차곡차곡,,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,806,7,7,blacephalon,806,blacephalon,두파팡,,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,807,7,7,zeraora,807,zeraora,제라오라,,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,808,7,7,meltan,808,meltan,멜탄,,,melmetal,egg,normal-and-shiny-independent,Persistent visible appearance
+include,809,7,7,melmetal,809,melmetal,멜메탈,,meltan,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance

@@ -1,0 +1,5444 @@
+{
+  "source": {
+    "commit": "53e446556fbe5b63b503da41b38db1ae7a795a5a",
+    "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/tracker.json",
+    "sha256": "60a317fa0fd5bd00d83affa27c2681bb912a05501b46a7411bf65f4b49070e04"
+  },
+  "entries": [
+    {
+      "appKey": "rattata_alola",
+      "number": 19,
+      "color": "normal",
+      "sourcePath": "0019/0001",
+      "sourceFolder": "forms/gen7/rattata_alola/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!319945906600411179>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "rattata_alola",
+      "number": 19,
+      "color": "shiny",
+      "sourcePath": "0019/0001/0001",
+      "sourceFolder": "forms/gen7/rattata_alola/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!576876006636519434>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "raticate_alola",
+      "number": 20,
+      "color": "normal",
+      "sourcePath": "0020/0001",
+      "sourceFolder": "forms/gen7/raticate_alola/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!319945906600411179>",
+        "secondary": [
+          "<@!576876006636519434>"
+        ],
+        "total": 2
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "raticate_alola",
+      "number": 20,
+      "color": "shiny",
+      "sourcePath": "0020/0001/0001",
+      "sourceFolder": "forms/gen7/raticate_alola/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!576876006636519434>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "raticate_totem_alola",
+      "number": 20,
+      "color": "normal",
+      "sourcePath": "0020/0001",
+      "sourceFolder": "forms/gen7/raticate_alola/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!319945906600411179>",
+        "secondary": [
+          "<@!576876006636519434>"
+        ],
+        "total": 2
+      },
+      "totemScaleReview": true
+    },
+    {
+      "appKey": "raticate_totem_alola",
+      "number": 20,
+      "color": "shiny",
+      "sourcePath": "0020/0001/0001",
+      "sourceFolder": "forms/gen7/raticate_alola/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!576876006636519434>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": true
+    },
+    {
+      "appKey": "pikachu_original_cap",
+      "number": 25,
+      "color": "normal",
+      "sourcePath": "0025/0008",
+      "sourceFolder": "forms/gen7/pikachu_original_cap/normal",
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "pikachu_original_cap",
+      "number": 25,
+      "color": "shiny",
+      "sourcePath": "0025/0008/0001",
+      "sourceFolder": "forms/gen7/pikachu_original_cap/shiny",
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "pikachu_hoenn_cap",
+      "number": 25,
+      "color": "normal",
+      "sourcePath": "0025/0009",
+      "sourceFolder": "forms/gen7/pikachu_hoenn_cap/normal",
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "pikachu_hoenn_cap",
+      "number": 25,
+      "color": "shiny",
+      "sourcePath": "0025/0009/0001",
+      "sourceFolder": "forms/gen7/pikachu_hoenn_cap/shiny",
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "pikachu_sinnoh_cap",
+      "number": 25,
+      "color": "normal",
+      "sourcePath": "0025/0010",
+      "sourceFolder": "forms/gen7/pikachu_sinnoh_cap/normal",
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "pikachu_sinnoh_cap",
+      "number": 25,
+      "color": "shiny",
+      "sourcePath": "0025/0010/0001",
+      "sourceFolder": "forms/gen7/pikachu_sinnoh_cap/shiny",
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "pikachu_unova_cap",
+      "number": 25,
+      "color": "normal",
+      "sourcePath": "0025/0011",
+      "sourceFolder": "forms/gen7/pikachu_unova_cap/normal",
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "pikachu_unova_cap",
+      "number": 25,
+      "color": "shiny",
+      "sourcePath": "0025/0011/0001",
+      "sourceFolder": "forms/gen7/pikachu_unova_cap/shiny",
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "pikachu_kalos_cap",
+      "number": 25,
+      "color": "normal",
+      "sourcePath": "0025/0012",
+      "sourceFolder": "forms/gen7/pikachu_kalos_cap/normal",
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "pikachu_kalos_cap",
+      "number": 25,
+      "color": "shiny",
+      "sourcePath": "0025/0012/0001",
+      "sourceFolder": "forms/gen7/pikachu_kalos_cap/shiny",
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "pikachu_alola_cap",
+      "number": 25,
+      "color": "normal",
+      "sourcePath": "0025/0013",
+      "sourceFolder": "forms/gen7/pikachu_alola_cap/normal",
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "pikachu_alola_cap",
+      "number": 25,
+      "color": "shiny",
+      "sourcePath": "0025/0013/0001",
+      "sourceFolder": "forms/gen7/pikachu_alola_cap/shiny",
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "pikachu_partner_cap",
+      "number": 25,
+      "color": "normal",
+      "sourcePath": "0025/0014",
+      "sourceFolder": "forms/gen7/pikachu_partner_cap/normal",
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "pikachu_partner_cap",
+      "number": 25,
+      "color": "shiny",
+      "sourcePath": "0025/0014/0001",
+      "sourceFolder": "forms/gen7/pikachu_partner_cap/shiny",
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "raichu_alola",
+      "number": 26,
+      "color": "normal",
+      "sourcePath": "0026/0001",
+      "sourceFolder": "forms/gen7/raichu_alola/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "raichu_alola",
+      "number": 26,
+      "color": "shiny",
+      "sourcePath": "0026/0001/0001",
+      "sourceFolder": "forms/gen7/raichu_alola/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!576876006636519434>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "sandshrew_alola",
+      "number": 27,
+      "color": "normal",
+      "sourcePath": "0027/0001",
+      "sourceFolder": "forms/gen7/sandshrew_alola/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [
+          "<@!544245909639397378>"
+        ],
+        "total": 2
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "sandshrew_alola",
+      "number": 27,
+      "color": "shiny",
+      "sourcePath": "0027/0001/0001",
+      "sourceFolder": "forms/gen7/sandshrew_alola/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "sandslash_alola",
+      "number": 28,
+      "color": "normal",
+      "sourcePath": "0028/0001",
+      "sourceFolder": "forms/gen7/sandslash_alola/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "sandslash_alola",
+      "number": 28,
+      "color": "shiny",
+      "sourcePath": "0028/0001/0001",
+      "sourceFolder": "forms/gen7/sandslash_alola/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!1327394227922931878>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "vulpix_alola",
+      "number": 37,
+      "color": "normal",
+      "sourcePath": "0037/0001",
+      "sourceFolder": "forms/gen7/vulpix_alola/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!319945906600411179>",
+        "secondary": [
+          "<@!544245909639397378>"
+        ],
+        "total": 2
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "vulpix_alola",
+      "number": 37,
+      "color": "shiny",
+      "sourcePath": "0037/0001/0001",
+      "sourceFolder": "forms/gen7/vulpix_alola/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "ninetales_alola",
+      "number": 38,
+      "color": "normal",
+      "sourcePath": "0038/0001",
+      "sourceFolder": "forms/gen7/ninetales_alola/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!319945906600411179>",
+        "secondary": [
+          "<@!544245909639397378>"
+        ],
+        "total": 2
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "ninetales_alola",
+      "number": 38,
+      "color": "shiny",
+      "sourcePath": "0038/0001/0001",
+      "sourceFolder": "forms/gen7/ninetales_alola/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!117780585635643396>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "diglett_alola",
+      "number": 50,
+      "color": "normal",
+      "sourcePath": "0050/0001",
+      "sourceFolder": "forms/gen7/diglett_alola/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!237286997645983744>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "diglett_alola",
+      "number": 50,
+      "color": "shiny",
+      "sourcePath": "0050/0001/0001",
+      "sourceFolder": "forms/gen7/diglett_alola/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!593113130213572610>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "dugtrio_alola",
+      "number": 51,
+      "color": "normal",
+      "sourcePath": "0051/0001",
+      "sourceFolder": "forms/gen7/dugtrio_alola/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!319945906600411179>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "dugtrio_alola",
+      "number": 51,
+      "color": "shiny",
+      "sourcePath": "0051/0001/0001",
+      "sourceFolder": "forms/gen7/dugtrio_alola/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!576876006636519434>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "meowth_alola",
+      "number": 52,
+      "color": "normal",
+      "sourcePath": "0052/0001",
+      "sourceFolder": "forms/gen7/meowth_alola/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!576876006636519434>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "meowth_alola",
+      "number": 52,
+      "color": "shiny",
+      "sourcePath": "0052/0001/0001",
+      "sourceFolder": "forms/gen7/meowth_alola/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!576876006636519434>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "persian_alola",
+      "number": 53,
+      "color": "normal",
+      "sourcePath": "0053/0001",
+      "sourceFolder": "forms/gen7/persian_alola/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!872983950732165181>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "persian_alola",
+      "number": 53,
+      "color": "shiny",
+      "sourcePath": "0053/0001/0001",
+      "sourceFolder": "forms/gen7/persian_alola/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!576876006636519434>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "geodude_alola",
+      "number": 74,
+      "color": "normal",
+      "sourcePath": "0074/0001",
+      "sourceFolder": "forms/gen7/geodude_alola/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!319945906600411179>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "geodude_alola",
+      "number": 74,
+      "color": "shiny",
+      "sourcePath": "0074/0001/0001",
+      "sourceFolder": "forms/gen7/geodude_alola/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!593113130213572610>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "graveler_alola",
+      "number": 75,
+      "color": "normal",
+      "sourcePath": "0075/0001",
+      "sourceFolder": "forms/gen7/graveler_alola/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!319945906600411179>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "graveler_alola",
+      "number": 75,
+      "color": "shiny",
+      "sourcePath": "0075/0001/0001",
+      "sourceFolder": "forms/gen7/graveler_alola/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!593113130213572610>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "golem_alola",
+      "number": 76,
+      "color": "normal",
+      "sourcePath": "0076/0001",
+      "sourceFolder": "forms/gen7/golem_alola/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!319945906600411179>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "golem_alola",
+      "number": 76,
+      "color": "shiny",
+      "sourcePath": "0076/0001/0001",
+      "sourceFolder": "forms/gen7/golem_alola/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!593113130213572610>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "grimer_alola",
+      "number": 88,
+      "color": "normal",
+      "sourcePath": "0088/0001",
+      "sourceFolder": "forms/gen7/grimer_alola/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!237286997645983744>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "grimer_alola",
+      "number": 88,
+      "color": "shiny",
+      "sourcePath": "0088/0001/0001",
+      "sourceFolder": "forms/gen7/grimer_alola/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!593113130213572610>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "muk_alola",
+      "number": 89,
+      "color": "normal",
+      "sourcePath": "0089/0001",
+      "sourceFolder": "forms/gen7/muk_alola/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!319945906600411179>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "muk_alola",
+      "number": 89,
+      "color": "shiny",
+      "sourcePath": "0089/0001/0001",
+      "sourceFolder": "forms/gen7/muk_alola/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!593113130213572610>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "exeggutor_alola",
+      "number": 103,
+      "color": "normal",
+      "sourcePath": "0103/0001",
+      "sourceFolder": "forms/gen7/exeggutor_alola/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "exeggutor_alola",
+      "number": 103,
+      "color": "shiny",
+      "sourcePath": "0103/0001/0001",
+      "sourceFolder": "forms/gen7/exeggutor_alola/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!576876006636519434>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "marowak_alola",
+      "number": 105,
+      "color": "normal",
+      "sourcePath": "0105/0001",
+      "sourceFolder": "forms/gen7/marowak_alola/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "marowak_alola",
+      "number": 105,
+      "color": "shiny",
+      "sourcePath": "0105/0001/0001",
+      "sourceFolder": "forms/gen7/marowak_alola/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "marowak_totem",
+      "number": 105,
+      "color": "normal",
+      "sourcePath": "0105/0001",
+      "sourceFolder": "forms/gen7/marowak_alola/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": true
+    },
+    {
+      "appKey": "marowak_totem",
+      "number": 105,
+      "color": "shiny",
+      "sourcePath": "0105/0001/0001",
+      "sourceFolder": "forms/gen7/marowak_alola/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": true
+    },
+    {
+      "appKey": "zygarde_10",
+      "number": 718,
+      "color": "normal",
+      "sourcePath": "0718/0001",
+      "sourceFolder": "forms/gen7/zygarde_10/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [
+          "<@!704349360929898516>"
+        ],
+        "total": 2
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "zygarde_10",
+      "number": 718,
+      "color": "shiny",
+      "sourcePath": "0718/0001/0001",
+      "sourceFolder": "forms/gen7/zygarde_10/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!593113130213572610>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "rowlet",
+      "number": 722,
+      "color": "normal",
+      "sourcePath": "0722",
+      "sourceFolder": "pmd/gen7/0722/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!378654902181691392>",
+        "secondary": [
+          "<@!356635814668664832>"
+        ],
+        "total": 2
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "rowlet",
+      "number": 722,
+      "color": "shiny",
+      "sourcePath": "0722/0000/0001",
+      "sourceFolder": "pmd/gen7/0722/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!365627932888268800>",
+        "secondary": [
+          "<@!356635814668664832>"
+        ],
+        "total": 2
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "dartrix",
+      "number": 723,
+      "color": "normal",
+      "sourcePath": "0723",
+      "sourceFolder": "pmd/gen7/0723/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!378654902181691392>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "dartrix",
+      "number": 723,
+      "color": "shiny",
+      "sourcePath": "0723/0000/0001",
+      "sourceFolder": "pmd/gen7/0723/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!365627932888268800>",
+        "secondary": [
+          "<@!544245909639397378>"
+        ],
+        "total": 2
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "decidueye",
+      "number": 724,
+      "color": "normal",
+      "sourcePath": "0724",
+      "sourceFolder": "pmd/gen7/0724/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!378654902181691392>",
+        "secondary": [
+          "<@!117780585635643396>"
+        ],
+        "total": 2
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "decidueye",
+      "number": 724,
+      "color": "shiny",
+      "sourcePath": "0724/0000/0001",
+      "sourceFolder": "pmd/gen7/0724/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!215638650434617345>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "litten",
+      "number": 725,
+      "color": "normal",
+      "sourcePath": "0725",
+      "sourceFolder": "pmd/gen7/0725/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "litten",
+      "number": 725,
+      "color": "shiny",
+      "sourcePath": "0725/0000/0001",
+      "sourceFolder": "pmd/gen7/0725/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!237286997645983744>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "torracat",
+      "number": 726,
+      "color": "normal",
+      "sourcePath": "0726",
+      "sourceFolder": "pmd/gen7/0726/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!215638650434617345>",
+        "secondary": [
+          "<@!544245909639397378>",
+          "<@!412938965713158144>"
+        ],
+        "total": 3
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "torracat",
+      "number": 726,
+      "color": "shiny",
+      "sourcePath": "0726/0000/0001",
+      "sourceFolder": "pmd/gen7/0726/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!350050109741858829>",
+        "secondary": [
+          "<@!412938965713158144>"
+        ],
+        "total": 2
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "incineroar",
+      "number": 727,
+      "color": "normal",
+      "sourcePath": "0727",
+      "sourceFolder": "pmd/gen7/0727/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!783493257506062387>",
+        "secondary": [
+          "<@!350050109741858829>",
+          "<@!1113856747564695633>"
+        ],
+        "total": 3
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "incineroar",
+      "number": 727,
+      "color": "shiny",
+      "sourcePath": "0727/0000/0001",
+      "sourceFolder": "pmd/gen7/0727/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!576876006636519434>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "popplio",
+      "number": 728,
+      "color": "normal",
+      "sourcePath": "0728",
+      "sourceFolder": "pmd/gen7/0728/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!215638650434617345>",
+        "secondary": [
+          "<@!702275233125630042>"
+        ],
+        "total": 2
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "popplio",
+      "number": 728,
+      "color": "shiny",
+      "sourcePath": "0728/0000/0001",
+      "sourceFolder": "pmd/gen7/0728/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!215638650434617345>",
+        "secondary": [
+          "<@!702275233125630042>"
+        ],
+        "total": 2
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "brionne",
+      "number": 729,
+      "color": "normal",
+      "sourcePath": "0729",
+      "sourceFolder": "pmd/gen7/0729/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!215638650434617345>",
+        "secondary": [
+          "<@!544245909639397378>"
+        ],
+        "total": 2
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "brionne",
+      "number": 729,
+      "color": "shiny",
+      "sourcePath": "0729/0000/0001",
+      "sourceFolder": "pmd/gen7/0729/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!215638650434617345>",
+        "secondary": [
+          "<@!576876006636519434>"
+        ],
+        "total": 2
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "primarina",
+      "number": 730,
+      "color": "normal",
+      "sourcePath": "0730",
+      "sourceFolder": "pmd/gen7/0730/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [
+          "<@!215638650434617345>",
+          "<@!702275233125630042>"
+        ],
+        "total": 3
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "primarina",
+      "number": 730,
+      "color": "shiny",
+      "sourcePath": "0730/0000/0001",
+      "sourceFolder": "pmd/gen7/0730/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!215638650434617345>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "pikipek",
+      "number": 731,
+      "color": "normal",
+      "sourcePath": "0731",
+      "sourceFolder": "pmd/gen7/0731/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!228595807132057600>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "pikipek",
+      "number": 731,
+      "color": "shiny",
+      "sourcePath": "0731/0000/0001",
+      "sourceFolder": "pmd/gen7/0731/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "trumbeak",
+      "number": 732,
+      "color": "normal",
+      "sourcePath": "0732",
+      "sourceFolder": "pmd/gen7/0732/normal",
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "trumbeak",
+      "number": 732,
+      "color": "shiny",
+      "sourcePath": "0732/0000/0001",
+      "sourceFolder": "pmd/gen7/0732/shiny",
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "toucannon",
+      "number": 733,
+      "color": "normal",
+      "sourcePath": "0733",
+      "sourceFolder": "pmd/gen7/0733/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "<@!350050109741858829>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "toucannon",
+      "number": 733,
+      "color": "shiny",
+      "sourcePath": "0733/0000/0001",
+      "sourceFolder": "pmd/gen7/0733/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "<@!350050109741858829>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "yungoos",
+      "number": 734,
+      "color": "normal",
+      "sourcePath": "0734",
+      "sourceFolder": "pmd/gen7/0734/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "yungoos",
+      "number": 734,
+      "color": "shiny",
+      "sourcePath": "0734/0000/0001",
+      "sourceFolder": "pmd/gen7/0734/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "gumshoos",
+      "number": 735,
+      "color": "normal",
+      "sourcePath": "0735",
+      "sourceFolder": "pmd/gen7/0735/normal",
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "gumshoos",
+      "number": 735,
+      "color": "shiny",
+      "sourcePath": "0735/0000/0001",
+      "sourceFolder": "pmd/gen7/0735/shiny",
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "gumshoos_totem",
+      "number": 735,
+      "color": "normal",
+      "sourcePath": "0735",
+      "sourceFolder": "pmd/gen7/0735/normal",
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "totemScaleReview": true
+    },
+    {
+      "appKey": "gumshoos_totem",
+      "number": 735,
+      "color": "shiny",
+      "sourcePath": "0735/0000/0001",
+      "sourceFolder": "pmd/gen7/0735/shiny",
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "totemScaleReview": true
+    },
+    {
+      "appKey": "grubbin",
+      "number": 736,
+      "color": "normal",
+      "sourcePath": "0736",
+      "sourceFolder": "pmd/gen7/0736/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!229131140903075840>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "grubbin",
+      "number": 736,
+      "color": "shiny",
+      "sourcePath": "0736/0000/0001",
+      "sourceFolder": "pmd/gen7/0736/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "charjabug",
+      "number": 737,
+      "color": "normal",
+      "sourcePath": "0737",
+      "sourceFolder": "pmd/gen7/0737/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!229131140903075840>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "charjabug",
+      "number": 737,
+      "color": "shiny",
+      "sourcePath": "0737/0000/0001",
+      "sourceFolder": "pmd/gen7/0737/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "vikavolt",
+      "number": 738,
+      "color": "normal",
+      "sourcePath": "0738",
+      "sourceFolder": "pmd/gen7/0738/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!229131140903075840>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "vikavolt",
+      "number": 738,
+      "color": "shiny",
+      "sourcePath": "0738/0000/0001",
+      "sourceFolder": "pmd/gen7/0738/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!350050109741858829>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "vikavolt_totem",
+      "number": 738,
+      "color": "normal",
+      "sourcePath": "0738",
+      "sourceFolder": "pmd/gen7/0738/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!229131140903075840>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": true
+    },
+    {
+      "appKey": "vikavolt_totem",
+      "number": 738,
+      "color": "shiny",
+      "sourcePath": "0738/0000/0001",
+      "sourceFolder": "pmd/gen7/0738/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!350050109741858829>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": true
+    },
+    {
+      "appKey": "crabrawler",
+      "number": 739,
+      "color": "normal",
+      "sourcePath": "0739",
+      "sourceFolder": "pmd/gen7/0739/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!229131140903075840>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "crabrawler",
+      "number": 739,
+      "color": "shiny",
+      "sourcePath": "0739/0000/0001",
+      "sourceFolder": "pmd/gen7/0739/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!350050109741858829>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "crabominable",
+      "number": 740,
+      "color": "normal",
+      "sourcePath": "0740",
+      "sourceFolder": "pmd/gen7/0740/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!229131140903075840>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "crabominable",
+      "number": 740,
+      "color": "shiny",
+      "sourcePath": "0740/0000/0001",
+      "sourceFolder": "pmd/gen7/0740/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!178935491867967490>",
+        "secondary": [
+          "<@!544245909639397378>"
+        ],
+        "total": 2
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "oricorio_baile",
+      "number": 741,
+      "color": "normal",
+      "sourcePath": "0741",
+      "sourceFolder": "pmd/gen7/0741/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "oricorio_baile",
+      "number": 741,
+      "color": "shiny",
+      "sourcePath": "0741/0000/0001",
+      "sourceFolder": "pmd/gen7/0741/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "oricorio_pom_pom",
+      "number": 741,
+      "color": "normal",
+      "sourcePath": "0741/0001",
+      "sourceFolder": "forms/gen7/oricorio_pom_pom/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "oricorio_pom_pom",
+      "number": 741,
+      "color": "shiny",
+      "sourcePath": "0741/0001/0001",
+      "sourceFolder": "forms/gen7/oricorio_pom_pom/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "oricorio_pau",
+      "number": 741,
+      "color": "normal",
+      "sourcePath": "0741/0002",
+      "sourceFolder": "forms/gen7/oricorio_pau/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "oricorio_pau",
+      "number": 741,
+      "color": "shiny",
+      "sourcePath": "0741/0002/0001",
+      "sourceFolder": "forms/gen7/oricorio_pau/shiny",
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "oricorio_sensu",
+      "number": 741,
+      "color": "normal",
+      "sourcePath": "0741/0003",
+      "sourceFolder": "forms/gen7/oricorio_sensu/normal",
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "oricorio_sensu",
+      "number": 741,
+      "color": "shiny",
+      "sourcePath": "0741/0003/0001",
+      "sourceFolder": "forms/gen7/oricorio_sensu/shiny",
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "cutiefly",
+      "number": 742,
+      "color": "normal",
+      "sourcePath": "0742",
+      "sourceFolder": "pmd/gen7/0742/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [
+          "<@!472136803554557956>",
+          "<@!356635814668664832>"
+        ],
+        "total": 3
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "cutiefly",
+      "number": 742,
+      "color": "shiny",
+      "sourcePath": "0742/0000/0001",
+      "sourceFolder": "pmd/gen7/0742/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!330751862590406656>",
+        "secondary": [
+          "<@!356635814668664832>"
+        ],
+        "total": 2
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "ribombee",
+      "number": 743,
+      "color": "normal",
+      "sourcePath": "0743",
+      "sourceFolder": "pmd/gen7/0743/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "ribombee",
+      "number": 743,
+      "color": "shiny",
+      "sourcePath": "0743/0000/0001",
+      "sourceFolder": "pmd/gen7/0743/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!237286997645983744>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "ribombee_totem",
+      "number": 743,
+      "color": "normal",
+      "sourcePath": "0743",
+      "sourceFolder": "pmd/gen7/0743/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": true
+    },
+    {
+      "appKey": "ribombee_totem",
+      "number": 743,
+      "color": "shiny",
+      "sourcePath": "0743/0000/0001",
+      "sourceFolder": "pmd/gen7/0743/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!237286997645983744>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": true
+    },
+    {
+      "appKey": "rockruff",
+      "number": 744,
+      "color": "normal",
+      "sourcePath": "0744",
+      "sourceFolder": "pmd/gen7/0744/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "rockruff",
+      "number": 744,
+      "color": "shiny",
+      "sourcePath": "0744/0000/0001",
+      "sourceFolder": "pmd/gen7/0744/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "lycanroc_midday",
+      "number": 745,
+      "color": "normal",
+      "sourcePath": "0745",
+      "sourceFolder": "pmd/gen7/0745/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [
+          "<@!356635814668664832>",
+          "<@!702275233125630042>"
+        ],
+        "total": 3
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "lycanroc_midday",
+      "number": 745,
+      "color": "shiny",
+      "sourcePath": "0745/0000/0001",
+      "sourceFolder": "pmd/gen7/0745/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "lycanroc_midnight",
+      "number": 745,
+      "color": "normal",
+      "sourcePath": "0745/0001",
+      "sourceFolder": "forms/gen7/lycanroc_midnight/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "lycanroc_midnight",
+      "number": 745,
+      "color": "shiny",
+      "sourcePath": "0745/0001/0001",
+      "sourceFolder": "forms/gen7/lycanroc_midnight/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!662304890143375391>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "lycanroc_dusk",
+      "number": 745,
+      "color": "normal",
+      "sourcePath": "0745/0002",
+      "sourceFolder": "forms/gen7/lycanroc_dusk/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "lycanroc_dusk",
+      "number": 745,
+      "color": "shiny",
+      "sourcePath": "0745/0002/0001",
+      "sourceFolder": "forms/gen7/lycanroc_dusk/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "wishiwashi_solo",
+      "number": 746,
+      "color": "normal",
+      "sourcePath": "0746",
+      "sourceFolder": "pmd/gen7/0746/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "wishiwashi_solo",
+      "number": 746,
+      "color": "shiny",
+      "sourcePath": "0746/0000/0001",
+      "sourceFolder": "pmd/gen7/0746/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "mareanie",
+      "number": 747,
+      "color": "normal",
+      "sourcePath": "0747",
+      "sourceFolder": "pmd/gen7/0747/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "mareanie",
+      "number": 747,
+      "color": "shiny",
+      "sourcePath": "0747/0000/0001",
+      "sourceFolder": "pmd/gen7/0747/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!576876006636519434>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "toxapex",
+      "number": 748,
+      "color": "normal",
+      "sourcePath": "0748",
+      "sourceFolder": "pmd/gen7/0748/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "toxapex",
+      "number": 748,
+      "color": "shiny",
+      "sourcePath": "0748/0000/0001",
+      "sourceFolder": "pmd/gen7/0748/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "mudbray",
+      "number": 749,
+      "color": "normal",
+      "sourcePath": "0749",
+      "sourceFolder": "pmd/gen7/0749/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!779213287576436746>",
+        "secondary": [
+          "<@!193530896211509248>"
+        ],
+        "total": 2
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "mudbray",
+      "number": 749,
+      "color": "shiny",
+      "sourcePath": "0749/0000/0001",
+      "sourceFolder": "pmd/gen7/0749/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!576876006636519434>",
+        "secondary": [
+          "<@!193530896211509248>"
+        ],
+        "total": 2
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "mudsdale",
+      "number": 750,
+      "color": "normal",
+      "sourcePath": "0750",
+      "sourceFolder": "pmd/gen7/0750/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!193530896211509248>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "mudsdale",
+      "number": 750,
+      "color": "shiny",
+      "sourcePath": "0750/0000/0001",
+      "sourceFolder": "pmd/gen7/0750/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!350778126919401485>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "dewpider",
+      "number": 751,
+      "color": "normal",
+      "sourcePath": "0751",
+      "sourceFolder": "pmd/gen7/0751/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!229131140903075840>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "dewpider",
+      "number": 751,
+      "color": "shiny",
+      "sourcePath": "0751/0000/0001",
+      "sourceFolder": "pmd/gen7/0751/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!153547941401853952>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "araquanid",
+      "number": 752,
+      "color": "normal",
+      "sourcePath": "0752",
+      "sourceFolder": "pmd/gen7/0752/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!229131140903075840>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "araquanid",
+      "number": 752,
+      "color": "shiny",
+      "sourcePath": "0752/0000/0001",
+      "sourceFolder": "pmd/gen7/0752/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!153547941401853952>",
+        "secondary": [
+          "<@!229131140903075840>"
+        ],
+        "total": 2
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "araquanid_totem",
+      "number": 752,
+      "color": "normal",
+      "sourcePath": "0752",
+      "sourceFolder": "pmd/gen7/0752/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!229131140903075840>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": true
+    },
+    {
+      "appKey": "araquanid_totem",
+      "number": 752,
+      "color": "shiny",
+      "sourcePath": "0752/0000/0001",
+      "sourceFolder": "pmd/gen7/0752/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!153547941401853952>",
+        "secondary": [
+          "<@!229131140903075840>"
+        ],
+        "total": 2
+      },
+      "totemScaleReview": true
+    },
+    {
+      "appKey": "fomantis",
+      "number": 753,
+      "color": "normal",
+      "sourcePath": "0753",
+      "sourceFolder": "pmd/gen7/0753/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "fomantis",
+      "number": 753,
+      "color": "shiny",
+      "sourcePath": "0753/0000/0001",
+      "sourceFolder": "pmd/gen7/0753/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "lurantis",
+      "number": 754,
+      "color": "normal",
+      "sourcePath": "0754",
+      "sourceFolder": "pmd/gen7/0754/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "lurantis",
+      "number": 754,
+      "color": "shiny",
+      "sourcePath": "0754/0000/0001",
+      "sourceFolder": "pmd/gen7/0754/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!576876006636519434>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "lurantis_totem",
+      "number": 754,
+      "color": "normal",
+      "sourcePath": "0754",
+      "sourceFolder": "pmd/gen7/0754/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": true
+    },
+    {
+      "appKey": "lurantis_totem",
+      "number": 754,
+      "color": "shiny",
+      "sourcePath": "0754/0000/0001",
+      "sourceFolder": "pmd/gen7/0754/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!576876006636519434>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": true
+    },
+    {
+      "appKey": "morelull",
+      "number": 755,
+      "color": "normal",
+      "sourcePath": "0755",
+      "sourceFolder": "pmd/gen7/0755/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "morelull",
+      "number": 755,
+      "color": "shiny",
+      "sourcePath": "0755/0000/0001",
+      "sourceFolder": "pmd/gen7/0755/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!330751862590406656>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "shiinotic",
+      "number": 756,
+      "color": "normal",
+      "sourcePath": "0756",
+      "sourceFolder": "pmd/gen7/0756/normal",
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "shiinotic",
+      "number": 756,
+      "color": "shiny",
+      "sourcePath": "0756/0000/0001",
+      "sourceFolder": "pmd/gen7/0756/shiny",
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "salandit",
+      "number": 757,
+      "color": "normal",
+      "sourcePath": "0757",
+      "sourceFolder": "pmd/gen7/0757/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [
+          "<@!229131140903075840>"
+        ],
+        "total": 2
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "salandit",
+      "number": 757,
+      "color": "shiny",
+      "sourcePath": "0757/0000/0001",
+      "sourceFolder": "pmd/gen7/0757/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "salazzle",
+      "number": 758,
+      "color": "normal",
+      "sourcePath": "0758",
+      "sourceFolder": "pmd/gen7/0758/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!229131140903075840>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "salazzle",
+      "number": 758,
+      "color": "shiny",
+      "sourcePath": "0758/0000/0001",
+      "sourceFolder": "pmd/gen7/0758/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "salazzle_totem",
+      "number": 758,
+      "color": "normal",
+      "sourcePath": "0758",
+      "sourceFolder": "pmd/gen7/0758/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!229131140903075840>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": true
+    },
+    {
+      "appKey": "salazzle_totem",
+      "number": 758,
+      "color": "shiny",
+      "sourcePath": "0758/0000/0001",
+      "sourceFolder": "pmd/gen7/0758/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": true
+    },
+    {
+      "appKey": "stufful",
+      "number": 759,
+      "color": "normal",
+      "sourcePath": "0759",
+      "sourceFolder": "pmd/gen7/0759/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!702275233125630042>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "stufful",
+      "number": 759,
+      "color": "shiny",
+      "sourcePath": "0759/0000/0001",
+      "sourceFolder": "pmd/gen7/0759/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!576876006636519434>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "bewear",
+      "number": 760,
+      "color": "normal",
+      "sourcePath": "0760",
+      "sourceFolder": "pmd/gen7/0760/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "bewear",
+      "number": 760,
+      "color": "shiny",
+      "sourcePath": "0760/0000/0001",
+      "sourceFolder": "pmd/gen7/0760/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "bounsweet",
+      "number": 761,
+      "color": "normal",
+      "sourcePath": "0761",
+      "sourceFolder": "pmd/gen7/0761/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "bounsweet",
+      "number": 761,
+      "color": "shiny",
+      "sourcePath": "0761/0000/0001",
+      "sourceFolder": "pmd/gen7/0761/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!215638650434617345>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "steenee",
+      "number": 762,
+      "color": "normal",
+      "sourcePath": "0762",
+      "sourceFolder": "pmd/gen7/0762/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!702275233125630042>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "steenee",
+      "number": 762,
+      "color": "shiny",
+      "sourcePath": "0762/0000/0001",
+      "sourceFolder": "pmd/gen7/0762/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!330751862590406656>",
+        "secondary": [
+          "<@!576876006636519434>"
+        ],
+        "total": 2
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "tsareena",
+      "number": 763,
+      "color": "normal",
+      "sourcePath": "0763",
+      "sourceFolder": "pmd/gen7/0763/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "tsareena",
+      "number": 763,
+      "color": "shiny",
+      "sourcePath": "0763/0000/0001",
+      "sourceFolder": "pmd/gen7/0763/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!215638650434617345>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "comfey",
+      "number": 764,
+      "color": "normal",
+      "sourcePath": "0764",
+      "sourceFolder": "pmd/gen7/0764/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "comfey",
+      "number": 764,
+      "color": "shiny",
+      "sourcePath": "0764/0000/0001",
+      "sourceFolder": "pmd/gen7/0764/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "oranguru",
+      "number": 765,
+      "color": "normal",
+      "sourcePath": "0765",
+      "sourceFolder": "pmd/gen7/0765/normal",
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "oranguru",
+      "number": 765,
+      "color": "shiny",
+      "sourcePath": "0765/0000/0001",
+      "sourceFolder": "pmd/gen7/0765/shiny",
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "passimian",
+      "number": 766,
+      "color": "normal",
+      "sourcePath": "0766",
+      "sourceFolder": "pmd/gen7/0766/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "passimian",
+      "number": 766,
+      "color": "shiny",
+      "sourcePath": "0766/0000/0001",
+      "sourceFolder": "pmd/gen7/0766/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "wimpod",
+      "number": 767,
+      "color": "normal",
+      "sourcePath": "0767",
+      "sourceFolder": "pmd/gen7/0767/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!229131140903075840>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "wimpod",
+      "number": 767,
+      "color": "shiny",
+      "sourcePath": "0767/0000/0001",
+      "sourceFolder": "pmd/gen7/0767/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "golisopod",
+      "number": 768,
+      "color": "normal",
+      "sourcePath": "0768",
+      "sourceFolder": "pmd/gen7/0768/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!229131140903075840>",
+        "secondary": [
+          "<@!653416391201783856>"
+        ],
+        "total": 2
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "golisopod",
+      "number": 768,
+      "color": "shiny",
+      "sourcePath": "0768/0000/0001",
+      "sourceFolder": "pmd/gen7/0768/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!350050109741858829>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "sandygast",
+      "number": 769,
+      "color": "normal",
+      "sourcePath": "0769",
+      "sourceFolder": "pmd/gen7/0769/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "sandygast",
+      "number": 769,
+      "color": "shiny",
+      "sourcePath": "0769/0000/0001",
+      "sourceFolder": "pmd/gen7/0769/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "palossand",
+      "number": 770,
+      "color": "normal",
+      "sourcePath": "0770",
+      "sourceFolder": "pmd/gen7/0770/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "palossand",
+      "number": 770,
+      "color": "shiny",
+      "sourcePath": "0770/0000/0001",
+      "sourceFolder": "pmd/gen7/0770/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "pyukumuku",
+      "number": 771,
+      "color": "normal",
+      "sourcePath": "0771",
+      "sourceFolder": "pmd/gen7/0771/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!350050109741858829>",
+        "secondary": [
+          "<@!229131140903075840>"
+        ],
+        "total": 2
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "pyukumuku",
+      "number": 771,
+      "color": "shiny",
+      "sourcePath": "0771/0000/0001",
+      "sourceFolder": "pmd/gen7/0771/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!350050109741858829>",
+        "secondary": [
+          "<@!229131140903075840>"
+        ],
+        "total": 2
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "type_null",
+      "number": 772,
+      "color": "normal",
+      "sourcePath": "0772",
+      "sourceFolder": "pmd/gen7/0772/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "type_null",
+      "number": 772,
+      "color": "shiny",
+      "sourcePath": "0772/0000/0001",
+      "sourceFolder": "pmd/gen7/0772/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "silvally_normal",
+      "number": 773,
+      "color": "normal",
+      "sourcePath": "0773",
+      "sourceFolder": "pmd/gen7/0773/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "silvally_normal",
+      "number": 773,
+      "color": "shiny",
+      "sourcePath": "0773/0000/0001",
+      "sourceFolder": "pmd/gen7/0773/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "silvally_fighting",
+      "number": 773,
+      "color": "normal",
+      "sourcePath": "0773/0001",
+      "sourceFolder": "forms/gen7/silvally_fighting/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [
+          "<@!237286997645983744>"
+        ],
+        "total": 2
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "silvally_fighting",
+      "number": 773,
+      "color": "shiny",
+      "sourcePath": "0773/0001/0001",
+      "sourceFolder": "forms/gen7/silvally_fighting/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "silvally_flying",
+      "number": 773,
+      "color": "normal",
+      "sourcePath": "0773/0002",
+      "sourceFolder": "forms/gen7/silvally_flying/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "silvally_flying",
+      "number": 773,
+      "color": "shiny",
+      "sourcePath": "0773/0002/0001",
+      "sourceFolder": "forms/gen7/silvally_flying/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "silvally_poison",
+      "number": 773,
+      "color": "normal",
+      "sourcePath": "0773/0003",
+      "sourceFolder": "forms/gen7/silvally_poison/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "silvally_poison",
+      "number": 773,
+      "color": "shiny",
+      "sourcePath": "0773/0003/0001",
+      "sourceFolder": "forms/gen7/silvally_poison/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "silvally_ground",
+      "number": 773,
+      "color": "normal",
+      "sourcePath": "0773/0004",
+      "sourceFolder": "forms/gen7/silvally_ground/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "silvally_ground",
+      "number": 773,
+      "color": "shiny",
+      "sourcePath": "0773/0004/0001",
+      "sourceFolder": "forms/gen7/silvally_ground/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "silvally_rock",
+      "number": 773,
+      "color": "normal",
+      "sourcePath": "0773/0005",
+      "sourceFolder": "forms/gen7/silvally_rock/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "silvally_rock",
+      "number": 773,
+      "color": "shiny",
+      "sourcePath": "0773/0005/0001",
+      "sourceFolder": "forms/gen7/silvally_rock/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "silvally_bug",
+      "number": 773,
+      "color": "normal",
+      "sourcePath": "0773/0006",
+      "sourceFolder": "forms/gen7/silvally_bug/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "silvally_bug",
+      "number": 773,
+      "color": "shiny",
+      "sourcePath": "0773/0006/0001",
+      "sourceFolder": "forms/gen7/silvally_bug/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "silvally_ghost",
+      "number": 773,
+      "color": "normal",
+      "sourcePath": "0773/0007",
+      "sourceFolder": "forms/gen7/silvally_ghost/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "silvally_ghost",
+      "number": 773,
+      "color": "shiny",
+      "sourcePath": "0773/0007/0001",
+      "sourceFolder": "forms/gen7/silvally_ghost/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "silvally_steel",
+      "number": 773,
+      "color": "normal",
+      "sourcePath": "0773/0008",
+      "sourceFolder": "forms/gen7/silvally_steel/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "silvally_steel",
+      "number": 773,
+      "color": "shiny",
+      "sourcePath": "0773/0008/0001",
+      "sourceFolder": "forms/gen7/silvally_steel/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "silvally_fire",
+      "number": 773,
+      "color": "normal",
+      "sourcePath": "0773/0009",
+      "sourceFolder": "forms/gen7/silvally_fire/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "silvally_fire",
+      "number": 773,
+      "color": "shiny",
+      "sourcePath": "0773/0009/0001",
+      "sourceFolder": "forms/gen7/silvally_fire/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "silvally_water",
+      "number": 773,
+      "color": "normal",
+      "sourcePath": "0773/0010",
+      "sourceFolder": "forms/gen7/silvally_water/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "silvally_water",
+      "number": 773,
+      "color": "shiny",
+      "sourcePath": "0773/0010/0001",
+      "sourceFolder": "forms/gen7/silvally_water/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "silvally_grass",
+      "number": 773,
+      "color": "normal",
+      "sourcePath": "0773/0011",
+      "sourceFolder": "forms/gen7/silvally_grass/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "silvally_grass",
+      "number": 773,
+      "color": "shiny",
+      "sourcePath": "0773/0011/0001",
+      "sourceFolder": "forms/gen7/silvally_grass/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "silvally_electric",
+      "number": 773,
+      "color": "normal",
+      "sourcePath": "0773/0012",
+      "sourceFolder": "forms/gen7/silvally_electric/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "silvally_electric",
+      "number": 773,
+      "color": "shiny",
+      "sourcePath": "0773/0012/0001",
+      "sourceFolder": "forms/gen7/silvally_electric/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "silvally_psychic",
+      "number": 773,
+      "color": "normal",
+      "sourcePath": "0773/0013",
+      "sourceFolder": "forms/gen7/silvally_psychic/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "silvally_psychic",
+      "number": 773,
+      "color": "shiny",
+      "sourcePath": "0773/0013/0001",
+      "sourceFolder": "forms/gen7/silvally_psychic/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "silvally_ice",
+      "number": 773,
+      "color": "normal",
+      "sourcePath": "0773/0014",
+      "sourceFolder": "forms/gen7/silvally_ice/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "silvally_ice",
+      "number": 773,
+      "color": "shiny",
+      "sourcePath": "0773/0014/0001",
+      "sourceFolder": "forms/gen7/silvally_ice/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "silvally_dragon",
+      "number": 773,
+      "color": "normal",
+      "sourcePath": "0773/0015",
+      "sourceFolder": "forms/gen7/silvally_dragon/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "silvally_dragon",
+      "number": 773,
+      "color": "shiny",
+      "sourcePath": "0773/0015/0001",
+      "sourceFolder": "forms/gen7/silvally_dragon/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "silvally_dark",
+      "number": 773,
+      "color": "normal",
+      "sourcePath": "0773/0016",
+      "sourceFolder": "forms/gen7/silvally_dark/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "silvally_dark",
+      "number": 773,
+      "color": "shiny",
+      "sourcePath": "0773/0016/0001",
+      "sourceFolder": "forms/gen7/silvally_dark/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "silvally_fairy",
+      "number": 773,
+      "color": "normal",
+      "sourcePath": "0773/0017",
+      "sourceFolder": "forms/gen7/silvally_fairy/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "silvally_fairy",
+      "number": 773,
+      "color": "shiny",
+      "sourcePath": "0773/0017/0001",
+      "sourceFolder": "forms/gen7/silvally_fairy/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "minior_meteor",
+      "number": 774,
+      "color": "normal",
+      "sourcePath": "0774",
+      "sourceFolder": "pmd/gen7/0774/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "minior_meteor",
+      "number": 774,
+      "color": "shiny",
+      "sourcePath": "0774/0000/0001",
+      "sourceFolder": "pmd/gen7/0774/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "minior_red",
+      "number": 774,
+      "color": "normal",
+      "sourcePath": "0774/0001",
+      "sourceFolder": "forms/gen7/minior_red/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!237286997645983744>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "minior_red",
+      "number": 774,
+      "color": "shiny",
+      "sourcePath": "0774/0001/0001",
+      "sourceFolder": "forms/gen7/minior_red/shiny",
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "minior_orange",
+      "number": 774,
+      "color": "normal",
+      "sourcePath": "0774/0002",
+      "sourceFolder": "forms/gen7/minior_orange/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!237286997645983744>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "minior_orange",
+      "number": 774,
+      "color": "shiny",
+      "sourcePath": "0774/0002/0001",
+      "sourceFolder": "forms/gen7/minior_orange/shiny",
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "minior_yellow",
+      "number": 774,
+      "color": "normal",
+      "sourcePath": "0774/0003",
+      "sourceFolder": "forms/gen7/minior_yellow/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!237286997645983744>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "minior_yellow",
+      "number": 774,
+      "color": "shiny",
+      "sourcePath": "0774/0003/0001",
+      "sourceFolder": "forms/gen7/minior_yellow/shiny",
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "minior_green",
+      "number": 774,
+      "color": "normal",
+      "sourcePath": "0774/0004",
+      "sourceFolder": "forms/gen7/minior_green/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!237286997645983744>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "minior_green",
+      "number": 774,
+      "color": "shiny",
+      "sourcePath": "0774/0004/0001",
+      "sourceFolder": "forms/gen7/minior_green/shiny",
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "minior_blue",
+      "number": 774,
+      "color": "normal",
+      "sourcePath": "0774/0005",
+      "sourceFolder": "forms/gen7/minior_blue/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!237286997645983744>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "minior_blue",
+      "number": 774,
+      "color": "shiny",
+      "sourcePath": "0774/0005/0001",
+      "sourceFolder": "forms/gen7/minior_blue/shiny",
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "minior_indigo",
+      "number": 774,
+      "color": "normal",
+      "sourcePath": "0774/0006",
+      "sourceFolder": "forms/gen7/minior_indigo/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!237286997645983744>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "minior_indigo",
+      "number": 774,
+      "color": "shiny",
+      "sourcePath": "0774/0006/0001",
+      "sourceFolder": "forms/gen7/minior_indigo/shiny",
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "minior_violet",
+      "number": 774,
+      "color": "normal",
+      "sourcePath": "0774/0007",
+      "sourceFolder": "forms/gen7/minior_violet/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!237286997645983744>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "minior_violet",
+      "number": 774,
+      "color": "shiny",
+      "sourcePath": "0774/0007/0001",
+      "sourceFolder": "forms/gen7/minior_violet/shiny",
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "komala",
+      "number": 775,
+      "color": "normal",
+      "sourcePath": "0775",
+      "sourceFolder": "pmd/gen7/0775/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "komala",
+      "number": 775,
+      "color": "shiny",
+      "sourcePath": "0775/0000/0001",
+      "sourceFolder": "pmd/gen7/0775/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "turtonator",
+      "number": 776,
+      "color": "normal",
+      "sourcePath": "0776",
+      "sourceFolder": "pmd/gen7/0776/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "turtonator",
+      "number": 776,
+      "color": "shiny",
+      "sourcePath": "0776/0000/0001",
+      "sourceFolder": "pmd/gen7/0776/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "togedemaru",
+      "number": 777,
+      "color": "normal",
+      "sourcePath": "0777",
+      "sourceFolder": "pmd/gen7/0777/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "togedemaru",
+      "number": 777,
+      "color": "shiny",
+      "sourcePath": "0777/0000/0001",
+      "sourceFolder": "pmd/gen7/0777/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "togedemaru_totem",
+      "number": 777,
+      "color": "normal",
+      "sourcePath": "0777",
+      "sourceFolder": "pmd/gen7/0777/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": true
+    },
+    {
+      "appKey": "togedemaru_totem",
+      "number": 777,
+      "color": "shiny",
+      "sourcePath": "0777/0000/0001",
+      "sourceFolder": "pmd/gen7/0777/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": true
+    },
+    {
+      "appKey": "mimikyu_disguised",
+      "number": 778,
+      "color": "normal",
+      "sourcePath": "0778",
+      "sourceFolder": "pmd/gen7/0778/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "mimikyu_disguised",
+      "number": 778,
+      "color": "shiny",
+      "sourcePath": "0778/0000/0001",
+      "sourceFolder": "pmd/gen7/0778/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!576876006636519434>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "mimikyu_totem_disguised",
+      "number": 778,
+      "color": "normal",
+      "sourcePath": "0778",
+      "sourceFolder": "pmd/gen7/0778/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": true
+    },
+    {
+      "appKey": "mimikyu_totem_disguised",
+      "number": 778,
+      "color": "shiny",
+      "sourcePath": "0778/0000/0001",
+      "sourceFolder": "pmd/gen7/0778/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!576876006636519434>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": true
+    },
+    {
+      "appKey": "bruxish",
+      "number": 779,
+      "color": "normal",
+      "sourcePath": "0779",
+      "sourceFolder": "pmd/gen7/0779/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "bruxish",
+      "number": 779,
+      "color": "shiny",
+      "sourcePath": "0779/0000/0001",
+      "sourceFolder": "pmd/gen7/0779/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "drampa",
+      "number": 780,
+      "color": "normal",
+      "sourcePath": "0780",
+      "sourceFolder": "pmd/gen7/0780/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "drampa",
+      "number": 780,
+      "color": "shiny",
+      "sourcePath": "0780/0000/0001",
+      "sourceFolder": "pmd/gen7/0780/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "dhelmise",
+      "number": 781,
+      "color": "normal",
+      "sourcePath": "0781",
+      "sourceFolder": "pmd/gen7/0781/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "dhelmise",
+      "number": 781,
+      "color": "shiny",
+      "sourcePath": "0781/0000/0001",
+      "sourceFolder": "pmd/gen7/0781/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!479305531522154507>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "jangmo_o",
+      "number": 782,
+      "color": "normal",
+      "sourcePath": "0782",
+      "sourceFolder": "pmd/gen7/0782/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!229131140903075840>",
+        "secondary": [
+          "<@!276369635304275968>"
+        ],
+        "total": 2
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "jangmo_o",
+      "number": 782,
+      "color": "shiny",
+      "sourcePath": "0782/0000/0001",
+      "sourceFolder": "pmd/gen7/0782/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "hakamo_o",
+      "number": 783,
+      "color": "normal",
+      "sourcePath": "0783",
+      "sourceFolder": "pmd/gen7/0783/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "hakamo_o",
+      "number": 783,
+      "color": "shiny",
+      "sourcePath": "0783/0000/0001",
+      "sourceFolder": "pmd/gen7/0783/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "kommo_o",
+      "number": 784,
+      "color": "normal",
+      "sourcePath": "0784",
+      "sourceFolder": "pmd/gen7/0784/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "kommo_o",
+      "number": 784,
+      "color": "shiny",
+      "sourcePath": "0784/0000/0001",
+      "sourceFolder": "pmd/gen7/0784/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "kommo_o_totem",
+      "number": 784,
+      "color": "normal",
+      "sourcePath": "0784",
+      "sourceFolder": "pmd/gen7/0784/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": true
+    },
+    {
+      "appKey": "kommo_o_totem",
+      "number": 784,
+      "color": "shiny",
+      "sourcePath": "0784/0000/0001",
+      "sourceFolder": "pmd/gen7/0784/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": true
+    },
+    {
+      "appKey": "tapu_koko",
+      "number": 785,
+      "color": "normal",
+      "sourcePath": "0785",
+      "sourceFolder": "pmd/gen7/0785/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "tapu_koko",
+      "number": 785,
+      "color": "shiny",
+      "sourcePath": "0785/0000/0001",
+      "sourceFolder": "pmd/gen7/0785/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!576876006636519434>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "tapu_lele",
+      "number": 786,
+      "color": "normal",
+      "sourcePath": "0786",
+      "sourceFolder": "pmd/gen7/0786/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "tapu_lele",
+      "number": 786,
+      "color": "shiny",
+      "sourcePath": "0786/0000/0001",
+      "sourceFolder": "pmd/gen7/0786/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!330751862590406656>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "tapu_bulu",
+      "number": 787,
+      "color": "normal",
+      "sourcePath": "0787",
+      "sourceFolder": "pmd/gen7/0787/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!702275233125630042>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "tapu_bulu",
+      "number": 787,
+      "color": "shiny",
+      "sourcePath": "0787/0000/0001",
+      "sourceFolder": "pmd/gen7/0787/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!576876006636519434>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "tapu_fini",
+      "number": 788,
+      "color": "normal",
+      "sourcePath": "0788",
+      "sourceFolder": "pmd/gen7/0788/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!702275233125630042>",
+        "secondary": [
+          "<@!544245909639397378>"
+        ],
+        "total": 2
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "tapu_fini",
+      "number": 788,
+      "color": "shiny",
+      "sourcePath": "0788/0000/0001",
+      "sourceFolder": "pmd/gen7/0788/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [
+          "<@!576876006636519434>"
+        ],
+        "total": 2
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "cosmog",
+      "number": 789,
+      "color": "normal",
+      "sourcePath": "0789",
+      "sourceFolder": "pmd/gen7/0789/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!237286997645983744>",
+        "secondary": [
+          "YARI"
+        ],
+        "total": 2
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "cosmog",
+      "number": 789,
+      "color": "shiny",
+      "sourcePath": "0789/0000/0001",
+      "sourceFolder": "pmd/gen7/0789/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!237286997645983744>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "cosmoem",
+      "number": 790,
+      "color": "normal",
+      "sourcePath": "0790",
+      "sourceFolder": "pmd/gen7/0790/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "cosmoem",
+      "number": 790,
+      "color": "shiny",
+      "sourcePath": "0790/0000/0001",
+      "sourceFolder": "pmd/gen7/0790/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!215638650434617345>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "solgaleo",
+      "number": 791,
+      "color": "normal",
+      "sourcePath": "0791",
+      "sourceFolder": "pmd/gen7/0791/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "NATANIEL_SAMA",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "solgaleo",
+      "number": 791,
+      "color": "shiny",
+      "sourcePath": "0791/0000/0001",
+      "sourceFolder": "pmd/gen7/0791/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!330751862590406656>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "lunala",
+      "number": 792,
+      "color": "normal",
+      "sourcePath": "0792",
+      "sourceFolder": "pmd/gen7/0792/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "lunala",
+      "number": 792,
+      "color": "shiny",
+      "sourcePath": "0792/0000/0001",
+      "sourceFolder": "pmd/gen7/0792/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "nihilego",
+      "number": 793,
+      "color": "normal",
+      "sourcePath": "0793",
+      "sourceFolder": "pmd/gen7/0793/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "nihilego",
+      "number": 793,
+      "color": "shiny",
+      "sourcePath": "0793/0000/0001",
+      "sourceFolder": "pmd/gen7/0793/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "buzzwole",
+      "number": 794,
+      "color": "normal",
+      "sourcePath": "0794",
+      "sourceFolder": "pmd/gen7/0794/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [
+          "<@!229131140903075840>"
+        ],
+        "total": 2
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "buzzwole",
+      "number": 794,
+      "color": "shiny",
+      "sourcePath": "0794/0000/0001",
+      "sourceFolder": "pmd/gen7/0794/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "pheromosa",
+      "number": 795,
+      "color": "normal",
+      "sourcePath": "0795",
+      "sourceFolder": "pmd/gen7/0795/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [
+          "<@!356635814668664832>"
+        ],
+        "total": 2
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "pheromosa",
+      "number": 795,
+      "color": "shiny",
+      "sourcePath": "0795/0000/0001",
+      "sourceFolder": "pmd/gen7/0795/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!593113130213572610>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "xurkitree",
+      "number": 796,
+      "color": "normal",
+      "sourcePath": "0796",
+      "sourceFolder": "pmd/gen7/0796/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "xurkitree",
+      "number": 796,
+      "color": "shiny",
+      "sourcePath": "0796/0000/0001",
+      "sourceFolder": "pmd/gen7/0796/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "celesteela",
+      "number": 797,
+      "color": "normal",
+      "sourcePath": "0797",
+      "sourceFolder": "pmd/gen7/0797/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "celesteela",
+      "number": 797,
+      "color": "shiny",
+      "sourcePath": "0797/0000/0001",
+      "sourceFolder": "pmd/gen7/0797/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "kartana",
+      "number": 798,
+      "color": "normal",
+      "sourcePath": "0798",
+      "sourceFolder": "pmd/gen7/0798/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [
+          "<@!229131140903075840>"
+        ],
+        "total": 2
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "kartana",
+      "number": 798,
+      "color": "shiny",
+      "sourcePath": "0798/0000/0001",
+      "sourceFolder": "pmd/gen7/0798/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "guzzlord",
+      "number": 799,
+      "color": "normal",
+      "sourcePath": "0799",
+      "sourceFolder": "pmd/gen7/0799/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "guzzlord",
+      "number": 799,
+      "color": "shiny",
+      "sourcePath": "0799/0000/0001",
+      "sourceFolder": "pmd/gen7/0799/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "necrozma",
+      "number": 800,
+      "color": "normal",
+      "sourcePath": "0800",
+      "sourceFolder": "pmd/gen7/0800/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "JHONY_REX",
+        "secondary": [
+          "<@!276369635304275968>",
+          "<@!157796074457661440>"
+        ],
+        "total": 3
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "necrozma",
+      "number": 800,
+      "color": "shiny",
+      "sourcePath": "0800/0000/0001",
+      "sourceFolder": "pmd/gen7/0800/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [
+          "<@!157796074457661440>"
+        ],
+        "total": 2
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "necrozma_dusk",
+      "number": 800,
+      "color": "normal",
+      "sourcePath": "0800/0001",
+      "sourceFolder": "forms/gen7/necrozma_dusk/normal",
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "necrozma_dusk",
+      "number": 800,
+      "color": "shiny",
+      "sourcePath": "0800/0001/0001",
+      "sourceFolder": "forms/gen7/necrozma_dusk/shiny",
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "necrozma_dawn",
+      "number": 800,
+      "color": "normal",
+      "sourcePath": "0800/0002",
+      "sourceFolder": "forms/gen7/necrozma_dawn/normal",
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "necrozma_dawn",
+      "number": 800,
+      "color": "shiny",
+      "sourcePath": "0800/0002/0001",
+      "sourceFolder": "forms/gen7/necrozma_dawn/shiny",
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "magearna",
+      "number": 801,
+      "color": "normal",
+      "sourcePath": "0801",
+      "sourceFolder": "pmd/gen7/0801/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "magearna",
+      "number": 801,
+      "color": "shiny",
+      "sourcePath": "0801/0000/0001",
+      "sourceFolder": "pmd/gen7/0801/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!330751862590406656>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "magearna_original",
+      "number": 801,
+      "color": "normal",
+      "sourcePath": "0801/0001",
+      "sourceFolder": "forms/gen7/magearna_original/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!576876006636519434>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "magearna_original",
+      "number": 801,
+      "color": "shiny",
+      "sourcePath": "0801/0001/0001",
+      "sourceFolder": "forms/gen7/magearna_original/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!576876006636519434>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "marshadow",
+      "number": 802,
+      "color": "normal",
+      "sourcePath": "0802",
+      "sourceFolder": "pmd/gen7/0802/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!375676609283358722>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "marshadow",
+      "number": 802,
+      "color": "shiny",
+      "sourcePath": "0802/0000/0001",
+      "sourceFolder": "pmd/gen7/0802/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!330751862590406656>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "poipole",
+      "number": 803,
+      "color": "normal",
+      "sourcePath": "0803",
+      "sourceFolder": "pmd/gen7/0803/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!237286997645983744>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "poipole",
+      "number": 803,
+      "color": "shiny",
+      "sourcePath": "0803/0000/0001",
+      "sourceFolder": "pmd/gen7/0803/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!237286997645983744>",
+        "secondary": [
+          "<@!350050109741858829>"
+        ],
+        "total": 2
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "naganadel",
+      "number": 804,
+      "color": "normal",
+      "sourcePath": "0804",
+      "sourceFolder": "pmd/gen7/0804/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "naganadel",
+      "number": 804,
+      "color": "shiny",
+      "sourcePath": "0804/0000/0001",
+      "sourceFolder": "pmd/gen7/0804/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "stakataka",
+      "number": 805,
+      "color": "normal",
+      "sourcePath": "0805",
+      "sourceFolder": "pmd/gen7/0805/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "stakataka",
+      "number": 805,
+      "color": "shiny",
+      "sourcePath": "0805/0000/0001",
+      "sourceFolder": "pmd/gen7/0805/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "blacephalon",
+      "number": 806,
+      "color": "normal",
+      "sourcePath": "0806",
+      "sourceFolder": "pmd/gen7/0806/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "blacephalon",
+      "number": 806,
+      "color": "shiny",
+      "sourcePath": "0806/0000/0001",
+      "sourceFolder": "pmd/gen7/0806/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "zeraora",
+      "number": 807,
+      "color": "normal",
+      "sourcePath": "0807",
+      "sourceFolder": "pmd/gen7/0807/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [
+          "<@!330751862590406656>"
+        ],
+        "total": 2
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "zeraora",
+      "number": 807,
+      "color": "shiny",
+      "sourcePath": "0807/0000/0001",
+      "sourceFolder": "pmd/gen7/0807/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [
+          "<@!330751862590406656>"
+        ],
+        "total": 2
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "meltan",
+      "number": 808,
+      "color": "normal",
+      "sourcePath": "0808",
+      "sourceFolder": "pmd/gen7/0808/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!228595807132057600>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "meltan",
+      "number": 808,
+      "color": "shiny",
+      "sourcePath": "0808/0000/0001",
+      "sourceFolder": "pmd/gen7/0808/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!228595807132057600>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "melmetal",
+      "number": 809,
+      "color": "normal",
+      "sourcePath": "0809",
+      "sourceFolder": "pmd/gen7/0809/normal",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "JHONY_REX",
+        "secondary": [
+          "<@!272761782269902848>",
+          "<@!229131140903075840>"
+        ],
+        "total": 3
+      },
+      "totemScaleReview": false
+    },
+    {
+      "appKey": "melmetal",
+      "number": 809,
+      "color": "shiny",
+      "sourcePath": "0809/0000/0001",
+      "sourceFolder": "pmd/gen7/0809/shiny",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "totemScaleReview": false
+    }
+  ]
+}

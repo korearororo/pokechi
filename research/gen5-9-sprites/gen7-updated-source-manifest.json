@@ -1,0 +1,295 @@
+{
+  "sourceCommit": "392fc81d5190ceca40c08ef4c754f226458b5f59",
+  "trackerUrl": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/392fc81d5190ceca40c08ef4c754f226458b5f59/tracker.json",
+  "trackerSha256": "d7ee1efef4911ee22247b6d47bec23e9ccf922ddb054dca4c225479430ab7570",
+  "files": [
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/392fc81d5190ceca40c08ef4c754f226458b5f59/sprite/0741/0002/0001/AnimData.xml",
+      "file": "forms/gen7-updated/oricorio_pau/shiny/AnimData.xml",
+      "status": "present",
+      "sha256": "1068d1c0d3f44c601442bd565ed3656deee3574542319d6983928cfbfc5e37b4"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/392fc81d5190ceca40c08ef4c754f226458b5f59/sprite/0741/0002/0001/Idle-Anim.png",
+      "file": "forms/gen7-updated/oricorio_pau/shiny/Idle-Anim.png",
+      "status": "present",
+      "sha256": "512f5f560da8b14d967c0c8583e48365bdaf30d4cb2e51f300734f03304674fb"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/392fc81d5190ceca40c08ef4c754f226458b5f59/sprite/0741/0002/0001/Walk-Anim.png",
+      "file": "forms/gen7-updated/oricorio_pau/shiny/Walk-Anim.png",
+      "status": "present",
+      "sha256": "2da901da6788d9e5b717ae28cc53cbf28ce6085a5bcdbf7e2e592251157dbd66"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/392fc81d5190ceca40c08ef4c754f226458b5f59/sprite/0741/0002/0001/credits.txt",
+      "file": "forms/gen7-updated/oricorio_pau/shiny/credits.txt",
+      "status": "present",
+      "sha256": "25436e6a1b9b02d4bc00c04d9d05e34e144d49bb015a73ad9ed1cd77540b1036"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/392fc81d5190ceca40c08ef4c754f226458b5f59/sprite/0741/0003/AnimData.xml",
+      "file": "forms/gen7-updated/oricorio_sensu/normal/AnimData.xml",
+      "status": "present",
+      "sha256": "6f582429879c0369517c5f2d574b60d79606959f4f8dd12015786b076ebed8a9"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/392fc81d5190ceca40c08ef4c754f226458b5f59/sprite/0741/0003/Idle-Anim.png",
+      "file": "forms/gen7-updated/oricorio_sensu/normal/Idle-Anim.png",
+      "status": "present",
+      "sha256": "9935d7e40407b813aa10e19e02b0b18e7dc871cd7ba08ef8439439656b34b6d9"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/392fc81d5190ceca40c08ef4c754f226458b5f59/sprite/0741/0003/Walk-Anim.png",
+      "file": "forms/gen7-updated/oricorio_sensu/normal/Walk-Anim.png",
+      "status": "present",
+      "sha256": "e0694e8fceb87aba0c3d90d65ebf2e5268e4079fbf188c300bac281a86a19c29"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/392fc81d5190ceca40c08ef4c754f226458b5f59/sprite/0741/0003/credits.txt",
+      "file": "forms/gen7-updated/oricorio_sensu/normal/credits.txt",
+      "status": "present",
+      "sha256": "da161a96761542eb17fe986429e1990565997cab05b2528fa9e21cd636adff92"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/392fc81d5190ceca40c08ef4c754f226458b5f59/sprite/0741/0003/0001/AnimData.xml",
+      "file": "forms/gen7-updated/oricorio_sensu/shiny/AnimData.xml",
+      "status": "present",
+      "sha256": "6f582429879c0369517c5f2d574b60d79606959f4f8dd12015786b076ebed8a9"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/392fc81d5190ceca40c08ef4c754f226458b5f59/sprite/0741/0003/0001/Idle-Anim.png",
+      "file": "forms/gen7-updated/oricorio_sensu/shiny/Idle-Anim.png",
+      "status": "present",
+      "sha256": "21d602f624571ccee3e6edcb797fc7b4f62e68a647e24db3513c032a94ea6128"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/392fc81d5190ceca40c08ef4c754f226458b5f59/sprite/0741/0003/0001/Walk-Anim.png",
+      "file": "forms/gen7-updated/oricorio_sensu/shiny/Walk-Anim.png",
+      "status": "present",
+      "sha256": "074099a3cdcf8ed6533afde3b3e2618a7dab9810cc297a657fec28f53c80a319"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/392fc81d5190ceca40c08ef4c754f226458b5f59/sprite/0741/0003/0001/credits.txt",
+      "file": "forms/gen7-updated/oricorio_sensu/shiny/credits.txt",
+      "status": "present",
+      "sha256": "1e46317f8fb685d67979fdab60c738108e72180f3bee01bd728ce5a35d64dac0"
+    }
+  ],
+  "entries": [
+    {
+      "appKey": "oricorio_pau",
+      "color": "shiny",
+      "sourcePath": "0741/0002/0001",
+      "folder": "forms/gen7-updated/oricorio_pau/shiny",
+      "newlyListed": [
+        "Idle",
+        "Walk"
+      ],
+      "audit": {
+        "Idle": {
+          "status": "structurally-valid",
+          "frameSize": [
+            40,
+            40
+          ],
+          "frames": 4,
+          "directions": 8,
+          "durations": [
+            30,
+            8,
+            4,
+            8
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "sha256": "512f5f560da8b14d967c0c8583e48365bdaf30d4cb2e51f300734f03304674fb",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        },
+        "Walk": {
+          "status": "structurally-valid",
+          "frameSize": [
+            32,
+            40
+          ],
+          "frames": 4,
+          "directions": 8,
+          "durations": [
+            8,
+            10,
+            8,
+            10
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "sha256": "2da901da6788d9e5b717ae28cc53cbf28ce6085a5bcdbf7e2e592251157dbd66",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        }
+      }
+    },
+    {
+      "appKey": "oricorio_sensu",
+      "color": "normal",
+      "sourcePath": "0741/0003",
+      "folder": "forms/gen7-updated/oricorio_sensu/normal",
+      "newlyListed": [
+        "Idle",
+        "Walk"
+      ],
+      "audit": {
+        "Idle": {
+          "status": "structurally-valid",
+          "frameSize": [
+            48,
+            48
+          ],
+          "frames": 9,
+          "directions": 8,
+          "durations": [
+            60,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            6,
+            24
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            9,
+            9,
+            9,
+            9,
+            9,
+            9,
+            9,
+            9
+          ],
+          "sha256": "9935d7e40407b813aa10e19e02b0b18e7dc871cd7ba08ef8439439656b34b6d9",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        },
+        "Walk": {
+          "status": "structurally-valid",
+          "frameSize": [
+            40,
+            48
+          ],
+          "frames": 4,
+          "directions": 8,
+          "durations": [
+            8,
+            10,
+            8,
+            10
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "sha256": "e0694e8fceb87aba0c3d90d65ebf2e5268e4079fbf188c300bac281a86a19c29",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        }
+      }
+    },
+    {
+      "appKey": "oricorio_sensu",
+      "color": "shiny",
+      "sourcePath": "0741/0003/0001",
+      "folder": "forms/gen7-updated/oricorio_sensu/shiny",
+      "newlyListed": [
+        "Idle",
+        "Walk"
+      ],
+      "audit": {
+        "Idle": {
+          "status": "structurally-valid",
+          "frameSize": [
+            48,
+            48
+          ],
+          "frames": 9,
+          "directions": 8,
+          "durations": [
+            60,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            6,
+            24
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            9,
+            9,
+            9,
+            9,
+            9,
+            9,
+            9,
+            9
+          ],
+          "sha256": "21d602f624571ccee3e6edcb797fc7b4f62e68a647e24db3513c032a94ea6128",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        },
+        "Walk": {
+          "status": "structurally-valid",
+          "frameSize": [
+            40,
+            48
+          ],
+          "frames": 4,
+          "directions": 8,
+          "durations": [
+            8,
+            10,
+            8,
+            10
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "sha256": "074099a3cdcf8ed6533afde3b3e2618a7dab9810cc297a657fec28f53c80a319",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        }
+      }
+    }
+  ]
+}
