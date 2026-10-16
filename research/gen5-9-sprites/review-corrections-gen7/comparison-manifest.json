@@ -10,10 +10,12 @@
     },
     {
       "file": "research/gen5-9-sprites/review-corrections-gen7/before-after-marshadow.png",
-      "sha256": "629a39627d4df74287c1d826a14bab8bb87a134d8d270cf1939b0b0f17b04d66"
+      "sha256": "7c711d0cac6615d0669d30a50cadfe8ca22d791bf97742aa14b6d10662136eea"
     }
   ],
-  "verifiedChangedCases": 36,
+  "verifiedChangedCases": 33,
+  "correctedDecisionCases": 36,
+  "restoredOriginalCases": 3,
   "maintainedCases": 6,
   "heldCases": 9
 }

@@ -357,11 +357,11 @@
       "source": "research/gen5-9-sprites/prepared/gen7/marshadow/normal_idle.gif",
       "sourceSha256": "679d25e67d55b1bc332d67bfea101af16fba5372c2923e025d20aa9cb20f34a4",
       "file": "research/gen5-9-sprites/review-corrections-gen7/marshadow/normal_idle.gif",
-      "sha256": "92bd15933e73ea32f56acf2f1b1fa8e7761ac38e67dd1cc9b3a75c395733f875",
+      "sha256": "679d25e67d55b1bc332d67bfea101af16fba5372c2923e025d20aa9cb20f34a4",
       "frames": 7,
       "durationMs": 700,
-      "changedPixels": 492,
-      "method": "common-pinned-PMD-normal-pose-and-paired-reference-hair"
+      "changedPixels": 0,
+      "method": "common-pinned-PMD-normal-pose-and-calm-source-hair"
     },
     {
       "key": "marshadow",
@@ -369,11 +369,11 @@
       "source": "research/gen5-9-sprites/prepared/gen7/marshadow/normal_walk.gif",
       "sourceSha256": "d97377268640cc2be45c4720b5b3401be1f84e3671bf6f5559f0df8737461a64",
       "file": "research/gen5-9-sprites/review-corrections-gen7/marshadow/normal_walk.gif",
-      "sha256": "7e3d96a5f37997dd10b34827972573867ae427c538abc32c004bb1e99c7321e7",
+      "sha256": "d97377268640cc2be45c4720b5b3401be1f84e3671bf6f5559f0df8737461a64",
       "frames": 4,
       "durationMs": 600,
-      "changedPixels": 176,
-      "method": "common-pinned-PMD-normal-pose-and-paired-reference-hair"
+      "changedPixels": 0,
+      "method": "common-pinned-PMD-normal-pose-and-calm-source-hair"
     },
     {
       "key": "marshadow",
@@ -381,11 +381,11 @@
       "source": "research/gen5-9-sprites/prepared/gen7/marshadow/normal_idle.gif",
       "sourceSha256": "679d25e67d55b1bc332d67bfea101af16fba5372c2923e025d20aa9cb20f34a4",
       "file": "research/gen5-9-sprites/review-corrections-gen7/marshadow/shiny_idle.gif",
-      "sha256": "5b5c09e09e705a20ebb87de45eafb5b9e672c1612914bbff8fa8fe3eac82fdd4",
+      "sha256": "21ddfd91e089096a292dd64ba134d480e5c49e32c12e50313749bc95d99e70a1",
       "frames": 7,
       "durationMs": 700,
       "changedPixels": 492,
-      "method": "common-pinned-PMD-normal-pose-and-paired-reference-hair"
+      "method": "common-pinned-PMD-normal-pose-and-calm-source-hair"
     },
     {
       "key": "marshadow",
@@ -393,11 +393,11 @@
       "source": "research/gen5-9-sprites/prepared/gen7/marshadow/normal_walk.gif",
       "sourceSha256": "d97377268640cc2be45c4720b5b3401be1f84e3671bf6f5559f0df8737461a64",
       "file": "research/gen5-9-sprites/review-corrections-gen7/marshadow/shiny_walk.gif",
-      "sha256": "6d10644f25519eb8466e9363da76e5179e002f6f761ee4504d18661266f37b8a",
+      "sha256": "edc83965faf55ceabaad3fdfd1342ce911876c78211a1f590ae3b5309686de7f",
       "frames": 4,
       "durationMs": 600,
       "changedPixels": 176,
-      "method": "common-pinned-PMD-normal-pose-and-paired-reference-hair"
+      "method": "common-pinned-PMD-normal-pose-and-calm-source-hair"
     }
   ]
 }

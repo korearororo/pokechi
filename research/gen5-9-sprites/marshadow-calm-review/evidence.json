@@ -1,0 +1,90 @@
+{
+  "scope": "Marshadow normal/shiny front/right/left only",
+  "beforeCommit": "797708493df563b24c1e76fee8c4e5ae894d83ec",
+  "gifResults": [
+    {
+      "kind": "normal_idle",
+      "beforeSha256": "92bd15933e73ea32f56acf2f1b1fa8e7761ac38e67dd1cc9b3a75c395733f875",
+      "afterSha256": "679d25e67d55b1bc332d67bfea101af16fba5372c2923e025d20aa9cb20f34a4",
+      "frames": 7,
+      "durationMs": 700,
+      "hairPixelsChanged": 492
+    },
+    {
+      "kind": "normal_walk",
+      "beforeSha256": "7e3d96a5f37997dd10b34827972573867ae427c538abc32c004bb1e99c7321e7",
+      "afterSha256": "d97377268640cc2be45c4720b5b3401be1f84e3671bf6f5559f0df8737461a64",
+      "frames": 4,
+      "durationMs": 600,
+      "hairPixelsChanged": 176
+    },
+    {
+      "kind": "shiny_idle",
+      "beforeSha256": "5b5c09e09e705a20ebb87de45eafb5b9e672c1612914bbff8fa8fe3eac82fdd4",
+      "afterSha256": "21ddfd91e089096a292dd64ba134d480e5c49e32c12e50313749bc95d99e70a1",
+      "frames": 7,
+      "durationMs": 700,
+      "hairPixelsChanged": 492
+    },
+    {
+      "kind": "shiny_walk",
+      "beforeSha256": "6d10644f25519eb8466e9363da76e5179e002f6f761ee4504d18661266f37b8a",
+      "afterSha256": "edc83965faf55ceabaad3fdfd1342ce911876c78211a1f590ae3b5309686de7f",
+      "frames": 4,
+      "durationMs": 600,
+      "hairPixelsChanged": 176
+    }
+  ],
+  "sources": [
+    {
+      "role": "official calm normal portrait",
+      "file": "references/portrait.png",
+      "url": "https://www.pokemon.co.jp/ex/sun_moon/common/images/pokemon/maboroshi_02/portrait.png",
+      "sha256": "17b073390d3cd2eb2e3af12b456c177eba5b4ed0b51ea8e220051d5cb5a21a1a"
+    },
+    {
+      "role": "official energized normal illustration",
+      "file": "references/evolution2.png",
+      "url": "https://www.pokemon.co.jp/ex/sun_moon/common/images/pokemon/maboroshi_02/evolution2.png",
+      "sha256": "3af3fe40e793dc58ee53d3ae0833df10ecd80f0d47146a6e761253e61752cf0b"
+    },
+    {
+      "role": "Sun/Moon shiny game model screenshot (Bulbagarden archive)",
+      "file": "references/game-shiny-sm.png",
+      "url": "https://archives.bulbagarden.net/media/upload/e/e3/Spr_7s_802_s.png",
+      "sha256": "63aa4960e9f60964549274e423cec5ecf88f5fc33f8d2b738e84460be5fea7c4"
+    },
+    {
+      "role": "HOME normal model render, pinned PokeAPI mirror",
+      "file": "references/home-normal.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/other/home/802.png",
+      "sha256": "8b307608e33b6a111e2d0b30b682777f547f217f5b198fdaf6bea416b8dee7ef"
+    },
+    {
+      "role": "HOME shiny model render, pinned PokeAPI mirror",
+      "file": "references/home-shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/ba403973fdf9d0ac59175813861e6a1f8ed5020c/sprites/pokemon/other/home/shiny/802.png",
+      "sha256": "fc4eccdb6ef0a34a688a1167c75bf6ffb0cd01221de82b77b616e9ceff0f523b"
+    },
+    {
+      "role": "official explanation of energized green change",
+      "url": "https://www.pokemon.co.jp/ex/sun_moon/pokemon/maboroshi_02/"
+    }
+  ],
+  "directionPolicy": {
+    "front": "fixed-idle",
+    "right": "source-walk",
+    "left": "horizontal-mirror-of-source-walk"
+  },
+  "preservedBaselineSha256": {
+    "review-matrix.csv": "7ee68e36c4c1aa32fa7e4736b508970db0570a29aedcdf9a0cf054024f55b08d",
+    "correction-manifest.json": "29fe8e05c36e5e708539f8bdb6f718dbcfa7f9ced20523486c15affdf65551c0",
+    "comparison-manifest.json": "3b2c078607a8b765b5e09d5c26b9a70766b736e24c953ba8cf8fc764aaecb3c2",
+    "previous-comparison.png": "629a39627d4df74287c1d826a14bab8bb87a134d8d270cf1939b0b0f17b04d66"
+  },
+  "comparison": {
+    "file": "research/gen5-9-sprites/marshadow-calm-review/before-after.png",
+    "sha256": "38b22725736b246c2c414ada873af327f308ff48f5992c49d53f509534a709f3"
+  },
+  "conclusion": "calm hair restored from pinned PMD normal/shiny source palettes; no pose/timing/alpha edits"
+}

@@ -1,8 +1,9 @@
 """Source-backed Gen7 review corrections; never rewrite the pinned originals.
 
-The shape/timing of each output comes from a pinned prepared GIF. Purple and
-Marshadow accent colors come from the paired PokeAPI reference PNGs; Minior's
-shared black palette comes from its published small shiny follower GIF.
+The shape/timing of each output comes from a pinned prepared GIF. Plant purple
+comes from paired reference PNGs. Marshadow's calm-state hair comes from its
+pinned normal/shiny PMD palettes. Minior's shared black palette comes from its
+published small shiny follower GIF.
 """
 
 import hashlib
@@ -69,16 +70,16 @@ MINIOR_PALETTE = {
 
 MARSHADOW_HAIR = {
     'normal': {
-        (104, 104, 108): (106, 128, 109),
-        (81, 81, 86): (83, 97, 85),
-        (64, 64, 69): (44, 62, 48),
-        (35, 35, 39): (44, 62, 48),
+        (104, 104, 108): (104, 104, 108),
+        (81, 81, 86): (81, 81, 86),
+        (64, 64, 69): (64, 64, 69),
+        (35, 35, 39): (35, 35, 39),
     },
     'shiny': {
-        (104, 104, 108): (126, 102, 132),
-        (81, 81, 86): (88, 76, 102),
-        (64, 64, 69): (52, 43, 63),
-        (35, 35, 39): (52, 43, 63),
+        (104, 104, 108): (97, 97, 97),
+        (81, 81, 86): (77, 79, 80),
+        (64, 64, 69): (44, 46, 47),
+        (35, 35, 39): (44, 46, 47),
     },
 }
 
@@ -129,9 +130,11 @@ def marshadow(frame, color):
         for x in range(frame.width):
             pixel = frame.getpixel((x, y))
             if pixel[3] and pixel[:3] in mapping:
-                output.putpixel((x, y), (*mapping[pixel[:3]], pixel[3]))
-                changed += 1
-    assert changed and output.getchannel('A').tobytes() == frame.getchannel('A').tobytes()
+                target = mapping[pixel[:3]]
+                if target != pixel[:3]:
+                    output.putpixel((x, y), (*target, pixel[3]))
+                    changed += 1
+    assert (changed or color == 'normal') and output.getchannel('A').tobytes() == frame.getchannel('A').tobytes()
     return output, changed
 
 
@@ -196,6 +199,10 @@ def main():
                                 'pinned-PMD-12-pose-and-published-shiny-palette',
                                 changed_pixels))
 
+    shiny_source_colors = {pixel[:3] for motion in ('idle', 'walk')
+                           for frame, _ in source('marshadow', 'shiny_' + motion)[0]
+                           for pixel in frame.get_flattened_data() if pixel[3]}
+    assert set(MARSHADOW_HAIR['shiny'].values()) <= shiny_source_colors
     for color in ('normal', 'shiny'):
         for motion in ('idle', 'walk'):
             old, prior = source('marshadow', 'normal_' + motion)
@@ -205,7 +212,7 @@ def main():
                 converted.append((result, duration, changed))
             records.append(save('marshadow', color + '_' + motion,
                                 [(frame, duration) for frame, duration, _ in converted], prior,
-                                'common-pinned-PMD-normal-pose-and-paired-reference-hair',
+                                'common-pinned-PMD-normal-pose-and-calm-source-hair',
                                 sum(changed for _, _, changed in converted)))
 
     assert len(records) == 33  # 8 plant, 21 Minior, 4 Marshadow GIFs

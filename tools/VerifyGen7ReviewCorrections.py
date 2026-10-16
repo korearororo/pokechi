@@ -87,11 +87,16 @@ def main():
         assert current['nativeWindowsReview'] == 'not-run'
         assert digest(PROJECT / current['asset']) == current['sha256']
         if current['reviewDecision'] == 'corrected':
-            assert current['sha256'] != old['sha256']
-            changed += 1
+            if current['key'] == 'marshadow' and current['color'] == 'normal':
+                # The accepted common pose returns to the pinned calm normal
+                # palette; it may exactly match the pre-correction dot hash.
+                assert current['sha256'] == old['sha256']
+            else:
+                assert current['sha256'] != old['sha256']
+                changed += 1
         elif current['reviewDecision'] in ('maintain', 'hold'):
             assert current['sha256'] == old['sha256']
-    assert changed == 36
+    assert changed == 33
 
     manifest = json.loads((OUT / 'manifest.json').read_text(encoding='utf-8'))
     assert len(manifest['records']) == 33
@@ -131,6 +136,7 @@ def main():
     path = OUT / 'comparison-manifest.json'
     with path.open('w', encoding='utf-8', newline='\n') as stream:
         stream.write(json.dumps({'sheets': comparisons, 'verifiedChangedCases': changed,
+                                 'correctedDecisionCases': 36, 'restoredOriginalCases': 3,
                                  'maintainedCases': 6, 'heldCases': 9}, indent=2) + '\n')
     print('Verified 51 decisions, 33 correction GIFs and 3 before/after sheets')
 
