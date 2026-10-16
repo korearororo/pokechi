@@ -13,6 +13,7 @@ from pathlib import Path
 from PIL import Image, ImageSequence
 
 from PromoteGen6Assets import TYPE_NAMES
+from PromoteGen7Assets import app_types
 
 
 PROJECT = Path(__file__).resolve().parents[1]
@@ -114,8 +115,7 @@ def main():
         rarity = ('mythical' if species[number]['is_mythical'] == '1' else
                   'legendary' if species[number]['is_legendary'] == '1' else 'normal')
         assert item['name'] == name and item['rarity'] == rarity
-        assert (item['type1'], item['type2']) == (type_source[pokemon_id][1],
-                                                  type_source[pokemon_id].get(2, ''))
+        assert (item['type1'], item['type2']) == app_types(key, forms[form_id], type_source[pokemon_id])
         assert item['name'] and all(word not in item['name'] for word in ('None', 'null'))
         assert (key, 'normal_idle') in records and (key, 'shiny_walk') in records
         for kind, output in prepared[key]['outputs'].items():

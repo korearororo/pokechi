@@ -1,5 +1,11 @@
 # Pokechi 후속 작업 로드맵
 
+## 2026-10-16 dot 검수 후 실버디 타입 수정
+
+- dot의 Linux 클라우드 검수 결과는 사용자 전달 `Pokechi-Gen7-review-part1~3.zip`에 있다. 157모습/942조합의 전 프레임 정적 비교와 실제 GIF 재생 시간표본, 314색상 카드쌍의 브라우저 근사 화면 검수를 기록했다. Windows WinForms·GDI+·DPI·실제 호출/저장은 검수하지 않았다.
+- 확정 결함인 실버디 비노말 17폼의 노말 타입 오등록을 `assets/pokemon-gen7-data.csv`에서 수정했다. `PromoteGen7Assets.py`는 기본 포켓몬 773의 노말 타입 대신 각 폼의 `form_identifier`를 타입으로 사용하며, `VerifyGen7Integration.py`와 `Gen7HeadlessTests.cs`가 18폼 및 액자 타입 인레이를 검증한다. 창 없는 7세대 회귀, 생성 재현, `build.ps1 -LocalOnly`, 빌드 자산 검사가 통과했다. 설치·실제 앱 화면 검수는 하지 않았다.
+- 검수표 원본은 수정된 102행의 타입 메타데이터만 동기화했고, dot의 행별 검수 결과·증거는 아직 저장소에 가져오지 않았다. 색·그림체·참고자료 판단이 남은 51조합과 Windows 네이티브 확인 때문에 HAN-68은 미완료다.
+
 ## 2026-10-16 7세대 HAN-63~69 진행
 
 - HAN-63 범위: `research/gen5-9-sprites/gen7-scope.csv`에서 후보 215개 중 포함 157모습/전국도감 108종(7세대 신규 88종·129모습, 기존 번호의 새 모습 28개), 제외 58개로 분류했다. 재생성·선정 근거는 `tools/PlanGen7Scope.py`와 `GEN7_SCOPE.md`다.

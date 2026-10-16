@@ -74,6 +74,28 @@ namespace PokechiDesktop
                     "Introduced generation for Alolan forms");
                 Check(catalog.Get("raichu_alola").Name == "라이츄 (알로라의 모습)" &&
                       catalog.Get("lycanroc_dusk").Name == "루가루암 (황혼의 모습)", "Korean form labels");
+                string[] silvallyTypes = {
+                    "normal", "fighting", "flying", "poison", "ground", "rock", "bug", "ghost", "steel",
+                    "fire", "water", "grass", "electric", "psychic", "ice", "dragon", "dark", "fairy"
+                };
+                foreach (string type in silvallyTypes)
+                {
+                    PokemonSpecies form = catalog.Get("silvally_" + type);
+                    Check(form != null && form.Number == 773 && form.Rarity == "legendary" &&
+                          form.Types.SequenceEqual(new[] { type }),
+                          "Silvally form must display its own single type: " + type);
+                }
+                using (var normalFrame = new Bitmap(260, 84))
+                using (var fireFrame = new Bitmap(260, 84))
+                using (var normalGraphics = Graphics.FromImage(normalFrame))
+                using (var fireGraphics = Graphics.FromImage(fireFrame))
+                {
+                    var card = new Rectangle(0, 0, 260, 84);
+                    Check(LegendaryFrameRenderer.TryDraw(normalGraphics, card, catalog.Get("silvally_normal")) &&
+                          LegendaryFrameRenderer.TryDraw(fireGraphics, card, catalog.Get("silvally_fire")) &&
+                          normalFrame.GetPixel(124, 3).ToArgb() != fireFrame.GetPixel(124, 3).ToArgb(),
+                          "Silvally legendary frame inlay ignored form type");
+                }
                 Check(catalog.Paths.Any(path => path.Id == "pikachu,raichu_alola") &&
                       catalog.Paths.Any(path => path.Id == "rockruff,lycanroc_dusk") &&
                       catalog.Paths.Any(path => path.Id == "cosmog,cosmoem,solgaleo") &&

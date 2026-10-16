@@ -19,6 +19,17 @@ ASSETS = PROJECT / 'assets'
 TARGET = ASSETS / 'pokemon/gen7'
 
 
+def app_types(key, form, pokemon_types):
+    """Silvally's Memory type belongs to its form, not base pokemon 773."""
+    if key.startswith('silvally_'):
+        form_type = form['form_identifier']
+        assert form['identifier'] == key.replace('_', '-')
+        assert form_type in TYPE_NAMES.values()
+        assert pokemon_types == {1: 'normal'}
+        return form_type, ''
+    return pokemon_types[1], pokemon_types.get(2, '')
+
+
 def read_csv(path):
     with path.open(encoding='utf-8', newline='') as stream:
         return list(csv.DictReader(stream))
@@ -65,8 +76,8 @@ def main():
                   'legendary' if species[number]['is_legendary'] == '1' else 'normal')
         # Ultra Beasts follow the pinned species flags: they are not silently
         # reclassified into the rare draw group or legendary visual material.
-        data_lines.append(','.join((key, str(number), name, types[pokemon_id][1],
-                                    types[pokemon_id].get(2, ''), rarity, key)))
+        type1, type2 = app_types(key, forms[form_id], types[pokemon_id])
+        data_lines.append(','.join((key, str(number), name, type1, type2, rarity, key)))
         for kind, output in source[key]['outputs'].items():
             source_file = PROJECT / output['file']
             target = TARGET / key / (kind + '.gif')

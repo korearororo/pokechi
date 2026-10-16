@@ -90,23 +90,23 @@ palossand,770,모래성이당,ghost,ground,normal,palossand
 pyukumuku,771,해무기,water,,normal,pyukumuku
 type_null,772,타입:널,normal,,legendary,type_null
 silvally_normal,773,실버디 (타입:노말),normal,,legendary,silvally_normal
-silvally_fighting,773,실버디 (타입:파이팅),normal,,legendary,silvally_fighting
-silvally_flying,773,실버디 (타입:플라잉),normal,,legendary,silvally_flying
-silvally_poison,773,실버디 (타입:포이즌),normal,,legendary,silvally_poison
-silvally_ground,773,실버디 (타입:그라운드),normal,,legendary,silvally_ground
-silvally_rock,773,실버디 (타입:락),normal,,legendary,silvally_rock
-silvally_bug,773,실버디 (타입:버그),normal,,legendary,silvally_bug
-silvally_ghost,773,실버디 (타입:고스트),normal,,legendary,silvally_ghost
-silvally_steel,773,실버디 (타입:스틸),normal,,legendary,silvally_steel
-silvally_fire,773,실버디 (타입:파이어),normal,,legendary,silvally_fire
-silvally_water,773,실버디 (타입:워터),normal,,legendary,silvally_water
-silvally_grass,773,실버디 (타입:그래스),normal,,legendary,silvally_grass
-silvally_electric,773,실버디 (타입:일렉트릭),normal,,legendary,silvally_electric
-silvally_psychic,773,실버디 (타입:사이킥),normal,,legendary,silvally_psychic
-silvally_ice,773,실버디 (타입:아이스),normal,,legendary,silvally_ice
-silvally_dragon,773,실버디 (타입:드래곤),normal,,legendary,silvally_dragon
-silvally_dark,773,실버디 (타입:다크),normal,,legendary,silvally_dark
-silvally_fairy,773,실버디 (타입:페어리),normal,,legendary,silvally_fairy
+silvally_fighting,773,실버디 (타입:파이팅),fighting,,legendary,silvally_fighting
+silvally_flying,773,실버디 (타입:플라잉),flying,,legendary,silvally_flying
+silvally_poison,773,실버디 (타입:포이즌),poison,,legendary,silvally_poison
+silvally_ground,773,실버디 (타입:그라운드),ground,,legendary,silvally_ground
+silvally_rock,773,실버디 (타입:락),rock,,legendary,silvally_rock
+silvally_bug,773,실버디 (타입:버그),bug,,legendary,silvally_bug
+silvally_ghost,773,실버디 (타입:고스트),ghost,,legendary,silvally_ghost
+silvally_steel,773,실버디 (타입:스틸),steel,,legendary,silvally_steel
+silvally_fire,773,실버디 (타입:파이어),fire,,legendary,silvally_fire
+silvally_water,773,실버디 (타입:워터),water,,legendary,silvally_water
+silvally_grass,773,실버디 (타입:그래스),grass,,legendary,silvally_grass
+silvally_electric,773,실버디 (타입:일렉트릭),electric,,legendary,silvally_electric
+silvally_psychic,773,실버디 (타입:사이킥),psychic,,legendary,silvally_psychic
+silvally_ice,773,실버디 (타입:아이스),ice,,legendary,silvally_ice
+silvally_dragon,773,실버디 (타입:드래곤),dragon,,legendary,silvally_dragon
+silvally_dark,773,실버디 (타입:다크),dark,,legendary,silvally_dark
+silvally_fairy,773,실버디 (타입:페어리),fairy,,legendary,silvally_fairy
 minior_meteor,774,메테노 (유성의 모습),rock,flying,normal,minior_meteor
 minior_red,774,메테노 (빨간색 코어),rock,flying,normal,minior_red
 minior_orange,774,메테노 (주황색 코어),rock,flying,normal,minior_orange
