@@ -24,6 +24,7 @@ assets/pokemon-gen7-paths.csv -text
 assets/pokemon/gen7/provenance.json -text
 tests/Gen7HeadlessTests.cs -text
 tests/gen7-headless.ps1 -text
+tests/VerifyGen7ReviewMatrix.py -text
 # Keep pinned Gen6 source and verification bytes identical across Windows clones.
 research/gen5-9-sprites/supplement-gen6*-20261012/** -text
 assets/pokemon-gen6-data.csv -text

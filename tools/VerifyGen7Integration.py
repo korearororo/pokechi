@@ -30,6 +30,24 @@ def digest(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
+def save_review_matrix(destination, matrix):
+    prior = rows(destination) if destination.exists() else []
+    review_fields = ('visualReview', 'reviewer', 'reviewedAt', 'reviewNote')
+    reviewed = bool(prior) and any(row['visualReview'] != 'pending-dot-cloud-pc' or
+                                   any(row[field] for field in review_fields[1:]) for row in prior)
+    if reviewed:
+        assert len(prior) == len(matrix), 'Reviewed matrix shape changed'
+        for before, current in zip(prior, matrix):
+            assert all(before[field] == str(value) for field, value in current.items()
+                       if field not in review_fields), 'Reviewed matrix source changed; reconcile manually'
+    else:
+        with destination.open('w', encoding='utf-8', newline='') as stream:
+            writer = csv.DictWriter(stream, fieldnames=list(matrix[0]), lineterminator='\n')
+            writer.writeheader()
+            writer.writerows(matrix)
+    return reviewed
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--built-root', type=Path, help='also audit a built personal app folder')
@@ -41,8 +59,11 @@ def main():
     provenance = json.loads((ASSETS / 'pokemon/gen7/provenance.json').read_text(encoding='utf-8'))
     prepared = {row['appKey']: row for row in manifest['entries']}
     records = {(row['form'], row['kind']): row for row in provenance}
+    references = json.loads((RESEARCH / 'gen7-reference-manifest.json').read_text(encoding='utf-8'))
+    by_reference = {(row['appKey'], row['color']): row for row in references['results']}
     assert len(scope) == len(data) == len(prepared) == 157
     assert len(provenance) == len(records) == 782
+    assert len(by_reference) == 314
     assert len({int(row['number']) for row in scope}) == 108
     assert len(paths) == 117
     species = {int(row['id']): row for row in rows(RESEARCH / 'metadata/pokemon_species.csv')}
@@ -91,6 +112,9 @@ def main():
             assert all(duration > 0 and frame.getbbox() is not None for frame, duration in decoded)
             counts[kind] += 1
         for color in ('normal', 'shiny'):
+            reference = by_reference[(key, color)]
+            reference_path = RESEARCH / reference['file']
+            assert reference['status'] == 'available' and digest(reference_path) == reference['sha256']
             for motion, direction in (('idle', 'front'), ('walk', 'right'), ('walk', 'left')):
                 kind = color + '_' + motion
                 if direction == 'left' and kind + '_left' in prepared[key]['outputs']:
@@ -105,9 +129,13 @@ def main():
                                'directionMethod': policy,
                                'asset': record['target'], 'sha256': record['sha256'],
                                'source': record['source'],
+                               'referenceImage': reference_path.relative_to(PROJECT).as_posix(),
+                               'referenceSha256': reference['sha256'],
+                               'referenceSourceUrl': reference['url'],
                                'theme': theme.relative_to(PROJECT).as_posix(), 'themeSha256': theme_hash,
                                'totemSizeReview': 'totem' in key,
-                               'visualReview': 'pending-dot-cloud-pc'})
+                               'visualReview': 'pending-dot-cloud-pc',
+                               'reviewer': '', 'reviewedAt': '', 'reviewNote': ''})
     assert len(matrix) == 942 and all(counts[kind] == 157 for kind in KINDS)
     assert counts['normal_walk_left'] + counts['shiny_walk_left'] == 154
     assert Counter(row['directionMethod'] for row in matrix)['native-left'] == 154
@@ -121,13 +149,10 @@ def main():
             relative = Path(record['target']).relative_to('assets')
             assert digest(built / 'assets' / relative) == record['sha256']
     destination = RESEARCH / 'gen7-app-review-matrix.csv'
-    with destination.open('w', encoding='utf-8', newline='') as stream:
-        writer = csv.DictWriter(stream, fieldnames=list(matrix[0]), lineterminator='\n')
-        writer.writeheader()
-        writer.writerows(matrix)
+    reviewed = save_review_matrix(destination, matrix)
     print('Verified app:', len(scope), 'forms,', len(provenance), 'GIFs,',
           len(matrix), 'review cases;' + (' built tree checked;' if args.built_root else ''),
-          'screen review pending')
+          'review entries preserved' if reviewed else 'screen review pending')
 
 
 if __name__ == '__main__':
