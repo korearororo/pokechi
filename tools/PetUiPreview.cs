@@ -18,6 +18,16 @@ namespace PokechiDesktop
             return species;
         }
 
+        internal static PetState CreatePreviewState(PokemonCatalog catalog, string key)
+        {
+            var path = catalog.PickPath(key, null);
+            if (path == null || path.IndexOf(key) < 0) throw new ArgumentException("Unknown preview Pokemon: " + key);
+            var state = new PetState { Stage = path.IndexOf(key) + 1, ActiveKey = key,
+                HatchKey = path.Keys[0], ActivePath = path.Id, Left = 600, Top = 360 };
+            state.DiscoveredKeys.Add(key);
+            return state;
+        }
+
         [STAThread]
         private static void Main(string[] args)
         {
@@ -47,9 +57,7 @@ namespace PokechiDesktop
                                                 : new PokemonSpecies[0];
             string key = reviewPage >= 0 ? reviewSpecies[0].Key
                 : args.Length > 0 ? (args[0] == "auto" ? "ditto" : args[0]) : "snivy";
-            if (catalog.Get(key) == null) throw new ArgumentException("Unknown preview Pokemon: " + key);
-            var state = new PetState { Stage = 1, ActiveKey = key, HatchKey = key, ActivePath = catalog.PickPath(key, null).Id, Left = 600, Top = 360 };
-            state.DiscoveredKeys.Add(key);
+            var state = CreatePreviewState(catalog, key);
             if (args.Contains("--shiny")) { state.ActiveShiny = true; state.ShinyKeys.Add(key); }
             if (reviewPage >= 0)
                 foreach (var species in reviewSpecies) { state.DiscoveredKeys.Add(species.Key); state.ShinyKeys.Add(species.Key); }

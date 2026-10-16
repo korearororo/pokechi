@@ -40,6 +40,18 @@ namespace PokechiDesktop
                     .Select(species => species.Key)), "Gen7 review pages must cover each form exactly once");
                 Check(PetUiPreview.ReviewSpecies(catalog, 7, 26).Length == 1,
                     "Gen7 final review page must contain the last form");
+                int evolvedPageStarts = 0;
+                for (int page = 0; page < 27; page++)
+                {
+                    string firstKey = PetUiPreview.ReviewSpecies(catalog, 7, page)[0].Key;
+                    PetState preview = PetUiPreview.CreatePreviewState(catalog, firstKey);
+                    EvolutionPath previewPath = catalog.GetPath(preview.ActivePath);
+                    Check(previewPath != null && preview.Stage == previewPath.IndexOf(firstKey) + 1 &&
+                          preview.HatchKey == previewPath.Keys[0] && preview.DiscoveredKeys.Contains(firstKey),
+                          "Gen7 review page starts at the wrong evolution stage: " + page);
+                    if (preview.Stage > 1) evolvedPageStarts++;
+                }
+                Check(evolvedPageStarts > 0, "Review page stage test did not cover an evolved starter");
                 bool outsideReviewPageRejected = false;
                 try { PetUiPreview.ReviewSpecies(catalog, 7, 27); }
                 catch (ArgumentException) { outsideReviewPageRejected = true; }
