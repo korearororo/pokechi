@@ -1,0 +1,63 @@
+$ErrorActionPreference = 'Stop'
+$projectRoot = Split-Path -Parent $PSScriptRoot
+$distRoot = Join-Path $projectRoot 'dist'
+$zipPath = Join-Path $projectRoot 'Pokechi-Windows.zip'
+$setupPath = Join-Path $projectRoot 'Pokechi-Setup.exe'
+
+foreach ($path in @($distRoot, $zipPath, $setupPath)) {
+    if (-not (Test-Path -LiteralPath $path)) { throw "Missing package input: $path" }
+}
+
+Add-Type -AssemblyName System.IO.Compression.FileSystem
+$sha = [System.Security.Cryptography.SHA256]::Create()
+try {
+    $expected = @{}
+    foreach ($file in Get-ChildItem -LiteralPath $distRoot -Recurse -File) {
+        $relative = $file.FullName.Substring($distRoot.Length + 1).Replace('\', '/')
+        $expected[$relative] = $file.FullName
+    }
+    $actual = @{}
+    $zip = [System.IO.Compression.ZipFile]::OpenRead($zipPath)
+    try {
+        foreach ($entry in $zip.Entries) {
+            $relative = $entry.FullName.Replace('\', '/')
+            if ($relative.EndsWith('/')) { continue }
+            if ($relative.StartsWith('/') -or $relative.Split('/') -contains '..') {
+                throw "Unsafe ZIP path: $relative"
+            }
+            if ($actual.ContainsKey($relative)) { throw "Duplicate ZIP entry: $relative" }
+            if (-not $expected.ContainsKey($relative)) { throw "Unexpected ZIP entry: $relative" }
+            $actual[$relative] = $true
+            $entryStream = $entry.Open()
+            try { $entryHash = [BitConverter]::ToString($sha.ComputeHash($entryStream)) }
+            finally { $entryStream.Dispose() }
+            $sourceStream = [System.IO.File]::OpenRead($expected[$relative])
+            try { $sourceHash = [BitConverter]::ToString($sha.ComputeHash($sourceStream)) }
+            finally { $sourceStream.Dispose() }
+            if ($entryHash -ne $sourceHash) { throw "ZIP content mismatch: $relative" }
+        }
+    } finally { $zip.Dispose() }
+    foreach ($relative in $expected.Keys) {
+        if (-not $actual.ContainsKey($relative)) { throw "Missing ZIP entry: $relative" }
+    }
+    $gen7Count = @($actual.Keys | Where-Object { $_ -match '^assets/pokemon/gen7/.+\.gif$' }).Count
+    if ($gen7Count -ne 782) { throw "Expected 782 Gen7 GIFs, found $gen7Count" }
+    foreach ($relative in @('Pokechi.exe', 'assets/pokemon-gen7-data.csv',
+                            'assets/pokemon-gen7-paths.csv',
+                            'assets/generation-themes/gen7-sun-moon.png')) {
+        if (-not $actual.ContainsKey($relative)) { throw "Missing Gen7 package entry: $relative" }
+    }
+
+    # Loading metadata and a resource stream does not invoke the installer's entry point.
+    $assembly = [System.Reflection.Assembly]::LoadFile($setupPath)
+    $payload = $assembly.GetManifestResourceStream('PokechiPayload.zip')
+    if ($null -eq $payload) { throw 'Installer has no PokechiPayload.zip resource' }
+    try { $payloadHash = [BitConverter]::ToString($sha.ComputeHash($payload)) }
+    finally { $payload.Dispose() }
+    $zipStream = [System.IO.File]::OpenRead($zipPath)
+    try { $zipHash = [BitConverter]::ToString($sha.ComputeHash($zipStream)) }
+    finally { $zipStream.Dispose() }
+    if ($payloadHash -ne $zipHash) { throw 'Installer payload differs from ZIP' }
+
+    Write-Host "PASS: $($actual.Count) packaged files match dist; $gen7Count Gen7 GIFs; installer payload equals ZIP"
+} finally { $sha.Dispose() }

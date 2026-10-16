@@ -2,7 +2,7 @@
 
 ## 2026-10-16 7세대 개인용 패키지 구조 확인
 
-- `build.ps1` 전체 빌드로 7세대 개인용 ZIP·설치기를 재생성했다. 기존 10월 8일 패키지는 `diagnostics/previous-package-20261008/`에 보존했다. ZIP의 782개 7세대 GIF 및 데이터/테마/EXE 해시가 빌드 폴더와 일치하고 CRC 검사도 통과했다. 설치기 내장 ZIP은 별도 ZIP과 SHA-256이 동일하다. 파일별 해시·크기·검사 범위는 `docs/PERSONAL_GEN7_BASELINE.md`에 기록했다.
+- `build.ps1` 전체 빌드로 7세대 개인용 ZIP·설치기를 재생성했다. 기존 10월 8일 패키지는 `diagnostics/previous-package-20261008/`에 보존했다. ZIP의 782개 7세대 GIF 및 데이터/테마/EXE 해시가 빌드 폴더와 일치하고 CRC 검사도 통과했다. 반복 가능한 `tests/gen7-package.ps1`에서 전체 ZIP 파일 4,317개와 빌드 폴더를 대조하고 설치기 내장 ZIP과 별도 ZIP의 SHA-256 일치를 확인했다. `tests/gen7-headless.ps1`도 재통과했다. 파일별 해시·크기·검사 범위는 `docs/PERSONAL_GEN7_BASELINE.md`에 기록했다.
 - 앱·설치기를 실행하거나 사용자 저장·설치본을 변경하지 않았다. 실제 설치와 화면/동작 검수는 미수행이며 HAN-66/67/69는 In Review, HAN-68은 dot의 클라우드 PC 시각 전수검수 대기다.
 
 ## 2026-10-16 7세대 앱 연결·창 없는 검증 진행
