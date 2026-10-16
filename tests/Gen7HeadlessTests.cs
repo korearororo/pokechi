@@ -206,6 +206,26 @@ namespace PokechiDesktop
                 Check(catalog.Get("nihilego").Rarity == "normal" && catalog.Get("poipole").Rarity == "normal" &&
                       catalog.Get("tapu_koko").Rarity == "legendary" &&
                       catalog.Get("magearna").Rarity == "mythical", "Pinned rarity classification");
+                var emptyCollection = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+                var eggBuckets = new int[4];
+                for (int draw = 0; draw < 25000; draw++)
+                {
+                    bool drawnShiny;
+                    PokemonSpecies egg = catalog.Draw(emptyCollection, emptyCollection, out drawnShiny);
+                    Check(egg != null, "Fresh Gen7 catalog returned no egg");
+                    eggBuckets[(drawnShiny ? 2 : 0) + (egg.IsRare ? 1 : 0)]++;
+                }
+                Check(eggBuckets[0] >= 22000 && eggBuckets[0] <= 23000 &&
+                      eggBuckets[1] >= 1100 && eggBuckets[1] <= 1400 &&
+                      eggBuckets[2] >= 975 && eggBuckets[2] <= 1275 &&
+                      eggBuckets[3] >= 75 && eggBuckets[3] <= 175,
+                      "Gen7 catalog changed the 90/5/4.5/0.5 egg distribution");
+                int starterShiny = 0;
+                for (int roll = 0; roll < 20000; roll++) if (catalog.RollShiny()) starterShiny++;
+                Check(starterShiny >= 850 && starterShiny <= 1150,
+                      "Gen7 catalog changed the starter's 5 percent shiny roll");
+                Console.WriteLine("Gen7 egg buckets / 25000: " + string.Join(",", eggBuckets) +
+                                  "; starter shiny / 20000: " + starterShiny);
                 string previousSave = Path.Combine(testDirectory, "previous.txt");
                 File.WriteAllLines(previousSave, new[] {
                     "stage=2", "activeKey=ivysaur", "hatchKey=bulbasaur",
