@@ -13,6 +13,14 @@ namespace PokechiDesktop
             if (!condition) throw new Exception(reason);
         }
 
+        private static bool HasVisiblePixel(Bitmap bitmap)
+        {
+            for (int y = 0; y < bitmap.Height; y++)
+            for (int x = 0; x < bitmap.Width; x++)
+                if (bitmap.GetPixel(x, y).A != 0) return true;
+            return false;
+        }
+
         public static int Main(string[] args)
         {
             string root = Path.GetFullPath(args.Length > 0 ? args[0] : Directory.GetCurrentDirectory());
@@ -42,6 +50,7 @@ namespace PokechiDesktop
                 Check(catalog.Species.Select(species => species.Name).Distinct().Count() == 1006,
                     "Korean display labels are not unique");
                 Check(gen7.Select(species => species.Number).Distinct().Count() == 108, "Gen7 national number count");
+                Check(gen7.Count(species => species.IsRare) == 37, "Gen7 rare form count");
                 Check(gen7.Count(species => species.Number >= 722) == 129 &&
                       gen7.Count(species => species.Number < 722) == 28, "New/older-number Gen7 appearances");
                 Check(catalog.Species.Where(species => species.Generation <= 6).Count() == 849,
@@ -85,6 +94,31 @@ namespace PokechiDesktop
                               "Rare material classification: " + species.Key);
                         PetWindow.DrawInfoCard(graphics, theme, species.Name, true, "성장 1단계", 0,
                                                1, "성장 완료", species);
+                        using (var frame = new Bitmap(260, 84))
+                        using (var frameGraphics = Graphics.FromImage(frame))
+                        {
+                            Check(LegendaryFrameRenderer.TryDraw(frameGraphics, new Rectangle(0, 0, 260, 84), species) == species.IsRare,
+                                  "Rare frame routing: " + species.Key);
+                            if (species.IsRare)
+                                Check(HasVisiblePixel(frame), "Rare frame rendered no pixels: " + species.Key);
+                        }
+                        if (species.IsRare)
+                        {
+                            DateTime started = new DateTime(2026, 10, 16, 0, 0, 0, DateTimeKind.Utc);
+                            var particles = new LegendaryEntranceParticles(species, started);
+                            Check(particles.IsActive(started.AddMilliseconds(500)) &&
+                                  !particles.IsActive(started.AddMilliseconds(1750)),
+                                  "Rare particle lifetime: " + species.Key);
+                            foreach (bool shiny in new[] { false, true })
+                            using (var particleImage = new Bitmap(260, 142))
+                            using (var particleGraphics = Graphics.FromImage(particleImage))
+                            {
+                                particles.Draw(particleGraphics, new Point(130, 110),
+                                               started.AddMilliseconds(500), shiny);
+                                Check(HasVisiblePixel(particleImage),
+                                      "Rare particle rendered no pixels: " + species.Key + " shiny=" + shiny);
+                            }
+                        }
                     }
                 }
                 Color dawnBody, dawnAccent, duskBody, duskAccent;
@@ -178,7 +212,7 @@ namespace PokechiDesktop
                     "Legacy save migration");
                 ancient.Save(ancientSave);
                 Check(File.Exists(ancientSave + ".legacy.bak"), "Legacy save backup");
-                Console.WriteLine("PASS: 157 Gen7 forms, 314 isolated draws and selection/save restores, all sprites/directions, Gen5 isolation");
+                Console.WriteLine("PASS: 157 Gen7 forms, 314 isolated draws and selection/save restores, 37 rare frames/particles, all sprites/directions, Gen5 isolation");
                 return 0;
             }
             catch (Exception error)
