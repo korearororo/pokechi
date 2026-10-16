@@ -1,0 +1,440 @@
+[
+  {
+    "key": "minior_meteor",
+    "color": "normal",
+    "motion": "idle",
+    "direction": "front",
+    "frames": 12,
+    "unique": 12,
+    "sha256": "9be5337369fa99da031052384f2007c56496fb868e592e2b2ef26e63df1a4389",
+    "matrixSha": "9be5337369fa99da031052384f2007c56496fb868e592e2b2ef26e63df1a4389",
+    "durations": [
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130
+    ]
+  },
+  {
+    "key": "minior_meteor",
+    "color": "normal",
+    "motion": "walk",
+    "direction": "right",
+    "frames": 12,
+    "unique": 12,
+    "sha256": "63a6841e324b3c235fad252705c5efc6da2c017311d09463b000ae8c2f430b71",
+    "matrixSha": "63a6841e324b3c235fad252705c5efc6da2c017311d09463b000ae8c2f430b71",
+    "durations": [
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130
+    ]
+  },
+  {
+    "key": "minior_meteor",
+    "color": "normal",
+    "motion": "walk",
+    "direction": "left",
+    "frames": 12,
+    "unique": 12,
+    "sha256": "9531295974f0f80886c0bf18f8e13058eb1958863ec68f9b7af20caaa168ed3d",
+    "matrixSha": "9531295974f0f80886c0bf18f8e13058eb1958863ec68f9b7af20caaa168ed3d",
+    "durations": [
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130
+    ]
+  },
+  {
+    "key": "minior_meteor",
+    "color": "shiny",
+    "motion": "idle",
+    "direction": "front",
+    "frames": 12,
+    "unique": 12,
+    "sha256": "7422c36d7f09ea7ce6e9e5deeac72c497eeff4d59eb2afbeb169163de9d4aa05",
+    "matrixSha": "7422c36d7f09ea7ce6e9e5deeac72c497eeff4d59eb2afbeb169163de9d4aa05",
+    "durations": [
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130
+    ]
+  },
+  {
+    "key": "minior_meteor",
+    "color": "shiny",
+    "motion": "walk",
+    "direction": "right",
+    "frames": 12,
+    "unique": 12,
+    "sha256": "918fc274b3f1e0e782b57f8bea9aa1de911083ee38e3373e1b7728954c973350",
+    "matrixSha": "918fc274b3f1e0e782b57f8bea9aa1de911083ee38e3373e1b7728954c973350",
+    "durations": [
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130
+    ]
+  },
+  {
+    "key": "minior_meteor",
+    "color": "shiny",
+    "motion": "walk",
+    "direction": "left",
+    "frames": 12,
+    "unique": 12,
+    "sha256": "7626d2bf68e3d55ac57ef60eb560637109eaf55f03a5bb84784bb18eb28fbb74",
+    "matrixSha": "7626d2bf68e3d55ac57ef60eb560637109eaf55f03a5bb84784bb18eb28fbb74",
+    "durations": [
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130
+    ]
+  },
+  {
+    "key": "minior_red",
+    "color": "normal",
+    "motion": "idle",
+    "direction": "front",
+    "frames": 12,
+    "unique": 12,
+    "sha256": "c31767312b13669628ca08f162fdd1a7bf1388e642a479c992ff15809719c0dd",
+    "matrixSha": "c31767312b13669628ca08f162fdd1a7bf1388e642a479c992ff15809719c0dd",
+    "durations": [
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130
+    ]
+  },
+  {
+    "key": "minior_red",
+    "color": "normal",
+    "motion": "walk",
+    "direction": "right",
+    "frames": 12,
+    "unique": 12,
+    "sha256": "e706441e339a9cff49d82d8034f9730fddddc2247f1ed1e4d8adebce397e9ff0",
+    "matrixSha": "e706441e339a9cff49d82d8034f9730fddddc2247f1ed1e4d8adebce397e9ff0",
+    "durations": [
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130
+    ]
+  },
+  {
+    "key": "minior_red",
+    "color": "normal",
+    "motion": "walk",
+    "direction": "left",
+    "frames": 12,
+    "unique": 12,
+    "sha256": "49a552e6b0cb4585d9d5170f066336d1f931ab6ca32970d727f4619b900c39dd",
+    "matrixSha": "49a552e6b0cb4585d9d5170f066336d1f931ab6ca32970d727f4619b900c39dd",
+    "durations": [
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130
+    ]
+  },
+  {
+    "key": "minior_red",
+    "color": "shiny",
+    "motion": "idle",
+    "direction": "front",
+    "frames": 1,
+    "unique": 1,
+    "sha256": "f5f4e0726903ffe9cd5511b1054c5e166268f59b4ad4a7e4bf329bd725101993",
+    "matrixSha": "f5f4e0726903ffe9cd5511b1054c5e166268f59b4ad4a7e4bf329bd725101993",
+    "durations": [
+      1000
+    ]
+  },
+  {
+    "key": "minior_red",
+    "color": "shiny",
+    "motion": "walk",
+    "direction": "right",
+    "frames": 1,
+    "unique": 1,
+    "sha256": "b6d53b3c416b0e7ff7337964d498fadd948897e4b203fa6b7c8484ec00d0472e",
+    "matrixSha": "b6d53b3c416b0e7ff7337964d498fadd948897e4b203fa6b7c8484ec00d0472e",
+    "durations": [
+      400
+    ]
+  },
+  {
+    "key": "minior_red",
+    "color": "shiny",
+    "motion": "walk",
+    "direction": "left",
+    "frames": 1,
+    "unique": 1,
+    "sha256": "b6d53b3c416b0e7ff7337964d498fadd948897e4b203fa6b7c8484ec00d0472e",
+    "matrixSha": "b6d53b3c416b0e7ff7337964d498fadd948897e4b203fa6b7c8484ec00d0472e",
+    "durations": [
+      400
+    ]
+  },
+  {
+    "key": "minior_orange",
+    "color": "normal",
+    "motion": "idle",
+    "direction": "front",
+    "frames": 12,
+    "unique": 12,
+    "sha256": "aeaf748ff1a155e42818dcaf159def1afd2abada40bfaeddc3f9a4d28190672f",
+    "matrixSha": "aeaf748ff1a155e42818dcaf159def1afd2abada40bfaeddc3f9a4d28190672f",
+    "durations": [
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130
+    ]
+  },
+  {
+    "key": "minior_orange",
+    "color": "normal",
+    "motion": "walk",
+    "direction": "right",
+    "frames": 12,
+    "unique": 12,
+    "sha256": "d5e67503a7c6eea38c38da512873dd6ab37ff148bd53d1be2f1e6eb21e300cc4",
+    "matrixSha": "d5e67503a7c6eea38c38da512873dd6ab37ff148bd53d1be2f1e6eb21e300cc4",
+    "durations": [
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130
+    ]
+  },
+  {
+    "key": "minior_orange",
+    "color": "normal",
+    "motion": "walk",
+    "direction": "left",
+    "frames": 12,
+    "unique": 12,
+    "sha256": "2346c109c6490873f3c9b33b56cd5b39a3d3b2cf33a472d5ea6388eb8ad837dd",
+    "matrixSha": "2346c109c6490873f3c9b33b56cd5b39a3d3b2cf33a472d5ea6388eb8ad837dd",
+    "durations": [
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130
+    ]
+  },
+  {
+    "key": "minior_orange",
+    "color": "shiny",
+    "motion": "idle",
+    "direction": "front",
+    "frames": 1,
+    "unique": 1,
+    "sha256": "f5f4e0726903ffe9cd5511b1054c5e166268f59b4ad4a7e4bf329bd725101993",
+    "matrixSha": "f5f4e0726903ffe9cd5511b1054c5e166268f59b4ad4a7e4bf329bd725101993",
+    "durations": [
+      1000
+    ]
+  },
+  {
+    "key": "minior_orange",
+    "color": "shiny",
+    "motion": "walk",
+    "direction": "right",
+    "frames": 1,
+    "unique": 1,
+    "sha256": "b6d53b3c416b0e7ff7337964d498fadd948897e4b203fa6b7c8484ec00d0472e",
+    "matrixSha": "b6d53b3c416b0e7ff7337964d498fadd948897e4b203fa6b7c8484ec00d0472e",
+    "durations": [
+      400
+    ]
+  },
+  {
+    "key": "minior_orange",
+    "color": "shiny",
+    "motion": "walk",
+    "direction": "left",
+    "frames": 1,
+    "unique": 1,
+    "sha256": "b6d53b3c416b0e7ff7337964d498fadd948897e4b203fa6b7c8484ec00d0472e",
+    "matrixSha": "b6d53b3c416b0e7ff7337964d498fadd948897e4b203fa6b7c8484ec00d0472e",
+    "durations": [
+      400
+    ]
+  },
+  {
+    "key": "minior_yellow",
+    "color": "normal",
+    "motion": "idle",
+    "direction": "front",
+    "frames": 12,
+    "unique": 12,
+    "sha256": "da2715e57e7cc4ea1aefed63430912e6bf6c2d1b2d8c0b079ce120d39e6aec11",
+    "matrixSha": "da2715e57e7cc4ea1aefed63430912e6bf6c2d1b2d8c0b079ce120d39e6aec11",
+    "durations": [
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130
+    ]
+  },
+  {
+    "key": "minior_yellow",
+    "color": "normal",
+    "motion": "walk",
+    "direction": "right",
+    "frames": 12,
+    "unique": 12,
+    "sha256": "69f5b0de5a4079b64bfc1eb0ba62d4c376c9c3f82de2a1aad51b7bfad6731cda",
+    "matrixSha": "69f5b0de5a4079b64bfc1eb0ba62d4c376c9c3f82de2a1aad51b7bfad6731cda",
+    "durations": [
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130
+    ]
+  },
+  {
+    "key": "minior_yellow",
+    "color": "normal",
+    "motion": "walk",
+    "direction": "left",
+    "frames": 12,
+    "unique": 12,
+    "sha256": "75561a64d6457834996bbd747fee53ea4eec1606e78cc4fe3737f61e1d3d56d6",
+    "matrixSha": "75561a64d6457834996bbd747fee53ea4eec1606e78cc4fe3737f61e1d3d56d6",
+    "durations": [
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130
+    ]
+  }
+]

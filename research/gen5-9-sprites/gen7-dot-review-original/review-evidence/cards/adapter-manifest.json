@@ -1,0 +1,44 @@
+{
+  "commit": "37986aa3a53aabbcd0c650ecc898086aa5dfe948",
+  "base_preview_commit": "8ef714d61b781cc184f6b9df2c9fe97ea26d9283",
+  "source_files": {
+    "Pokechi.cs": "16014504638aceacfdb55fe4010dbddc989441c813716e9db797c069212ffa27",
+    "PokemonCatalog.cs": "7e1882b104bbb4be658d8b1d4758366b6dfc3a74727996c2db308c25df468bfd",
+    "build.ps1": "bccfdcfba8c37dc8f0d7ecd04b905961fa9e57980e8758174b14e1ca95211582",
+    "assets/pokemon-gen7-paths.csv": "90d45f63f9483c842d4ddcb8f748df496a7db5f3516c5eef852e3c75313507f5",
+    "assets/pokemon-gen7-data.csv": "74e8a4cdbbae55a5ddb26251a003cbb9d6526c5baba9da4d43dcededdf62ae34"
+  },
+  "scope": "157 Gen7 forms; derived browser adapter only; no native WinForms verification",
+  "inherited_auxiliary_assets": "type icons and egg from existing approved local preview; not reverified against current commit",
+  "theme_sha256": "7a3918fd14b25448a9583e9e530e18afa6fa91d53a1bb685f77d9e8b54e5fe22",
+  "theme_bytes": 1992719,
+  "card_evidence": {
+    "visually_reviewed_forms": 157,
+    "visually_reviewed_color_cases": 314,
+    "color_cases_with_pet_and_dex_pair": 314,
+    "full_page_screenshots": 14,
+    "image_load_failures": 0,
+    "text_horizontal_overflow": 0,
+    "native_winforms_run": false,
+    "browser_device_pixel_ratio": 1
+  },
+  "screenshots": {
+    "cards-169-192.png": "4b46eac1c063216b81ba85d593ab2926abc7e633d9630b3dd3a725b6879e5c5d",
+    "cards-121-144.png": "811a3cc7776d689fabc9a38de2ebea0481ede2e58812138b4c676b947cf2eb1e",
+    "cards-001-024.png": "1130af79eddfaf8f6452cacda40e258afeb5464184d6048ad816932460f4cf3a",
+    "long-form-browser.png": "9b7764b117fe98b83856e23793e8f7a155496a42cca72481383b3973b548b65e",
+    "cards-313-314.png": "2109756112a8ff1ede2b2a7a406816bb976e152434888d76b8bc5bce57cc8fd9",
+    "cards-193-216.png": "36b492c33ba58495c6900dacd43fb384e3f6457cfc1726fe7faaadc498d14acb",
+    "silvally-types-browser.png": "e8209437a74e6b98da53c3c0c8132d3623de44f588ca230cc2ca48e3e2b2b49b",
+    "cards-097-120.png": "d7e6ee55f7ab3beaf47fe2a7ea4fe02ec307389b4f8cf75f79cae94829d45696",
+    "cards-265-288.png": "6798fd0b22e712b4c1f8a23b6bf529703249989a93f848cacfce7129ae0ebbc2",
+    "totem-sizing-browser.png": "0050397410d5296672e73567ff155345cb28675f8337dcdde4765cf95e52831f",
+    "cards-073-096.png": "6ca4067752d9def4724d9ed0b67e6dab3459447a69f41e27abf52b83cd06422d",
+    "cards-145-168.png": "f069538c69be69e8dec4fb51b2107026b3d8d15977c69c4fa0a1d7dabdc185ad",
+    "cards-049-072.png": "83f6f1c92f00b7d1b0882aeb64a4bf610e107546510a85f331b1bd771e0a9161",
+    "cards-289-312.png": "2feec81587ef822a16f6184f1ce7b6872c0627e5c76f7a0cbc1be67f6c66b55e",
+    "cards-241-264.png": "5d41e604990532d10a921d6a931fcb786c123b3094b339e1e43f932426b53c10",
+    "cards-025-048.png": "f70c22360ea881eeb27554d37650927007e0a6e5ef74b514c8bc333272c49537",
+    "cards-217-240.png": "dcfbd1199f2d47c5cfcf2cd89addefd02b4191711bbb583740e35bf9323f5539"
+  }
+}

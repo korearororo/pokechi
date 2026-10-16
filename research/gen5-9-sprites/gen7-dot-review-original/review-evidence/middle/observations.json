@@ -1,0 +1,240 @@
+{
+  "cutiefly": {
+    "status": "static-visual-pass",
+    "note": "Yellow normal and pale-pink shiny match distinguishing reference colors. Front wing-flap cycle and correctly opposing side silhouettes visible in every decoded frame."
+  },
+  "ribombee": {
+    "status": "static-visual-pass",
+    "note": "Yellow/brown normal and pale-pink/red-brown shiny remain consistent across idle and native left/right wing-flap frames; native directions face correctly."
+  },
+  "ribombee_totem": {
+    "status": "review-required-totem-size",
+    "note": "Appearance and all frame/color/direction cases match base Ribombee. Totem assets appear identically sized; separate enlarged Totem presentation cannot be established from these assets or contact sheets."
+  },
+  "rockruff": {
+    "status": "static-visual-pass",
+    "note": "Brown/blue-eyed normal and blue/yellow-eyed shiny remain coherent across seven-frame idle and seven-frame native left/right running cycles."
+  },
+  "lycanroc_midday": {
+    "status": "static-visual-pass",
+    "note": "Tan normal and blue shiny, white mane/tail, quadruped form and opposing side gait are recognizable in all fourteen idle/four walk frames."
+  },
+  "lycanroc_midnight": {
+    "status": "static-visual-pass-with-palette-note",
+    "note": "Midnight form, red normal versus blue shiny, white mane and opposing directions are preserved. Sprite normal body is darker orange-red than crimson reference and shiny is deeper indigo than teal reference; this is a source-art palette variation for aesthetic review, not a demonstrated swapped-color defect."
+  },
+  "lycanroc_dusk": {
+    "status": "static-visual-pass",
+    "note": "Orange normal and blue shiny Dusk form retain distinct tall forehead mane and green/cyan eyes. Four walk frames face the expected side; fourteen idle frames remain front-facing."
+  },
+  "wishiwashi_solo": {
+    "status": "static-visual-pass",
+    "note": "Solo fish form, blue back and silvery normal versus yellow-cream shiny face/body are preserved through eight idle and four native side frames."
+  },
+  "mareanie": {
+    "status": "static-visual-pass",
+    "note": "Blue/purple normal and pink/coral shiny are consistently applied through four idle and six native side frames. Tentacles partly occlude the face in side poses as source art."
+  },
+  "toxapex": {
+    "status": "static-visual-pass",
+    "note": "Blue/purple normal and pink/dark-gray shiny, orange spike tips and hinged tentacle motions are preserved. Five native side frames have correct opposing orientation."
+  },
+  "mudbray": {
+    "status": "static-visual-pass",
+    "note": "Brown normal and golden-yellow/blue-mane shiny remain distinct. Four native side gait frames and fourteen front idle frames preserve the donkey form."
+  },
+  "mudsdale": {
+    "status": "static-visual-pass",
+    "note": "Brown/black normal and yellow/navy shiny preserve orange leg guards, long mane and horse proportions. Four native side gait frames and fourteen front idle frames are coherent."
+  },
+  "dewpider": {
+    "status": "static-visual-pass",
+    "note": "Green legs and cyan head change to purple legs and coral head for shiny; water bubble remains clear/pale blue. Six front idle and four native side frames maintain these colors."
+  },
+  "araquanid": {
+    "status": "static-visual-pass",
+    "note": "Green legs/cyan face versus purple legs/coral shiny face remain consistent through nine idle and four native side frames. Bubbles and all visible limbs remain intact."
+  },
+  "fomantis": {
+    "status": "static-visual-pass",
+    "note": "Pink normal and pale yellow-green shiny bodies retain green leaf head and skirt; five idle and four mirrored side frames remain intact and correctly oriented."
+  },
+  "araquanid_totem": {
+    "status": "review-required-totem-size",
+    "note": "Every decoded frame matches base Araquanid appearance at the same asset dimensions. Totem size distinction is not present in these files and needs application presentation review."
+  },
+  "lurantis": {
+    "status": "static-visual-pass",
+    "note": "Pink normal and yellow-green shiny preserve green accents, mantis silhouette and arm/leg motion through six front idle and four side walk frames."
+  },
+  "morelull": {
+    "status": "static-visual-pass",
+    "note": "Lavender/pink normal versus orange/yellow shiny mushroom caps match the references through eight idle and five native side gait frames."
+  },
+  "salandit": {
+    "status": "static-visual-pass",
+    "note": "Dark-gray normal versus white-body shiny with dark head/orange tail stripe remain consistent. Two front idle and four opposing side walk frames preserve the lizard silhouette."
+  },
+  "salazzle": {
+    "status": "static-visual-pass",
+    "note": "Dark normal versus white shiny and pink chest/tail accents are coherent. Six idle and four side frames preserve Salazzle identity; walking uses a low four-limbed pose rather than upright reference pose."
+  },
+  "bewear": {
+    "status": "static-visual-pass",
+    "note": "Pink normal versus yellow shiny head/tail remain consistent with dark bear body. Fourteen front idle and four side walk frames preserve the biped silhouette."
+  },
+  "bounsweet": {
+    "status": "static-visual-pass",
+    "note": "Red fruit body, green normal leaf crown, white lower band and round silhouette are coherent across four idle and four side frames.",
+    "colorOverrides": {
+      "shiny": {
+        "status": "review-required-palette",
+        "note": "Shiny crown is visibly periwinkle/blue rather than the provided reference lavender; lower band is saturated yellow-orange instead of pale yellow. Consistent across idle and both directions, not a left/right swap."
+      }
+    }
+  },
+  "steenee": {
+    "status": "static-visual-pass",
+    "note": "Normal green leaf hair, white lower body and pink accents are coherent across three idle and four native side walk frames.",
+    "colorOverrides": {
+      "shiny": {
+        "status": "review-required-palette",
+        "note": "Shiny leaf hair is very pale gray-lavender rather than the provided reference saturated purple. Yellow shiny body is present consistently across idle and both native directions."
+      }
+    }
+  },
+  "tsareena": {
+    "status": "static-visual-pass",
+    "note": "Normal green leaf hair, pink torso and pale limbs are coherent across two idle and four native side walk frames.",
+    "colorOverrides": {
+      "shiny": {
+        "status": "review-required-palette",
+        "note": "Shiny leaf hair is clearly blue/periwinkle rather than the provided reference magenta-purple, with stronger orange-yellow body. Consistent through both idle frames and all native left/right walk frames."
+      }
+    }
+  },
+  "comfey": {
+    "status": "static-visual-pass",
+    "note": "Green normal versus blue shiny head and multicolor flower ring are preserved through four front idle and ten native side frames. Front idle renders the flower hoop edge-on; side walks expose the complete ring."
+  },
+  "passimian": {
+    "status": "static-visual-pass",
+    "note": "Cream/black normal and orange-fruit/blue-shoulder shiny remain distinct. Two idle and four native side gait frames preserve mask, fruit, long tail and monkey form."
+  },
+  "lurantis_totem": {
+    "status": "review-required-totem-size",
+    "note": "All decoded appearance/color/direction frames visually duplicate base lurantis at the same asset dimensions. Totem enlarged presentation remains unverified."
+  },
+  "salazzle_totem": {
+    "status": "review-required-totem-size",
+    "note": "All decoded appearance/color/direction frames visually duplicate base salazzle at the same asset dimensions. Totem enlarged presentation remains unverified."
+  },
+  "shiinotic": {
+    "status": "static-visual-pass-with-static-idle-note",
+    "note": "Normal pink/lavender cap and shiny orange/yellow cap match the distinguishing reference colors. Each idle GIF has only one static frame (1000ms); three side walk frames show intact mirrored forms. No idle animation can be claimed."
+  },
+  "stufful": {
+    "status": "static-visual-pass-with-palette-note",
+    "note": "Pink normal versus yellow shiny and white ear/face details remain coherent across four idle and four side walk frames. Legs render olive-brown rather than the reference dark chocolate brown; record as source-art palette variation."
+  },
+  "oranguru": {
+    "status": "review-required-reference-detail",
+    "note": "Normal white body/orange forehead versus pink shiny/blue forehead and purple shoulder fur match. However the conspicuous green leaf fan in both provided references is absent from every asset pose. Each idle GIF is also a single static 1000ms frame; three mirrored walking frames have correct opposing orientation. Source simplification needs aesthetic acceptance."
+  },
+  "wimpod": {
+    "status": "static-visual-pass",
+    "note": "Pale shell, purple normal versus coral-red shiny head/tail/legs are preserved through four idle and four native side frames; all right/left silhouettes point correctly."
+  },
+  "golisopod": {
+    "status": "static-visual-pass",
+    "note": "Green-gray normal shell/purple antennae versus pale-gray shiny shell/red antennae are coherent in all ten idle and four native side gait frames; armor segments and limbs are intact."
+  },
+  "sandygast": {
+    "status": "static-visual-pass",
+    "note": "Tan normal/red shovel versus charcoal shiny/yellow shovel are coherent. Two idle frames expose the face; three side walk frames deliberately flatten into a burrowing sand mound with shovel visible. This source pose is not an accidental blank frame."
+  },
+  "palossand": {
+    "status": "static-visual-pass",
+    "note": "Tan normal/red shovel versus charcoal shiny/yellow shovel and blue specks are coherent. Four front idle and five side frames maintain complete castle silhouette and opposing orientation."
+  },
+  "pyukumuku": {
+    "status": "static-visual-pass",
+    "note": "Dark normal/pink spikes versus green shiny/yellow spikes are coherent in six idle and four native side frames. White rear appendage and small contrasting face features remain attached."
+  },
+  "type_null": {
+    "status": "static-visual-pass",
+    "note": "Helmet, dark hindbody, green forefeet and tail are intact. Gray normal and tan/gold shiny helmet/mane are coherent through fourteen idle and four mirrored side frames."
+  },
+  "silvally_normal": {
+    "status": "static-visual-pass",
+    "note": "Type accent observed as white/gray on exposed crest/tail; normal white-gray and shiny pale-gold bodies remain distinct. All fourteen front idle frames and four mirrored left/right walk frames were viewed. The supplied normal-form references support the base body and color identification. During head-raised idle frames F1-F13 the broad colored crest area seen in F0 is not exposed; only two type-dependent cheek pixels remain different from the base type, so idle type identification becomes subtle. This is an observed pose/visibility limitation, not a proven recolor defect."
+  },
+  "silvally_fighting": {
+    "status": "review-limited-type-reference",
+    "note": "Type accent observed as orange on exposed crest/tail; normal white-gray and shiny pale-gold bodies remain distinct. All fourteen front idle frames and four mirrored left/right walk frames were viewed. The supplied references are both reused normal-form 773 images, so exact type-color correctness cannot be validated against these references. The visible type accents are internally coherent across normal/shiny and both walking directions. During head-raised idle frames F1-F13 the broad colored crest area seen in F0 is not exposed; only two type-dependent cheek pixels remain different from the base type, so idle type identification becomes subtle. This is an observed pose/visibility limitation, not a proven recolor defect."
+  },
+  "silvally_flying": {
+    "status": "review-limited-type-reference",
+    "note": "Type accent observed as royal blue on exposed crest/tail; normal white-gray and shiny pale-gold bodies remain distinct. All fourteen front idle frames and four mirrored left/right walk frames were viewed. The supplied references are both reused normal-form 773 images, so exact type-color correctness cannot be validated against these references. The visible type accents are internally coherent across normal/shiny and both walking directions. During head-raised idle frames F1-F13 the broad colored crest area seen in F0 is not exposed; only two type-dependent cheek pixels remain different from the base type, so idle type identification becomes subtle. This is an observed pose/visibility limitation, not a proven recolor defect."
+  },
+  "silvally_poison": {
+    "status": "review-limited-type-reference",
+    "note": "Type accent observed as violet on exposed crest/tail; normal white-gray and shiny pale-gold bodies remain distinct. All fourteen front idle frames and four mirrored left/right walk frames were viewed. The supplied references are both reused normal-form 773 images, so exact type-color correctness cannot be validated against these references. The visible type accents are internally coherent across normal/shiny and both walking directions. During head-raised idle frames F1-F13 the broad colored crest area seen in F0 is not exposed; only two type-dependent cheek pixels remain different from the base type, so idle type identification becomes subtle. This is an observed pose/visibility limitation, not a proven recolor defect."
+  },
+  "silvally_ground": {
+    "status": "review-limited-type-reference",
+    "note": "Type accent observed as ochre/brown on exposed crest/tail; normal white-gray and shiny pale-gold bodies remain distinct. All fourteen front idle frames and four mirrored left/right walk frames were viewed. The supplied references are both reused normal-form 773 images, so exact type-color correctness cannot be validated against these references. The visible type accents are internally coherent across normal/shiny and both walking directions. During head-raised idle frames F1-F13 the broad colored crest area seen in F0 is not exposed; only two type-dependent cheek pixels remain different from the base type, so idle type identification becomes subtle. This is an observed pose/visibility limitation, not a proven recolor defect."
+  },
+  "silvally_rock": {
+    "status": "review-limited-type-reference",
+    "note": "Type accent observed as beige on exposed crest/tail; normal white-gray and shiny pale-gold bodies remain distinct. All fourteen front idle frames and four mirrored left/right walk frames were viewed. The supplied references are both reused normal-form 773 images, so exact type-color correctness cannot be validated against these references. The visible type accents are internally coherent across normal/shiny and both walking directions. During head-raised idle frames F1-F13 the broad colored crest area seen in F0 is not exposed; only two type-dependent cheek pixels remain different from the base type, so idle type identification becomes subtle. This is an observed pose/visibility limitation, not a proven recolor defect."
+  },
+  "silvally_bug": {
+    "status": "review-limited-type-reference",
+    "note": "Type accent observed as yellow-green on exposed crest/tail; normal white-gray and shiny pale-gold bodies remain distinct. All fourteen front idle frames and four mirrored left/right walk frames were viewed. The supplied references are both reused normal-form 773 images, so exact type-color correctness cannot be validated against these references. The visible type accents are internally coherent across normal/shiny and both walking directions. During head-raised idle frames F1-F13 the broad colored crest area seen in F0 is not exposed; only two type-dependent cheek pixels remain different from the base type, so idle type identification becomes subtle. This is an observed pose/visibility limitation, not a proven recolor defect."
+  },
+  "silvally_ghost": {
+    "status": "review-limited-type-reference",
+    "note": "Type accent observed as mauve-purple on exposed crest/tail; normal white-gray and shiny pale-gold bodies remain distinct. All fourteen front idle frames and four mirrored left/right walk frames were viewed. The supplied references are both reused normal-form 773 images, so exact type-color correctness cannot be validated against these references. The visible type accents are internally coherent across normal/shiny and both walking directions. During head-raised idle frames F1-F13 the broad colored crest area seen in F0 is not exposed; only two type-dependent cheek pixels remain different from the base type, so idle type identification becomes subtle. This is an observed pose/visibility limitation, not a proven recolor defect."
+  },
+  "silvally_steel": {
+    "status": "review-limited-type-reference",
+    "note": "Type accent observed as muted periwinkle/gray-blue on exposed crest/tail; normal white-gray and shiny pale-gold bodies remain distinct. All fourteen front idle frames and four mirrored left/right walk frames were viewed. The supplied references are both reused normal-form 773 images, so exact type-color correctness cannot be validated against these references. The visible type accents are internally coherent across normal/shiny and both walking directions. During head-raised idle frames F1-F13 the broad colored crest area seen in F0 is not exposed; only two type-dependent cheek pixels remain different from the base type, so idle type identification becomes subtle. This is an observed pose/visibility limitation, not a proven recolor defect."
+  },
+  "silvally_fire": {
+    "status": "review-limited-type-reference",
+    "note": "Type accent observed as red on exposed crest/tail; normal white-gray and shiny pale-gold bodies remain distinct. All fourteen front idle frames and four mirrored left/right walk frames were viewed. The supplied references are both reused normal-form 773 images, so exact type-color correctness cannot be validated against these references. The visible type accents are internally coherent across normal/shiny and both walking directions. During head-raised idle frames F1-F13 the broad colored crest area seen in F0 is not exposed; only two type-dependent cheek pixels remain different from the base type, so idle type identification becomes subtle. This is an observed pose/visibility limitation, not a proven recolor defect."
+  },
+  "silvally_water": {
+    "status": "review-limited-type-reference",
+    "note": "Type accent observed as bright cyan-blue on exposed crest/tail; normal white-gray and shiny pale-gold bodies remain distinct. All fourteen front idle frames and four mirrored left/right walk frames were viewed. The supplied references are both reused normal-form 773 images, so exact type-color correctness cannot be validated against these references. The visible type accents are internally coherent across normal/shiny and both walking directions. During head-raised idle frames F1-F13 the broad colored crest area seen in F0 is not exposed; only two type-dependent cheek pixels remain different from the base type, so idle type identification becomes subtle. This is an observed pose/visibility limitation, not a proven recolor defect."
+  },
+  "silvally_grass": {
+    "status": "review-limited-type-reference",
+    "note": "Type accent observed as emerald green on exposed crest/tail; normal white-gray and shiny pale-gold bodies remain distinct. All fourteen front idle frames and four mirrored left/right walk frames were viewed. The supplied references are both reused normal-form 773 images, so exact type-color correctness cannot be validated against these references. The visible type accents are internally coherent across normal/shiny and both walking directions. During head-raised idle frames F1-F13 the broad colored crest area seen in F0 is not exposed; only two type-dependent cheek pixels remain different from the base type, so idle type identification becomes subtle. This is an observed pose/visibility limitation, not a proven recolor defect."
+  },
+  "silvally_electric": {
+    "status": "review-limited-type-reference",
+    "note": "Type accent observed as yellow on exposed crest/tail; normal white-gray and shiny pale-gold bodies remain distinct. All fourteen front idle frames and four mirrored left/right walk frames were viewed. The supplied references are both reused normal-form 773 images, so exact type-color correctness cannot be validated against these references. The visible type accents are internally coherent across normal/shiny and both walking directions. During head-raised idle frames F1-F13 the broad colored crest area seen in F0 is not exposed; only two type-dependent cheek pixels remain different from the base type, so idle type identification becomes subtle. This is an observed pose/visibility limitation, not a proven recolor defect."
+  },
+  "silvally_psychic": {
+    "status": "review-limited-type-reference",
+    "note": "Type accent observed as vivid pink on exposed crest/tail; normal white-gray and shiny pale-gold bodies remain distinct. All fourteen front idle frames and four mirrored left/right walk frames were viewed. The supplied references are both reused normal-form 773 images, so exact type-color correctness cannot be validated against these references. The visible type accents are internally coherent across normal/shiny and both walking directions. During head-raised idle frames F1-F13 the broad colored crest area seen in F0 is not exposed; only two type-dependent cheek pixels remain different from the base type, so idle type identification becomes subtle. This is an observed pose/visibility limitation, not a proven recolor defect."
+  },
+  "silvally_ice": {
+    "status": "review-limited-type-reference",
+    "note": "Type accent observed as pale blue on exposed crest/tail; normal white-gray and shiny pale-gold bodies remain distinct. All fourteen front idle frames and four mirrored left/right walk frames were viewed. The supplied references are both reused normal-form 773 images, so exact type-color correctness cannot be validated against these references. The visible type accents are internally coherent across normal/shiny and both walking directions. During head-raised idle frames F1-F13 the broad colored crest area seen in F0 is not exposed; only two type-dependent cheek pixels remain different from the base type, so idle type identification becomes subtle. This is an observed pose/visibility limitation, not a proven recolor defect."
+  },
+  "silvally_dragon": {
+    "status": "review-limited-type-reference",
+    "note": "Type accent observed as turquoise-blue on exposed crest/tail; normal white-gray and shiny pale-gold bodies remain distinct. All fourteen front idle frames and four mirrored left/right walk frames were viewed. The supplied references are both reused normal-form 773 images, so exact type-color correctness cannot be validated against these references. The visible type accents are internally coherent across normal/shiny and both walking directions. During head-raised idle frames F1-F13 the broad colored crest area seen in F0 is not exposed; only two type-dependent cheek pixels remain different from the base type, so idle type identification becomes subtle. This is an observed pose/visibility limitation, not a proven recolor defect."
+  },
+  "silvally_dark": {
+    "status": "review-limited-type-reference",
+    "note": "Type accent observed as charcoal on exposed crest/tail; normal white-gray and shiny pale-gold bodies remain distinct. All fourteen front idle frames and four mirrored left/right walk frames were viewed. The supplied references are both reused normal-form 773 images, so exact type-color correctness cannot be validated against these references. The visible type accents are internally coherent across normal/shiny and both walking directions. During head-raised idle frames F1-F13 the broad colored crest area seen in F0 is not exposed; only two type-dependent cheek pixels remain different from the base type, so idle type identification becomes subtle. This is an observed pose/visibility limitation, not a proven recolor defect."
+  },
+  "silvally_fairy": {
+    "status": "review-limited-type-reference",
+    "note": "Type accent observed as light pink on exposed crest/tail; normal white-gray and shiny pale-gold bodies remain distinct. All fourteen front idle frames and four mirrored left/right walk frames were viewed. The supplied references are both reused normal-form 773 images, so exact type-color correctness cannot be validated against these references. The visible type accents are internally coherent across normal/shiny and both walking directions. During head-raised idle frames F1-F13 the broad colored crest area seen in F0 is not exposed; only two type-dependent cheek pixels remain different from the base type, so idle type identification becomes subtle. This is an observed pose/visibility limitation, not a proven recolor defect."
+  }
+}

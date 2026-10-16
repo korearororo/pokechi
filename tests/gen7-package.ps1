@@ -67,7 +67,7 @@ try {
         if (-not $actual.ContainsKey($relative)) { throw "Missing ZIP entry: $relative" }
     }
     $gen7Count = @($actual.Keys | Where-Object { $_ -match '^assets/pokemon/gen7/.+\.gif$' }).Count
-    if ($gen7Count -ne 782) { throw "Expected 782 Gen7 GIFs, found $gen7Count" }
+    if ($gen7Count -ne 789) { throw "Expected 789 Gen7 GIFs, found $gen7Count" }
     foreach ($relative in @('Pokechi.exe', 'assets/pokemon-gen7-data.csv',
                             'assets/pokemon-gen7-paths.csv',
                             'assets/generation-themes/gen7-sun-moon.png')) {

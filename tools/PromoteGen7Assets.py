@@ -1,4 +1,4 @@
-"""Copy pinned Gen7 review assets into the personal app without image edits.
+"""Copy pinned Gen7 assets and separately traced review corrections into the app.
 
 This records provenance, but does not claim full visual review or public
 redistribution permission. Existing 1-6 generation files are untouched.
@@ -7,6 +7,7 @@ redistribution permission. Existing 1-6 generation files are untouched.
 import csv
 import hashlib
 import json
+import shutil
 from collections import defaultdict
 from pathlib import Path
 
@@ -17,6 +18,25 @@ PROJECT = Path(__file__).resolve().parents[1]
 RESEARCH = PROJECT / 'research/gen5-9-sprites'
 ASSETS = PROJECT / 'assets'
 TARGET = ASSETS / 'pokemon/gen7'
+CORRECTIONS = RESEARCH / 'review-corrections-gen7/manifest.json'
+
+
+def digest(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def install_correction(source, target, new_hash, old_hash):
+    if not source.is_file() or digest(source) != new_hash:
+        raise ValueError('Missing or changed review correction: ' + str(source))
+    if target.exists():
+        current = digest(target)
+        if current == new_hash:
+            return
+        if current != old_hash:
+            raise ValueError('Refusing to replace unknown app sprite: ' + str(target))
+    target.parent.mkdir(parents=True, exist_ok=True)
+    shutil.copy2(source, target)
+    assert digest(target) == new_hash
 
 
 def app_types(key, form, pokemon_types):
@@ -55,6 +75,9 @@ def main():
     prepared = json.loads((RESEARCH / 'gen7-prepared-manifest.json').read_text(encoding='utf-8'))
     source = {row['appKey']: row for row in prepared['entries']}
     assert len(scope) == len(source) == 157
+    correction_manifest = json.loads(CORRECTIONS.read_text(encoding='utf-8'))
+    corrections = {(row['key'], row['kind']): row for row in correction_manifest['records']}
+    assert len(corrections) == len(correction_manifest['records']) == 33
     species = {int(row['id']): row for row in read_csv(RESEARCH / 'metadata/pokemon_species.csv')}
     forms = {int(row['id']): row for row in read_csv(RESEARCH / 'metadata/pokemon_forms.csv')}
     pokemon = {int(row['id']): row for row in read_csv(RESEARCH / 'metadata/pokemon.csv')}
@@ -78,13 +101,27 @@ def main():
         # reclassified into the rare draw group or legendary visual material.
         type1, type2 = app_types(key, forms[form_id], types[pokemon_id])
         data_lines.append(','.join((key, str(number), name, type1, type2, rarity, key)))
-        for kind, output in source[key]['outputs'].items():
-            source_file = PROJECT / output['file']
+        outputs = source[key]['outputs']
+        for kind in sorted(set(outputs) | {name for form, name in corrections if form == key}):
+            output = outputs.get(kind)
+            correction = corrections.get((key, kind))
             target = TARGET / key / (kind + '.gif')
-            digest = copy_checked(source_file, target, output['sha256'])
-            provenance.append({'form': key, 'kind': kind, 'source': output['file'],
-                               'target': target.relative_to(PROJECT).as_posix(),
-                               'sha256': digest, 'sourceKind': 'pinned-prepared'})
+            if correction:
+                base_kind = ('normal_' + kind[6:]) if (key.startswith('minior_') or key == 'marshadow') and kind.startswith('shiny_') else kind
+                base = source[key]['outputs'][base_kind]
+                assert correction['source'] == base['file'] and correction['sourceSha256'] == base['sha256']
+                install_correction(PROJECT / correction['file'], target, correction['sha256'],
+                                   output['sha256'] if output else '')
+                provenance.append({'form': key, 'kind': kind, 'source': correction['file'],
+                                   'target': target.relative_to(PROJECT).as_posix(),
+                                   'sha256': correction['sha256'], 'sourceKind': 'review-correction',
+                                   'baseSource': base['file'], 'baseSha256': base['sha256']})
+            else:
+                source_file = PROJECT / output['file']
+                current_hash = copy_checked(source_file, target, output['sha256'])
+                provenance.append({'form': key, 'kind': kind, 'source': output['file'],
+                                   'target': target.relative_to(PROJECT).as_posix(),
+                                   'sha256': current_hash, 'sourceKind': 'pinned-prepared'})
     keys = {row['app_key'] for row in scope}
     by_key = {row['app_key']: row for row in scope}
     paths = set()
@@ -98,10 +135,23 @@ def main():
     assert {key for path in paths for key in path if key in keys} == keys
     path_lines = ['base,stage1,stage2']
     path_lines.extend(','.join(list(path) + [''] * (3 - len(path))) for path in sorted(paths))
-    assert len(data_lines) == 158 and len(provenance) == 782
+    assert len(data_lines) == 158 and len(provenance) == 789
     write_checked(ASSETS / 'pokemon-gen7-data.csv', '\n'.join(data_lines) + '\n')
     write_checked(ASSETS / 'pokemon-gen7-paths.csv', '\n'.join(path_lines) + '\n')
-    write_checked(TARGET / 'provenance.json', json.dumps(provenance, ensure_ascii=False, indent=2) + '\n')
+    provenance_path = TARGET / 'provenance.json'
+    previous = json.loads(provenance_path.read_text(encoding='utf-8'))
+    if previous != provenance:
+        expected_old = []
+        for appearance in scope:
+            key = appearance['app_key']
+            for kind, output in source[key]['outputs'].items():
+                expected_old.append({'form': key, 'kind': kind, 'source': output['file'],
+                                     'target': (TARGET / key / (kind + '.gif')).relative_to(PROJECT).as_posix(),
+                                     'sha256': output['sha256'], 'sourceKind': 'pinned-prepared'})
+        if previous != expected_old:
+            raise ValueError('Refusing to replace unknown Gen7 provenance')
+        with provenance_path.open('w', encoding='utf-8', newline='\n') as stream:
+            stream.write(json.dumps(provenance, ensure_ascii=False, indent=2) + '\n')
     print('Promoted', len(scope), 'Gen7 forms /', len({int(row['number']) for row in scope}),
           'National Dex species /', len(provenance), 'GIFs /', len(paths), 'evolution paths')
 

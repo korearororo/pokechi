@@ -1,0 +1,159 @@
+key,number,name,type1,type2,rarity,sprite
+rattata_alola,19,꼬렛 (알로라의 모습),dark,normal,normal,rattata_alola
+raticate_alola,20,레트라 (알로라의 모습),dark,normal,normal,raticate_alola
+raticate_totem_alola,20,레트라 (주인 포켓몬),dark,normal,normal,raticate_totem_alola
+pikachu_original_cap,25,피카츄 (오리지널캡),electric,,normal,pikachu_original_cap
+pikachu_hoenn_cap,25,피카츄 (호연캡),electric,,normal,pikachu_hoenn_cap
+pikachu_sinnoh_cap,25,피카츄 (신오캡),electric,,normal,pikachu_sinnoh_cap
+pikachu_unova_cap,25,피카츄 (하나캡),electric,,normal,pikachu_unova_cap
+pikachu_kalos_cap,25,피카츄 (칼로스캡),electric,,normal,pikachu_kalos_cap
+pikachu_alola_cap,25,피카츄 (알로라캡),electric,,normal,pikachu_alola_cap
+pikachu_partner_cap,25,피카츄 (너로정했다캡),electric,,normal,pikachu_partner_cap
+raichu_alola,26,라이츄 (알로라의 모습),electric,psychic,normal,raichu_alola
+sandshrew_alola,27,모래두지 (알로라의 모습),ice,steel,normal,sandshrew_alola
+sandslash_alola,28,고지 (알로라의 모습),ice,steel,normal,sandslash_alola
+vulpix_alola,37,식스테일 (알로라의 모습),ice,,normal,vulpix_alola
+ninetales_alola,38,나인테일 (알로라의 모습),ice,fairy,normal,ninetales_alola
+diglett_alola,50,디그다 (알로라의 모습),ground,steel,normal,diglett_alola
+dugtrio_alola,51,닥트리오 (알로라의 모습),ground,steel,normal,dugtrio_alola
+meowth_alola,52,나옹 (알로라의 모습),dark,,normal,meowth_alola
+persian_alola,53,페르시온 (알로라의 모습),dark,,normal,persian_alola
+geodude_alola,74,꼬마돌 (알로라의 모습),rock,electric,normal,geodude_alola
+graveler_alola,75,데구리 (알로라의 모습),rock,electric,normal,graveler_alola
+golem_alola,76,딱구리 (알로라의 모습),rock,electric,normal,golem_alola
+grimer_alola,88,질퍽이 (알로라의 모습),poison,dark,normal,grimer_alola
+muk_alola,89,질뻐기 (알로라의 모습),poison,dark,normal,muk_alola
+exeggutor_alola,103,나시 (알로라의 모습),grass,dragon,normal,exeggutor_alola
+marowak_alola,105,텅구리 (알로라의 모습),fire,ghost,normal,marowak_alola
+marowak_totem,105,텅구리 (알로라의 모습 · 주인 포켓몬),fire,ghost,normal,marowak_totem
+zygarde_10,718,지가르데 (10%폼),dragon,ground,legendary,zygarde_10
+rowlet,722,나몰빼미,grass,flying,normal,rowlet
+dartrix,723,빼미스로우,grass,flying,normal,dartrix
+decidueye,724,모크나이퍼,grass,ghost,normal,decidueye
+litten,725,냐오불,fire,,normal,litten
+torracat,726,냐오히트,fire,,normal,torracat
+incineroar,727,어흥염,fire,dark,normal,incineroar
+popplio,728,누리공,water,,normal,popplio
+brionne,729,키요공,water,,normal,brionne
+primarina,730,누리레느,water,fairy,normal,primarina
+pikipek,731,콕코구리,normal,flying,normal,pikipek
+trumbeak,732,크라파,normal,flying,normal,trumbeak
+toucannon,733,왕큰부리,normal,flying,normal,toucannon
+yungoos,734,영구스,normal,,normal,yungoos
+gumshoos,735,형사구스,normal,,normal,gumshoos
+gumshoos_totem,735,형사구스 (주인 포켓몬),normal,,normal,gumshoos_totem
+grubbin,736,턱지충이,bug,,normal,grubbin
+charjabug,737,전지충이,bug,electric,normal,charjabug
+vikavolt,738,투구뿌논,bug,electric,normal,vikavolt
+vikavolt_totem,738,투구뿌논 (주인 포켓몬),bug,electric,normal,vikavolt_totem
+crabrawler,739,오기지게,fighting,,normal,crabrawler
+crabominable,740,모단단게,fighting,ice,normal,crabominable
+oricorio_baile,741,춤추새 (이글이글스타일),fire,flying,normal,oricorio_baile
+oricorio_pom_pom,741,춤추새 (파칙파칙스타일),electric,flying,normal,oricorio_pom_pom
+oricorio_pau,741,춤추새 (훌라훌라스타일),psychic,flying,normal,oricorio_pau
+oricorio_sensu,741,춤추새 (하늘하늘스타일),ghost,flying,normal,oricorio_sensu
+cutiefly,742,에블리,bug,fairy,normal,cutiefly
+ribombee,743,에리본,bug,fairy,normal,ribombee
+ribombee_totem,743,에리본 (주인 포켓몬),bug,fairy,normal,ribombee_totem
+rockruff,744,암멍이,rock,,normal,rockruff
+lycanroc_midday,745,루가루암 (한낮의 모습),rock,,normal,lycanroc_midday
+lycanroc_midnight,745,루가루암 (한밤중의 모습),rock,,normal,lycanroc_midnight
+lycanroc_dusk,745,루가루암 (황혼의 모습),rock,,normal,lycanroc_dusk
+wishiwashi_solo,746,약어리 (단독의 모습),water,,normal,wishiwashi_solo
+mareanie,747,시마사리,poison,water,normal,mareanie
+toxapex,748,더시마사리,poison,water,normal,toxapex
+mudbray,749,머드나기,ground,,normal,mudbray
+mudsdale,750,만마드,ground,,normal,mudsdale
+dewpider,751,물거미,water,bug,normal,dewpider
+araquanid,752,깨비물거미,water,bug,normal,araquanid
+araquanid_totem,752,깨비물거미 (주인 포켓몬),water,bug,normal,araquanid_totem
+fomantis,753,짜랑랑,grass,,normal,fomantis
+lurantis,754,라란티스,grass,,normal,lurantis
+lurantis_totem,754,라란티스 (주인 포켓몬),grass,,normal,lurantis_totem
+morelull,755,자마슈,grass,fairy,normal,morelull
+shiinotic,756,마셰이드,grass,fairy,normal,shiinotic
+salandit,757,야도뇽,poison,fire,normal,salandit
+salazzle,758,염뉴트,poison,fire,normal,salazzle
+salazzle_totem,758,염뉴트 (주인 포켓몬),poison,fire,normal,salazzle_totem
+stufful,759,포곰곰,normal,fighting,normal,stufful
+bewear,760,이븐곰,normal,fighting,normal,bewear
+bounsweet,761,달콤아,grass,,normal,bounsweet
+steenee,762,달무리나,grass,,normal,steenee
+tsareena,763,달코퀸,grass,,normal,tsareena
+comfey,764,큐아링,fairy,,normal,comfey
+oranguru,765,하랑우탄,normal,psychic,normal,oranguru
+passimian,766,내던숭이,fighting,,normal,passimian
+wimpod,767,꼬시레,bug,water,normal,wimpod
+golisopod,768,갑주무사,bug,water,normal,golisopod
+sandygast,769,모래꿍,ghost,ground,normal,sandygast
+palossand,770,모래성이당,ghost,ground,normal,palossand
+pyukumuku,771,해무기,water,,normal,pyukumuku
+type_null,772,타입:널,normal,,legendary,type_null
+silvally_normal,773,실버디 (타입:노말),normal,,legendary,silvally_normal
+silvally_fighting,773,실버디 (타입:파이팅),normal,,legendary,silvally_fighting
+silvally_flying,773,실버디 (타입:플라잉),normal,,legendary,silvally_flying
+silvally_poison,773,실버디 (타입:포이즌),normal,,legendary,silvally_poison
+silvally_ground,773,실버디 (타입:그라운드),normal,,legendary,silvally_ground
+silvally_rock,773,실버디 (타입:락),normal,,legendary,silvally_rock
+silvally_bug,773,실버디 (타입:버그),normal,,legendary,silvally_bug
+silvally_ghost,773,실버디 (타입:고스트),normal,,legendary,silvally_ghost
+silvally_steel,773,실버디 (타입:스틸),normal,,legendary,silvally_steel
+silvally_fire,773,실버디 (타입:파이어),normal,,legendary,silvally_fire
+silvally_water,773,실버디 (타입:워터),normal,,legendary,silvally_water
+silvally_grass,773,실버디 (타입:그래스),normal,,legendary,silvally_grass
+silvally_electric,773,실버디 (타입:일렉트릭),normal,,legendary,silvally_electric
+silvally_psychic,773,실버디 (타입:사이킥),normal,,legendary,silvally_psychic
+silvally_ice,773,실버디 (타입:아이스),normal,,legendary,silvally_ice
+silvally_dragon,773,실버디 (타입:드래곤),normal,,legendary,silvally_dragon
+silvally_dark,773,실버디 (타입:다크),normal,,legendary,silvally_dark
+silvally_fairy,773,실버디 (타입:페어리),normal,,legendary,silvally_fairy
+minior_meteor,774,메테노 (유성의 모습),rock,flying,normal,minior_meteor
+minior_red,774,메테노 (빨간색 코어),rock,flying,normal,minior_red
+minior_orange,774,메테노 (주황색 코어),rock,flying,normal,minior_orange
+minior_yellow,774,메테노 (노란색 코어),rock,flying,normal,minior_yellow
+minior_green,774,메테노 (초록색 코어),rock,flying,normal,minior_green
+minior_blue,774,메테노 (옥색 코어),rock,flying,normal,minior_blue
+minior_indigo,774,메테노 (파란색 코어),rock,flying,normal,minior_indigo
+minior_violet,774,메테노 (보라색 코어),rock,flying,normal,minior_violet
+komala,775,자말라,normal,,normal,komala
+turtonator,776,폭거북스,fire,dragon,normal,turtonator
+togedemaru,777,토게데마루,electric,steel,normal,togedemaru
+togedemaru_totem,777,토게데마루 (주인 포켓몬),electric,steel,normal,togedemaru_totem
+mimikyu_disguised,778,따라큐 (둔갑한 모습),ghost,fairy,normal,mimikyu_disguised
+mimikyu_totem_disguised,778,따라큐 (주인 포켓몬),ghost,fairy,normal,mimikyu_totem_disguised
+bruxish,779,치갈기,water,psychic,normal,bruxish
+drampa,780,할비롱,normal,dragon,normal,drampa
+dhelmise,781,타타륜,ghost,grass,normal,dhelmise
+jangmo_o,782,짜랑꼬,dragon,,normal,jangmo_o
+hakamo_o,783,짜랑고우,dragon,fighting,normal,hakamo_o
+kommo_o,784,짜랑고우거,dragon,fighting,normal,kommo_o
+kommo_o_totem,784,짜랑고우거 (주인 포켓몬),dragon,fighting,normal,kommo_o_totem
+tapu_koko,785,카푸꼬꼬꼭,electric,fairy,legendary,tapu_koko
+tapu_lele,786,카푸나비나,psychic,fairy,legendary,tapu_lele
+tapu_bulu,787,카푸브루루,grass,fairy,legendary,tapu_bulu
+tapu_fini,788,카푸느지느,water,fairy,legendary,tapu_fini
+cosmog,789,코스모그,psychic,,legendary,cosmog
+cosmoem,790,코스모움,psychic,,legendary,cosmoem
+solgaleo,791,솔가레오,psychic,steel,legendary,solgaleo
+lunala,792,루나아라,psychic,ghost,legendary,lunala
+nihilego,793,텅비드,rock,poison,normal,nihilego
+buzzwole,794,매시붕,bug,fighting,normal,buzzwole
+pheromosa,795,페로코체,bug,fighting,normal,pheromosa
+xurkitree,796,전수목,electric,,normal,xurkitree
+celesteela,797,철화구야,steel,flying,normal,celesteela
+kartana,798,종이신도,grass,steel,normal,kartana
+guzzlord,799,악식킹,dark,dragon,normal,guzzlord
+necrozma,800,네크로즈마,psychic,,legendary,necrozma
+necrozma_dusk,800,네크로즈마 (황혼의 갈기),psychic,steel,legendary,necrozma_dusk
+necrozma_dawn,800,네크로즈마 (새벽의 날개),psychic,ghost,legendary,necrozma_dawn
+magearna,801,마기아나,steel,fairy,mythical,magearna
+magearna_original,801,마기아나 (500년 전의 색),steel,fairy,mythical,magearna_original
+marshadow,802,마샤도,fighting,ghost,mythical,marshadow
+poipole,803,베베놈,poison,,normal,poipole
+naganadel,804,아고용,poison,dragon,normal,naganadel
+stakataka,805,차곡차곡,rock,steel,normal,stakataka
+blacephalon,806,두파팡,fire,ghost,normal,blacephalon
+zeraora,807,제라오라,electric,,mythical,zeraora
+meltan,808,멜탄,steel,,mythical,meltan
+melmetal,809,멜메탈,steel,,mythical,melmetal
+

@@ -8,6 +8,8 @@ research/gen5-9-sprites/gen7-*.csv -text
 research/gen5-9-sprites/gen7-*.json -text
 research/gen5-9-sprites/gen7-prepared-manifest.json -text
 research/gen5-9-sprites/gen7-app-review-matrix.csv -text
+research/gen5-9-sprites/gen7-dot-review-original/** -text -diff
+research/gen5-9-sprites/review-corrections-gen7/** -text
 research/gen5-9-sprites/supplement-gen7-20261016/** -text
 tools/PlanGen7Scope.py -text
 tools/AuditGen7Assets.py -text

@@ -1,0 +1,19 @@
+{
+  "sourceArchives": [
+    {
+      "file": "Pokechi-Gen7-review-part1.zip",
+      "sha256": "bc9e0b18cdfd6112b4b98e569756fabae2315f96edbe21f4ff7c5b9229a5b61c"
+    },
+    {
+      "file": "Pokechi-Gen7-review-part2.zip",
+      "sha256": "571506e2bfa60b14191265ed0e97c5b91f9763d097fafa95f6f3b205daca0583"
+    },
+    {
+      "file": "Pokechi-Gen7-review-part3.zip",
+      "sha256": "f46d28cc77f753794c07cd0c6e2a965ee8462c26830f60c5523c851a54f9daa7"
+    }
+  ],
+  "originalMatrixSha256": "7350a6c152006751d17155c7ccdd3aa156615b31dd36942efd51c791b6f2d993",
+  "evidenceFiles": 362,
+  "note": "Unmodified dot matrix and visual evidence; native Windows review was not run."
+}

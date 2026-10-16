@@ -1,0 +1,19 @@
+{
+  "sheets": [
+    {
+      "file": "research/gen5-9-sprites/review-corrections-gen7/before-after-plants.png",
+      "sha256": "bc894d78be8eef9a28d610c6a66e9b85a9b7010e48025f9a2d82a2ed35bbf34e"
+    },
+    {
+      "file": "research/gen5-9-sprites/review-corrections-gen7/before-after-minior.png",
+      "sha256": "cd76278b85e157ade3a238dd14accbf1f2d209a996a3f8b1e1355067d0529d26"
+    },
+    {
+      "file": "research/gen5-9-sprites/review-corrections-gen7/before-after-marshadow.png",
+      "sha256": "629a39627d4df74287c1d826a14bab8bb87a134d8d270cf1939b0b0f17b04d66"
+    }
+  ],
+  "verifiedChangedCases": 36,
+  "maintainedCases": 6,
+  "heldCases": 9
+}

@@ -85,11 +85,14 @@ def main():
     manifest = json.loads((RESEARCH / 'gen7-prepared-manifest.json').read_text(encoding='utf-8'))
     provenance = json.loads((ASSETS / 'pokemon/gen7/provenance.json').read_text(encoding='utf-8'))
     prepared = {row['appKey']: row for row in manifest['entries']}
+    correction_manifest = json.loads((RESEARCH / 'review-corrections-gen7/manifest.json').read_text(encoding='utf-8'))
+    corrections = {(row['key'], row['kind']): row for row in correction_manifest['records']}
     records = {(row['form'], row['kind']): row for row in provenance}
     references = json.loads((RESEARCH / 'gen7-reference-manifest.json').read_text(encoding='utf-8'))
     by_reference = {(row['appKey'], row['color']): row for row in references['results']}
     assert len(scope) == len(data) == len(prepared) == 157
-    assert len(provenance) == len(records) == 782
+    assert len(provenance) == len(records) == 789
+    assert len(corrections) == len(correction_manifest['records']) == 33
     assert len(by_reference) == 314
     assert len({int(row['number']) for row in scope}) == 108
     assert len(paths) == 117
@@ -118,7 +121,15 @@ def main():
         assert (item['type1'], item['type2']) == app_types(key, forms[form_id], type_source[pokemon_id])
         assert item['name'] and all(word not in item['name'] for word in ('None', 'null'))
         assert (key, 'normal_idle') in records and (key, 'shiny_walk') in records
-        for kind, output in prepared[key]['outputs'].items():
+        outputs = dict(prepared[key]['outputs'])
+        for (form, kind), correction in corrections.items():
+            if form == key:
+                base_kind = ('normal_' + kind[6:]) if (key.startswith('minior_') or key == 'marshadow') and kind.startswith('shiny_') else kind
+                base = prepared[key]['outputs'][base_kind]
+                assert correction['source'] == base['file'] and correction['sourceSha256'] == base['sha256']
+                outputs[kind] = {'file': correction['file'], 'sha256': correction['sha256'],
+                                 'durationMs': correction['durationMs']}
+        for kind, output in outputs.items():
             record = records[(key, kind)]
             asset = PROJECT / record['target']
             source = PROJECT / record['source']
@@ -138,7 +149,7 @@ def main():
             assert reference['status'] == 'available' and digest(reference_path) == reference['sha256']
             for motion, direction in (('idle', 'front'), ('walk', 'right'), ('walk', 'left')):
                 kind = color + '_' + motion
-                if direction == 'left' and kind + '_left' in prepared[key]['outputs']:
+                if direction == 'left' and kind + '_left' in outputs:
                     kind += '_left'
                     policy = 'native-left'
                 else:
@@ -158,8 +169,8 @@ def main():
                                'visualReview': 'pending-dot-cloud-pc',
                                'reviewer': '', 'reviewedAt': '', 'reviewNote': ''})
     assert len(matrix) == 942 and all(counts[kind] == 157 for kind in KINDS)
-    assert counts['normal_walk_left'] + counts['shiny_walk_left'] == 154
-    assert Counter(row['directionMethod'] for row in matrix)['native-left'] == 154
+    assert counts['normal_walk_left'] + counts['shiny_walk_left'] == 161
+    assert Counter(row['directionMethod'] for row in matrix)['native-left'] == 161
     if args.built_root:
         built = args.built_root.resolve()
         assert (built / 'Pokechi.exe').is_file()

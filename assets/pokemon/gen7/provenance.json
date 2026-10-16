@@ -3282,18 +3282,22 @@
   {
     "form": "bounsweet",
     "kind": "shiny_idle",
-    "source": "research/gen5-9-sprites/prepared/gen7/bounsweet/shiny_idle.gif",
+    "source": "research/gen5-9-sprites/review-corrections-gen7/bounsweet/shiny_idle.gif",
     "target": "assets/pokemon/gen7/bounsweet/shiny_idle.gif",
-    "sha256": "19f746152a4c5e2db99568f24c2cd6cef3b2c7650e1565476a8e8ccc5cd1be2c",
-    "sourceKind": "pinned-prepared"
+    "sha256": "e447c273e9705b523d3d4cdbdc4cb1e3aa41f5c06b1a86eb67df55138dadbd2a",
+    "sourceKind": "review-correction",
+    "baseSource": "research/gen5-9-sprites/prepared/gen7/bounsweet/shiny_idle.gif",
+    "baseSha256": "19f746152a4c5e2db99568f24c2cd6cef3b2c7650e1565476a8e8ccc5cd1be2c"
   },
   {
     "form": "bounsweet",
     "kind": "shiny_walk",
-    "source": "research/gen5-9-sprites/prepared/gen7/bounsweet/shiny_walk.gif",
+    "source": "research/gen5-9-sprites/review-corrections-gen7/bounsweet/shiny_walk.gif",
     "target": "assets/pokemon/gen7/bounsweet/shiny_walk.gif",
-    "sha256": "c541ccaeb7c02a1c161011eb482a988e5f3157814f8cdb1344c5b26dcd3ff142",
-    "sourceKind": "pinned-prepared"
+    "sha256": "f5a767b5a6dd1b79e8e4230757ef79061c566fbfcb534aae97b906625571c6f0",
+    "sourceKind": "review-correction",
+    "baseSource": "research/gen5-9-sprites/prepared/gen7/bounsweet/shiny_walk.gif",
+    "baseSha256": "c541ccaeb7c02a1c161011eb482a988e5f3157814f8cdb1344c5b26dcd3ff142"
   },
   {
     "form": "steenee",
@@ -3322,26 +3326,32 @@
   {
     "form": "steenee",
     "kind": "shiny_idle",
-    "source": "research/gen5-9-sprites/prepared/gen7/steenee/shiny_idle.gif",
+    "source": "research/gen5-9-sprites/review-corrections-gen7/steenee/shiny_idle.gif",
     "target": "assets/pokemon/gen7/steenee/shiny_idle.gif",
-    "sha256": "ed83904b71326325a652740b3fdf7d64580b7f6eacfa1b7f8485bd2fef6ab6bc",
-    "sourceKind": "pinned-prepared"
+    "sha256": "dd3c2579ee77bae1555cead1fb97d72e0fa223978dcda5c98bdac16b345c4dfd",
+    "sourceKind": "review-correction",
+    "baseSource": "research/gen5-9-sprites/prepared/gen7/steenee/shiny_idle.gif",
+    "baseSha256": "ed83904b71326325a652740b3fdf7d64580b7f6eacfa1b7f8485bd2fef6ab6bc"
   },
   {
     "form": "steenee",
     "kind": "shiny_walk",
-    "source": "research/gen5-9-sprites/prepared/gen7/steenee/shiny_walk.gif",
+    "source": "research/gen5-9-sprites/review-corrections-gen7/steenee/shiny_walk.gif",
     "target": "assets/pokemon/gen7/steenee/shiny_walk.gif",
-    "sha256": "f3f09cc8c40a9300b6a9c85344ffd66701e85eb9ed39258e1a9696d779829519",
-    "sourceKind": "pinned-prepared"
+    "sha256": "66bd6942fc9d328273086591b4f44bbb4b8cd12cbc1384828b6366bee97ee23e",
+    "sourceKind": "review-correction",
+    "baseSource": "research/gen5-9-sprites/prepared/gen7/steenee/shiny_walk.gif",
+    "baseSha256": "f3f09cc8c40a9300b6a9c85344ffd66701e85eb9ed39258e1a9696d779829519"
   },
   {
     "form": "steenee",
     "kind": "shiny_walk_left",
-    "source": "research/gen5-9-sprites/prepared/gen7/steenee/shiny_walk_left.gif",
+    "source": "research/gen5-9-sprites/review-corrections-gen7/steenee/shiny_walk_left.gif",
     "target": "assets/pokemon/gen7/steenee/shiny_walk_left.gif",
-    "sha256": "c0636f740515e560605a47177796678db53f7e4ffdba5fe6e9561539b67db1c9",
-    "sourceKind": "pinned-prepared"
+    "sha256": "da2954d037fd65842e3c53c5f486d7e50824f8aa4a3afa627c8171f287b5e577",
+    "sourceKind": "review-correction",
+    "baseSource": "research/gen5-9-sprites/prepared/gen7/steenee/shiny_walk_left.gif",
+    "baseSha256": "c0636f740515e560605a47177796678db53f7e4ffdba5fe6e9561539b67db1c9"
   },
   {
     "form": "tsareena",
@@ -3370,26 +3380,32 @@
   {
     "form": "tsareena",
     "kind": "shiny_idle",
-    "source": "research/gen5-9-sprites/prepared/gen7/tsareena/shiny_idle.gif",
+    "source": "research/gen5-9-sprites/review-corrections-gen7/tsareena/shiny_idle.gif",
     "target": "assets/pokemon/gen7/tsareena/shiny_idle.gif",
-    "sha256": "5b3a9642e570393cb84254a1ea36f0486b09bb36b2ad77695fc29b42d5ccad5f",
-    "sourceKind": "pinned-prepared"
+    "sha256": "6baa472be1819674908ab87706797140175bc0ba2e4025a338bde1916667a8da",
+    "sourceKind": "review-correction",
+    "baseSource": "research/gen5-9-sprites/prepared/gen7/tsareena/shiny_idle.gif",
+    "baseSha256": "5b3a9642e570393cb84254a1ea36f0486b09bb36b2ad77695fc29b42d5ccad5f"
   },
   {
     "form": "tsareena",
     "kind": "shiny_walk",
-    "source": "research/gen5-9-sprites/prepared/gen7/tsareena/shiny_walk.gif",
+    "source": "research/gen5-9-sprites/review-corrections-gen7/tsareena/shiny_walk.gif",
     "target": "assets/pokemon/gen7/tsareena/shiny_walk.gif",
-    "sha256": "8bb0080bd8abb8604488ec181f24fd2f0907ef68703efdfd4b1711313af0d8e5",
-    "sourceKind": "pinned-prepared"
+    "sha256": "8565dbb3313968e036db0b120a8c164456708c998c361e2793ae402e102539ae",
+    "sourceKind": "review-correction",
+    "baseSource": "research/gen5-9-sprites/prepared/gen7/tsareena/shiny_walk.gif",
+    "baseSha256": "8bb0080bd8abb8604488ec181f24fd2f0907ef68703efdfd4b1711313af0d8e5"
   },
   {
     "form": "tsareena",
     "kind": "shiny_walk_left",
-    "source": "research/gen5-9-sprites/prepared/gen7/tsareena/shiny_walk_left.gif",
+    "source": "research/gen5-9-sprites/review-corrections-gen7/tsareena/shiny_walk_left.gif",
     "target": "assets/pokemon/gen7/tsareena/shiny_walk_left.gif",
-    "sha256": "d38ddbaac4d9236fdff67a24b0033fbbe7ae97c109ef50d6a55980f90d998a9d",
-    "sourceKind": "pinned-prepared"
+    "sha256": "a8d006d28fe397977fb37425c1164a15dc47e4e1f29c6068fc30160939434552",
+    "sourceKind": "review-correction",
+    "baseSource": "research/gen5-9-sprites/prepared/gen7/tsareena/shiny_walk_left.gif",
+    "baseSha256": "d38ddbaac4d9236fdff67a24b0033fbbe7ae97c109ef50d6a55980f90d998a9d"
   },
   {
     "form": "comfey",
@@ -4410,18 +4426,32 @@
   {
     "form": "minior_red",
     "kind": "shiny_idle",
-    "source": "research/gen5-9-sprites/prepared/gen7/minior_red/shiny_idle.gif",
+    "source": "research/gen5-9-sprites/review-corrections-gen7/minior_red/shiny_idle.gif",
     "target": "assets/pokemon/gen7/minior_red/shiny_idle.gif",
-    "sha256": "f5f4e0726903ffe9cd5511b1054c5e166268f59b4ad4a7e4bf329bd725101993",
-    "sourceKind": "pinned-prepared"
+    "sha256": "9c9e41df7918f4d51f7c5d802acd952ca054496c813193da96732861dc144ad3",
+    "sourceKind": "review-correction",
+    "baseSource": "research/gen5-9-sprites/prepared/gen7/minior_red/normal_idle.gif",
+    "baseSha256": "c31767312b13669628ca08f162fdd1a7bf1388e642a479c992ff15809719c0dd"
   },
   {
     "form": "minior_red",
     "kind": "shiny_walk",
-    "source": "research/gen5-9-sprites/prepared/gen7/minior_red/shiny_walk.gif",
+    "source": "research/gen5-9-sprites/review-corrections-gen7/minior_red/shiny_walk.gif",
     "target": "assets/pokemon/gen7/minior_red/shiny_walk.gif",
-    "sha256": "b6d53b3c416b0e7ff7337964d498fadd948897e4b203fa6b7c8484ec00d0472e",
-    "sourceKind": "pinned-prepared"
+    "sha256": "999bcf9623f3f5818a529bff7fba7843984e201a7f237bb80c65fbfc951cf56a",
+    "sourceKind": "review-correction",
+    "baseSource": "research/gen5-9-sprites/prepared/gen7/minior_red/normal_walk.gif",
+    "baseSha256": "e706441e339a9cff49d82d8034f9730fddddc2247f1ed1e4d8adebce397e9ff0"
+  },
+  {
+    "form": "minior_red",
+    "kind": "shiny_walk_left",
+    "source": "research/gen5-9-sprites/review-corrections-gen7/minior_red/shiny_walk_left.gif",
+    "target": "assets/pokemon/gen7/minior_red/shiny_walk_left.gif",
+    "sha256": "75b3e2c01182fe0edaf6b9c34b9e54d2a30ccedd88d6554dde65573755c09143",
+    "sourceKind": "review-correction",
+    "baseSource": "research/gen5-9-sprites/prepared/gen7/minior_red/normal_walk_left.gif",
+    "baseSha256": "49a552e6b0cb4585d9d5170f066336d1f931ab6ca32970d727f4619b900c39dd"
   },
   {
     "form": "minior_orange",
@@ -4450,18 +4480,32 @@
   {
     "form": "minior_orange",
     "kind": "shiny_idle",
-    "source": "research/gen5-9-sprites/prepared/gen7/minior_orange/shiny_idle.gif",
+    "source": "research/gen5-9-sprites/review-corrections-gen7/minior_orange/shiny_idle.gif",
     "target": "assets/pokemon/gen7/minior_orange/shiny_idle.gif",
-    "sha256": "f5f4e0726903ffe9cd5511b1054c5e166268f59b4ad4a7e4bf329bd725101993",
-    "sourceKind": "pinned-prepared"
+    "sha256": "9c9e41df7918f4d51f7c5d802acd952ca054496c813193da96732861dc144ad3",
+    "sourceKind": "review-correction",
+    "baseSource": "research/gen5-9-sprites/prepared/gen7/minior_orange/normal_idle.gif",
+    "baseSha256": "aeaf748ff1a155e42818dcaf159def1afd2abada40bfaeddc3f9a4d28190672f"
   },
   {
     "form": "minior_orange",
     "kind": "shiny_walk",
-    "source": "research/gen5-9-sprites/prepared/gen7/minior_orange/shiny_walk.gif",
+    "source": "research/gen5-9-sprites/review-corrections-gen7/minior_orange/shiny_walk.gif",
     "target": "assets/pokemon/gen7/minior_orange/shiny_walk.gif",
-    "sha256": "b6d53b3c416b0e7ff7337964d498fadd948897e4b203fa6b7c8484ec00d0472e",
-    "sourceKind": "pinned-prepared"
+    "sha256": "999bcf9623f3f5818a529bff7fba7843984e201a7f237bb80c65fbfc951cf56a",
+    "sourceKind": "review-correction",
+    "baseSource": "research/gen5-9-sprites/prepared/gen7/minior_orange/normal_walk.gif",
+    "baseSha256": "d5e67503a7c6eea38c38da512873dd6ab37ff148bd53d1be2f1e6eb21e300cc4"
+  },
+  {
+    "form": "minior_orange",
+    "kind": "shiny_walk_left",
+    "source": "research/gen5-9-sprites/review-corrections-gen7/minior_orange/shiny_walk_left.gif",
+    "target": "assets/pokemon/gen7/minior_orange/shiny_walk_left.gif",
+    "sha256": "75b3e2c01182fe0edaf6b9c34b9e54d2a30ccedd88d6554dde65573755c09143",
+    "sourceKind": "review-correction",
+    "baseSource": "research/gen5-9-sprites/prepared/gen7/minior_orange/normal_walk_left.gif",
+    "baseSha256": "2346c109c6490873f3c9b33b56cd5b39a3d3b2cf33a472d5ea6388eb8ad837dd"
   },
   {
     "form": "minior_yellow",
@@ -4490,18 +4534,32 @@
   {
     "form": "minior_yellow",
     "kind": "shiny_idle",
-    "source": "research/gen5-9-sprites/prepared/gen7/minior_yellow/shiny_idle.gif",
+    "source": "research/gen5-9-sprites/review-corrections-gen7/minior_yellow/shiny_idle.gif",
     "target": "assets/pokemon/gen7/minior_yellow/shiny_idle.gif",
-    "sha256": "f5f4e0726903ffe9cd5511b1054c5e166268f59b4ad4a7e4bf329bd725101993",
-    "sourceKind": "pinned-prepared"
+    "sha256": "9c9e41df7918f4d51f7c5d802acd952ca054496c813193da96732861dc144ad3",
+    "sourceKind": "review-correction",
+    "baseSource": "research/gen5-9-sprites/prepared/gen7/minior_yellow/normal_idle.gif",
+    "baseSha256": "da2715e57e7cc4ea1aefed63430912e6bf6c2d1b2d8c0b079ce120d39e6aec11"
   },
   {
     "form": "minior_yellow",
     "kind": "shiny_walk",
-    "source": "research/gen5-9-sprites/prepared/gen7/minior_yellow/shiny_walk.gif",
+    "source": "research/gen5-9-sprites/review-corrections-gen7/minior_yellow/shiny_walk.gif",
     "target": "assets/pokemon/gen7/minior_yellow/shiny_walk.gif",
-    "sha256": "b6d53b3c416b0e7ff7337964d498fadd948897e4b203fa6b7c8484ec00d0472e",
-    "sourceKind": "pinned-prepared"
+    "sha256": "999bcf9623f3f5818a529bff7fba7843984e201a7f237bb80c65fbfc951cf56a",
+    "sourceKind": "review-correction",
+    "baseSource": "research/gen5-9-sprites/prepared/gen7/minior_yellow/normal_walk.gif",
+    "baseSha256": "69f5b0de5a4079b64bfc1eb0ba62d4c376c9c3f82de2a1aad51b7bfad6731cda"
+  },
+  {
+    "form": "minior_yellow",
+    "kind": "shiny_walk_left",
+    "source": "research/gen5-9-sprites/review-corrections-gen7/minior_yellow/shiny_walk_left.gif",
+    "target": "assets/pokemon/gen7/minior_yellow/shiny_walk_left.gif",
+    "sha256": "75b3e2c01182fe0edaf6b9c34b9e54d2a30ccedd88d6554dde65573755c09143",
+    "sourceKind": "review-correction",
+    "baseSource": "research/gen5-9-sprites/prepared/gen7/minior_yellow/normal_walk_left.gif",
+    "baseSha256": "75561a64d6457834996bbd747fee53ea4eec1606e78cc4fe3737f61e1d3d56d6"
   },
   {
     "form": "minior_green",
@@ -4530,18 +4588,32 @@
   {
     "form": "minior_green",
     "kind": "shiny_idle",
-    "source": "research/gen5-9-sprites/prepared/gen7/minior_green/shiny_idle.gif",
+    "source": "research/gen5-9-sprites/review-corrections-gen7/minior_green/shiny_idle.gif",
     "target": "assets/pokemon/gen7/minior_green/shiny_idle.gif",
-    "sha256": "f5f4e0726903ffe9cd5511b1054c5e166268f59b4ad4a7e4bf329bd725101993",
-    "sourceKind": "pinned-prepared"
+    "sha256": "9c9e41df7918f4d51f7c5d802acd952ca054496c813193da96732861dc144ad3",
+    "sourceKind": "review-correction",
+    "baseSource": "research/gen5-9-sprites/prepared/gen7/minior_green/normal_idle.gif",
+    "baseSha256": "1707b6d7e36925bb416fb16fc640e557f2fda55398973dcdbce9cd8de0bc196c"
   },
   {
     "form": "minior_green",
     "kind": "shiny_walk",
-    "source": "research/gen5-9-sprites/prepared/gen7/minior_green/shiny_walk.gif",
+    "source": "research/gen5-9-sprites/review-corrections-gen7/minior_green/shiny_walk.gif",
     "target": "assets/pokemon/gen7/minior_green/shiny_walk.gif",
-    "sha256": "b6d53b3c416b0e7ff7337964d498fadd948897e4b203fa6b7c8484ec00d0472e",
-    "sourceKind": "pinned-prepared"
+    "sha256": "999bcf9623f3f5818a529bff7fba7843984e201a7f237bb80c65fbfc951cf56a",
+    "sourceKind": "review-correction",
+    "baseSource": "research/gen5-9-sprites/prepared/gen7/minior_green/normal_walk.gif",
+    "baseSha256": "b9301205d3b751c08499742b9648f39983e0b255d15e3f3353f63bfe163098cd"
+  },
+  {
+    "form": "minior_green",
+    "kind": "shiny_walk_left",
+    "source": "research/gen5-9-sprites/review-corrections-gen7/minior_green/shiny_walk_left.gif",
+    "target": "assets/pokemon/gen7/minior_green/shiny_walk_left.gif",
+    "sha256": "75b3e2c01182fe0edaf6b9c34b9e54d2a30ccedd88d6554dde65573755c09143",
+    "sourceKind": "review-correction",
+    "baseSource": "research/gen5-9-sprites/prepared/gen7/minior_green/normal_walk_left.gif",
+    "baseSha256": "3e316fb095ea1acfb9ade4bde09a656cd0ad8ee3be7757fbf828bb67050aa523"
   },
   {
     "form": "minior_blue",
@@ -4570,18 +4642,32 @@
   {
     "form": "minior_blue",
     "kind": "shiny_idle",
-    "source": "research/gen5-9-sprites/prepared/gen7/minior_blue/shiny_idle.gif",
+    "source": "research/gen5-9-sprites/review-corrections-gen7/minior_blue/shiny_idle.gif",
     "target": "assets/pokemon/gen7/minior_blue/shiny_idle.gif",
-    "sha256": "f5f4e0726903ffe9cd5511b1054c5e166268f59b4ad4a7e4bf329bd725101993",
-    "sourceKind": "pinned-prepared"
+    "sha256": "9c9e41df7918f4d51f7c5d802acd952ca054496c813193da96732861dc144ad3",
+    "sourceKind": "review-correction",
+    "baseSource": "research/gen5-9-sprites/prepared/gen7/minior_blue/normal_idle.gif",
+    "baseSha256": "f50b2431043f330acb1e69163a199709673917d780798cf8b54c1de418a3989d"
   },
   {
     "form": "minior_blue",
     "kind": "shiny_walk",
-    "source": "research/gen5-9-sprites/prepared/gen7/minior_blue/shiny_walk.gif",
+    "source": "research/gen5-9-sprites/review-corrections-gen7/minior_blue/shiny_walk.gif",
     "target": "assets/pokemon/gen7/minior_blue/shiny_walk.gif",
-    "sha256": "b6d53b3c416b0e7ff7337964d498fadd948897e4b203fa6b7c8484ec00d0472e",
-    "sourceKind": "pinned-prepared"
+    "sha256": "999bcf9623f3f5818a529bff7fba7843984e201a7f237bb80c65fbfc951cf56a",
+    "sourceKind": "review-correction",
+    "baseSource": "research/gen5-9-sprites/prepared/gen7/minior_blue/normal_walk.gif",
+    "baseSha256": "4ec1c56d6b4c9d1a6db452609ce4e94d698cdb0e7b344e9bc4cd96f06bfd8bd7"
+  },
+  {
+    "form": "minior_blue",
+    "kind": "shiny_walk_left",
+    "source": "research/gen5-9-sprites/review-corrections-gen7/minior_blue/shiny_walk_left.gif",
+    "target": "assets/pokemon/gen7/minior_blue/shiny_walk_left.gif",
+    "sha256": "75b3e2c01182fe0edaf6b9c34b9e54d2a30ccedd88d6554dde65573755c09143",
+    "sourceKind": "review-correction",
+    "baseSource": "research/gen5-9-sprites/prepared/gen7/minior_blue/normal_walk_left.gif",
+    "baseSha256": "4994ba94dbf2b0136b3ad8b58b633943088b7d237375dbdc7fab49ce2e5f4eeb"
   },
   {
     "form": "minior_indigo",
@@ -4610,18 +4696,32 @@
   {
     "form": "minior_indigo",
     "kind": "shiny_idle",
-    "source": "research/gen5-9-sprites/prepared/gen7/minior_indigo/shiny_idle.gif",
+    "source": "research/gen5-9-sprites/review-corrections-gen7/minior_indigo/shiny_idle.gif",
     "target": "assets/pokemon/gen7/minior_indigo/shiny_idle.gif",
-    "sha256": "f5f4e0726903ffe9cd5511b1054c5e166268f59b4ad4a7e4bf329bd725101993",
-    "sourceKind": "pinned-prepared"
+    "sha256": "9c9e41df7918f4d51f7c5d802acd952ca054496c813193da96732861dc144ad3",
+    "sourceKind": "review-correction",
+    "baseSource": "research/gen5-9-sprites/prepared/gen7/minior_indigo/normal_idle.gif",
+    "baseSha256": "23c4ca6e1f4febcf9648a87ee4579938fe6317964be5212a1ed70789002f8a49"
   },
   {
     "form": "minior_indigo",
     "kind": "shiny_walk",
-    "source": "research/gen5-9-sprites/prepared/gen7/minior_indigo/shiny_walk.gif",
+    "source": "research/gen5-9-sprites/review-corrections-gen7/minior_indigo/shiny_walk.gif",
     "target": "assets/pokemon/gen7/minior_indigo/shiny_walk.gif",
-    "sha256": "b6d53b3c416b0e7ff7337964d498fadd948897e4b203fa6b7c8484ec00d0472e",
-    "sourceKind": "pinned-prepared"
+    "sha256": "999bcf9623f3f5818a529bff7fba7843984e201a7f237bb80c65fbfc951cf56a",
+    "sourceKind": "review-correction",
+    "baseSource": "research/gen5-9-sprites/prepared/gen7/minior_indigo/normal_walk.gif",
+    "baseSha256": "df53e54d8463a0545e9049cccc64da22d27cf7adbdc80e03e29883beae16dba6"
+  },
+  {
+    "form": "minior_indigo",
+    "kind": "shiny_walk_left",
+    "source": "research/gen5-9-sprites/review-corrections-gen7/minior_indigo/shiny_walk_left.gif",
+    "target": "assets/pokemon/gen7/minior_indigo/shiny_walk_left.gif",
+    "sha256": "75b3e2c01182fe0edaf6b9c34b9e54d2a30ccedd88d6554dde65573755c09143",
+    "sourceKind": "review-correction",
+    "baseSource": "research/gen5-9-sprites/prepared/gen7/minior_indigo/normal_walk_left.gif",
+    "baseSha256": "e36d3e02d395da18638c9357048e2b9cb3c329eeb2183b02aa609f2d2a19f95e"
   },
   {
     "form": "minior_violet",
@@ -4650,18 +4750,32 @@
   {
     "form": "minior_violet",
     "kind": "shiny_idle",
-    "source": "research/gen5-9-sprites/prepared/gen7/minior_violet/shiny_idle.gif",
+    "source": "research/gen5-9-sprites/review-corrections-gen7/minior_violet/shiny_idle.gif",
     "target": "assets/pokemon/gen7/minior_violet/shiny_idle.gif",
-    "sha256": "f5f4e0726903ffe9cd5511b1054c5e166268f59b4ad4a7e4bf329bd725101993",
-    "sourceKind": "pinned-prepared"
+    "sha256": "9c9e41df7918f4d51f7c5d802acd952ca054496c813193da96732861dc144ad3",
+    "sourceKind": "review-correction",
+    "baseSource": "research/gen5-9-sprites/prepared/gen7/minior_violet/normal_idle.gif",
+    "baseSha256": "42b31b17fe7b833b5a428de3f97542d21581dbdae3e443ea3de2d3c00aec5ffd"
   },
   {
     "form": "minior_violet",
     "kind": "shiny_walk",
-    "source": "research/gen5-9-sprites/prepared/gen7/minior_violet/shiny_walk.gif",
+    "source": "research/gen5-9-sprites/review-corrections-gen7/minior_violet/shiny_walk.gif",
     "target": "assets/pokemon/gen7/minior_violet/shiny_walk.gif",
-    "sha256": "b6d53b3c416b0e7ff7337964d498fadd948897e4b203fa6b7c8484ec00d0472e",
-    "sourceKind": "pinned-prepared"
+    "sha256": "999bcf9623f3f5818a529bff7fba7843984e201a7f237bb80c65fbfc951cf56a",
+    "sourceKind": "review-correction",
+    "baseSource": "research/gen5-9-sprites/prepared/gen7/minior_violet/normal_walk.gif",
+    "baseSha256": "54a1c0abecff9ac2c1d35e0325fa6fd538db62cb2691aa809ac4326be0cfefd7"
+  },
+  {
+    "form": "minior_violet",
+    "kind": "shiny_walk_left",
+    "source": "research/gen5-9-sprites/review-corrections-gen7/minior_violet/shiny_walk_left.gif",
+    "target": "assets/pokemon/gen7/minior_violet/shiny_walk_left.gif",
+    "sha256": "75b3e2c01182fe0edaf6b9c34b9e54d2a30ccedd88d6554dde65573755c09143",
+    "sourceKind": "review-correction",
+    "baseSource": "research/gen5-9-sprites/prepared/gen7/minior_violet/normal_walk_left.gif",
+    "baseSha256": "52d8d5016eed30064695c55b1002d22d6723a62e5f55bdc58eecfe434e77e29b"
   },
   {
     "form": "komala",
@@ -5970,34 +6084,42 @@
   {
     "form": "marshadow",
     "kind": "normal_idle",
-    "source": "research/gen5-9-sprites/prepared/gen7/marshadow/normal_idle.gif",
+    "source": "research/gen5-9-sprites/review-corrections-gen7/marshadow/normal_idle.gif",
     "target": "assets/pokemon/gen7/marshadow/normal_idle.gif",
-    "sha256": "679d25e67d55b1bc332d67bfea101af16fba5372c2923e025d20aa9cb20f34a4",
-    "sourceKind": "pinned-prepared"
+    "sha256": "92bd15933e73ea32f56acf2f1b1fa8e7761ac38e67dd1cc9b3a75c395733f875",
+    "sourceKind": "review-correction",
+    "baseSource": "research/gen5-9-sprites/prepared/gen7/marshadow/normal_idle.gif",
+    "baseSha256": "679d25e67d55b1bc332d67bfea101af16fba5372c2923e025d20aa9cb20f34a4"
   },
   {
     "form": "marshadow",
     "kind": "normal_walk",
-    "source": "research/gen5-9-sprites/prepared/gen7/marshadow/normal_walk.gif",
+    "source": "research/gen5-9-sprites/review-corrections-gen7/marshadow/normal_walk.gif",
     "target": "assets/pokemon/gen7/marshadow/normal_walk.gif",
-    "sha256": "d97377268640cc2be45c4720b5b3401be1f84e3671bf6f5559f0df8737461a64",
-    "sourceKind": "pinned-prepared"
+    "sha256": "7e3d96a5f37997dd10b34827972573867ae427c538abc32c004bb1e99c7321e7",
+    "sourceKind": "review-correction",
+    "baseSource": "research/gen5-9-sprites/prepared/gen7/marshadow/normal_walk.gif",
+    "baseSha256": "d97377268640cc2be45c4720b5b3401be1f84e3671bf6f5559f0df8737461a64"
   },
   {
     "form": "marshadow",
     "kind": "shiny_idle",
-    "source": "research/gen5-9-sprites/prepared/gen7/marshadow/shiny_idle.gif",
+    "source": "research/gen5-9-sprites/review-corrections-gen7/marshadow/shiny_idle.gif",
     "target": "assets/pokemon/gen7/marshadow/shiny_idle.gif",
-    "sha256": "58a8f6ea2ff6a04917e53c88cb2d6066209fcf455a35dd821184e1918c741abd",
-    "sourceKind": "pinned-prepared"
+    "sha256": "5b5c09e09e705a20ebb87de45eafb5b9e672c1612914bbff8fa8fe3eac82fdd4",
+    "sourceKind": "review-correction",
+    "baseSource": "research/gen5-9-sprites/prepared/gen7/marshadow/normal_idle.gif",
+    "baseSha256": "679d25e67d55b1bc332d67bfea101af16fba5372c2923e025d20aa9cb20f34a4"
   },
   {
     "form": "marshadow",
     "kind": "shiny_walk",
-    "source": "research/gen5-9-sprites/prepared/gen7/marshadow/shiny_walk.gif",
+    "source": "research/gen5-9-sprites/review-corrections-gen7/marshadow/shiny_walk.gif",
     "target": "assets/pokemon/gen7/marshadow/shiny_walk.gif",
-    "sha256": "be11de01517c15178ea56e273c4fa0f5f00abd5987ec2b193170e6e83f0a21e0",
-    "sourceKind": "pinned-prepared"
+    "sha256": "6d10644f25519eb8466e9363da76e5179e002f6f761ee4504d18661266f37b8a",
+    "sourceKind": "review-correction",
+    "baseSource": "research/gen5-9-sprites/prepared/gen7/marshadow/normal_walk.gif",
+    "baseSha256": "d97377268640cc2be45c4720b5b3401be1f84e3671bf6f5559f0df8737461a64"
   },
   {
     "form": "poipole",

@@ -1,0 +1,175 @@
+{
+  "forms": 157,
+  "normal": 120,
+  "rare": 37,
+  "rare_missing_palette": [],
+  "totem": [
+    "raticate_totem_alola",
+    "marowak_totem",
+    "gumshoos_totem",
+    "vikavolt_totem",
+    "ribombee_totem",
+    "araquanid_totem",
+    "lurantis_totem",
+    "salazzle_totem",
+    "togedemaru_totem",
+    "mimikyu_totem_disguised",
+    "kommo_o_totem"
+  ],
+  "silvally_type_mismatch": [
+    {
+      "key": "silvally_fighting",
+      "number": "773",
+      "name": "실버디 (타입:파이팅)",
+      "type1": "normal",
+      "type2": "",
+      "rarity": "legendary",
+      "sprite": "silvally_fighting"
+    },
+    {
+      "key": "silvally_flying",
+      "number": "773",
+      "name": "실버디 (타입:플라잉)",
+      "type1": "normal",
+      "type2": "",
+      "rarity": "legendary",
+      "sprite": "silvally_flying"
+    },
+    {
+      "key": "silvally_poison",
+      "number": "773",
+      "name": "실버디 (타입:포이즌)",
+      "type1": "normal",
+      "type2": "",
+      "rarity": "legendary",
+      "sprite": "silvally_poison"
+    },
+    {
+      "key": "silvally_ground",
+      "number": "773",
+      "name": "실버디 (타입:그라운드)",
+      "type1": "normal",
+      "type2": "",
+      "rarity": "legendary",
+      "sprite": "silvally_ground"
+    },
+    {
+      "key": "silvally_rock",
+      "number": "773",
+      "name": "실버디 (타입:락)",
+      "type1": "normal",
+      "type2": "",
+      "rarity": "legendary",
+      "sprite": "silvally_rock"
+    },
+    {
+      "key": "silvally_bug",
+      "number": "773",
+      "name": "실버디 (타입:버그)",
+      "type1": "normal",
+      "type2": "",
+      "rarity": "legendary",
+      "sprite": "silvally_bug"
+    },
+    {
+      "key": "silvally_ghost",
+      "number": "773",
+      "name": "실버디 (타입:고스트)",
+      "type1": "normal",
+      "type2": "",
+      "rarity": "legendary",
+      "sprite": "silvally_ghost"
+    },
+    {
+      "key": "silvally_steel",
+      "number": "773",
+      "name": "실버디 (타입:스틸)",
+      "type1": "normal",
+      "type2": "",
+      "rarity": "legendary",
+      "sprite": "silvally_steel"
+    },
+    {
+      "key": "silvally_fire",
+      "number": "773",
+      "name": "실버디 (타입:파이어)",
+      "type1": "normal",
+      "type2": "",
+      "rarity": "legendary",
+      "sprite": "silvally_fire"
+    },
+    {
+      "key": "silvally_water",
+      "number": "773",
+      "name": "실버디 (타입:워터)",
+      "type1": "normal",
+      "type2": "",
+      "rarity": "legendary",
+      "sprite": "silvally_water"
+    },
+    {
+      "key": "silvally_grass",
+      "number": "773",
+      "name": "실버디 (타입:그래스)",
+      "type1": "normal",
+      "type2": "",
+      "rarity": "legendary",
+      "sprite": "silvally_grass"
+    },
+    {
+      "key": "silvally_electric",
+      "number": "773",
+      "name": "실버디 (타입:일렉트릭)",
+      "type1": "normal",
+      "type2": "",
+      "rarity": "legendary",
+      "sprite": "silvally_electric"
+    },
+    {
+      "key": "silvally_psychic",
+      "number": "773",
+      "name": "실버디 (타입:사이킥)",
+      "type1": "normal",
+      "type2": "",
+      "rarity": "legendary",
+      "sprite": "silvally_psychic"
+    },
+    {
+      "key": "silvally_ice",
+      "number": "773",
+      "name": "실버디 (타입:아이스)",
+      "type1": "normal",
+      "type2": "",
+      "rarity": "legendary",
+      "sprite": "silvally_ice"
+    },
+    {
+      "key": "silvally_dragon",
+      "number": "773",
+      "name": "실버디 (타입:드래곤)",
+      "type1": "normal",
+      "type2": "",
+      "rarity": "legendary",
+      "sprite": "silvally_dragon"
+    },
+    {
+      "key": "silvally_dark",
+      "number": "773",
+      "name": "실버디 (타입:다크)",
+      "type1": "normal",
+      "type2": "",
+      "rarity": "legendary",
+      "sprite": "silvally_dark"
+    },
+    {
+      "key": "silvally_fairy",
+      "number": "773",
+      "name": "실버디 (타입:페어리)",
+      "type1": "normal",
+      "type2": "",
+      "rarity": "legendary",
+      "sprite": "silvally_fairy"
+    }
+  ],
+  "forms_with_parentheses": 75
+}

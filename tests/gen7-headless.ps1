@@ -7,6 +7,8 @@ try {
     if ($LASTEXITCODE -ne 0) { throw 'Gen7 research asset verification failed' }
     & python -X utf8 -B tools/VerifyGen7Integration.py
     if ($LASTEXITCODE -ne 0) { throw 'Gen7 app asset verification failed' }
+    & python -X utf8 -B tools/VerifyGen7ReviewCorrections.py
+    if ($LASTEXITCODE -ne 0) { throw 'Gen7 review correction verification failed' }
     & python -X utf8 -B tests/VerifyGen7ReviewMatrix.py
     if ($LASTEXITCODE -ne 0) { throw 'Gen7 review matrix preservation test failed' }
     & python -X utf8 -B tests/VerifyGen7EvolutionPaths.py

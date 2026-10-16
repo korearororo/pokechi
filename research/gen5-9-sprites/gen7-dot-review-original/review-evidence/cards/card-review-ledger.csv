@@ -1,0 +1,315 @@
+key,color,petName,petForm,typeBadges,petSpriteWidth,petSpriteHeight,visualVerdict,screenshot,nativeWinForms
+rattata_alola,normal,꼬렛,알로라의 모습,악노말,50,50,browser-layout-observed-no-clipping,cards-001-024.png,not-run
+rattata_alola,shiny,꼬렛,알로라의 모습,악노말,50,50,browser-layout-observed-no-clipping,cards-001-024.png,not-run
+raticate_alola,normal,레트라,알로라의 모습,악노말,50,50,browser-layout-observed-no-clipping,cards-001-024.png,not-run
+raticate_alola,shiny,레트라,알로라의 모습,악노말,50,50,browser-layout-observed-no-clipping,cards-001-024.png,not-run
+raticate_totem_alola,normal,레트라,주인 포켓몬,악노말,58,58,browser-layout-observed-no-clipping,cards-001-024.png,not-run
+raticate_totem_alola,shiny,레트라,주인 포켓몬,악노말,58,58,browser-layout-observed-no-clipping,cards-001-024.png,not-run
+pikachu_original_cap,normal,피카츄,오리지널캡,전기,50,50,browser-layout-observed-no-clipping,cards-001-024.png,not-run
+pikachu_original_cap,shiny,피카츄,오리지널캡,전기,50,50,browser-layout-observed-no-clipping,cards-001-024.png,not-run
+pikachu_hoenn_cap,normal,피카츄,호연캡,전기,50,50,browser-layout-observed-no-clipping,cards-001-024.png,not-run
+pikachu_hoenn_cap,shiny,피카츄,호연캡,전기,50,50,browser-layout-observed-no-clipping,cards-001-024.png,not-run
+pikachu_sinnoh_cap,normal,피카츄,신오캡,전기,50,50,browser-layout-observed-no-clipping,cards-001-024.png,not-run
+pikachu_sinnoh_cap,shiny,피카츄,신오캡,전기,50,50,browser-layout-observed-no-clipping,cards-001-024.png,not-run
+pikachu_unova_cap,normal,피카츄,하나캡,전기,50,50,browser-layout-observed-no-clipping,cards-001-024.png,not-run
+pikachu_unova_cap,shiny,피카츄,하나캡,전기,50,50,browser-layout-observed-no-clipping,cards-001-024.png,not-run
+pikachu_kalos_cap,normal,피카츄,칼로스캡,전기,50,50,browser-layout-observed-no-clipping,cards-001-024.png,not-run
+pikachu_kalos_cap,shiny,피카츄,칼로스캡,전기,50,50,browser-layout-observed-no-clipping,cards-001-024.png,not-run
+pikachu_alola_cap,normal,피카츄,알로라캡,전기,50,50,browser-layout-observed-no-clipping,cards-001-024.png,not-run
+pikachu_alola_cap,shiny,피카츄,알로라캡,전기,50,50,browser-layout-observed-no-clipping,cards-001-024.png,not-run
+pikachu_partner_cap,normal,피카츄,너로정했다캡,전기,50,50,browser-layout-observed-no-clipping,cards-001-024.png,not-run
+pikachu_partner_cap,shiny,피카츄,너로정했다캡,전기,50,50,browser-layout-observed-no-clipping,cards-001-024.png,not-run
+raichu_alola,normal,라이츄,알로라의 모습,전기에스퍼,50,50,browser-layout-observed-no-clipping,cards-001-024.png,not-run
+raichu_alola,shiny,라이츄,알로라의 모습,전기에스퍼,50,50,browser-layout-observed-no-clipping,cards-001-024.png,not-run
+sandshrew_alola,normal,모래두지,알로라의 모습,얼음강철,50,50,browser-layout-observed-no-clipping,cards-001-024.png,not-run
+sandshrew_alola,shiny,모래두지,알로라의 모습,얼음강철,50,50,browser-layout-observed-no-clipping,cards-001-024.png,not-run
+sandslash_alola,normal,고지,알로라의 모습,얼음강철,50,50,browser-layout-observed-no-clipping,cards-025-048.png,not-run
+sandslash_alola,shiny,고지,알로라의 모습,얼음강철,50,50,browser-layout-observed-no-clipping,cards-025-048.png,not-run
+vulpix_alola,normal,식스테일,알로라의 모습,얼음,50,50,browser-layout-observed-no-clipping,cards-025-048.png,not-run
+vulpix_alola,shiny,식스테일,알로라의 모습,얼음,50,50,browser-layout-observed-no-clipping,cards-025-048.png,not-run
+ninetales_alola,normal,나인테일,알로라의 모습,얼음페어리,50,50,browser-layout-observed-no-clipping,cards-025-048.png,not-run
+ninetales_alola,shiny,나인테일,알로라의 모습,얼음페어리,50,50,browser-layout-observed-no-clipping,cards-025-048.png,not-run
+diglett_alola,normal,디그다,알로라의 모습,땅강철,50,50,browser-layout-observed-no-clipping,cards-025-048.png,not-run
+diglett_alola,shiny,디그다,알로라의 모습,땅강철,50,50,browser-layout-observed-no-clipping,cards-025-048.png,not-run
+dugtrio_alola,normal,닥트리오,알로라의 모습,땅강철,50,50,browser-layout-observed-no-clipping,cards-025-048.png,not-run
+dugtrio_alola,shiny,닥트리오,알로라의 모습,땅강철,50,50,browser-layout-observed-no-clipping,cards-025-048.png,not-run
+meowth_alola,normal,나옹,알로라의 모습,악,50,50,browser-layout-observed-no-clipping,cards-025-048.png,not-run
+meowth_alola,shiny,나옹,알로라의 모습,악,50,50,browser-layout-observed-no-clipping,cards-025-048.png,not-run
+persian_alola,normal,페르시온,알로라의 모습,악,50,50,browser-layout-observed-no-clipping,cards-025-048.png,not-run
+persian_alola,shiny,페르시온,알로라의 모습,악,50,50,browser-layout-observed-no-clipping,cards-025-048.png,not-run
+geodude_alola,normal,꼬마돌,알로라의 모습,바위전기,50,50,browser-layout-observed-no-clipping,cards-025-048.png,not-run
+geodude_alola,shiny,꼬마돌,알로라의 모습,바위전기,50,50,browser-layout-observed-no-clipping,cards-025-048.png,not-run
+graveler_alola,normal,데구리,알로라의 모습,바위전기,50,50,browser-layout-observed-no-clipping,cards-025-048.png,not-run
+graveler_alola,shiny,데구리,알로라의 모습,바위전기,50,50,browser-layout-observed-no-clipping,cards-025-048.png,not-run
+golem_alola,normal,딱구리,알로라의 모습,바위전기,50,50,browser-layout-observed-no-clipping,cards-025-048.png,not-run
+golem_alola,shiny,딱구리,알로라의 모습,바위전기,50,50,browser-layout-observed-no-clipping,cards-025-048.png,not-run
+grimer_alola,normal,질퍽이,알로라의 모습,독악,50,50,browser-layout-observed-no-clipping,cards-025-048.png,not-run
+grimer_alola,shiny,질퍽이,알로라의 모습,독악,50,50,browser-layout-observed-no-clipping,cards-025-048.png,not-run
+muk_alola,normal,질뻐기,알로라의 모습,독악,50,50,browser-layout-observed-no-clipping,cards-025-048.png,not-run
+muk_alola,shiny,질뻐기,알로라의 모습,독악,50,50,browser-layout-observed-no-clipping,cards-025-048.png,not-run
+exeggutor_alola,normal,나시,알로라의 모습,풀드래곤,50,50,browser-layout-observed-no-clipping,cards-049-072.png,not-run
+exeggutor_alola,shiny,나시,알로라의 모습,풀드래곤,50,50,browser-layout-observed-no-clipping,cards-049-072.png,not-run
+marowak_alola,normal,텅구리,알로라의 모습,불꽃고스트,50,50,browser-layout-observed-no-clipping,cards-049-072.png,not-run
+marowak_alola,shiny,텅구리,알로라의 모습,불꽃고스트,50,50,browser-layout-observed-no-clipping,cards-049-072.png,not-run
+marowak_totem,normal,텅구리,알로라의 모습 · 주인 포켓몬,불꽃고스트,58,58,browser-layout-observed-no-clipping,cards-049-072.png,not-run
+marowak_totem,shiny,텅구리,알로라의 모습 · 주인 포켓몬,불꽃고스트,58,58,browser-layout-observed-no-clipping,cards-049-072.png,not-run
+zygarde_10,normal,지가르데,10%폼,드래곤땅,50,50,browser-layout-observed-no-clipping,cards-049-072.png,not-run
+zygarde_10,shiny,지가르데,10%폼,드래곤땅,50,50,browser-layout-observed-no-clipping,cards-049-072.png,not-run
+rowlet,normal,나몰빼미,,풀비행,50,50,browser-layout-observed-no-clipping,cards-049-072.png,not-run
+rowlet,shiny,나몰빼미,,풀비행,50,50,browser-layout-observed-no-clipping,cards-049-072.png,not-run
+dartrix,normal,빼미스로우,,풀비행,50,50,browser-layout-observed-no-clipping,cards-049-072.png,not-run
+dartrix,shiny,빼미스로우,,풀비행,50,50,browser-layout-observed-no-clipping,cards-049-072.png,not-run
+decidueye,normal,모크나이퍼,,풀고스트,50,50,browser-layout-observed-no-clipping,cards-049-072.png,not-run
+decidueye,shiny,모크나이퍼,,풀고스트,50,50,browser-layout-observed-no-clipping,cards-049-072.png,not-run
+litten,normal,냐오불,,불꽃,50,50,browser-layout-observed-no-clipping,cards-049-072.png,not-run
+litten,shiny,냐오불,,불꽃,50,50,browser-layout-observed-no-clipping,cards-049-072.png,not-run
+torracat,normal,냐오히트,,불꽃,50,50,browser-layout-observed-no-clipping,cards-049-072.png,not-run
+torracat,shiny,냐오히트,,불꽃,50,50,browser-layout-observed-no-clipping,cards-049-072.png,not-run
+incineroar,normal,어흥염,,불꽃악,50,50,browser-layout-observed-no-clipping,cards-049-072.png,not-run
+incineroar,shiny,어흥염,,불꽃악,50,50,browser-layout-observed-no-clipping,cards-049-072.png,not-run
+popplio,normal,누리공,,물,50,50,browser-layout-observed-no-clipping,cards-049-072.png,not-run
+popplio,shiny,누리공,,물,50,50,browser-layout-observed-no-clipping,cards-049-072.png,not-run
+brionne,normal,키요공,,물,50,50,browser-layout-observed-no-clipping,cards-049-072.png,not-run
+brionne,shiny,키요공,,물,50,50,browser-layout-observed-no-clipping,cards-049-072.png,not-run
+primarina,normal,누리레느,,물페어리,50,50,browser-layout-observed-no-clipping,cards-073-096.png,not-run
+primarina,shiny,누리레느,,물페어리,50,50,browser-layout-observed-no-clipping,cards-073-096.png,not-run
+pikipek,normal,콕코구리,,노말비행,50,50,browser-layout-observed-no-clipping,cards-073-096.png,not-run
+pikipek,shiny,콕코구리,,노말비행,50,50,browser-layout-observed-no-clipping,cards-073-096.png,not-run
+trumbeak,normal,크라파,,노말비행,50,50,browser-layout-observed-no-clipping,cards-073-096.png,not-run
+trumbeak,shiny,크라파,,노말비행,50,50,browser-layout-observed-no-clipping,cards-073-096.png,not-run
+toucannon,normal,왕큰부리,,노말비행,50,50,browser-layout-observed-no-clipping,cards-073-096.png,not-run
+toucannon,shiny,왕큰부리,,노말비행,50,50,browser-layout-observed-no-clipping,cards-073-096.png,not-run
+yungoos,normal,영구스,,노말,50,50,browser-layout-observed-no-clipping,cards-073-096.png,not-run
+yungoos,shiny,영구스,,노말,50,50,browser-layout-observed-no-clipping,cards-073-096.png,not-run
+gumshoos,normal,형사구스,,노말,50,50,browser-layout-observed-no-clipping,cards-073-096.png,not-run
+gumshoos,shiny,형사구스,,노말,50,50,browser-layout-observed-no-clipping,cards-073-096.png,not-run
+gumshoos_totem,normal,형사구스,주인 포켓몬,노말,58,58,browser-layout-observed-no-clipping,cards-073-096.png,not-run
+gumshoos_totem,shiny,형사구스,주인 포켓몬,노말,58,58,browser-layout-observed-no-clipping,cards-073-096.png,not-run
+grubbin,normal,턱지충이,,벌레,50,50,browser-layout-observed-no-clipping,cards-073-096.png,not-run
+grubbin,shiny,턱지충이,,벌레,50,50,browser-layout-observed-no-clipping,cards-073-096.png,not-run
+charjabug,normal,전지충이,,벌레전기,50,50,browser-layout-observed-no-clipping,cards-073-096.png,not-run
+charjabug,shiny,전지충이,,벌레전기,50,50,browser-layout-observed-no-clipping,cards-073-096.png,not-run
+vikavolt,normal,투구뿌논,,벌레전기,50,50,browser-layout-observed-no-clipping,cards-073-096.png,not-run
+vikavolt,shiny,투구뿌논,,벌레전기,50,50,browser-layout-observed-no-clipping,cards-073-096.png,not-run
+vikavolt_totem,normal,투구뿌논,주인 포켓몬,벌레전기,58,58,browser-layout-observed-no-clipping,cards-073-096.png,not-run
+vikavolt_totem,shiny,투구뿌논,주인 포켓몬,벌레전기,58,58,browser-layout-observed-no-clipping,cards-073-096.png,not-run
+crabrawler,normal,오기지게,,격투,50,50,browser-layout-observed-no-clipping,cards-073-096.png,not-run
+crabrawler,shiny,오기지게,,격투,50,50,browser-layout-observed-no-clipping,cards-073-096.png,not-run
+crabominable,normal,모단단게,,격투얼음,50,50,browser-layout-observed-no-clipping,cards-097-120.png,not-run
+crabominable,shiny,모단단게,,격투얼음,50,50,browser-layout-observed-no-clipping,cards-097-120.png,not-run
+oricorio_baile,normal,춤추새,이글이글스타일,불꽃비행,50,50,browser-layout-observed-no-clipping,cards-097-120.png,not-run
+oricorio_baile,shiny,춤추새,이글이글스타일,불꽃비행,50,50,browser-layout-observed-no-clipping,cards-097-120.png,not-run
+oricorio_pom_pom,normal,춤추새,파칙파칙스타일,전기비행,50,50,browser-layout-observed-no-clipping,cards-097-120.png,not-run
+oricorio_pom_pom,shiny,춤추새,파칙파칙스타일,전기비행,50,50,browser-layout-observed-no-clipping,cards-097-120.png,not-run
+oricorio_pau,normal,춤추새,훌라훌라스타일,에스퍼비행,50,50,browser-layout-observed-no-clipping,cards-097-120.png,not-run
+oricorio_pau,shiny,춤추새,훌라훌라스타일,에스퍼비행,50,50,browser-layout-observed-no-clipping,cards-097-120.png,not-run
+oricorio_sensu,normal,춤추새,하늘하늘스타일,고스트비행,50,50,browser-layout-observed-no-clipping,cards-097-120.png,not-run
+oricorio_sensu,shiny,춤추새,하늘하늘스타일,고스트비행,50,50,browser-layout-observed-no-clipping,cards-097-120.png,not-run
+cutiefly,normal,에블리,,벌레페어리,50,50,browser-layout-observed-no-clipping,cards-097-120.png,not-run
+cutiefly,shiny,에블리,,벌레페어리,50,50,browser-layout-observed-no-clipping,cards-097-120.png,not-run
+ribombee,normal,에리본,,벌레페어리,50,50,browser-layout-observed-no-clipping,cards-097-120.png,not-run
+ribombee,shiny,에리본,,벌레페어리,50,50,browser-layout-observed-no-clipping,cards-097-120.png,not-run
+ribombee_totem,normal,에리본,주인 포켓몬,벌레페어리,58,58,browser-layout-observed-no-clipping,cards-097-120.png,not-run
+ribombee_totem,shiny,에리본,주인 포켓몬,벌레페어리,58,58,browser-layout-observed-no-clipping,cards-097-120.png,not-run
+rockruff,normal,암멍이,,바위,50,50,browser-layout-observed-no-clipping,cards-097-120.png,not-run
+rockruff,shiny,암멍이,,바위,50,50,browser-layout-observed-no-clipping,cards-097-120.png,not-run
+lycanroc_midday,normal,루가루암,한낮의 모습,바위,50,50,browser-layout-observed-no-clipping,cards-097-120.png,not-run
+lycanroc_midday,shiny,루가루암,한낮의 모습,바위,50,50,browser-layout-observed-no-clipping,cards-097-120.png,not-run
+lycanroc_midnight,normal,루가루암,한밤중의 모습,바위,50,50,browser-layout-observed-no-clipping,cards-097-120.png,not-run
+lycanroc_midnight,shiny,루가루암,한밤중의 모습,바위,50,50,browser-layout-observed-no-clipping,cards-097-120.png,not-run
+lycanroc_dusk,normal,루가루암,황혼의 모습,바위,50,50,browser-layout-observed-no-clipping,cards-097-120.png,not-run
+lycanroc_dusk,shiny,루가루암,황혼의 모습,바위,50,50,browser-layout-observed-no-clipping,cards-097-120.png,not-run
+wishiwashi_solo,normal,약어리,단독의 모습,물,50,50,browser-layout-observed-no-clipping,cards-121-144.png,not-run
+wishiwashi_solo,shiny,약어리,단독의 모습,물,50,50,browser-layout-observed-no-clipping,cards-121-144.png,not-run
+mareanie,normal,시마사리,,독물,50,50,browser-layout-observed-no-clipping,cards-121-144.png,not-run
+mareanie,shiny,시마사리,,독물,50,50,browser-layout-observed-no-clipping,cards-121-144.png,not-run
+toxapex,normal,더시마사리,,독물,50,50,browser-layout-observed-no-clipping,cards-121-144.png,not-run
+toxapex,shiny,더시마사리,,독물,50,50,browser-layout-observed-no-clipping,cards-121-144.png,not-run
+mudbray,normal,머드나기,,땅,50,50,browser-layout-observed-no-clipping,cards-121-144.png,not-run
+mudbray,shiny,머드나기,,땅,50,50,browser-layout-observed-no-clipping,cards-121-144.png,not-run
+mudsdale,normal,만마드,,땅,50,50,browser-layout-observed-no-clipping,cards-121-144.png,not-run
+mudsdale,shiny,만마드,,땅,50,50,browser-layout-observed-no-clipping,cards-121-144.png,not-run
+dewpider,normal,물거미,,물벌레,50,50,browser-layout-observed-no-clipping,cards-121-144.png,not-run
+dewpider,shiny,물거미,,물벌레,50,50,browser-layout-observed-no-clipping,cards-121-144.png,not-run
+araquanid,normal,깨비물거미,,물벌레,50,50,browser-layout-observed-no-clipping,cards-121-144.png,not-run
+araquanid,shiny,깨비물거미,,물벌레,50,50,browser-layout-observed-no-clipping,cards-121-144.png,not-run
+araquanid_totem,normal,깨비물거미,주인 포켓몬,물벌레,58,58,browser-layout-observed-no-clipping,cards-121-144.png,not-run
+araquanid_totem,shiny,깨비물거미,주인 포켓몬,물벌레,58,58,browser-layout-observed-no-clipping,cards-121-144.png,not-run
+fomantis,normal,짜랑랑,,풀,50,50,browser-layout-observed-no-clipping,cards-121-144.png,not-run
+fomantis,shiny,짜랑랑,,풀,50,50,browser-layout-observed-no-clipping,cards-121-144.png,not-run
+lurantis,normal,라란티스,,풀,50,50,browser-layout-observed-no-clipping,cards-121-144.png,not-run
+lurantis,shiny,라란티스,,풀,50,50,browser-layout-observed-no-clipping,cards-121-144.png,not-run
+lurantis_totem,normal,라란티스,주인 포켓몬,풀,58,58,browser-layout-observed-no-clipping,cards-121-144.png,not-run
+lurantis_totem,shiny,라란티스,주인 포켓몬,풀,58,58,browser-layout-observed-no-clipping,cards-121-144.png,not-run
+morelull,normal,자마슈,,풀페어리,50,50,browser-layout-observed-no-clipping,cards-121-144.png,not-run
+morelull,shiny,자마슈,,풀페어리,50,50,browser-layout-observed-no-clipping,cards-121-144.png,not-run
+shiinotic,normal,마셰이드,,풀페어리,50,50,browser-layout-observed-no-clipping,cards-145-168.png,not-run
+shiinotic,shiny,마셰이드,,풀페어리,50,50,browser-layout-observed-no-clipping,cards-145-168.png,not-run
+salandit,normal,야도뇽,,독불꽃,50,50,browser-layout-observed-no-clipping,cards-145-168.png,not-run
+salandit,shiny,야도뇽,,독불꽃,50,50,browser-layout-observed-no-clipping,cards-145-168.png,not-run
+salazzle,normal,염뉴트,,독불꽃,50,50,browser-layout-observed-no-clipping,cards-145-168.png,not-run
+salazzle,shiny,염뉴트,,독불꽃,50,50,browser-layout-observed-no-clipping,cards-145-168.png,not-run
+salazzle_totem,normal,염뉴트,주인 포켓몬,독불꽃,58,58,browser-layout-observed-no-clipping,cards-145-168.png,not-run
+salazzle_totem,shiny,염뉴트,주인 포켓몬,독불꽃,58,58,browser-layout-observed-no-clipping,cards-145-168.png,not-run
+stufful,normal,포곰곰,,노말격투,50,50,browser-layout-observed-no-clipping,cards-145-168.png,not-run
+stufful,shiny,포곰곰,,노말격투,50,50,browser-layout-observed-no-clipping,cards-145-168.png,not-run
+bewear,normal,이븐곰,,노말격투,50,50,browser-layout-observed-no-clipping,cards-145-168.png,not-run
+bewear,shiny,이븐곰,,노말격투,50,50,browser-layout-observed-no-clipping,cards-145-168.png,not-run
+bounsweet,normal,달콤아,,풀,50,50,browser-layout-observed-no-clipping,cards-145-168.png,not-run
+bounsweet,shiny,달콤아,,풀,50,50,browser-layout-observed-no-clipping,cards-145-168.png,not-run
+steenee,normal,달무리나,,풀,50,50,browser-layout-observed-no-clipping,cards-145-168.png,not-run
+steenee,shiny,달무리나,,풀,50,50,browser-layout-observed-no-clipping,cards-145-168.png,not-run
+tsareena,normal,달코퀸,,풀,50,50,browser-layout-observed-no-clipping,cards-145-168.png,not-run
+tsareena,shiny,달코퀸,,풀,50,50,browser-layout-observed-no-clipping,cards-145-168.png,not-run
+comfey,normal,큐아링,,페어리,50,50,browser-layout-observed-no-clipping,cards-145-168.png,not-run
+comfey,shiny,큐아링,,페어리,50,50,browser-layout-observed-no-clipping,cards-145-168.png,not-run
+oranguru,normal,하랑우탄,,노말에스퍼,50,50,browser-layout-observed-no-clipping,cards-145-168.png,not-run
+oranguru,shiny,하랑우탄,,노말에스퍼,50,50,browser-layout-observed-no-clipping,cards-145-168.png,not-run
+passimian,normal,내던숭이,,격투,50,50,browser-layout-observed-no-clipping,cards-145-168.png,not-run
+passimian,shiny,내던숭이,,격투,50,50,browser-layout-observed-no-clipping,cards-145-168.png,not-run
+wimpod,normal,꼬시레,,벌레물,50,50,browser-layout-observed-no-clipping,cards-169-192.png,not-run
+wimpod,shiny,꼬시레,,벌레물,50,50,browser-layout-observed-no-clipping,cards-169-192.png,not-run
+golisopod,normal,갑주무사,,벌레물,50,50,browser-layout-observed-no-clipping,cards-169-192.png,not-run
+golisopod,shiny,갑주무사,,벌레물,50,50,browser-layout-observed-no-clipping,cards-169-192.png,not-run
+sandygast,normal,모래꿍,,고스트땅,50,50,browser-layout-observed-no-clipping,cards-169-192.png,not-run
+sandygast,shiny,모래꿍,,고스트땅,50,50,browser-layout-observed-no-clipping,cards-169-192.png,not-run
+palossand,normal,모래성이당,,고스트땅,50,50,browser-layout-observed-no-clipping,cards-169-192.png,not-run
+palossand,shiny,모래성이당,,고스트땅,50,50,browser-layout-observed-no-clipping,cards-169-192.png,not-run
+pyukumuku,normal,해무기,,물,50,50,browser-layout-observed-no-clipping,cards-169-192.png,not-run
+pyukumuku,shiny,해무기,,물,50,50,browser-layout-observed-no-clipping,cards-169-192.png,not-run
+type_null,normal,타입:널,,노말,50,50,browser-layout-observed-no-clipping,cards-169-192.png,not-run
+type_null,shiny,타입:널,,노말,50,50,browser-layout-observed-no-clipping,cards-169-192.png,not-run
+silvally_normal,normal,실버디,타입:노말,노말,50,50,browser-layout-observed-no-clipping,cards-169-192.png,not-run
+silvally_normal,shiny,실버디,타입:노말,노말,50,50,browser-layout-observed-no-clipping,cards-169-192.png,not-run
+silvally_fighting,normal,실버디,타입:파이팅,노말,50,50,source-confirmed-type-label-mismatch,cards-169-192.png,not-run
+silvally_fighting,shiny,실버디,타입:파이팅,노말,50,50,source-confirmed-type-label-mismatch,cards-169-192.png,not-run
+silvally_flying,normal,실버디,타입:플라잉,노말,50,50,source-confirmed-type-label-mismatch,cards-169-192.png,not-run
+silvally_flying,shiny,실버디,타입:플라잉,노말,50,50,source-confirmed-type-label-mismatch,cards-169-192.png,not-run
+silvally_poison,normal,실버디,타입:포이즌,노말,50,50,source-confirmed-type-label-mismatch,cards-169-192.png,not-run
+silvally_poison,shiny,실버디,타입:포이즌,노말,50,50,source-confirmed-type-label-mismatch,cards-169-192.png,not-run
+silvally_ground,normal,실버디,타입:그라운드,노말,50,50,source-confirmed-type-label-mismatch,cards-169-192.png,not-run
+silvally_ground,shiny,실버디,타입:그라운드,노말,50,50,source-confirmed-type-label-mismatch,cards-169-192.png,not-run
+silvally_rock,normal,실버디,타입:락,노말,50,50,source-confirmed-type-label-mismatch,cards-169-192.png,not-run
+silvally_rock,shiny,실버디,타입:락,노말,50,50,source-confirmed-type-label-mismatch,cards-169-192.png,not-run
+silvally_bug,normal,실버디,타입:버그,노말,50,50,source-confirmed-type-label-mismatch,cards-193-216.png,not-run
+silvally_bug,shiny,실버디,타입:버그,노말,50,50,source-confirmed-type-label-mismatch,cards-193-216.png,not-run
+silvally_ghost,normal,실버디,타입:고스트,노말,50,50,source-confirmed-type-label-mismatch,cards-193-216.png,not-run
+silvally_ghost,shiny,실버디,타입:고스트,노말,50,50,source-confirmed-type-label-mismatch,cards-193-216.png,not-run
+silvally_steel,normal,실버디,타입:스틸,노말,50,50,source-confirmed-type-label-mismatch,cards-193-216.png,not-run
+silvally_steel,shiny,실버디,타입:스틸,노말,50,50,source-confirmed-type-label-mismatch,cards-193-216.png,not-run
+silvally_fire,normal,실버디,타입:파이어,노말,50,50,source-confirmed-type-label-mismatch,cards-193-216.png,not-run
+silvally_fire,shiny,실버디,타입:파이어,노말,50,50,source-confirmed-type-label-mismatch,cards-193-216.png,not-run
+silvally_water,normal,실버디,타입:워터,노말,50,50,source-confirmed-type-label-mismatch,cards-193-216.png,not-run
+silvally_water,shiny,실버디,타입:워터,노말,50,50,source-confirmed-type-label-mismatch,cards-193-216.png,not-run
+silvally_grass,normal,실버디,타입:그래스,노말,50,50,source-confirmed-type-label-mismatch,cards-193-216.png,not-run
+silvally_grass,shiny,실버디,타입:그래스,노말,50,50,source-confirmed-type-label-mismatch,cards-193-216.png,not-run
+silvally_electric,normal,실버디,타입:일렉트릭,노말,50,50,source-confirmed-type-label-mismatch,cards-193-216.png,not-run
+silvally_electric,shiny,실버디,타입:일렉트릭,노말,50,50,source-confirmed-type-label-mismatch,cards-193-216.png,not-run
+silvally_psychic,normal,실버디,타입:사이킥,노말,50,50,source-confirmed-type-label-mismatch,cards-193-216.png,not-run
+silvally_psychic,shiny,실버디,타입:사이킥,노말,50,50,source-confirmed-type-label-mismatch,cards-193-216.png,not-run
+silvally_ice,normal,실버디,타입:아이스,노말,50,50,source-confirmed-type-label-mismatch,cards-193-216.png,not-run
+silvally_ice,shiny,실버디,타입:아이스,노말,50,50,source-confirmed-type-label-mismatch,cards-193-216.png,not-run
+silvally_dragon,normal,실버디,타입:드래곤,노말,50,50,source-confirmed-type-label-mismatch,cards-193-216.png,not-run
+silvally_dragon,shiny,실버디,타입:드래곤,노말,50,50,source-confirmed-type-label-mismatch,cards-193-216.png,not-run
+silvally_dark,normal,실버디,타입:다크,노말,50,50,source-confirmed-type-label-mismatch,cards-193-216.png,not-run
+silvally_dark,shiny,실버디,타입:다크,노말,50,50,source-confirmed-type-label-mismatch,cards-193-216.png,not-run
+silvally_fairy,normal,실버디,타입:페어리,노말,50,50,source-confirmed-type-label-mismatch,cards-193-216.png,not-run
+silvally_fairy,shiny,실버디,타입:페어리,노말,50,50,source-confirmed-type-label-mismatch,cards-193-216.png,not-run
+minior_meteor,normal,메테노,유성의 모습,바위비행,50,50,browser-layout-observed-no-clipping,cards-217-240.png,not-run
+minior_meteor,shiny,메테노,유성의 모습,바위비행,50,50,browser-layout-observed-no-clipping,cards-217-240.png,not-run
+minior_red,normal,메테노,빨간색 코어,바위비행,50,50,browser-layout-observed-no-clipping,cards-217-240.png,not-run
+minior_red,shiny,메테노,빨간색 코어,바위비행,50,50,browser-layout-observed-no-clipping,cards-217-240.png,not-run
+minior_orange,normal,메테노,주황색 코어,바위비행,50,50,browser-layout-observed-no-clipping,cards-217-240.png,not-run
+minior_orange,shiny,메테노,주황색 코어,바위비행,50,50,browser-layout-observed-no-clipping,cards-217-240.png,not-run
+minior_yellow,normal,메테노,노란색 코어,바위비행,50,50,browser-layout-observed-no-clipping,cards-217-240.png,not-run
+minior_yellow,shiny,메테노,노란색 코어,바위비행,50,50,browser-layout-observed-no-clipping,cards-217-240.png,not-run
+minior_green,normal,메테노,초록색 코어,바위비행,50,50,browser-layout-observed-no-clipping,cards-217-240.png,not-run
+minior_green,shiny,메테노,초록색 코어,바위비행,50,50,browser-layout-observed-no-clipping,cards-217-240.png,not-run
+minior_blue,normal,메테노,옥색 코어,바위비행,50,50,browser-layout-observed-no-clipping,cards-217-240.png,not-run
+minior_blue,shiny,메테노,옥색 코어,바위비행,50,50,browser-layout-observed-no-clipping,cards-217-240.png,not-run
+minior_indigo,normal,메테노,파란색 코어,바위비행,50,50,browser-layout-observed-no-clipping,cards-217-240.png,not-run
+minior_indigo,shiny,메테노,파란색 코어,바위비행,50,50,browser-layout-observed-no-clipping,cards-217-240.png,not-run
+minior_violet,normal,메테노,보라색 코어,바위비행,50,50,browser-layout-observed-no-clipping,cards-217-240.png,not-run
+minior_violet,shiny,메테노,보라색 코어,바위비행,50,50,browser-layout-observed-no-clipping,cards-217-240.png,not-run
+komala,normal,자말라,,노말,50,50,browser-layout-observed-no-clipping,cards-217-240.png,not-run
+komala,shiny,자말라,,노말,50,50,browser-layout-observed-no-clipping,cards-217-240.png,not-run
+turtonator,normal,폭거북스,,불꽃드래곤,50,50,browser-layout-observed-no-clipping,cards-217-240.png,not-run
+turtonator,shiny,폭거북스,,불꽃드래곤,50,50,browser-layout-observed-no-clipping,cards-217-240.png,not-run
+togedemaru,normal,토게데마루,,전기강철,50,50,browser-layout-observed-no-clipping,cards-217-240.png,not-run
+togedemaru,shiny,토게데마루,,전기강철,50,50,browser-layout-observed-no-clipping,cards-217-240.png,not-run
+togedemaru_totem,normal,토게데마루,주인 포켓몬,전기강철,58,58,browser-layout-observed-no-clipping,cards-217-240.png,not-run
+togedemaru_totem,shiny,토게데마루,주인 포켓몬,전기강철,58,58,browser-layout-observed-no-clipping,cards-217-240.png,not-run
+mimikyu_disguised,normal,따라큐,둔갑한 모습,고스트페어리,50,50,browser-layout-observed-no-clipping,cards-241-264.png,not-run
+mimikyu_disguised,shiny,따라큐,둔갑한 모습,고스트페어리,50,50,browser-layout-observed-no-clipping,cards-241-264.png,not-run
+mimikyu_totem_disguised,normal,따라큐,주인 포켓몬,고스트페어리,58,58,browser-layout-observed-no-clipping,cards-241-264.png,not-run
+mimikyu_totem_disguised,shiny,따라큐,주인 포켓몬,고스트페어리,58,58,browser-layout-observed-no-clipping,cards-241-264.png,not-run
+bruxish,normal,치갈기,,물에스퍼,50,50,browser-layout-observed-no-clipping,cards-241-264.png,not-run
+bruxish,shiny,치갈기,,물에스퍼,50,50,browser-layout-observed-no-clipping,cards-241-264.png,not-run
+drampa,normal,할비롱,,노말드래곤,50,50,browser-layout-observed-no-clipping,cards-241-264.png,not-run
+drampa,shiny,할비롱,,노말드래곤,50,50,browser-layout-observed-no-clipping,cards-241-264.png,not-run
+dhelmise,normal,타타륜,,고스트풀,50,50,browser-layout-observed-no-clipping,cards-241-264.png,not-run
+dhelmise,shiny,타타륜,,고스트풀,50,50,browser-layout-observed-no-clipping,cards-241-264.png,not-run
+jangmo_o,normal,짜랑꼬,,드래곤,50,50,browser-layout-observed-no-clipping,cards-241-264.png,not-run
+jangmo_o,shiny,짜랑꼬,,드래곤,50,50,browser-layout-observed-no-clipping,cards-241-264.png,not-run
+hakamo_o,normal,짜랑고우,,드래곤격투,50,50,browser-layout-observed-no-clipping,cards-241-264.png,not-run
+hakamo_o,shiny,짜랑고우,,드래곤격투,50,50,browser-layout-observed-no-clipping,cards-241-264.png,not-run
+kommo_o,normal,짜랑고우거,,드래곤격투,50,50,browser-layout-observed-no-clipping,cards-241-264.png,not-run
+kommo_o,shiny,짜랑고우거,,드래곤격투,50,50,browser-layout-observed-no-clipping,cards-241-264.png,not-run
+kommo_o_totem,normal,짜랑고우거,주인 포켓몬,드래곤격투,58,58,browser-layout-observed-no-clipping,cards-241-264.png,not-run
+kommo_o_totem,shiny,짜랑고우거,주인 포켓몬,드래곤격투,58,58,browser-layout-observed-no-clipping,cards-241-264.png,not-run
+tapu_koko,normal,카푸꼬꼬꼭,,전기페어리,50,50,browser-layout-observed-no-clipping,cards-241-264.png,not-run
+tapu_koko,shiny,카푸꼬꼬꼭,,전기페어리,50,50,browser-layout-observed-no-clipping,cards-241-264.png,not-run
+tapu_lele,normal,카푸나비나,,에스퍼페어리,50,50,browser-layout-observed-no-clipping,cards-241-264.png,not-run
+tapu_lele,shiny,카푸나비나,,에스퍼페어리,50,50,browser-layout-observed-no-clipping,cards-241-264.png,not-run
+tapu_bulu,normal,카푸브루루,,풀페어리,50,50,browser-layout-observed-no-clipping,cards-241-264.png,not-run
+tapu_bulu,shiny,카푸브루루,,풀페어리,50,50,browser-layout-observed-no-clipping,cards-241-264.png,not-run
+tapu_fini,normal,카푸느지느,,물페어리,50,50,browser-layout-observed-no-clipping,cards-265-288.png,not-run
+tapu_fini,shiny,카푸느지느,,물페어리,50,50,browser-layout-observed-no-clipping,cards-265-288.png,not-run
+cosmog,normal,코스모그,,에스퍼,50,50,browser-layout-observed-no-clipping,cards-265-288.png,not-run
+cosmog,shiny,코스모그,,에스퍼,50,50,browser-layout-observed-no-clipping,cards-265-288.png,not-run
+cosmoem,normal,코스모움,,에스퍼,50,50,browser-layout-observed-no-clipping,cards-265-288.png,not-run
+cosmoem,shiny,코스모움,,에스퍼,50,50,browser-layout-observed-no-clipping,cards-265-288.png,not-run
+solgaleo,normal,솔가레오,,에스퍼강철,50,50,browser-layout-observed-no-clipping,cards-265-288.png,not-run
+solgaleo,shiny,솔가레오,,에스퍼강철,50,50,browser-layout-observed-no-clipping,cards-265-288.png,not-run
+lunala,normal,루나아라,,에스퍼고스트,50,50,browser-layout-observed-no-clipping,cards-265-288.png,not-run
+lunala,shiny,루나아라,,에스퍼고스트,50,50,browser-layout-observed-no-clipping,cards-265-288.png,not-run
+nihilego,normal,텅비드,,바위독,50,50,browser-layout-observed-no-clipping,cards-265-288.png,not-run
+nihilego,shiny,텅비드,,바위독,50,50,browser-layout-observed-no-clipping,cards-265-288.png,not-run
+buzzwole,normal,매시붕,,벌레격투,50,50,browser-layout-observed-no-clipping,cards-265-288.png,not-run
+buzzwole,shiny,매시붕,,벌레격투,50,50,browser-layout-observed-no-clipping,cards-265-288.png,not-run
+pheromosa,normal,페로코체,,벌레격투,50,50,browser-layout-observed-no-clipping,cards-265-288.png,not-run
+pheromosa,shiny,페로코체,,벌레격투,50,50,browser-layout-observed-no-clipping,cards-265-288.png,not-run
+xurkitree,normal,전수목,,전기,50,50,browser-layout-observed-no-clipping,cards-265-288.png,not-run
+xurkitree,shiny,전수목,,전기,50,50,browser-layout-observed-no-clipping,cards-265-288.png,not-run
+celesteela,normal,철화구야,,강철비행,50,50,browser-layout-observed-no-clipping,cards-265-288.png,not-run
+celesteela,shiny,철화구야,,강철비행,50,50,browser-layout-observed-no-clipping,cards-265-288.png,not-run
+kartana,normal,종이신도,,풀강철,50,50,browser-layout-observed-no-clipping,cards-265-288.png,not-run
+kartana,shiny,종이신도,,풀강철,50,50,browser-layout-observed-no-clipping,cards-265-288.png,not-run
+guzzlord,normal,악식킹,,악드래곤,50,50,browser-layout-observed-no-clipping,cards-265-288.png,not-run
+guzzlord,shiny,악식킹,,악드래곤,50,50,browser-layout-observed-no-clipping,cards-265-288.png,not-run
+necrozma,normal,네크로즈마,,에스퍼,50,50,browser-layout-observed-no-clipping,cards-289-312.png,not-run
+necrozma,shiny,네크로즈마,,에스퍼,50,50,browser-layout-observed-no-clipping,cards-289-312.png,not-run
+necrozma_dusk,normal,네크로즈마,황혼의 갈기,에스퍼강철,50,50,browser-layout-observed-no-clipping,cards-289-312.png,not-run
+necrozma_dusk,shiny,네크로즈마,황혼의 갈기,에스퍼강철,50,50,browser-layout-observed-no-clipping,cards-289-312.png,not-run
+necrozma_dawn,normal,네크로즈마,새벽의 날개,에스퍼고스트,50,50,browser-layout-observed-no-clipping,cards-289-312.png,not-run
+necrozma_dawn,shiny,네크로즈마,새벽의 날개,에스퍼고스트,50,50,browser-layout-observed-no-clipping,cards-289-312.png,not-run
+magearna,normal,마기아나,,강철페어리,50,50,browser-layout-observed-no-clipping,cards-289-312.png,not-run
+magearna,shiny,마기아나,,강철페어리,50,50,browser-layout-observed-no-clipping,cards-289-312.png,not-run
+magearna_original,normal,마기아나,500년 전의 색,강철페어리,50,50,browser-layout-observed-no-clipping,cards-289-312.png,not-run
+magearna_original,shiny,마기아나,500년 전의 색,강철페어리,50,50,browser-layout-observed-no-clipping,cards-289-312.png,not-run
+marshadow,normal,마샤도,,격투고스트,50,50,browser-layout-observed-no-clipping,cards-289-312.png,not-run
+marshadow,shiny,마샤도,,격투고스트,50,50,browser-layout-observed-no-clipping,cards-289-312.png,not-run
+poipole,normal,베베놈,,독,50,50,browser-layout-observed-no-clipping,cards-289-312.png,not-run
+poipole,shiny,베베놈,,독,50,50,browser-layout-observed-no-clipping,cards-289-312.png,not-run
+naganadel,normal,아고용,,독드래곤,50,50,browser-layout-observed-no-clipping,cards-289-312.png,not-run
+naganadel,shiny,아고용,,독드래곤,50,50,browser-layout-observed-no-clipping,cards-289-312.png,not-run
+stakataka,normal,차곡차곡,,바위강철,50,50,browser-layout-observed-no-clipping,cards-289-312.png,not-run
+stakataka,shiny,차곡차곡,,바위강철,50,50,browser-layout-observed-no-clipping,cards-289-312.png,not-run
+blacephalon,normal,두파팡,,불꽃고스트,50,50,browser-layout-observed-no-clipping,cards-289-312.png,not-run
+blacephalon,shiny,두파팡,,불꽃고스트,50,50,browser-layout-observed-no-clipping,cards-289-312.png,not-run
+zeraora,normal,제라오라,,전기,50,50,browser-layout-observed-no-clipping,cards-289-312.png,not-run
+zeraora,shiny,제라오라,,전기,50,50,browser-layout-observed-no-clipping,cards-289-312.png,not-run
+meltan,normal,멜탄,,강철,50,50,browser-layout-observed-no-clipping,cards-289-312.png,not-run
+meltan,shiny,멜탄,,강철,50,50,browser-layout-observed-no-clipping,cards-289-312.png,not-run
+melmetal,normal,멜메탈,,강철,50,50,browser-layout-observed-no-clipping,cards-313-314.png,not-run
+melmetal,shiny,멜메탈,,강철,50,50,browser-layout-observed-no-clipping,cards-313-314.png,not-run

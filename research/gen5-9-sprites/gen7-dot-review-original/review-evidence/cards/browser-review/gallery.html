@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; img-src 'self' data:; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Pokechi · Linux 시각 검수</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="catalog.js"></script>
+  <script defer src="app.js"></script><script defer src="gallery.js"></script>
+<style>#evidence-grid{display:grid;grid-template-columns:repeat(4,276px);gap:12px;padding:12px;background:#c6cbd0}.evidence-case{width:276px;height:282px;background:#e5e7eb;padding:8px}.case-caption{height:22px;overflow:hidden;white-space:nowrap;font:11px monospace}.evidence-pet{position:relative!important;left:0!important;top:0!important;width:260px;height:142px}.evidence-dex{position:relative!important;left:0!important;top:0!important;margin-top:0}.evidence-pet-sprite{position:absolute;object-fit:contain;pointer-events:none}.qa-toolbar{min-width:1140px}body{width:1164px}</style></head>
+<body>
+  <header class="qa-toolbar">
+    <div class="qa-title"><strong>Pokechi · 7세대 카드 검수</strong><span>37986aa · 기존 Linux 검수기 갱신본 · 실제 WinForms 실행 아님</span></div>
+    <div class="qa-controls">
+      <label>포켓몬 <select id="species" aria-label="검수 포켓몬"></select></label>
+      <label>색상 <select id="color"><option value="normal">일반</option><option value="shiny">이로치</option></select></label>
+      <label>동작 <select id="motion"><option value="auto">자동</option><option value="idle">대기 · F7</option><option value="walk">걷기 · F8</option></select></label>
+      <label>방향 <select id="direction"><option value="1">오른쪽</option><option value="-1">왼쪽</option></select></label>
+      <button id="left-edge">왼쪽 경계</button><button id="right-edge">오른쪽 경계</button>
+      <button id="open-info">정보 박스 표시</button><button id="hide-info">정보 박스 숨기기</button><button id="open-dex">도감 열기</button><button id="show-pet">펫 표시</button>
+    </div>
+    <div class="qa-controls secondary">
+      <label>검수 기록 <select id="fixture"><option value="all">157모습 · 일반/이로치 모두 발견</option><option value="mixed">발견/미발견 혼합</option></select></label>
+      <label>배경 <select id="backdrop"><option value="desk">회색</option><option value="white">흰색</option><option value="dark">어두움</option><option value="checker">투명 확인 격자</option></select></label>
+      <label>상태 <select id="view-state"><option value="growth">성장</option><option value="egg">알</option><option value="viewing">감상</option></select></label>
+      <label>XP <input id="xp" type="number" min="0" max="2000" value="0" style="width:58px"></label>
+      <label>누적 <input id="total" type="number" min="0" value="500" style="width:70px"></label>
+      <button id="reset">검수 상태 초기화</button><output id="status" aria-live="polite">불러오는 중</output>
+    </div>
+  </header>
+  <main id="desktop" class="desktop desk">
+    <section id="pet" class="pet" aria-label="Pokechi 펫 검수 창">
+      <canvas id="pet-paint" width="260" height="142" aria-hidden="true"></canvas>
+      <div id="pet-star" class="pet-star"></div><div id="pet-name" class="pet-name"></div><div id="pet-form" class="pet-form"></div><div id="pet-stage" class="pet-stage"></div>
+      <span id="pet-progress" class="pet-progress"></span>
+      <button id="pet-auto" class="pet-button auto" title="AUTO 표시만 검수 · 실제 자동 뽑기 미지원">AUTO<span></span></button>
+      <button id="pet-new" class="pet-button new" aria-label="검수용 알 보기" title="검수용 알 보기 · 실제 뽑기/보상 없음">+</button>
+      <button id="pet-dex" class="pet-button box" aria-label="도감 열기"><span class="ball"></span></button>
+      <button id="pet-minimize" class="pet-button minimize" aria-label="펫 창 접기" title="페이지 안에서만 숨김"><span></span></button>
+      <img id="pet-sprite" class="pixel" alt="" draggable="false">
+      <canvas id="particles" width="260" height="142" aria-hidden="true"></canvas>
+    </section>
+    <section id="dex" class="dex-window" role="dialog" aria-label="포켓치 도감 · 수집 및 선택 화면">
+      <canvas id="dex-paint" width="790" height="520" aria-hidden="true"></canvas>
+      <div id="dex-drag" class="dex-drag" aria-hidden="true"></div>
+      <span class="dex-eyebrow">POKECHI / POKÉDEX</span><h1>포켓치 도감</h1>
+      <span class="records">POKÉMON RECORDS</span><h2>포켓몬 목록</h2><span id="found-count" class="found-count"></span>
+      <span class="region-eyebrow">REGION SELECT</span><span class="region-title">세대 선택</span>
+      <nav id="regions" aria-label="세대 선택"></nav>
+      <label class="discovered-label"><input id="discovered-only" type="checkbox">발견한 포켓몬만 보기</label>
+      <span class="dex-hint">등록한 포켓몬을 누르면<br>다시 불러올 수 있어요</span>
+      <button id="dex-minimize" class="dex-button" aria-label="목록 창 접기" title="페이지 안에서만 숨김">−</button>
+      <button id="dex-close" class="dex-button" aria-label="목록 닫기">×</button>
+      <div id="grid" class="grid" role="list" aria-label="포켓몬 목록"><div id="grid-content"></div></div>
+    </section>
+  </main>
+  <footer class="notes"><p>고정 커밋 원본 GIF와 CSV를 사용한 격리 브라우저 검수입니다. Malgun Gothic/GDI+·Windows DPI·네이티브 창·ImageAnimator 검증을 대체하지 않습니다. 실제 상태 저장·로그인·입력 감지는 없습니다.</p></footer>
+</body></html>

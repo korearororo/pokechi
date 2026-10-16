@@ -1,0 +1,114 @@
+{
+  "tapu_koko": {
+    "status": "static-visual-pass",
+    "note": "Yellow shell and orange crest in normal, black shell and paler orange in shiny, remain distinct through four front idle and four side-motion frames. Mirrored left faces oppose right correctly. Narrow front crest is the head-on source pose, not cropping."
+  },
+  "tapu_lele": {
+    "status": "static-visual-pass",
+    "note": "Pink normal and black-shell/coral-hair shiny preserve the shell, curls and face across eight idle and five side-motion frames. Mirrored left faces oppose right correctly."
+  },
+  "tapu_bulu": {
+    "status": "static-visual-pass",
+    "note": "Red normal versus black-shell shiny, gold extremities and horned shell are coherent in all four idle and four side frames. Narrow side shell is a consistent perspective change."
+  },
+  "tapu_fini": {
+    "status": "static-visual-pass",
+    "note": "Purple normal versus black-shell shiny retain pale blue hair and mermaid shell through four idle and four side frames. Mirrored side orientation is correct."
+  },
+  "cosmog": {
+    "status": "static-visual-pass",
+    "note": "Dark violet body, cyan cloud puffs and yellow accents are preserved through six idle and seven side-motion frames. Subtle green/coral facial highlight distinction between normal/shiny is visible; references are themselves very similar."
+  },
+  "cosmoem": {
+    "status": "static-visual-pass",
+    "note": "Gold shell with blue normal versus red/pink shiny core details is recognizable in all four idle and ten side frames. Native side views are nearly symmetric as expected for the compact shell; no broken frame observed."
+  },
+  "solgaleo": {
+    "status": "static-visual-pass",
+    "note": "White/gold normal and red/gold shiny retain lion mane, blue face and long tail through eight idle and four side gait frames. Source proportions and mirrored direction remain coherent."
+  },
+  "lunala": {
+    "status": "static-visual-pass",
+    "note": "Purple/white normal and red/pink shiny preserve crescent wings, gold rim and central body through four idle and four side wing-flap frames. Enlarged exact-reference inspection confirms the shiny reference also has pink/dark-magenta skeleton and chest; initial concern about red bones is resolved as non-defect."
+  },
+  "nihilego": {
+    "status": "static-visual-pass",
+    "note": "Pale blue/white normal and cream/yellow shiny jellyfish colors remain coherent through seven idle and seven side frames. Tentacle changes form a complete source cycle, with no isolated corrupt frame."
+  },
+  "buzzwole": {
+    "status": "static-visual-pass",
+    "note": "Red/black normal and green-accent shiny preserve muscular insect form through 24 idle flex/turn frames and six wing-flap side frames. The idle source deliberately turns partly sideways in the final pose; this is not a substituted walk-left asset. Tan wing shading is a source-art choice, not a proven palette error."
+  },
+  "pheromosa": {
+    "status": "static-visual-pass",
+    "note": "Cream/gold normal and white/black shiny retain long antennae, fine limbs and flowing shell through four idle and four native side gait frames. Native directions oppose correctly."
+  },
+  "xurkitree": {
+    "status": "static-visual-pass",
+    "note": "Black normal and blue shiny cable bodies retain white star heads and orange finger tips through fourteen idle and eight native side-motion frames. Short cyan electric flash frames are deliberate consecutive source effects, not transparency corruption."
+  },
+  "celesteela": {
+    "status": "static-visual-pass",
+    "note": "Dark green-gray normal and pale mint/white shiny preserve bamboo body, detached-looking arms and central face. Four idle and twelve native side frames are intact; side perspective makes the body triangular."
+  },
+  "kartana": {
+    "status": "static-visual-pass",
+    "note": "White paper silhouette with yellow/orange normal versus pale-blue/dark-blue shiny accents is preserved in all six idle and six native side frames. Tiny edge-on side profile and folded legs are source poses; these sheets do not establish application display size/readability."
+  },
+  "guzzlord": {
+    "status": "static-visual-pass",
+    "note": "Dark gray/gold normal and white/orange shiny preserve cyan mouth and multiple arms through fourteen idle and four side frames. Side pose stretches horizontally. Contact-sheet auto-scaling makes it look much shorter; actual union heights are 55px idle and 51px walk on a shared 111px canvas, so the sheet alone does not establish a scale bug."
+  },
+  "necrozma": {
+    "status": "static-visual-pass",
+    "note": "Black/dark-gray normal and indigo shiny preserve angular prism head, large hands and jointed limbs through eleven idle and eleven side frames. Normal native-left and shiny mirrored-left directions oppose right correctly."
+  },
+  "necrozma_dusk": {
+    "status": "static-visual-pass",
+    "note": "Correct Dusk Mane lion fusion, pale yellow/black normal and pink/blue shiny. Idle has one supplied static frame; three-frame native side walks show distinct limb poses. This is the documented indexed-follower supplement, not a decode failure. Real-time idle motion cannot be claimed."
+  },
+  "necrozma_dawn": {
+    "status": "static-visual-pass",
+    "note": "Correct Dawn Wings bat fusion, pale blue/black normal and pink/blue shiny. Idle has one supplied static frame; three-frame native side walks remain coherent. This is the documented indexed-follower supplement, not a decode failure. Real-time idle motion cannot be claimed."
+  },
+  "magearna": {
+    "status": "static-visual-pass",
+    "note": "Silver/cream and gold normal versus mostly gray/silver shiny preserve mechanical rabbit head and bell-shaped body through two idle and four native side frames. Reference color distinction remains recognizable."
+  },
+  "magearna_original": {
+    "status": "static-visual-pass",
+    "note": "Original Color red/gold normal and dark-gray/gold shiny skirts and ears are preserved in two idle and four native side frames. Fine body highlights are warmer/pinker than reference, consistent with source shading; no definite swapped-form/color defect found."
+  },
+  "marshadow": {
+    "status": "review-required-source-art-consistency",
+    "note": "Review required: normal and shiny are visibly different drawings, including eye size/expression, head shape and body proportions, not a shared silhouette recolor. Both lack the clearly green normal/purple shiny top flame shown in the exact references; visible sprite flame/body palette is near-neutral gray. Every decoded frame is intact and both side directions are correct. This is an upstream-art consistency/reference mismatch, not a proven application transform or file corruption."
+  },
+  "poipole": {
+    "status": "static-visual-pass",
+    "note": "Purple/magenta normal and white/gold shiny preserve bulb head, three spikes, face and small tail through four idle and eight mirrored side-motion frames. No anomalous frame or reversed direction observed."
+  },
+  "naganadel": {
+    "status": "static-visual-pass",
+    "note": "Purple/magenta normal and black/yellow shiny preserve wings, segmented abdomen and stinger through seven idle and four side flight frames. Horizontal flight pose is a coherent source animation, with correct mirrored direction."
+  },
+  "stakataka": {
+    "status": "static-visual-pass",
+    "note": "Gray normal and gold shiny preserve stacked-stone tower and blue eyes. Twelve idle frames retract the legs into a stationary tower while eyes blink at different heights; four side frames extend legs for walking. Closed idle pose is coherent, not missing leg data."
+  },
+  "blacephalon": {
+    "status": "static-visual-pass",
+    "note": "White normal and dark-blue shiny head/ruff retain cyan/magenta/yellow accents through ten idle and eight native side frames. Native left/right preserve asymmetric limb colors rather than indiscriminately mirroring them."
+  },
+  "zeraora": {
+    "status": "static-visual-pass",
+    "note": "Yellow/cyan normal and white/cyan shiny preserve pointed ears, muzzle, claws and long back tuft through six idle and four native running frames. Directions and major shiny distinctions remain coherent."
+  },
+  "meltan": {
+    "status": "static-visual-pass",
+    "note": "Gold normal versus copper shiny nut and red normal versus blue shiny wire tail remain distinct through two idle and thirteen side frames. The nut is intentionally edge-on in side view, leaving a thin upright silhouette; not an incomplete front crop."
+  },
+  "melmetal": {
+    "status": "static-visual-pass",
+    "note": "Silver liquid-metal body and dark shoulder nuts stay coherent, with gold normal versus copper shiny head and red/blue tail detail. Seven idle and four side frames preserve the body/arm geometry and correct mirrored direction."
+  }
+}

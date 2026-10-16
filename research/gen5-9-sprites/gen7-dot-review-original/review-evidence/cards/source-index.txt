@@ -1,0 +1,37 @@
+73:                string[] starters = catalog.Gen5Only ? new[] { "snivy", "tepig", "oshawott" } : catalog.HasGen7
+89:                    var parts = line.Split(new[] { '=' }, 2);
+97:                            foreach (string key in parts[1].Split(',')) if (catalog.Get(key) != null) state.DiscoveredKeys.Add(key);
+100:                            foreach (string key in parts[1].Split(',')) if (catalog.Get(key) != null) state.ShinyKeys.Add(key);
+104:                            var fields = parts[1].Split(';');
+505:        internal static string[] Split(string name)
+553:                e.Graphics.DrawImage(Image, target, source, GraphicsUnit.Pixel);
+569:                e.Graphics.DrawImageUnscaled(frame, Point.Empty);
+1177:        private readonly Image[] cardThemes = new Image[8];
+1220:            LoadCardThemes();
+1320:            DrawInfoCard(e.Graphics, cardThemes[theme], name, state.ActiveShiny, stageText, state.Total, ratio, progressLabel,
+1329:        internal static void DrawInfoCard(Graphics graphics, Image theme, string name, bool shiny, string stageText, long total, float ratio, string progressLabel)
+1331:            DrawInfoCard(graphics, theme, name, shiny, stageText, total, ratio, progressLabel, null);
+1334:        internal static void DrawInfoCard(Graphics graphics, Image theme, string name, bool shiny, string stageText, long total, float ratio, string progressLabel, PokemonSpecies species)
+1336:            DrawInfoCard(graphics, theme, name, shiny, stageText, total, ratio, progressLabel, species, false);
+1339:        internal static void DrawInfoCard(Graphics graphics, Image theme, string name, bool shiny, string stageText, long total, float ratio, string progressLabel, PokemonSpecies species, bool arceusReward)
+1348:                graphics.DrawImage(theme, card);
+1367:            string[] nameLines = PokemonNameLayout.Split(name);
+1418:        private void LoadCardThemes()
+1427:                    using (var source = Image.FromFile(path)) cardThemes[i] = new Bitmap(source);
+1469:            int size = state.Stage == 0 ? 32 : state.ActiveKey.IndexOf("totem", StringComparison.OrdinalIgnoreCase) >= 0 ? 58 : 50;
+1759:            foreach (Image theme in cardThemes) if (theme != null) theme.Dispose();
+1811:            LoadThemes();
+1812:            string[] labels = catalog.HasGen7
+1825:                { Location = new Point(19, 186 + (catalog.Gen5Only ? 0 : i * (catalog.HasGen7 ? 27 : catalog.HasGen6 ? 30 : catalog.HasGen5 ? 34 : 38))),
+1826:                  Size = new Size(151, catalog.HasGen7 ? 25 : catalog.HasGen6 ? 28 : 32), Selected = catalog.Gen5Only || i == 0 };
+1834:            discoveredOnly.Location = new Point(19, catalog.HasGen7 || catalog.HasGen6 ? 411 : catalog.HasGen5 ? 408 : 390);
+1908:        private void LoadThemes()
+1954:            int dividerY = catalog.HasGen7 || catalog.HasGen6 ? 403 : catalog.HasGen5 ? 400 : 384;
+2130:                    graphics.DrawString(badge.Name, font, brush, fallback, format);
+2159:            graphics.DrawImage(icon, new Rectangle(x + 5, y + 5, 12, 12));
+2167:                graphics.DrawString(badge.Name, font, brush, x + 26, y + 3);
+2431:                e.Graphics.DrawImage(theme, new Rectangle(0, 0, Width, Height));
+2441:            using (var muted = new SolidBrush(Color.FromArgb(180, 198, 211))) e.Graphics.DrawString("No." + number.ToString("000") + " · " + regionNames[generation], numFont, muted, 88, 16);
+2447:                int spriteArea = Key.IndexOf("totem", StringComparison.OrdinalIgnoreCase) >= 0 ? 70 : 64;
+2450:                e.Graphics.DrawImage(sprite, new Rectangle(9 + (70 - width) / 2, 27 + (70 - height) / 2, width, height), source, GraphicsUnit.Pixel);
+2457:            string[] nameLines = PokemonNameLayout.Split(pokemonName);

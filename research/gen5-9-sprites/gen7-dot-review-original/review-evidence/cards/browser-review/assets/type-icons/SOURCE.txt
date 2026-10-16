@@ -1,0 +1,6 @@
+Preview type symbols were rasterized from duiker101/pokemon-type-svg-icons:
+https://github.com/duiker101/pokemon-type-svg-icons
+
+The upstream repository describes the files as "for any use" but does not include
+an explicit license file. Confirm redistribution rights before packaging these
+preview assets in an installer for other people.

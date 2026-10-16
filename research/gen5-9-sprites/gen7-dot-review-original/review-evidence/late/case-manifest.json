@@ -1,0 +1,9473 @@
+[
+  {
+    "caseId": "minior_meteor|normal|idle|front",
+    "key": "minior_meteor",
+    "color": "normal",
+    "motion": "idle",
+    "direction": "front",
+    "directionMethod": "front-fixed",
+    "asset": "assets/pokemon/gen7/minior_meteor/normal_idle.gif",
+    "expectedSha256": "9be5337369fa99da031052384f2007c56496fb868e592e2b2ef26e63df1a4389",
+    "actualSha256": "9be5337369fa99da031052384f2007c56496fb868e592e2b2ef26e63df1a4389",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/minior_meteor/normal.png",
+    "referenceSha256": "cc651df0697f9d94a86dd2704b00a46c17bf86b5f8770f71303d63a01674620b",
+    "referenceExpectedSha256": "cc651df0697f9d94a86dd2704b00a46c17bf86b5f8770f71303d63a01674620b",
+    "frames": 12,
+    "durationMs": [
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130
+    ],
+    "canvas": [
+      31,
+      31
+    ],
+    "frameBounds": [
+      [
+        4,
+        6,
+        27,
+        26
+      ],
+      [
+        4,
+        7,
+        26,
+        29
+      ],
+      [
+        5,
+        6,
+        27,
+        27
+      ],
+      [
+        4,
+        6,
+        26,
+        26
+      ],
+      [
+        6,
+        5,
+        27,
+        27
+      ],
+      [
+        4,
+        5,
+        26,
+        26
+      ],
+      [
+        4,
+        7,
+        27,
+        27
+      ],
+      [
+        4,
+        5,
+        26,
+        26
+      ],
+      [
+        4,
+        5,
+        25,
+        27
+      ],
+      [
+        5,
+        6,
+        27,
+        26
+      ],
+      [
+        4,
+        6,
+        25,
+        28
+      ],
+      [
+        5,
+        7,
+        27,
+        29
+      ]
+    ],
+    "unionBounds": [
+      4,
+      5,
+      27,
+      29
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/minior_meteor.png"
+  },
+  {
+    "caseId": "minior_meteor|normal|walk|right",
+    "key": "minior_meteor",
+    "color": "normal",
+    "motion": "walk",
+    "direction": "right",
+    "directionMethod": "source-right",
+    "asset": "assets/pokemon/gen7/minior_meteor/normal_walk.gif",
+    "expectedSha256": "63a6841e324b3c235fad252705c5efc6da2c017311d09463b000ae8c2f430b71",
+    "actualSha256": "63a6841e324b3c235fad252705c5efc6da2c017311d09463b000ae8c2f430b71",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/minior_meteor/normal.png",
+    "referenceSha256": "cc651df0697f9d94a86dd2704b00a46c17bf86b5f8770f71303d63a01674620b",
+    "referenceExpectedSha256": "cc651df0697f9d94a86dd2704b00a46c17bf86b5f8770f71303d63a01674620b",
+    "frames": 12,
+    "durationMs": [
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130
+    ],
+    "canvas": [
+      31,
+      31
+    ],
+    "frameBounds": [
+      [
+        7,
+        6,
+        24,
+        28
+      ],
+      [
+        7,
+        6,
+        24,
+        28
+      ],
+      [
+        7,
+        4,
+        24,
+        27
+      ],
+      [
+        7,
+        5,
+        24,
+        27
+      ],
+      [
+        7,
+        5,
+        24,
+        27
+      ],
+      [
+        7,
+        3,
+        24,
+        26
+      ],
+      [
+        7,
+        4,
+        24,
+        26
+      ],
+      [
+        7,
+        4,
+        24,
+        26
+      ],
+      [
+        7,
+        5,
+        24,
+        28
+      ],
+      [
+        7,
+        5,
+        24,
+        28
+      ],
+      [
+        7,
+        5,
+        24,
+        27
+      ],
+      [
+        7,
+        5,
+        24,
+        27
+      ]
+    ],
+    "unionBounds": [
+      7,
+      3,
+      24,
+      28
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/minior_meteor.png"
+  },
+  {
+    "caseId": "minior_meteor|normal|walk|left",
+    "key": "minior_meteor",
+    "color": "normal",
+    "motion": "walk",
+    "direction": "left",
+    "directionMethod": "native-left",
+    "asset": "assets/pokemon/gen7/minior_meteor/normal_walk_left.gif",
+    "expectedSha256": "9531295974f0f80886c0bf18f8e13058eb1958863ec68f9b7af20caaa168ed3d",
+    "actualSha256": "9531295974f0f80886c0bf18f8e13058eb1958863ec68f9b7af20caaa168ed3d",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/minior_meteor/normal.png",
+    "referenceSha256": "cc651df0697f9d94a86dd2704b00a46c17bf86b5f8770f71303d63a01674620b",
+    "referenceExpectedSha256": "cc651df0697f9d94a86dd2704b00a46c17bf86b5f8770f71303d63a01674620b",
+    "frames": 12,
+    "durationMs": [
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130
+    ],
+    "canvas": [
+      31,
+      31
+    ],
+    "frameBounds": [
+      [
+        7,
+        6,
+        24,
+        28
+      ],
+      [
+        7,
+        6,
+        24,
+        28
+      ],
+      [
+        7,
+        5,
+        24,
+        27
+      ],
+      [
+        7,
+        5,
+        24,
+        28
+      ],
+      [
+        7,
+        5,
+        24,
+        28
+      ],
+      [
+        7,
+        4,
+        24,
+        26
+      ],
+      [
+        7,
+        4,
+        24,
+        26
+      ],
+      [
+        7,
+        3,
+        24,
+        26
+      ],
+      [
+        7,
+        5,
+        24,
+        27
+      ],
+      [
+        7,
+        5,
+        24,
+        27
+      ],
+      [
+        7,
+        4,
+        24,
+        27
+      ],
+      [
+        7,
+        5,
+        24,
+        27
+      ]
+    ],
+    "unionBounds": [
+      7,
+      3,
+      24,
+      28
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/minior_meteor.png"
+  },
+  {
+    "caseId": "minior_meteor|shiny|idle|front",
+    "key": "minior_meteor",
+    "color": "shiny",
+    "motion": "idle",
+    "direction": "front",
+    "directionMethod": "front-fixed",
+    "asset": "assets/pokemon/gen7/minior_meteor/shiny_idle.gif",
+    "expectedSha256": "7422c36d7f09ea7ce6e9e5deeac72c497eeff4d59eb2afbeb169163de9d4aa05",
+    "actualSha256": "7422c36d7f09ea7ce6e9e5deeac72c497eeff4d59eb2afbeb169163de9d4aa05",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/minior_meteor/shiny.png",
+    "referenceSha256": "13b4b7a29fceba3f7f6ae25027cd19121196c4ac21706a8a34e25291f0aa5e28",
+    "referenceExpectedSha256": "13b4b7a29fceba3f7f6ae25027cd19121196c4ac21706a8a34e25291f0aa5e28",
+    "frames": 12,
+    "durationMs": [
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130
+    ],
+    "canvas": [
+      31,
+      31
+    ],
+    "frameBounds": [
+      [
+        4,
+        6,
+        27,
+        26
+      ],
+      [
+        4,
+        7,
+        26,
+        28
+      ],
+      [
+        5,
+        6,
+        27,
+        27
+      ],
+      [
+        4,
+        6,
+        25,
+        26
+      ],
+      [
+        6,
+        4,
+        27,
+        26
+      ],
+      [
+        4,
+        4,
+        26,
+        25
+      ],
+      [
+        4,
+        5,
+        27,
+        25
+      ],
+      [
+        5,
+        4,
+        27,
+        24
+      ],
+      [
+        4,
+        4,
+        26,
+        26
+      ],
+      [
+        6,
+        5,
+        27,
+        25
+      ],
+      [
+        4,
+        5,
+        25,
+        27
+      ],
+      [
+        5,
+        6,
+        27,
+        27
+      ]
+    ],
+    "unionBounds": [
+      4,
+      4,
+      27,
+      28
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/minior_meteor.png"
+  },
+  {
+    "caseId": "minior_meteor|shiny|walk|right",
+    "key": "minior_meteor",
+    "color": "shiny",
+    "motion": "walk",
+    "direction": "right",
+    "directionMethod": "source-right",
+    "asset": "assets/pokemon/gen7/minior_meteor/shiny_walk.gif",
+    "expectedSha256": "918fc274b3f1e0e782b57f8bea9aa1de911083ee38e3373e1b7728954c973350",
+    "actualSha256": "918fc274b3f1e0e782b57f8bea9aa1de911083ee38e3373e1b7728954c973350",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/minior_meteor/shiny.png",
+    "referenceSha256": "13b4b7a29fceba3f7f6ae25027cd19121196c4ac21706a8a34e25291f0aa5e28",
+    "referenceExpectedSha256": "13b4b7a29fceba3f7f6ae25027cd19121196c4ac21706a8a34e25291f0aa5e28",
+    "frames": 12,
+    "durationMs": [
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130
+    ],
+    "canvas": [
+      31,
+      31
+    ],
+    "frameBounds": [
+      [
+        8,
+        6,
+        23,
+        28
+      ],
+      [
+        8,
+        6,
+        23,
+        28
+      ],
+      [
+        8,
+        5,
+        23,
+        26
+      ],
+      [
+        8,
+        5,
+        23,
+        28
+      ],
+      [
+        8,
+        3,
+        23,
+        26
+      ],
+      [
+        8,
+        5,
+        23,
+        26
+      ],
+      [
+        8,
+        3,
+        23,
+        25
+      ],
+      [
+        8,
+        2,
+        23,
+        25
+      ],
+      [
+        8,
+        5,
+        23,
+        27
+      ],
+      [
+        8,
+        3,
+        23,
+        26
+      ],
+      [
+        8,
+        5,
+        23,
+        28
+      ],
+      [
+        8,
+        4,
+        23,
+        26
+      ]
+    ],
+    "unionBounds": [
+      8,
+      2,
+      23,
+      28
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/minior_meteor.png"
+  },
+  {
+    "caseId": "minior_meteor|shiny|walk|left",
+    "key": "minior_meteor",
+    "color": "shiny",
+    "motion": "walk",
+    "direction": "left",
+    "directionMethod": "native-left",
+    "asset": "assets/pokemon/gen7/minior_meteor/shiny_walk_left.gif",
+    "expectedSha256": "7626d2bf68e3d55ac57ef60eb560637109eaf55f03a5bb84784bb18eb28fbb74",
+    "actualSha256": "7626d2bf68e3d55ac57ef60eb560637109eaf55f03a5bb84784bb18eb28fbb74",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/minior_meteor/shiny.png",
+    "referenceSha256": "13b4b7a29fceba3f7f6ae25027cd19121196c4ac21706a8a34e25291f0aa5e28",
+    "referenceExpectedSha256": "13b4b7a29fceba3f7f6ae25027cd19121196c4ac21706a8a34e25291f0aa5e28",
+    "frames": 12,
+    "durationMs": [
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130
+    ],
+    "canvas": [
+      31,
+      31
+    ],
+    "frameBounds": [
+      [
+        8,
+        6,
+        23,
+        28
+      ],
+      [
+        8,
+        5,
+        23,
+        27
+      ],
+      [
+        8,
+        5,
+        23,
+        28
+      ],
+      [
+        8,
+        4,
+        23,
+        27
+      ],
+      [
+        8,
+        5,
+        23,
+        27
+      ],
+      [
+        8,
+        3,
+        23,
+        26
+      ],
+      [
+        8,
+        3,
+        23,
+        25
+      ],
+      [
+        8,
+        4,
+        23,
+        25
+      ],
+      [
+        8,
+        3,
+        23,
+        26
+      ],
+      [
+        8,
+        4,
+        23,
+        27
+      ],
+      [
+        8,
+        5,
+        23,
+        26
+      ],
+      [
+        8,
+        5,
+        23,
+        27
+      ]
+    ],
+    "unionBounds": [
+      8,
+      3,
+      23,
+      28
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/minior_meteor.png"
+  },
+  {
+    "caseId": "minior_red|normal|idle|front",
+    "key": "minior_red",
+    "color": "normal",
+    "motion": "idle",
+    "direction": "front",
+    "directionMethod": "front-fixed",
+    "asset": "assets/pokemon/gen7/minior_red/normal_idle.gif",
+    "expectedSha256": "c31767312b13669628ca08f162fdd1a7bf1388e642a479c992ff15809719c0dd",
+    "actualSha256": "c31767312b13669628ca08f162fdd1a7bf1388e642a479c992ff15809719c0dd",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/minior_red/normal.png",
+    "referenceSha256": "67d2116e94943ca0a97df4423a4b038f1887b0c66b19b67c93cd7f33eccdc0af",
+    "referenceExpectedSha256": "67d2116e94943ca0a97df4423a4b038f1887b0c66b19b67c93cd7f33eccdc0af",
+    "frames": 12,
+    "durationMs": [
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130
+    ],
+    "canvas": [
+      39,
+      39
+    ],
+    "frameBounds": [
+      [
+        8,
+        6,
+        31,
+        26
+      ],
+      [
+        8,
+        7,
+        30,
+        28
+      ],
+      [
+        9,
+        6,
+        31,
+        27
+      ],
+      [
+        8,
+        6,
+        29,
+        26
+      ],
+      [
+        10,
+        4,
+        31,
+        26
+      ],
+      [
+        8,
+        4,
+        30,
+        25
+      ],
+      [
+        8,
+        5,
+        31,
+        25
+      ],
+      [
+        9,
+        4,
+        31,
+        24
+      ],
+      [
+        8,
+        4,
+        30,
+        26
+      ],
+      [
+        10,
+        5,
+        31,
+        25
+      ],
+      [
+        8,
+        5,
+        29,
+        27
+      ],
+      [
+        9,
+        6,
+        31,
+        27
+      ]
+    ],
+    "unionBounds": [
+      8,
+      4,
+      31,
+      28
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/minior_red.png"
+  },
+  {
+    "caseId": "minior_red|normal|walk|right",
+    "key": "minior_red",
+    "color": "normal",
+    "motion": "walk",
+    "direction": "right",
+    "directionMethod": "source-right",
+    "asset": "assets/pokemon/gen7/minior_red/normal_walk.gif",
+    "expectedSha256": "e706441e339a9cff49d82d8034f9730fddddc2247f1ed1e4d8adebce397e9ff0",
+    "actualSha256": "e706441e339a9cff49d82d8034f9730fddddc2247f1ed1e4d8adebce397e9ff0",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/minior_red/normal.png",
+    "referenceSha256": "67d2116e94943ca0a97df4423a4b038f1887b0c66b19b67c93cd7f33eccdc0af",
+    "referenceExpectedSha256": "67d2116e94943ca0a97df4423a4b038f1887b0c66b19b67c93cd7f33eccdc0af",
+    "frames": 12,
+    "durationMs": [
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130
+    ],
+    "canvas": [
+      39,
+      39
+    ],
+    "frameBounds": [
+      [
+        12,
+        6,
+        27,
+        28
+      ],
+      [
+        12,
+        6,
+        27,
+        28
+      ],
+      [
+        12,
+        5,
+        27,
+        26
+      ],
+      [
+        12,
+        5,
+        27,
+        28
+      ],
+      [
+        12,
+        3,
+        27,
+        26
+      ],
+      [
+        12,
+        5,
+        27,
+        26
+      ],
+      [
+        12,
+        3,
+        27,
+        25
+      ],
+      [
+        12,
+        2,
+        27,
+        25
+      ],
+      [
+        12,
+        5,
+        27,
+        27
+      ],
+      [
+        12,
+        3,
+        27,
+        26
+      ],
+      [
+        12,
+        5,
+        27,
+        28
+      ],
+      [
+        12,
+        4,
+        27,
+        26
+      ]
+    ],
+    "unionBounds": [
+      12,
+      2,
+      27,
+      28
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/minior_red.png"
+  },
+  {
+    "caseId": "minior_red|normal|walk|left",
+    "key": "minior_red",
+    "color": "normal",
+    "motion": "walk",
+    "direction": "left",
+    "directionMethod": "native-left",
+    "asset": "assets/pokemon/gen7/minior_red/normal_walk_left.gif",
+    "expectedSha256": "49a552e6b0cb4585d9d5170f066336d1f931ab6ca32970d727f4619b900c39dd",
+    "actualSha256": "49a552e6b0cb4585d9d5170f066336d1f931ab6ca32970d727f4619b900c39dd",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/minior_red/normal.png",
+    "referenceSha256": "67d2116e94943ca0a97df4423a4b038f1887b0c66b19b67c93cd7f33eccdc0af",
+    "referenceExpectedSha256": "67d2116e94943ca0a97df4423a4b038f1887b0c66b19b67c93cd7f33eccdc0af",
+    "frames": 12,
+    "durationMs": [
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130
+    ],
+    "canvas": [
+      39,
+      39
+    ],
+    "frameBounds": [
+      [
+        12,
+        6,
+        27,
+        28
+      ],
+      [
+        12,
+        5,
+        27,
+        27
+      ],
+      [
+        12,
+        5,
+        27,
+        28
+      ],
+      [
+        12,
+        4,
+        27,
+        27
+      ],
+      [
+        12,
+        5,
+        27,
+        27
+      ],
+      [
+        12,
+        3,
+        27,
+        26
+      ],
+      [
+        12,
+        3,
+        27,
+        25
+      ],
+      [
+        12,
+        4,
+        27,
+        25
+      ],
+      [
+        12,
+        3,
+        27,
+        26
+      ],
+      [
+        12,
+        4,
+        27,
+        27
+      ],
+      [
+        12,
+        5,
+        27,
+        26
+      ],
+      [
+        12,
+        5,
+        27,
+        27
+      ]
+    ],
+    "unionBounds": [
+      12,
+      3,
+      27,
+      28
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/minior_red.png"
+  },
+  {
+    "caseId": "minior_red|shiny|idle|front",
+    "key": "minior_red",
+    "color": "shiny",
+    "motion": "idle",
+    "direction": "front",
+    "directionMethod": "front-fixed",
+    "asset": "assets/pokemon/gen7/minior_red/shiny_idle.gif",
+    "expectedSha256": "f5f4e0726903ffe9cd5511b1054c5e166268f59b4ad4a7e4bf329bd725101993",
+    "actualSha256": "f5f4e0726903ffe9cd5511b1054c5e166268f59b4ad4a7e4bf329bd725101993",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/minior_red/shiny.png",
+    "referenceSha256": "54677e16a4298a152b238aa23b83b7a25ecd9055a074db300642f6b048ab1f5c",
+    "referenceExpectedSha256": "54677e16a4298a152b238aa23b83b7a25ecd9055a074db300642f6b048ab1f5c",
+    "frames": 1,
+    "durationMs": [
+      1000
+    ],
+    "canvas": [
+      39,
+      39
+    ],
+    "frameBounds": [
+      [
+        9,
+        18,
+        28,
+        35
+      ]
+    ],
+    "unionBounds": [
+      9,
+      18,
+      28,
+      35
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/minior_red.png"
+  },
+  {
+    "caseId": "minior_red|shiny|walk|right",
+    "key": "minior_red",
+    "color": "shiny",
+    "motion": "walk",
+    "direction": "right",
+    "directionMethod": "source-right",
+    "asset": "assets/pokemon/gen7/minior_red/shiny_walk.gif",
+    "expectedSha256": "b6d53b3c416b0e7ff7337964d498fadd948897e4b203fa6b7c8484ec00d0472e",
+    "actualSha256": "b6d53b3c416b0e7ff7337964d498fadd948897e4b203fa6b7c8484ec00d0472e",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/minior_red/shiny.png",
+    "referenceSha256": "54677e16a4298a152b238aa23b83b7a25ecd9055a074db300642f6b048ab1f5c",
+    "referenceExpectedSha256": "54677e16a4298a152b238aa23b83b7a25ecd9055a074db300642f6b048ab1f5c",
+    "frames": 1,
+    "durationMs": [
+      400
+    ],
+    "canvas": [
+      39,
+      39
+    ],
+    "frameBounds": [
+      [
+        13,
+        20,
+        26,
+        37
+      ]
+    ],
+    "unionBounds": [
+      13,
+      20,
+      26,
+      37
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/minior_red.png"
+  },
+  {
+    "caseId": "minior_red|shiny|walk|left",
+    "key": "minior_red",
+    "color": "shiny",
+    "motion": "walk",
+    "direction": "left",
+    "directionMethod": "horizontal-mirror",
+    "asset": "assets/pokemon/gen7/minior_red/shiny_walk.gif",
+    "expectedSha256": "b6d53b3c416b0e7ff7337964d498fadd948897e4b203fa6b7c8484ec00d0472e",
+    "actualSha256": "b6d53b3c416b0e7ff7337964d498fadd948897e4b203fa6b7c8484ec00d0472e",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/minior_red/shiny.png",
+    "referenceSha256": "54677e16a4298a152b238aa23b83b7a25ecd9055a074db300642f6b048ab1f5c",
+    "referenceExpectedSha256": "54677e16a4298a152b238aa23b83b7a25ecd9055a074db300642f6b048ab1f5c",
+    "frames": 1,
+    "durationMs": [
+      400
+    ],
+    "canvas": [
+      39,
+      39
+    ],
+    "frameBounds": [
+      [
+        13,
+        20,
+        26,
+        37
+      ]
+    ],
+    "unionBounds": [
+      13,
+      20,
+      26,
+      37
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/minior_red.png"
+  },
+  {
+    "caseId": "minior_orange|normal|idle|front",
+    "key": "minior_orange",
+    "color": "normal",
+    "motion": "idle",
+    "direction": "front",
+    "directionMethod": "front-fixed",
+    "asset": "assets/pokemon/gen7/minior_orange/normal_idle.gif",
+    "expectedSha256": "aeaf748ff1a155e42818dcaf159def1afd2abada40bfaeddc3f9a4d28190672f",
+    "actualSha256": "aeaf748ff1a155e42818dcaf159def1afd2abada40bfaeddc3f9a4d28190672f",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/minior_orange/normal.png",
+    "referenceSha256": "9d2cd1048e50c9e22f6dfe0cda4034b876771be8b261e20198b7f8fcf2a89c3c",
+    "referenceExpectedSha256": "9d2cd1048e50c9e22f6dfe0cda4034b876771be8b261e20198b7f8fcf2a89c3c",
+    "frames": 12,
+    "durationMs": [
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130
+    ],
+    "canvas": [
+      39,
+      39
+    ],
+    "frameBounds": [
+      [
+        8,
+        6,
+        31,
+        26
+      ],
+      [
+        8,
+        7,
+        30,
+        28
+      ],
+      [
+        9,
+        6,
+        31,
+        27
+      ],
+      [
+        8,
+        6,
+        29,
+        26
+      ],
+      [
+        10,
+        4,
+        31,
+        26
+      ],
+      [
+        8,
+        4,
+        30,
+        25
+      ],
+      [
+        8,
+        5,
+        31,
+        25
+      ],
+      [
+        9,
+        4,
+        31,
+        24
+      ],
+      [
+        8,
+        4,
+        30,
+        26
+      ],
+      [
+        10,
+        5,
+        31,
+        25
+      ],
+      [
+        8,
+        5,
+        29,
+        27
+      ],
+      [
+        9,
+        6,
+        31,
+        27
+      ]
+    ],
+    "unionBounds": [
+      8,
+      4,
+      31,
+      28
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/minior_orange.png"
+  },
+  {
+    "caseId": "minior_orange|normal|walk|right",
+    "key": "minior_orange",
+    "color": "normal",
+    "motion": "walk",
+    "direction": "right",
+    "directionMethod": "source-right",
+    "asset": "assets/pokemon/gen7/minior_orange/normal_walk.gif",
+    "expectedSha256": "d5e67503a7c6eea38c38da512873dd6ab37ff148bd53d1be2f1e6eb21e300cc4",
+    "actualSha256": "d5e67503a7c6eea38c38da512873dd6ab37ff148bd53d1be2f1e6eb21e300cc4",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/minior_orange/normal.png",
+    "referenceSha256": "9d2cd1048e50c9e22f6dfe0cda4034b876771be8b261e20198b7f8fcf2a89c3c",
+    "referenceExpectedSha256": "9d2cd1048e50c9e22f6dfe0cda4034b876771be8b261e20198b7f8fcf2a89c3c",
+    "frames": 12,
+    "durationMs": [
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130
+    ],
+    "canvas": [
+      39,
+      39
+    ],
+    "frameBounds": [
+      [
+        12,
+        6,
+        27,
+        28
+      ],
+      [
+        12,
+        6,
+        27,
+        28
+      ],
+      [
+        12,
+        5,
+        27,
+        26
+      ],
+      [
+        12,
+        5,
+        27,
+        28
+      ],
+      [
+        12,
+        3,
+        27,
+        26
+      ],
+      [
+        12,
+        5,
+        27,
+        26
+      ],
+      [
+        12,
+        3,
+        27,
+        25
+      ],
+      [
+        12,
+        2,
+        27,
+        25
+      ],
+      [
+        12,
+        5,
+        27,
+        27
+      ],
+      [
+        12,
+        3,
+        27,
+        26
+      ],
+      [
+        12,
+        5,
+        27,
+        28
+      ],
+      [
+        12,
+        4,
+        27,
+        26
+      ]
+    ],
+    "unionBounds": [
+      12,
+      2,
+      27,
+      28
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/minior_orange.png"
+  },
+  {
+    "caseId": "minior_orange|normal|walk|left",
+    "key": "minior_orange",
+    "color": "normal",
+    "motion": "walk",
+    "direction": "left",
+    "directionMethod": "native-left",
+    "asset": "assets/pokemon/gen7/minior_orange/normal_walk_left.gif",
+    "expectedSha256": "2346c109c6490873f3c9b33b56cd5b39a3d3b2cf33a472d5ea6388eb8ad837dd",
+    "actualSha256": "2346c109c6490873f3c9b33b56cd5b39a3d3b2cf33a472d5ea6388eb8ad837dd",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/minior_orange/normal.png",
+    "referenceSha256": "9d2cd1048e50c9e22f6dfe0cda4034b876771be8b261e20198b7f8fcf2a89c3c",
+    "referenceExpectedSha256": "9d2cd1048e50c9e22f6dfe0cda4034b876771be8b261e20198b7f8fcf2a89c3c",
+    "frames": 12,
+    "durationMs": [
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130
+    ],
+    "canvas": [
+      39,
+      39
+    ],
+    "frameBounds": [
+      [
+        12,
+        6,
+        27,
+        28
+      ],
+      [
+        12,
+        5,
+        27,
+        27
+      ],
+      [
+        12,
+        5,
+        27,
+        28
+      ],
+      [
+        12,
+        4,
+        27,
+        27
+      ],
+      [
+        12,
+        5,
+        27,
+        27
+      ],
+      [
+        12,
+        3,
+        27,
+        26
+      ],
+      [
+        12,
+        3,
+        27,
+        25
+      ],
+      [
+        12,
+        4,
+        27,
+        25
+      ],
+      [
+        12,
+        3,
+        27,
+        26
+      ],
+      [
+        12,
+        4,
+        27,
+        27
+      ],
+      [
+        12,
+        5,
+        27,
+        26
+      ],
+      [
+        12,
+        5,
+        27,
+        27
+      ]
+    ],
+    "unionBounds": [
+      12,
+      3,
+      27,
+      28
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/minior_orange.png"
+  },
+  {
+    "caseId": "minior_orange|shiny|idle|front",
+    "key": "minior_orange",
+    "color": "shiny",
+    "motion": "idle",
+    "direction": "front",
+    "directionMethod": "front-fixed",
+    "asset": "assets/pokemon/gen7/minior_orange/shiny_idle.gif",
+    "expectedSha256": "f5f4e0726903ffe9cd5511b1054c5e166268f59b4ad4a7e4bf329bd725101993",
+    "actualSha256": "f5f4e0726903ffe9cd5511b1054c5e166268f59b4ad4a7e4bf329bd725101993",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/minior_orange/shiny.png",
+    "referenceSha256": "05de4eff4c459a98d019215fc6eb8454485fff3b5274d25a399b702ce7b66ffd",
+    "referenceExpectedSha256": "05de4eff4c459a98d019215fc6eb8454485fff3b5274d25a399b702ce7b66ffd",
+    "frames": 1,
+    "durationMs": [
+      1000
+    ],
+    "canvas": [
+      39,
+      39
+    ],
+    "frameBounds": [
+      [
+        9,
+        18,
+        28,
+        35
+      ]
+    ],
+    "unionBounds": [
+      9,
+      18,
+      28,
+      35
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/minior_orange.png"
+  },
+  {
+    "caseId": "minior_orange|shiny|walk|right",
+    "key": "minior_orange",
+    "color": "shiny",
+    "motion": "walk",
+    "direction": "right",
+    "directionMethod": "source-right",
+    "asset": "assets/pokemon/gen7/minior_orange/shiny_walk.gif",
+    "expectedSha256": "b6d53b3c416b0e7ff7337964d498fadd948897e4b203fa6b7c8484ec00d0472e",
+    "actualSha256": "b6d53b3c416b0e7ff7337964d498fadd948897e4b203fa6b7c8484ec00d0472e",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/minior_orange/shiny.png",
+    "referenceSha256": "05de4eff4c459a98d019215fc6eb8454485fff3b5274d25a399b702ce7b66ffd",
+    "referenceExpectedSha256": "05de4eff4c459a98d019215fc6eb8454485fff3b5274d25a399b702ce7b66ffd",
+    "frames": 1,
+    "durationMs": [
+      400
+    ],
+    "canvas": [
+      39,
+      39
+    ],
+    "frameBounds": [
+      [
+        13,
+        20,
+        26,
+        37
+      ]
+    ],
+    "unionBounds": [
+      13,
+      20,
+      26,
+      37
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/minior_orange.png"
+  },
+  {
+    "caseId": "minior_orange|shiny|walk|left",
+    "key": "minior_orange",
+    "color": "shiny",
+    "motion": "walk",
+    "direction": "left",
+    "directionMethod": "horizontal-mirror",
+    "asset": "assets/pokemon/gen7/minior_orange/shiny_walk.gif",
+    "expectedSha256": "b6d53b3c416b0e7ff7337964d498fadd948897e4b203fa6b7c8484ec00d0472e",
+    "actualSha256": "b6d53b3c416b0e7ff7337964d498fadd948897e4b203fa6b7c8484ec00d0472e",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/minior_orange/shiny.png",
+    "referenceSha256": "05de4eff4c459a98d019215fc6eb8454485fff3b5274d25a399b702ce7b66ffd",
+    "referenceExpectedSha256": "05de4eff4c459a98d019215fc6eb8454485fff3b5274d25a399b702ce7b66ffd",
+    "frames": 1,
+    "durationMs": [
+      400
+    ],
+    "canvas": [
+      39,
+      39
+    ],
+    "frameBounds": [
+      [
+        13,
+        20,
+        26,
+        37
+      ]
+    ],
+    "unionBounds": [
+      13,
+      20,
+      26,
+      37
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/minior_orange.png"
+  },
+  {
+    "caseId": "minior_yellow|normal|idle|front",
+    "key": "minior_yellow",
+    "color": "normal",
+    "motion": "idle",
+    "direction": "front",
+    "directionMethod": "front-fixed",
+    "asset": "assets/pokemon/gen7/minior_yellow/normal_idle.gif",
+    "expectedSha256": "da2715e57e7cc4ea1aefed63430912e6bf6c2d1b2d8c0b079ce120d39e6aec11",
+    "actualSha256": "da2715e57e7cc4ea1aefed63430912e6bf6c2d1b2d8c0b079ce120d39e6aec11",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/minior_yellow/normal.png",
+    "referenceSha256": "e6dede19cafbc99d3c7c1222d6d966fc142c2a601c92f9470d003b2bdceae864",
+    "referenceExpectedSha256": "e6dede19cafbc99d3c7c1222d6d966fc142c2a601c92f9470d003b2bdceae864",
+    "frames": 12,
+    "durationMs": [
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130
+    ],
+    "canvas": [
+      39,
+      39
+    ],
+    "frameBounds": [
+      [
+        8,
+        6,
+        31,
+        26
+      ],
+      [
+        8,
+        7,
+        30,
+        28
+      ],
+      [
+        9,
+        6,
+        31,
+        27
+      ],
+      [
+        8,
+        6,
+        29,
+        26
+      ],
+      [
+        10,
+        4,
+        31,
+        26
+      ],
+      [
+        8,
+        4,
+        30,
+        25
+      ],
+      [
+        8,
+        5,
+        31,
+        25
+      ],
+      [
+        9,
+        4,
+        31,
+        24
+      ],
+      [
+        8,
+        4,
+        30,
+        26
+      ],
+      [
+        10,
+        5,
+        31,
+        25
+      ],
+      [
+        8,
+        5,
+        29,
+        27
+      ],
+      [
+        9,
+        6,
+        31,
+        27
+      ]
+    ],
+    "unionBounds": [
+      8,
+      4,
+      31,
+      28
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/minior_yellow.png"
+  },
+  {
+    "caseId": "minior_yellow|normal|walk|right",
+    "key": "minior_yellow",
+    "color": "normal",
+    "motion": "walk",
+    "direction": "right",
+    "directionMethod": "source-right",
+    "asset": "assets/pokemon/gen7/minior_yellow/normal_walk.gif",
+    "expectedSha256": "69f5b0de5a4079b64bfc1eb0ba62d4c376c9c3f82de2a1aad51b7bfad6731cda",
+    "actualSha256": "69f5b0de5a4079b64bfc1eb0ba62d4c376c9c3f82de2a1aad51b7bfad6731cda",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/minior_yellow/normal.png",
+    "referenceSha256": "e6dede19cafbc99d3c7c1222d6d966fc142c2a601c92f9470d003b2bdceae864",
+    "referenceExpectedSha256": "e6dede19cafbc99d3c7c1222d6d966fc142c2a601c92f9470d003b2bdceae864",
+    "frames": 12,
+    "durationMs": [
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130
+    ],
+    "canvas": [
+      39,
+      39
+    ],
+    "frameBounds": [
+      [
+        12,
+        6,
+        27,
+        28
+      ],
+      [
+        12,
+        6,
+        27,
+        28
+      ],
+      [
+        12,
+        5,
+        27,
+        26
+      ],
+      [
+        12,
+        5,
+        27,
+        28
+      ],
+      [
+        12,
+        3,
+        27,
+        26
+      ],
+      [
+        12,
+        5,
+        27,
+        26
+      ],
+      [
+        12,
+        3,
+        27,
+        25
+      ],
+      [
+        12,
+        2,
+        27,
+        25
+      ],
+      [
+        12,
+        5,
+        27,
+        27
+      ],
+      [
+        12,
+        3,
+        27,
+        26
+      ],
+      [
+        12,
+        5,
+        27,
+        28
+      ],
+      [
+        12,
+        4,
+        27,
+        26
+      ]
+    ],
+    "unionBounds": [
+      12,
+      2,
+      27,
+      28
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/minior_yellow.png"
+  },
+  {
+    "caseId": "minior_yellow|normal|walk|left",
+    "key": "minior_yellow",
+    "color": "normal",
+    "motion": "walk",
+    "direction": "left",
+    "directionMethod": "native-left",
+    "asset": "assets/pokemon/gen7/minior_yellow/normal_walk_left.gif",
+    "expectedSha256": "75561a64d6457834996bbd747fee53ea4eec1606e78cc4fe3737f61e1d3d56d6",
+    "actualSha256": "75561a64d6457834996bbd747fee53ea4eec1606e78cc4fe3737f61e1d3d56d6",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/minior_yellow/normal.png",
+    "referenceSha256": "e6dede19cafbc99d3c7c1222d6d966fc142c2a601c92f9470d003b2bdceae864",
+    "referenceExpectedSha256": "e6dede19cafbc99d3c7c1222d6d966fc142c2a601c92f9470d003b2bdceae864",
+    "frames": 12,
+    "durationMs": [
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130
+    ],
+    "canvas": [
+      39,
+      39
+    ],
+    "frameBounds": [
+      [
+        12,
+        6,
+        27,
+        28
+      ],
+      [
+        12,
+        5,
+        27,
+        27
+      ],
+      [
+        12,
+        5,
+        27,
+        28
+      ],
+      [
+        12,
+        4,
+        27,
+        27
+      ],
+      [
+        12,
+        5,
+        27,
+        27
+      ],
+      [
+        12,
+        3,
+        27,
+        26
+      ],
+      [
+        12,
+        3,
+        27,
+        25
+      ],
+      [
+        12,
+        4,
+        27,
+        25
+      ],
+      [
+        12,
+        3,
+        27,
+        26
+      ],
+      [
+        12,
+        4,
+        27,
+        27
+      ],
+      [
+        12,
+        5,
+        27,
+        26
+      ],
+      [
+        12,
+        5,
+        27,
+        27
+      ]
+    ],
+    "unionBounds": [
+      12,
+      3,
+      27,
+      28
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/minior_yellow.png"
+  },
+  {
+    "caseId": "minior_yellow|shiny|idle|front",
+    "key": "minior_yellow",
+    "color": "shiny",
+    "motion": "idle",
+    "direction": "front",
+    "directionMethod": "front-fixed",
+    "asset": "assets/pokemon/gen7/minior_yellow/shiny_idle.gif",
+    "expectedSha256": "f5f4e0726903ffe9cd5511b1054c5e166268f59b4ad4a7e4bf329bd725101993",
+    "actualSha256": "f5f4e0726903ffe9cd5511b1054c5e166268f59b4ad4a7e4bf329bd725101993",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/minior_yellow/shiny.png",
+    "referenceSha256": "cbecf1004318ecc6c40766928f77f8e53528ddf20cd4e27ec4619a7bfed32169",
+    "referenceExpectedSha256": "cbecf1004318ecc6c40766928f77f8e53528ddf20cd4e27ec4619a7bfed32169",
+    "frames": 1,
+    "durationMs": [
+      1000
+    ],
+    "canvas": [
+      39,
+      39
+    ],
+    "frameBounds": [
+      [
+        9,
+        18,
+        28,
+        35
+      ]
+    ],
+    "unionBounds": [
+      9,
+      18,
+      28,
+      35
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/minior_yellow.png"
+  },
+  {
+    "caseId": "minior_yellow|shiny|walk|right",
+    "key": "minior_yellow",
+    "color": "shiny",
+    "motion": "walk",
+    "direction": "right",
+    "directionMethod": "source-right",
+    "asset": "assets/pokemon/gen7/minior_yellow/shiny_walk.gif",
+    "expectedSha256": "b6d53b3c416b0e7ff7337964d498fadd948897e4b203fa6b7c8484ec00d0472e",
+    "actualSha256": "b6d53b3c416b0e7ff7337964d498fadd948897e4b203fa6b7c8484ec00d0472e",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/minior_yellow/shiny.png",
+    "referenceSha256": "cbecf1004318ecc6c40766928f77f8e53528ddf20cd4e27ec4619a7bfed32169",
+    "referenceExpectedSha256": "cbecf1004318ecc6c40766928f77f8e53528ddf20cd4e27ec4619a7bfed32169",
+    "frames": 1,
+    "durationMs": [
+      400
+    ],
+    "canvas": [
+      39,
+      39
+    ],
+    "frameBounds": [
+      [
+        13,
+        20,
+        26,
+        37
+      ]
+    ],
+    "unionBounds": [
+      13,
+      20,
+      26,
+      37
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/minior_yellow.png"
+  },
+  {
+    "caseId": "minior_yellow|shiny|walk|left",
+    "key": "minior_yellow",
+    "color": "shiny",
+    "motion": "walk",
+    "direction": "left",
+    "directionMethod": "horizontal-mirror",
+    "asset": "assets/pokemon/gen7/minior_yellow/shiny_walk.gif",
+    "expectedSha256": "b6d53b3c416b0e7ff7337964d498fadd948897e4b203fa6b7c8484ec00d0472e",
+    "actualSha256": "b6d53b3c416b0e7ff7337964d498fadd948897e4b203fa6b7c8484ec00d0472e",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/minior_yellow/shiny.png",
+    "referenceSha256": "cbecf1004318ecc6c40766928f77f8e53528ddf20cd4e27ec4619a7bfed32169",
+    "referenceExpectedSha256": "cbecf1004318ecc6c40766928f77f8e53528ddf20cd4e27ec4619a7bfed32169",
+    "frames": 1,
+    "durationMs": [
+      400
+    ],
+    "canvas": [
+      39,
+      39
+    ],
+    "frameBounds": [
+      [
+        13,
+        20,
+        26,
+        37
+      ]
+    ],
+    "unionBounds": [
+      13,
+      20,
+      26,
+      37
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/minior_yellow.png"
+  },
+  {
+    "caseId": "minior_green|normal|idle|front",
+    "key": "minior_green",
+    "color": "normal",
+    "motion": "idle",
+    "direction": "front",
+    "directionMethod": "front-fixed",
+    "asset": "assets/pokemon/gen7/minior_green/normal_idle.gif",
+    "expectedSha256": "1707b6d7e36925bb416fb16fc640e557f2fda55398973dcdbce9cd8de0bc196c",
+    "actualSha256": "1707b6d7e36925bb416fb16fc640e557f2fda55398973dcdbce9cd8de0bc196c",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/minior_green/normal.png",
+    "referenceSha256": "e1585617ce661049e78c73ddc1d4b776bda6f339febc1c55e9fa4223e4a6c80d",
+    "referenceExpectedSha256": "e1585617ce661049e78c73ddc1d4b776bda6f339febc1c55e9fa4223e4a6c80d",
+    "frames": 12,
+    "durationMs": [
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130
+    ],
+    "canvas": [
+      39,
+      39
+    ],
+    "frameBounds": [
+      [
+        8,
+        6,
+        31,
+        26
+      ],
+      [
+        8,
+        7,
+        30,
+        28
+      ],
+      [
+        9,
+        6,
+        31,
+        27
+      ],
+      [
+        8,
+        6,
+        29,
+        26
+      ],
+      [
+        10,
+        4,
+        31,
+        26
+      ],
+      [
+        8,
+        4,
+        30,
+        25
+      ],
+      [
+        8,
+        5,
+        31,
+        25
+      ],
+      [
+        9,
+        4,
+        31,
+        24
+      ],
+      [
+        8,
+        4,
+        30,
+        26
+      ],
+      [
+        10,
+        5,
+        31,
+        25
+      ],
+      [
+        8,
+        5,
+        29,
+        27
+      ],
+      [
+        9,
+        6,
+        31,
+        27
+      ]
+    ],
+    "unionBounds": [
+      8,
+      4,
+      31,
+      28
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/minior_green.png"
+  },
+  {
+    "caseId": "minior_green|normal|walk|right",
+    "key": "minior_green",
+    "color": "normal",
+    "motion": "walk",
+    "direction": "right",
+    "directionMethod": "source-right",
+    "asset": "assets/pokemon/gen7/minior_green/normal_walk.gif",
+    "expectedSha256": "b9301205d3b751c08499742b9648f39983e0b255d15e3f3353f63bfe163098cd",
+    "actualSha256": "b9301205d3b751c08499742b9648f39983e0b255d15e3f3353f63bfe163098cd",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/minior_green/normal.png",
+    "referenceSha256": "e1585617ce661049e78c73ddc1d4b776bda6f339febc1c55e9fa4223e4a6c80d",
+    "referenceExpectedSha256": "e1585617ce661049e78c73ddc1d4b776bda6f339febc1c55e9fa4223e4a6c80d",
+    "frames": 12,
+    "durationMs": [
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130
+    ],
+    "canvas": [
+      39,
+      39
+    ],
+    "frameBounds": [
+      [
+        12,
+        6,
+        27,
+        28
+      ],
+      [
+        12,
+        6,
+        27,
+        28
+      ],
+      [
+        12,
+        5,
+        27,
+        26
+      ],
+      [
+        12,
+        5,
+        27,
+        28
+      ],
+      [
+        12,
+        3,
+        27,
+        26
+      ],
+      [
+        12,
+        5,
+        27,
+        26
+      ],
+      [
+        12,
+        3,
+        27,
+        25
+      ],
+      [
+        12,
+        2,
+        27,
+        25
+      ],
+      [
+        12,
+        5,
+        27,
+        27
+      ],
+      [
+        12,
+        3,
+        27,
+        26
+      ],
+      [
+        12,
+        5,
+        27,
+        28
+      ],
+      [
+        12,
+        4,
+        27,
+        26
+      ]
+    ],
+    "unionBounds": [
+      12,
+      2,
+      27,
+      28
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/minior_green.png"
+  },
+  {
+    "caseId": "minior_green|normal|walk|left",
+    "key": "minior_green",
+    "color": "normal",
+    "motion": "walk",
+    "direction": "left",
+    "directionMethod": "native-left",
+    "asset": "assets/pokemon/gen7/minior_green/normal_walk_left.gif",
+    "expectedSha256": "3e316fb095ea1acfb9ade4bde09a656cd0ad8ee3be7757fbf828bb67050aa523",
+    "actualSha256": "3e316fb095ea1acfb9ade4bde09a656cd0ad8ee3be7757fbf828bb67050aa523",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/minior_green/normal.png",
+    "referenceSha256": "e1585617ce661049e78c73ddc1d4b776bda6f339febc1c55e9fa4223e4a6c80d",
+    "referenceExpectedSha256": "e1585617ce661049e78c73ddc1d4b776bda6f339febc1c55e9fa4223e4a6c80d",
+    "frames": 12,
+    "durationMs": [
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130
+    ],
+    "canvas": [
+      39,
+      39
+    ],
+    "frameBounds": [
+      [
+        12,
+        6,
+        27,
+        28
+      ],
+      [
+        12,
+        5,
+        27,
+        27
+      ],
+      [
+        12,
+        5,
+        27,
+        28
+      ],
+      [
+        12,
+        4,
+        27,
+        27
+      ],
+      [
+        12,
+        5,
+        27,
+        27
+      ],
+      [
+        12,
+        3,
+        27,
+        26
+      ],
+      [
+        12,
+        3,
+        27,
+        25
+      ],
+      [
+        12,
+        4,
+        27,
+        25
+      ],
+      [
+        12,
+        3,
+        27,
+        26
+      ],
+      [
+        12,
+        4,
+        27,
+        27
+      ],
+      [
+        12,
+        5,
+        27,
+        26
+      ],
+      [
+        12,
+        5,
+        27,
+        27
+      ]
+    ],
+    "unionBounds": [
+      12,
+      3,
+      27,
+      28
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/minior_green.png"
+  },
+  {
+    "caseId": "minior_green|shiny|idle|front",
+    "key": "minior_green",
+    "color": "shiny",
+    "motion": "idle",
+    "direction": "front",
+    "directionMethod": "front-fixed",
+    "asset": "assets/pokemon/gen7/minior_green/shiny_idle.gif",
+    "expectedSha256": "f5f4e0726903ffe9cd5511b1054c5e166268f59b4ad4a7e4bf329bd725101993",
+    "actualSha256": "f5f4e0726903ffe9cd5511b1054c5e166268f59b4ad4a7e4bf329bd725101993",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/minior_green/shiny.png",
+    "referenceSha256": "100b37d688943984fff9a11bb2fe624d4b32faa925fbddfea6fd663aec67cb04",
+    "referenceExpectedSha256": "100b37d688943984fff9a11bb2fe624d4b32faa925fbddfea6fd663aec67cb04",
+    "frames": 1,
+    "durationMs": [
+      1000
+    ],
+    "canvas": [
+      39,
+      39
+    ],
+    "frameBounds": [
+      [
+        9,
+        18,
+        28,
+        35
+      ]
+    ],
+    "unionBounds": [
+      9,
+      18,
+      28,
+      35
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/minior_green.png"
+  },
+  {
+    "caseId": "minior_green|shiny|walk|right",
+    "key": "minior_green",
+    "color": "shiny",
+    "motion": "walk",
+    "direction": "right",
+    "directionMethod": "source-right",
+    "asset": "assets/pokemon/gen7/minior_green/shiny_walk.gif",
+    "expectedSha256": "b6d53b3c416b0e7ff7337964d498fadd948897e4b203fa6b7c8484ec00d0472e",
+    "actualSha256": "b6d53b3c416b0e7ff7337964d498fadd948897e4b203fa6b7c8484ec00d0472e",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/minior_green/shiny.png",
+    "referenceSha256": "100b37d688943984fff9a11bb2fe624d4b32faa925fbddfea6fd663aec67cb04",
+    "referenceExpectedSha256": "100b37d688943984fff9a11bb2fe624d4b32faa925fbddfea6fd663aec67cb04",
+    "frames": 1,
+    "durationMs": [
+      400
+    ],
+    "canvas": [
+      39,
+      39
+    ],
+    "frameBounds": [
+      [
+        13,
+        20,
+        26,
+        37
+      ]
+    ],
+    "unionBounds": [
+      13,
+      20,
+      26,
+      37
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/minior_green.png"
+  },
+  {
+    "caseId": "minior_green|shiny|walk|left",
+    "key": "minior_green",
+    "color": "shiny",
+    "motion": "walk",
+    "direction": "left",
+    "directionMethod": "horizontal-mirror",
+    "asset": "assets/pokemon/gen7/minior_green/shiny_walk.gif",
+    "expectedSha256": "b6d53b3c416b0e7ff7337964d498fadd948897e4b203fa6b7c8484ec00d0472e",
+    "actualSha256": "b6d53b3c416b0e7ff7337964d498fadd948897e4b203fa6b7c8484ec00d0472e",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/minior_green/shiny.png",
+    "referenceSha256": "100b37d688943984fff9a11bb2fe624d4b32faa925fbddfea6fd663aec67cb04",
+    "referenceExpectedSha256": "100b37d688943984fff9a11bb2fe624d4b32faa925fbddfea6fd663aec67cb04",
+    "frames": 1,
+    "durationMs": [
+      400
+    ],
+    "canvas": [
+      39,
+      39
+    ],
+    "frameBounds": [
+      [
+        13,
+        20,
+        26,
+        37
+      ]
+    ],
+    "unionBounds": [
+      13,
+      20,
+      26,
+      37
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/minior_green.png"
+  },
+  {
+    "caseId": "minior_blue|normal|idle|front",
+    "key": "minior_blue",
+    "color": "normal",
+    "motion": "idle",
+    "direction": "front",
+    "directionMethod": "front-fixed",
+    "asset": "assets/pokemon/gen7/minior_blue/normal_idle.gif",
+    "expectedSha256": "f50b2431043f330acb1e69163a199709673917d780798cf8b54c1de418a3989d",
+    "actualSha256": "f50b2431043f330acb1e69163a199709673917d780798cf8b54c1de418a3989d",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/minior_blue/normal.png",
+    "referenceSha256": "e53a634e329c6fa4ad3685a69d6192509fc1eacb614a0d9cbb7f05f22f8a28c5",
+    "referenceExpectedSha256": "e53a634e329c6fa4ad3685a69d6192509fc1eacb614a0d9cbb7f05f22f8a28c5",
+    "frames": 12,
+    "durationMs": [
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130
+    ],
+    "canvas": [
+      39,
+      39
+    ],
+    "frameBounds": [
+      [
+        8,
+        6,
+        31,
+        26
+      ],
+      [
+        8,
+        7,
+        30,
+        28
+      ],
+      [
+        9,
+        6,
+        31,
+        27
+      ],
+      [
+        8,
+        6,
+        29,
+        26
+      ],
+      [
+        10,
+        4,
+        31,
+        26
+      ],
+      [
+        8,
+        4,
+        30,
+        25
+      ],
+      [
+        8,
+        5,
+        31,
+        25
+      ],
+      [
+        9,
+        4,
+        31,
+        24
+      ],
+      [
+        8,
+        4,
+        30,
+        26
+      ],
+      [
+        10,
+        5,
+        31,
+        25
+      ],
+      [
+        8,
+        5,
+        29,
+        27
+      ],
+      [
+        9,
+        6,
+        31,
+        27
+      ]
+    ],
+    "unionBounds": [
+      8,
+      4,
+      31,
+      28
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/minior_blue.png"
+  },
+  {
+    "caseId": "minior_blue|normal|walk|right",
+    "key": "minior_blue",
+    "color": "normal",
+    "motion": "walk",
+    "direction": "right",
+    "directionMethod": "source-right",
+    "asset": "assets/pokemon/gen7/minior_blue/normal_walk.gif",
+    "expectedSha256": "4ec1c56d6b4c9d1a6db452609ce4e94d698cdb0e7b344e9bc4cd96f06bfd8bd7",
+    "actualSha256": "4ec1c56d6b4c9d1a6db452609ce4e94d698cdb0e7b344e9bc4cd96f06bfd8bd7",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/minior_blue/normal.png",
+    "referenceSha256": "e53a634e329c6fa4ad3685a69d6192509fc1eacb614a0d9cbb7f05f22f8a28c5",
+    "referenceExpectedSha256": "e53a634e329c6fa4ad3685a69d6192509fc1eacb614a0d9cbb7f05f22f8a28c5",
+    "frames": 12,
+    "durationMs": [
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130
+    ],
+    "canvas": [
+      39,
+      39
+    ],
+    "frameBounds": [
+      [
+        12,
+        6,
+        27,
+        28
+      ],
+      [
+        12,
+        6,
+        27,
+        28
+      ],
+      [
+        12,
+        5,
+        27,
+        26
+      ],
+      [
+        12,
+        5,
+        27,
+        28
+      ],
+      [
+        12,
+        3,
+        27,
+        26
+      ],
+      [
+        12,
+        5,
+        27,
+        26
+      ],
+      [
+        12,
+        3,
+        27,
+        25
+      ],
+      [
+        12,
+        2,
+        27,
+        25
+      ],
+      [
+        12,
+        5,
+        27,
+        27
+      ],
+      [
+        12,
+        3,
+        27,
+        26
+      ],
+      [
+        12,
+        5,
+        27,
+        28
+      ],
+      [
+        12,
+        4,
+        27,
+        26
+      ]
+    ],
+    "unionBounds": [
+      12,
+      2,
+      27,
+      28
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/minior_blue.png"
+  },
+  {
+    "caseId": "minior_blue|normal|walk|left",
+    "key": "minior_blue",
+    "color": "normal",
+    "motion": "walk",
+    "direction": "left",
+    "directionMethod": "native-left",
+    "asset": "assets/pokemon/gen7/minior_blue/normal_walk_left.gif",
+    "expectedSha256": "4994ba94dbf2b0136b3ad8b58b633943088b7d237375dbdc7fab49ce2e5f4eeb",
+    "actualSha256": "4994ba94dbf2b0136b3ad8b58b633943088b7d237375dbdc7fab49ce2e5f4eeb",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/minior_blue/normal.png",
+    "referenceSha256": "e53a634e329c6fa4ad3685a69d6192509fc1eacb614a0d9cbb7f05f22f8a28c5",
+    "referenceExpectedSha256": "e53a634e329c6fa4ad3685a69d6192509fc1eacb614a0d9cbb7f05f22f8a28c5",
+    "frames": 12,
+    "durationMs": [
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130
+    ],
+    "canvas": [
+      39,
+      39
+    ],
+    "frameBounds": [
+      [
+        12,
+        6,
+        27,
+        28
+      ],
+      [
+        12,
+        5,
+        27,
+        27
+      ],
+      [
+        12,
+        5,
+        27,
+        28
+      ],
+      [
+        12,
+        4,
+        27,
+        27
+      ],
+      [
+        12,
+        5,
+        27,
+        27
+      ],
+      [
+        12,
+        3,
+        27,
+        26
+      ],
+      [
+        12,
+        3,
+        27,
+        25
+      ],
+      [
+        12,
+        4,
+        27,
+        25
+      ],
+      [
+        12,
+        3,
+        27,
+        26
+      ],
+      [
+        12,
+        4,
+        27,
+        27
+      ],
+      [
+        12,
+        5,
+        27,
+        26
+      ],
+      [
+        12,
+        5,
+        27,
+        27
+      ]
+    ],
+    "unionBounds": [
+      12,
+      3,
+      27,
+      28
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/minior_blue.png"
+  },
+  {
+    "caseId": "minior_blue|shiny|idle|front",
+    "key": "minior_blue",
+    "color": "shiny",
+    "motion": "idle",
+    "direction": "front",
+    "directionMethod": "front-fixed",
+    "asset": "assets/pokemon/gen7/minior_blue/shiny_idle.gif",
+    "expectedSha256": "f5f4e0726903ffe9cd5511b1054c5e166268f59b4ad4a7e4bf329bd725101993",
+    "actualSha256": "f5f4e0726903ffe9cd5511b1054c5e166268f59b4ad4a7e4bf329bd725101993",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/minior_blue/shiny.png",
+    "referenceSha256": "250d6e388393ef8368b83e61adef82fce4d6cb62b8b98a65281894dea477a246",
+    "referenceExpectedSha256": "250d6e388393ef8368b83e61adef82fce4d6cb62b8b98a65281894dea477a246",
+    "frames": 1,
+    "durationMs": [
+      1000
+    ],
+    "canvas": [
+      39,
+      39
+    ],
+    "frameBounds": [
+      [
+        9,
+        18,
+        28,
+        35
+      ]
+    ],
+    "unionBounds": [
+      9,
+      18,
+      28,
+      35
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/minior_blue.png"
+  },
+  {
+    "caseId": "minior_blue|shiny|walk|right",
+    "key": "minior_blue",
+    "color": "shiny",
+    "motion": "walk",
+    "direction": "right",
+    "directionMethod": "source-right",
+    "asset": "assets/pokemon/gen7/minior_blue/shiny_walk.gif",
+    "expectedSha256": "b6d53b3c416b0e7ff7337964d498fadd948897e4b203fa6b7c8484ec00d0472e",
+    "actualSha256": "b6d53b3c416b0e7ff7337964d498fadd948897e4b203fa6b7c8484ec00d0472e",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/minior_blue/shiny.png",
+    "referenceSha256": "250d6e388393ef8368b83e61adef82fce4d6cb62b8b98a65281894dea477a246",
+    "referenceExpectedSha256": "250d6e388393ef8368b83e61adef82fce4d6cb62b8b98a65281894dea477a246",
+    "frames": 1,
+    "durationMs": [
+      400
+    ],
+    "canvas": [
+      39,
+      39
+    ],
+    "frameBounds": [
+      [
+        13,
+        20,
+        26,
+        37
+      ]
+    ],
+    "unionBounds": [
+      13,
+      20,
+      26,
+      37
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/minior_blue.png"
+  },
+  {
+    "caseId": "minior_blue|shiny|walk|left",
+    "key": "minior_blue",
+    "color": "shiny",
+    "motion": "walk",
+    "direction": "left",
+    "directionMethod": "horizontal-mirror",
+    "asset": "assets/pokemon/gen7/minior_blue/shiny_walk.gif",
+    "expectedSha256": "b6d53b3c416b0e7ff7337964d498fadd948897e4b203fa6b7c8484ec00d0472e",
+    "actualSha256": "b6d53b3c416b0e7ff7337964d498fadd948897e4b203fa6b7c8484ec00d0472e",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/minior_blue/shiny.png",
+    "referenceSha256": "250d6e388393ef8368b83e61adef82fce4d6cb62b8b98a65281894dea477a246",
+    "referenceExpectedSha256": "250d6e388393ef8368b83e61adef82fce4d6cb62b8b98a65281894dea477a246",
+    "frames": 1,
+    "durationMs": [
+      400
+    ],
+    "canvas": [
+      39,
+      39
+    ],
+    "frameBounds": [
+      [
+        13,
+        20,
+        26,
+        37
+      ]
+    ],
+    "unionBounds": [
+      13,
+      20,
+      26,
+      37
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/minior_blue.png"
+  },
+  {
+    "caseId": "minior_indigo|normal|idle|front",
+    "key": "minior_indigo",
+    "color": "normal",
+    "motion": "idle",
+    "direction": "front",
+    "directionMethod": "front-fixed",
+    "asset": "assets/pokemon/gen7/minior_indigo/normal_idle.gif",
+    "expectedSha256": "23c4ca6e1f4febcf9648a87ee4579938fe6317964be5212a1ed70789002f8a49",
+    "actualSha256": "23c4ca6e1f4febcf9648a87ee4579938fe6317964be5212a1ed70789002f8a49",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/minior_indigo/normal.png",
+    "referenceSha256": "ed3f9836eea15e46a9cc31fdf719ec9486f7f63ee7f90866a5be27e7f806a7cf",
+    "referenceExpectedSha256": "ed3f9836eea15e46a9cc31fdf719ec9486f7f63ee7f90866a5be27e7f806a7cf",
+    "frames": 12,
+    "durationMs": [
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130
+    ],
+    "canvas": [
+      39,
+      39
+    ],
+    "frameBounds": [
+      [
+        8,
+        6,
+        31,
+        26
+      ],
+      [
+        8,
+        7,
+        30,
+        28
+      ],
+      [
+        9,
+        6,
+        31,
+        27
+      ],
+      [
+        8,
+        6,
+        29,
+        26
+      ],
+      [
+        10,
+        4,
+        31,
+        26
+      ],
+      [
+        8,
+        4,
+        30,
+        25
+      ],
+      [
+        8,
+        5,
+        31,
+        25
+      ],
+      [
+        9,
+        4,
+        31,
+        24
+      ],
+      [
+        8,
+        4,
+        30,
+        26
+      ],
+      [
+        10,
+        5,
+        31,
+        25
+      ],
+      [
+        8,
+        5,
+        29,
+        27
+      ],
+      [
+        9,
+        6,
+        31,
+        27
+      ]
+    ],
+    "unionBounds": [
+      8,
+      4,
+      31,
+      28
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/minior_indigo.png"
+  },
+  {
+    "caseId": "minior_indigo|normal|walk|right",
+    "key": "minior_indigo",
+    "color": "normal",
+    "motion": "walk",
+    "direction": "right",
+    "directionMethod": "source-right",
+    "asset": "assets/pokemon/gen7/minior_indigo/normal_walk.gif",
+    "expectedSha256": "df53e54d8463a0545e9049cccc64da22d27cf7adbdc80e03e29883beae16dba6",
+    "actualSha256": "df53e54d8463a0545e9049cccc64da22d27cf7adbdc80e03e29883beae16dba6",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/minior_indigo/normal.png",
+    "referenceSha256": "ed3f9836eea15e46a9cc31fdf719ec9486f7f63ee7f90866a5be27e7f806a7cf",
+    "referenceExpectedSha256": "ed3f9836eea15e46a9cc31fdf719ec9486f7f63ee7f90866a5be27e7f806a7cf",
+    "frames": 12,
+    "durationMs": [
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130
+    ],
+    "canvas": [
+      39,
+      39
+    ],
+    "frameBounds": [
+      [
+        12,
+        6,
+        27,
+        28
+      ],
+      [
+        12,
+        6,
+        27,
+        28
+      ],
+      [
+        12,
+        5,
+        27,
+        26
+      ],
+      [
+        12,
+        5,
+        27,
+        28
+      ],
+      [
+        12,
+        3,
+        27,
+        26
+      ],
+      [
+        12,
+        5,
+        27,
+        26
+      ],
+      [
+        12,
+        3,
+        27,
+        25
+      ],
+      [
+        12,
+        2,
+        27,
+        25
+      ],
+      [
+        12,
+        5,
+        27,
+        27
+      ],
+      [
+        12,
+        3,
+        27,
+        26
+      ],
+      [
+        12,
+        5,
+        27,
+        28
+      ],
+      [
+        12,
+        4,
+        27,
+        26
+      ]
+    ],
+    "unionBounds": [
+      12,
+      2,
+      27,
+      28
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/minior_indigo.png"
+  },
+  {
+    "caseId": "minior_indigo|normal|walk|left",
+    "key": "minior_indigo",
+    "color": "normal",
+    "motion": "walk",
+    "direction": "left",
+    "directionMethod": "native-left",
+    "asset": "assets/pokemon/gen7/minior_indigo/normal_walk_left.gif",
+    "expectedSha256": "e36d3e02d395da18638c9357048e2b9cb3c329eeb2183b02aa609f2d2a19f95e",
+    "actualSha256": "e36d3e02d395da18638c9357048e2b9cb3c329eeb2183b02aa609f2d2a19f95e",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/minior_indigo/normal.png",
+    "referenceSha256": "ed3f9836eea15e46a9cc31fdf719ec9486f7f63ee7f90866a5be27e7f806a7cf",
+    "referenceExpectedSha256": "ed3f9836eea15e46a9cc31fdf719ec9486f7f63ee7f90866a5be27e7f806a7cf",
+    "frames": 12,
+    "durationMs": [
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130
+    ],
+    "canvas": [
+      39,
+      39
+    ],
+    "frameBounds": [
+      [
+        12,
+        6,
+        27,
+        28
+      ],
+      [
+        12,
+        5,
+        27,
+        27
+      ],
+      [
+        12,
+        5,
+        27,
+        28
+      ],
+      [
+        12,
+        4,
+        27,
+        27
+      ],
+      [
+        12,
+        5,
+        27,
+        27
+      ],
+      [
+        12,
+        3,
+        27,
+        26
+      ],
+      [
+        12,
+        3,
+        27,
+        25
+      ],
+      [
+        12,
+        4,
+        27,
+        25
+      ],
+      [
+        12,
+        3,
+        27,
+        26
+      ],
+      [
+        12,
+        4,
+        27,
+        27
+      ],
+      [
+        12,
+        5,
+        27,
+        26
+      ],
+      [
+        12,
+        5,
+        27,
+        27
+      ]
+    ],
+    "unionBounds": [
+      12,
+      3,
+      27,
+      28
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/minior_indigo.png"
+  },
+  {
+    "caseId": "minior_indigo|shiny|idle|front",
+    "key": "minior_indigo",
+    "color": "shiny",
+    "motion": "idle",
+    "direction": "front",
+    "directionMethod": "front-fixed",
+    "asset": "assets/pokemon/gen7/minior_indigo/shiny_idle.gif",
+    "expectedSha256": "f5f4e0726903ffe9cd5511b1054c5e166268f59b4ad4a7e4bf329bd725101993",
+    "actualSha256": "f5f4e0726903ffe9cd5511b1054c5e166268f59b4ad4a7e4bf329bd725101993",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/minior_indigo/shiny.png",
+    "referenceSha256": "7dd926f487d1a4e4befb5a6f9b994ea6d08133953617c88ae80473c8ece010df",
+    "referenceExpectedSha256": "7dd926f487d1a4e4befb5a6f9b994ea6d08133953617c88ae80473c8ece010df",
+    "frames": 1,
+    "durationMs": [
+      1000
+    ],
+    "canvas": [
+      39,
+      39
+    ],
+    "frameBounds": [
+      [
+        9,
+        18,
+        28,
+        35
+      ]
+    ],
+    "unionBounds": [
+      9,
+      18,
+      28,
+      35
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/minior_indigo.png"
+  },
+  {
+    "caseId": "minior_indigo|shiny|walk|right",
+    "key": "minior_indigo",
+    "color": "shiny",
+    "motion": "walk",
+    "direction": "right",
+    "directionMethod": "source-right",
+    "asset": "assets/pokemon/gen7/minior_indigo/shiny_walk.gif",
+    "expectedSha256": "b6d53b3c416b0e7ff7337964d498fadd948897e4b203fa6b7c8484ec00d0472e",
+    "actualSha256": "b6d53b3c416b0e7ff7337964d498fadd948897e4b203fa6b7c8484ec00d0472e",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/minior_indigo/shiny.png",
+    "referenceSha256": "7dd926f487d1a4e4befb5a6f9b994ea6d08133953617c88ae80473c8ece010df",
+    "referenceExpectedSha256": "7dd926f487d1a4e4befb5a6f9b994ea6d08133953617c88ae80473c8ece010df",
+    "frames": 1,
+    "durationMs": [
+      400
+    ],
+    "canvas": [
+      39,
+      39
+    ],
+    "frameBounds": [
+      [
+        13,
+        20,
+        26,
+        37
+      ]
+    ],
+    "unionBounds": [
+      13,
+      20,
+      26,
+      37
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/minior_indigo.png"
+  },
+  {
+    "caseId": "minior_indigo|shiny|walk|left",
+    "key": "minior_indigo",
+    "color": "shiny",
+    "motion": "walk",
+    "direction": "left",
+    "directionMethod": "horizontal-mirror",
+    "asset": "assets/pokemon/gen7/minior_indigo/shiny_walk.gif",
+    "expectedSha256": "b6d53b3c416b0e7ff7337964d498fadd948897e4b203fa6b7c8484ec00d0472e",
+    "actualSha256": "b6d53b3c416b0e7ff7337964d498fadd948897e4b203fa6b7c8484ec00d0472e",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/minior_indigo/shiny.png",
+    "referenceSha256": "7dd926f487d1a4e4befb5a6f9b994ea6d08133953617c88ae80473c8ece010df",
+    "referenceExpectedSha256": "7dd926f487d1a4e4befb5a6f9b994ea6d08133953617c88ae80473c8ece010df",
+    "frames": 1,
+    "durationMs": [
+      400
+    ],
+    "canvas": [
+      39,
+      39
+    ],
+    "frameBounds": [
+      [
+        13,
+        20,
+        26,
+        37
+      ]
+    ],
+    "unionBounds": [
+      13,
+      20,
+      26,
+      37
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/minior_indigo.png"
+  },
+  {
+    "caseId": "minior_violet|normal|idle|front",
+    "key": "minior_violet",
+    "color": "normal",
+    "motion": "idle",
+    "direction": "front",
+    "directionMethod": "front-fixed",
+    "asset": "assets/pokemon/gen7/minior_violet/normal_idle.gif",
+    "expectedSha256": "42b31b17fe7b833b5a428de3f97542d21581dbdae3e443ea3de2d3c00aec5ffd",
+    "actualSha256": "42b31b17fe7b833b5a428de3f97542d21581dbdae3e443ea3de2d3c00aec5ffd",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/minior_violet/normal.png",
+    "referenceSha256": "1d474750208dc42ca2c0cb5aba8c6735745d1a55ab510b9646b42bd05c9ca4bd",
+    "referenceExpectedSha256": "1d474750208dc42ca2c0cb5aba8c6735745d1a55ab510b9646b42bd05c9ca4bd",
+    "frames": 12,
+    "durationMs": [
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130
+    ],
+    "canvas": [
+      39,
+      39
+    ],
+    "frameBounds": [
+      [
+        8,
+        6,
+        31,
+        26
+      ],
+      [
+        8,
+        7,
+        30,
+        28
+      ],
+      [
+        9,
+        6,
+        31,
+        27
+      ],
+      [
+        8,
+        6,
+        29,
+        26
+      ],
+      [
+        10,
+        4,
+        31,
+        26
+      ],
+      [
+        8,
+        4,
+        30,
+        25
+      ],
+      [
+        8,
+        5,
+        31,
+        25
+      ],
+      [
+        9,
+        4,
+        31,
+        24
+      ],
+      [
+        8,
+        4,
+        30,
+        26
+      ],
+      [
+        10,
+        5,
+        31,
+        25
+      ],
+      [
+        8,
+        5,
+        29,
+        27
+      ],
+      [
+        9,
+        6,
+        31,
+        27
+      ]
+    ],
+    "unionBounds": [
+      8,
+      4,
+      31,
+      28
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/minior_violet.png"
+  },
+  {
+    "caseId": "minior_violet|normal|walk|right",
+    "key": "minior_violet",
+    "color": "normal",
+    "motion": "walk",
+    "direction": "right",
+    "directionMethod": "source-right",
+    "asset": "assets/pokemon/gen7/minior_violet/normal_walk.gif",
+    "expectedSha256": "54a1c0abecff9ac2c1d35e0325fa6fd538db62cb2691aa809ac4326be0cfefd7",
+    "actualSha256": "54a1c0abecff9ac2c1d35e0325fa6fd538db62cb2691aa809ac4326be0cfefd7",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/minior_violet/normal.png",
+    "referenceSha256": "1d474750208dc42ca2c0cb5aba8c6735745d1a55ab510b9646b42bd05c9ca4bd",
+    "referenceExpectedSha256": "1d474750208dc42ca2c0cb5aba8c6735745d1a55ab510b9646b42bd05c9ca4bd",
+    "frames": 12,
+    "durationMs": [
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130
+    ],
+    "canvas": [
+      39,
+      39
+    ],
+    "frameBounds": [
+      [
+        12,
+        6,
+        27,
+        28
+      ],
+      [
+        12,
+        6,
+        27,
+        28
+      ],
+      [
+        12,
+        5,
+        27,
+        26
+      ],
+      [
+        12,
+        5,
+        27,
+        28
+      ],
+      [
+        12,
+        3,
+        27,
+        26
+      ],
+      [
+        12,
+        5,
+        27,
+        26
+      ],
+      [
+        12,
+        3,
+        27,
+        25
+      ],
+      [
+        12,
+        2,
+        27,
+        25
+      ],
+      [
+        12,
+        5,
+        27,
+        27
+      ],
+      [
+        12,
+        3,
+        27,
+        26
+      ],
+      [
+        12,
+        5,
+        27,
+        28
+      ],
+      [
+        12,
+        4,
+        27,
+        26
+      ]
+    ],
+    "unionBounds": [
+      12,
+      2,
+      27,
+      28
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/minior_violet.png"
+  },
+  {
+    "caseId": "minior_violet|normal|walk|left",
+    "key": "minior_violet",
+    "color": "normal",
+    "motion": "walk",
+    "direction": "left",
+    "directionMethod": "native-left",
+    "asset": "assets/pokemon/gen7/minior_violet/normal_walk_left.gif",
+    "expectedSha256": "52d8d5016eed30064695c55b1002d22d6723a62e5f55bdc58eecfe434e77e29b",
+    "actualSha256": "52d8d5016eed30064695c55b1002d22d6723a62e5f55bdc58eecfe434e77e29b",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/minior_violet/normal.png",
+    "referenceSha256": "1d474750208dc42ca2c0cb5aba8c6735745d1a55ab510b9646b42bd05c9ca4bd",
+    "referenceExpectedSha256": "1d474750208dc42ca2c0cb5aba8c6735745d1a55ab510b9646b42bd05c9ca4bd",
+    "frames": 12,
+    "durationMs": [
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130
+    ],
+    "canvas": [
+      39,
+      39
+    ],
+    "frameBounds": [
+      [
+        12,
+        6,
+        27,
+        28
+      ],
+      [
+        12,
+        5,
+        27,
+        27
+      ],
+      [
+        12,
+        5,
+        27,
+        28
+      ],
+      [
+        12,
+        4,
+        27,
+        27
+      ],
+      [
+        12,
+        5,
+        27,
+        27
+      ],
+      [
+        12,
+        3,
+        27,
+        26
+      ],
+      [
+        12,
+        3,
+        27,
+        25
+      ],
+      [
+        12,
+        4,
+        27,
+        25
+      ],
+      [
+        12,
+        3,
+        27,
+        26
+      ],
+      [
+        12,
+        4,
+        27,
+        27
+      ],
+      [
+        12,
+        5,
+        27,
+        26
+      ],
+      [
+        12,
+        5,
+        27,
+        27
+      ]
+    ],
+    "unionBounds": [
+      12,
+      3,
+      27,
+      28
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/minior_violet.png"
+  },
+  {
+    "caseId": "minior_violet|shiny|idle|front",
+    "key": "minior_violet",
+    "color": "shiny",
+    "motion": "idle",
+    "direction": "front",
+    "directionMethod": "front-fixed",
+    "asset": "assets/pokemon/gen7/minior_violet/shiny_idle.gif",
+    "expectedSha256": "f5f4e0726903ffe9cd5511b1054c5e166268f59b4ad4a7e4bf329bd725101993",
+    "actualSha256": "f5f4e0726903ffe9cd5511b1054c5e166268f59b4ad4a7e4bf329bd725101993",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/minior_violet/shiny.png",
+    "referenceSha256": "2a6d2393143ac4854dc2492fefd44218c6a6ee23e4bba1376fcd8ec193fbfa2d",
+    "referenceExpectedSha256": "2a6d2393143ac4854dc2492fefd44218c6a6ee23e4bba1376fcd8ec193fbfa2d",
+    "frames": 1,
+    "durationMs": [
+      1000
+    ],
+    "canvas": [
+      39,
+      39
+    ],
+    "frameBounds": [
+      [
+        9,
+        18,
+        28,
+        35
+      ]
+    ],
+    "unionBounds": [
+      9,
+      18,
+      28,
+      35
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/minior_violet.png"
+  },
+  {
+    "caseId": "minior_violet|shiny|walk|right",
+    "key": "minior_violet",
+    "color": "shiny",
+    "motion": "walk",
+    "direction": "right",
+    "directionMethod": "source-right",
+    "asset": "assets/pokemon/gen7/minior_violet/shiny_walk.gif",
+    "expectedSha256": "b6d53b3c416b0e7ff7337964d498fadd948897e4b203fa6b7c8484ec00d0472e",
+    "actualSha256": "b6d53b3c416b0e7ff7337964d498fadd948897e4b203fa6b7c8484ec00d0472e",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/minior_violet/shiny.png",
+    "referenceSha256": "2a6d2393143ac4854dc2492fefd44218c6a6ee23e4bba1376fcd8ec193fbfa2d",
+    "referenceExpectedSha256": "2a6d2393143ac4854dc2492fefd44218c6a6ee23e4bba1376fcd8ec193fbfa2d",
+    "frames": 1,
+    "durationMs": [
+      400
+    ],
+    "canvas": [
+      39,
+      39
+    ],
+    "frameBounds": [
+      [
+        13,
+        20,
+        26,
+        37
+      ]
+    ],
+    "unionBounds": [
+      13,
+      20,
+      26,
+      37
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/minior_violet.png"
+  },
+  {
+    "caseId": "minior_violet|shiny|walk|left",
+    "key": "minior_violet",
+    "color": "shiny",
+    "motion": "walk",
+    "direction": "left",
+    "directionMethod": "horizontal-mirror",
+    "asset": "assets/pokemon/gen7/minior_violet/shiny_walk.gif",
+    "expectedSha256": "b6d53b3c416b0e7ff7337964d498fadd948897e4b203fa6b7c8484ec00d0472e",
+    "actualSha256": "b6d53b3c416b0e7ff7337964d498fadd948897e4b203fa6b7c8484ec00d0472e",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/minior_violet/shiny.png",
+    "referenceSha256": "2a6d2393143ac4854dc2492fefd44218c6a6ee23e4bba1376fcd8ec193fbfa2d",
+    "referenceExpectedSha256": "2a6d2393143ac4854dc2492fefd44218c6a6ee23e4bba1376fcd8ec193fbfa2d",
+    "frames": 1,
+    "durationMs": [
+      400
+    ],
+    "canvas": [
+      39,
+      39
+    ],
+    "frameBounds": [
+      [
+        13,
+        20,
+        26,
+        37
+      ]
+    ],
+    "unionBounds": [
+      13,
+      20,
+      26,
+      37
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/minior_violet.png"
+  },
+  {
+    "caseId": "komala|normal|idle|front",
+    "key": "komala",
+    "color": "normal",
+    "motion": "idle",
+    "direction": "front",
+    "directionMethod": "front-fixed",
+    "asset": "assets/pokemon/gen7/komala/normal_idle.gif",
+    "expectedSha256": "91e496e391b52459756b0d0360f93d9a2ea2f5ef60ded45e4bfc08ed2400e075",
+    "actualSha256": "91e496e391b52459756b0d0360f93d9a2ea2f5ef60ded45e4bfc08ed2400e075",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/komala/normal.png",
+    "referenceSha256": "c9b1eca5eb4c22c12b9190194641c85a26d04b03ad99fd051e21f7849f1c8489",
+    "referenceExpectedSha256": "c9b1eca5eb4c22c12b9190194641c85a26d04b03ad99fd051e21f7849f1c8489",
+    "frames": 5,
+    "durationMs": [
+      870,
+      130,
+      200,
+      130,
+      340
+    ],
+    "canvas": [
+      29,
+      29
+    ],
+    "frameBounds": [
+      [
+        2,
+        3,
+        27,
+        25
+      ],
+      [
+        2,
+        2,
+        27,
+        25
+      ],
+      [
+        2,
+        3,
+        27,
+        25
+      ],
+      [
+        2,
+        2,
+        27,
+        25
+      ],
+      [
+        2,
+        3,
+        27,
+        25
+      ]
+    ],
+    "unionBounds": [
+      2,
+      2,
+      27,
+      25
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/komala.png"
+  },
+  {
+    "caseId": "komala|normal|walk|right",
+    "key": "komala",
+    "color": "normal",
+    "motion": "walk",
+    "direction": "right",
+    "directionMethod": "source-right",
+    "asset": "assets/pokemon/gen7/komala/normal_walk.gif",
+    "expectedSha256": "a0b3d70278fc893539e81bf62989fa8d76e9711092b2a93bfa8277b3ad6f5e69",
+    "actualSha256": "a0b3d70278fc893539e81bf62989fa8d76e9711092b2a93bfa8277b3ad6f5e69",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/komala/normal.png",
+    "referenceSha256": "c9b1eca5eb4c22c12b9190194641c85a26d04b03ad99fd051e21f7849f1c8489",
+    "referenceExpectedSha256": "c9b1eca5eb4c22c12b9190194641c85a26d04b03ad99fd051e21f7849f1c8489",
+    "frames": 6,
+    "durationMs": [
+      100,
+      100,
+      100,
+      100,
+      100,
+      100
+    ],
+    "canvas": [
+      29,
+      29
+    ],
+    "frameBounds": [
+      [
+        5,
+        10,
+        22,
+        27
+      ],
+      [
+        5,
+        6,
+        20,
+        23
+      ],
+      [
+        5,
+        4,
+        20,
+        21
+      ],
+      [
+        5,
+        3,
+        22,
+        21
+      ],
+      [
+        7,
+        4,
+        22,
+        21
+      ],
+      [
+        7,
+        8,
+        22,
+        25
+      ]
+    ],
+    "unionBounds": [
+      5,
+      3,
+      22,
+      27
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/komala.png"
+  },
+  {
+    "caseId": "komala|normal|walk|left",
+    "key": "komala",
+    "color": "normal",
+    "motion": "walk",
+    "direction": "left",
+    "directionMethod": "native-left",
+    "asset": "assets/pokemon/gen7/komala/normal_walk_left.gif",
+    "expectedSha256": "d4963b7400f54ec2c5a401ea97e88144b0261c948c53c10a01c29c9de7aacd70",
+    "actualSha256": "d4963b7400f54ec2c5a401ea97e88144b0261c948c53c10a01c29c9de7aacd70",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/komala/normal.png",
+    "referenceSha256": "c9b1eca5eb4c22c12b9190194641c85a26d04b03ad99fd051e21f7849f1c8489",
+    "referenceExpectedSha256": "c9b1eca5eb4c22c12b9190194641c85a26d04b03ad99fd051e21f7849f1c8489",
+    "frames": 6,
+    "durationMs": [
+      100,
+      100,
+      100,
+      100,
+      100,
+      100
+    ],
+    "canvas": [
+      29,
+      29
+    ],
+    "frameBounds": [
+      [
+        5,
+        7,
+        22,
+        24
+      ],
+      [
+        4,
+        5,
+        21,
+        22
+      ],
+      [
+        5,
+        4,
+        20,
+        21
+      ],
+      [
+        5,
+        4,
+        22,
+        21
+      ],
+      [
+        7,
+        5,
+        22,
+        22
+      ],
+      [
+        6,
+        5,
+        23,
+        22
+      ]
+    ],
+    "unionBounds": [
+      4,
+      4,
+      23,
+      24
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/komala.png"
+  },
+  {
+    "caseId": "komala|shiny|idle|front",
+    "key": "komala",
+    "color": "shiny",
+    "motion": "idle",
+    "direction": "front",
+    "directionMethod": "front-fixed",
+    "asset": "assets/pokemon/gen7/komala/shiny_idle.gif",
+    "expectedSha256": "ea86fa143d06c17c3171452f902e4ef4a3b82609a09680ab6571fe7dcb853750",
+    "actualSha256": "ea86fa143d06c17c3171452f902e4ef4a3b82609a09680ab6571fe7dcb853750",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/komala/shiny.png",
+    "referenceSha256": "721b2e8be8f74d2ae46cf71676569becd4116b0562c0d4225d74249419fc2828",
+    "referenceExpectedSha256": "721b2e8be8f74d2ae46cf71676569becd4116b0562c0d4225d74249419fc2828",
+    "frames": 5,
+    "durationMs": [
+      870,
+      130,
+      200,
+      130,
+      340
+    ],
+    "canvas": [
+      29,
+      29
+    ],
+    "frameBounds": [
+      [
+        2,
+        3,
+        27,
+        25
+      ],
+      [
+        2,
+        2,
+        27,
+        25
+      ],
+      [
+        2,
+        3,
+        27,
+        25
+      ],
+      [
+        2,
+        2,
+        27,
+        25
+      ],
+      [
+        2,
+        3,
+        27,
+        25
+      ]
+    ],
+    "unionBounds": [
+      2,
+      2,
+      27,
+      25
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/komala.png"
+  },
+  {
+    "caseId": "komala|shiny|walk|right",
+    "key": "komala",
+    "color": "shiny",
+    "motion": "walk",
+    "direction": "right",
+    "directionMethod": "source-right",
+    "asset": "assets/pokemon/gen7/komala/shiny_walk.gif",
+    "expectedSha256": "fd7ccd3cbd698614630bcc4d5a57820297ff3e15426a9ba9671fd584658e8d82",
+    "actualSha256": "fd7ccd3cbd698614630bcc4d5a57820297ff3e15426a9ba9671fd584658e8d82",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/komala/shiny.png",
+    "referenceSha256": "721b2e8be8f74d2ae46cf71676569becd4116b0562c0d4225d74249419fc2828",
+    "referenceExpectedSha256": "721b2e8be8f74d2ae46cf71676569becd4116b0562c0d4225d74249419fc2828",
+    "frames": 6,
+    "durationMs": [
+      100,
+      100,
+      100,
+      100,
+      100,
+      100
+    ],
+    "canvas": [
+      29,
+      29
+    ],
+    "frameBounds": [
+      [
+        5,
+        10,
+        22,
+        27
+      ],
+      [
+        5,
+        6,
+        20,
+        23
+      ],
+      [
+        5,
+        4,
+        20,
+        21
+      ],
+      [
+        5,
+        3,
+        22,
+        21
+      ],
+      [
+        7,
+        4,
+        22,
+        21
+      ],
+      [
+        7,
+        8,
+        22,
+        25
+      ]
+    ],
+    "unionBounds": [
+      5,
+      3,
+      22,
+      27
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/komala.png"
+  },
+  {
+    "caseId": "komala|shiny|walk|left",
+    "key": "komala",
+    "color": "shiny",
+    "motion": "walk",
+    "direction": "left",
+    "directionMethod": "native-left",
+    "asset": "assets/pokemon/gen7/komala/shiny_walk_left.gif",
+    "expectedSha256": "497b3f90a6596a611015f0717f301588341c3abd9f64becdf9401bc61d2a753b",
+    "actualSha256": "497b3f90a6596a611015f0717f301588341c3abd9f64becdf9401bc61d2a753b",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/komala/shiny.png",
+    "referenceSha256": "721b2e8be8f74d2ae46cf71676569becd4116b0562c0d4225d74249419fc2828",
+    "referenceExpectedSha256": "721b2e8be8f74d2ae46cf71676569becd4116b0562c0d4225d74249419fc2828",
+    "frames": 6,
+    "durationMs": [
+      100,
+      100,
+      100,
+      100,
+      100,
+      100
+    ],
+    "canvas": [
+      29,
+      29
+    ],
+    "frameBounds": [
+      [
+        5,
+        7,
+        22,
+        24
+      ],
+      [
+        4,
+        5,
+        21,
+        22
+      ],
+      [
+        5,
+        4,
+        20,
+        21
+      ],
+      [
+        5,
+        4,
+        22,
+        21
+      ],
+      [
+        7,
+        5,
+        22,
+        22
+      ],
+      [
+        6,
+        5,
+        23,
+        22
+      ]
+    ],
+    "unionBounds": [
+      4,
+      4,
+      23,
+      24
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/komala.png"
+  },
+  {
+    "caseId": "turtonator|normal|idle|front",
+    "key": "turtonator",
+    "color": "normal",
+    "motion": "idle",
+    "direction": "front",
+    "directionMethod": "front-fixed",
+    "asset": "assets/pokemon/gen7/turtonator/normal_idle.gif",
+    "expectedSha256": "fbae3fae77020320e869552874c5c07fa4f5b57814e757ebac16dc8cd39a9914",
+    "actualSha256": "fbae3fae77020320e869552874c5c07fa4f5b57814e757ebac16dc8cd39a9914",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/turtonator/normal.png",
+    "referenceSha256": "ffb4cae866a3e70692864fc11936a8d5512fa4a5a685819853409aac81d1e24c",
+    "referenceExpectedSha256": "ffb4cae866a3e70692864fc11936a8d5512fa4a5a685819853409aac81d1e24c",
+    "frames": 10,
+    "durationMs": [
+      670,
+      80,
+      80,
+      90,
+      130,
+      170,
+      130,
+      170,
+      110,
+      120
+    ],
+    "canvas": [
+      44,
+      44
+    ],
+    "frameBounds": [
+      [
+        10,
+        4,
+        35,
+        36
+      ],
+      [
+        7,
+        4,
+        35,
+        37
+      ],
+      [
+        2,
+        4,
+        38,
+        38
+      ],
+      [
+        9,
+        3,
+        39,
+        41
+      ],
+      [
+        9,
+        3,
+        39,
+        41
+      ],
+      [
+        9,
+        3,
+        39,
+        41
+      ],
+      [
+        9,
+        3,
+        39,
+        41
+      ],
+      [
+        2,
+        4,
+        38,
+        38
+      ],
+      [
+        7,
+        4,
+        35,
+        37
+      ],
+      [
+        10,
+        4,
+        35,
+        36
+      ]
+    ],
+    "unionBounds": [
+      2,
+      3,
+      39,
+      41
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/turtonator.png"
+  },
+  {
+    "caseId": "turtonator|normal|walk|right",
+    "key": "turtonator",
+    "color": "normal",
+    "motion": "walk",
+    "direction": "right",
+    "directionMethod": "source-right",
+    "asset": "assets/pokemon/gen7/turtonator/normal_walk.gif",
+    "expectedSha256": "cf53527f8a3363f044a1b3b6b5be919362c94fb1f8f41f22082f44a922ec7a6f",
+    "actualSha256": "cf53527f8a3363f044a1b3b6b5be919362c94fb1f8f41f22082f44a922ec7a6f",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/turtonator/normal.png",
+    "referenceSha256": "ffb4cae866a3e70692864fc11936a8d5512fa4a5a685819853409aac81d1e24c",
+    "referenceExpectedSha256": "ffb4cae866a3e70692864fc11936a8d5512fa4a5a685819853409aac81d1e24c",
+    "frames": 4,
+    "durationMs": [
+      130,
+      240,
+      130,
+      230
+    ],
+    "canvas": [
+      44,
+      44
+    ],
+    "frameBounds": [
+      [
+        3,
+        4,
+        39,
+        38
+      ],
+      [
+        3,
+        5,
+        38,
+        39
+      ],
+      [
+        3,
+        4,
+        39,
+        38
+      ],
+      [
+        5,
+        5,
+        40,
+        42
+      ]
+    ],
+    "unionBounds": [
+      3,
+      4,
+      40,
+      42
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/turtonator.png"
+  },
+  {
+    "caseId": "turtonator|normal|walk|left",
+    "key": "turtonator",
+    "color": "normal",
+    "motion": "walk",
+    "direction": "left",
+    "directionMethod": "native-left",
+    "asset": "assets/pokemon/gen7/turtonator/normal_walk_left.gif",
+    "expectedSha256": "253d94d08b1fd8f9b1c41f8ee5726ea68efb605ad31455a4042a50aac79d9062",
+    "actualSha256": "253d94d08b1fd8f9b1c41f8ee5726ea68efb605ad31455a4042a50aac79d9062",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/turtonator/normal.png",
+    "referenceSha256": "ffb4cae866a3e70692864fc11936a8d5512fa4a5a685819853409aac81d1e24c",
+    "referenceExpectedSha256": "ffb4cae866a3e70692864fc11936a8d5512fa4a5a685819853409aac81d1e24c",
+    "frames": 4,
+    "durationMs": [
+      130,
+      240,
+      130,
+      230
+    ],
+    "canvas": [
+      44,
+      44
+    ],
+    "frameBounds": [
+      [
+        6,
+        4,
+        42,
+        38
+      ],
+      [
+        7,
+        5,
+        42,
+        39
+      ],
+      [
+        6,
+        4,
+        42,
+        38
+      ],
+      [
+        5,
+        5,
+        40,
+        42
+      ]
+    ],
+    "unionBounds": [
+      5,
+      4,
+      42,
+      42
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/turtonator.png"
+  },
+  {
+    "caseId": "turtonator|shiny|idle|front",
+    "key": "turtonator",
+    "color": "shiny",
+    "motion": "idle",
+    "direction": "front",
+    "directionMethod": "front-fixed",
+    "asset": "assets/pokemon/gen7/turtonator/shiny_idle.gif",
+    "expectedSha256": "76dbd91e7557de877e5fe6ed6461b73b0f0ef3abf313c9db4ee750c33d899e80",
+    "actualSha256": "76dbd91e7557de877e5fe6ed6461b73b0f0ef3abf313c9db4ee750c33d899e80",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/turtonator/shiny.png",
+    "referenceSha256": "73b6a6ac981fa7b87b5652c31e3dad646d00215217542f055cec76168eac6bf4",
+    "referenceExpectedSha256": "73b6a6ac981fa7b87b5652c31e3dad646d00215217542f055cec76168eac6bf4",
+    "frames": 10,
+    "durationMs": [
+      670,
+      80,
+      80,
+      90,
+      130,
+      170,
+      130,
+      170,
+      110,
+      120
+    ],
+    "canvas": [
+      44,
+      44
+    ],
+    "frameBounds": [
+      [
+        10,
+        4,
+        35,
+        36
+      ],
+      [
+        7,
+        4,
+        35,
+        37
+      ],
+      [
+        2,
+        4,
+        38,
+        38
+      ],
+      [
+        9,
+        3,
+        39,
+        41
+      ],
+      [
+        9,
+        3,
+        39,
+        41
+      ],
+      [
+        9,
+        3,
+        39,
+        41
+      ],
+      [
+        9,
+        3,
+        39,
+        41
+      ],
+      [
+        2,
+        4,
+        38,
+        38
+      ],
+      [
+        7,
+        4,
+        35,
+        37
+      ],
+      [
+        10,
+        4,
+        35,
+        36
+      ]
+    ],
+    "unionBounds": [
+      2,
+      3,
+      39,
+      41
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/turtonator.png"
+  },
+  {
+    "caseId": "turtonator|shiny|walk|right",
+    "key": "turtonator",
+    "color": "shiny",
+    "motion": "walk",
+    "direction": "right",
+    "directionMethod": "source-right",
+    "asset": "assets/pokemon/gen7/turtonator/shiny_walk.gif",
+    "expectedSha256": "c4c3419989b16f712c9b4e77c0597bd008d6b0658045bb3d6bda918f1d2fff34",
+    "actualSha256": "c4c3419989b16f712c9b4e77c0597bd008d6b0658045bb3d6bda918f1d2fff34",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/turtonator/shiny.png",
+    "referenceSha256": "73b6a6ac981fa7b87b5652c31e3dad646d00215217542f055cec76168eac6bf4",
+    "referenceExpectedSha256": "73b6a6ac981fa7b87b5652c31e3dad646d00215217542f055cec76168eac6bf4",
+    "frames": 4,
+    "durationMs": [
+      130,
+      240,
+      130,
+      230
+    ],
+    "canvas": [
+      44,
+      44
+    ],
+    "frameBounds": [
+      [
+        3,
+        4,
+        39,
+        38
+      ],
+      [
+        3,
+        5,
+        38,
+        39
+      ],
+      [
+        3,
+        4,
+        39,
+        38
+      ],
+      [
+        5,
+        5,
+        40,
+        42
+      ]
+    ],
+    "unionBounds": [
+      3,
+      4,
+      40,
+      42
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/turtonator.png"
+  },
+  {
+    "caseId": "turtonator|shiny|walk|left",
+    "key": "turtonator",
+    "color": "shiny",
+    "motion": "walk",
+    "direction": "left",
+    "directionMethod": "native-left",
+    "asset": "assets/pokemon/gen7/turtonator/shiny_walk_left.gif",
+    "expectedSha256": "4038acc5b84525712f7f398bcaeb24fa8822fd55617029d6083636a4f254365a",
+    "actualSha256": "4038acc5b84525712f7f398bcaeb24fa8822fd55617029d6083636a4f254365a",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/turtonator/shiny.png",
+    "referenceSha256": "73b6a6ac981fa7b87b5652c31e3dad646d00215217542f055cec76168eac6bf4",
+    "referenceExpectedSha256": "73b6a6ac981fa7b87b5652c31e3dad646d00215217542f055cec76168eac6bf4",
+    "frames": 4,
+    "durationMs": [
+      130,
+      240,
+      130,
+      230
+    ],
+    "canvas": [
+      44,
+      44
+    ],
+    "frameBounds": [
+      [
+        6,
+        4,
+        42,
+        38
+      ],
+      [
+        7,
+        5,
+        42,
+        39
+      ],
+      [
+        6,
+        4,
+        42,
+        38
+      ],
+      [
+        5,
+        5,
+        40,
+        42
+      ]
+    ],
+    "unionBounds": [
+      5,
+      4,
+      42,
+      42
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/turtonator.png"
+  },
+  {
+    "caseId": "togedemaru|normal|idle|front",
+    "key": "togedemaru",
+    "color": "normal",
+    "motion": "idle",
+    "direction": "front",
+    "directionMethod": "front-fixed",
+    "asset": "assets/pokemon/gen7/togedemaru/normal_idle.gif",
+    "expectedSha256": "71359633ef35de28fd020f7febbbf2bb85a608b0c99b69e68de65f2db56a36eb",
+    "actualSha256": "71359633ef35de28fd020f7febbbf2bb85a608b0c99b69e68de65f2db56a36eb",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/togedemaru/normal.png",
+    "referenceSha256": "a616979dc6748985d1e9fe3663640e5143ffc10769bc380fe25a8b7875340daf",
+    "referenceExpectedSha256": "a616979dc6748985d1e9fe3663640e5143ffc10769bc380fe25a8b7875340daf",
+    "frames": 6,
+    "durationMs": [
+      670,
+      30,
+      50,
+      50,
+      50,
+      30
+    ],
+    "canvas": [
+      34,
+      34
+    ],
+    "frameBounds": [
+      [
+        7,
+        6,
+        25,
+        31
+      ],
+      [
+        7,
+        4,
+        27,
+        26
+      ],
+      [
+        7,
+        3,
+        27,
+        25
+      ],
+      [
+        7,
+        2,
+        27,
+        24
+      ],
+      [
+        7,
+        3,
+        27,
+        25
+      ],
+      [
+        7,
+        4,
+        27,
+        26
+      ]
+    ],
+    "unionBounds": [
+      7,
+      2,
+      27,
+      31
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/togedemaru.png"
+  },
+  {
+    "caseId": "togedemaru|normal|walk|right",
+    "key": "togedemaru",
+    "color": "normal",
+    "motion": "walk",
+    "direction": "right",
+    "directionMethod": "source-right",
+    "asset": "assets/pokemon/gen7/togedemaru/normal_walk.gif",
+    "expectedSha256": "34049d7f5ca60a5b78113da3f598ca688ecd1facfc6a49498553f86f447dd053",
+    "actualSha256": "34049d7f5ca60a5b78113da3f598ca688ecd1facfc6a49498553f86f447dd053",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/togedemaru/normal.png",
+    "referenceSha256": "a616979dc6748985d1e9fe3663640e5143ffc10769bc380fe25a8b7875340daf",
+    "referenceExpectedSha256": "a616979dc6748985d1e9fe3663640e5143ffc10769bc380fe25a8b7875340daf",
+    "frames": 8,
+    "durationMs": [
+      130,
+      70,
+      130,
+      70,
+      130,
+      70,
+      130,
+      70
+    ],
+    "canvas": [
+      34,
+      34
+    ],
+    "frameBounds": [
+      [
+        6,
+        8,
+        24,
+        32
+      ],
+      [
+        5,
+        5,
+        24,
+        29
+      ],
+      [
+        5,
+        4,
+        24,
+        28
+      ],
+      [
+        5,
+        5,
+        24,
+        29
+      ],
+      [
+        6,
+        8,
+        24,
+        32
+      ],
+      [
+        7,
+        6,
+        24,
+        29
+      ],
+      [
+        7,
+        5,
+        24,
+        28
+      ],
+      [
+        7,
+        6,
+        24,
+        29
+      ]
+    ],
+    "unionBounds": [
+      5,
+      4,
+      24,
+      32
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/togedemaru.png"
+  },
+  {
+    "caseId": "togedemaru|normal|walk|left",
+    "key": "togedemaru",
+    "color": "normal",
+    "motion": "walk",
+    "direction": "left",
+    "directionMethod": "native-left",
+    "asset": "assets/pokemon/gen7/togedemaru/normal_walk_left.gif",
+    "expectedSha256": "4dcff6f2daad836da4a7c0e09533509cfded8ad5fd8ed89421b6581a160f3e22",
+    "actualSha256": "4dcff6f2daad836da4a7c0e09533509cfded8ad5fd8ed89421b6581a160f3e22",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/togedemaru/normal.png",
+    "referenceSha256": "a616979dc6748985d1e9fe3663640e5143ffc10769bc380fe25a8b7875340daf",
+    "referenceExpectedSha256": "a616979dc6748985d1e9fe3663640e5143ffc10769bc380fe25a8b7875340daf",
+    "frames": 8,
+    "durationMs": [
+      130,
+      70,
+      130,
+      70,
+      130,
+      70,
+      130,
+      70
+    ],
+    "canvas": [
+      34,
+      34
+    ],
+    "frameBounds": [
+      [
+        7,
+        10,
+        28,
+        32
+      ],
+      [
+        7,
+        8,
+        29,
+        29
+      ],
+      [
+        7,
+        7,
+        29,
+        28
+      ],
+      [
+        7,
+        8,
+        29,
+        29
+      ],
+      [
+        7,
+        10,
+        28,
+        32
+      ],
+      [
+        7,
+        8,
+        27,
+        29
+      ],
+      [
+        7,
+        7,
+        27,
+        28
+      ],
+      [
+        7,
+        8,
+        27,
+        29
+      ]
+    ],
+    "unionBounds": [
+      7,
+      7,
+      29,
+      32
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/togedemaru.png"
+  },
+  {
+    "caseId": "togedemaru|shiny|idle|front",
+    "key": "togedemaru",
+    "color": "shiny",
+    "motion": "idle",
+    "direction": "front",
+    "directionMethod": "front-fixed",
+    "asset": "assets/pokemon/gen7/togedemaru/shiny_idle.gif",
+    "expectedSha256": "b9f77f0e07fa3c4153d376b0e30a29a38141b4790c63dcf49942ecc799c363f8",
+    "actualSha256": "b9f77f0e07fa3c4153d376b0e30a29a38141b4790c63dcf49942ecc799c363f8",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/togedemaru/shiny.png",
+    "referenceSha256": "4361c49a6a21e3a5e62cd294fe1bc3bc7574a8a5fcc7230391b55a205ff9a508",
+    "referenceExpectedSha256": "4361c49a6a21e3a5e62cd294fe1bc3bc7574a8a5fcc7230391b55a205ff9a508",
+    "frames": 6,
+    "durationMs": [
+      670,
+      30,
+      50,
+      50,
+      50,
+      30
+    ],
+    "canvas": [
+      34,
+      34
+    ],
+    "frameBounds": [
+      [
+        7,
+        6,
+        25,
+        31
+      ],
+      [
+        7,
+        4,
+        27,
+        26
+      ],
+      [
+        7,
+        3,
+        27,
+        25
+      ],
+      [
+        7,
+        2,
+        27,
+        24
+      ],
+      [
+        7,
+        3,
+        27,
+        25
+      ],
+      [
+        7,
+        4,
+        27,
+        26
+      ]
+    ],
+    "unionBounds": [
+      7,
+      2,
+      27,
+      31
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/togedemaru.png"
+  },
+  {
+    "caseId": "togedemaru|shiny|walk|right",
+    "key": "togedemaru",
+    "color": "shiny",
+    "motion": "walk",
+    "direction": "right",
+    "directionMethod": "source-right",
+    "asset": "assets/pokemon/gen7/togedemaru/shiny_walk.gif",
+    "expectedSha256": "07ebc9649c78f76e1a5adc2fbf2079b7fd5bf4aa47a29fbffcee91c30a82aa1a",
+    "actualSha256": "07ebc9649c78f76e1a5adc2fbf2079b7fd5bf4aa47a29fbffcee91c30a82aa1a",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/togedemaru/shiny.png",
+    "referenceSha256": "4361c49a6a21e3a5e62cd294fe1bc3bc7574a8a5fcc7230391b55a205ff9a508",
+    "referenceExpectedSha256": "4361c49a6a21e3a5e62cd294fe1bc3bc7574a8a5fcc7230391b55a205ff9a508",
+    "frames": 8,
+    "durationMs": [
+      130,
+      70,
+      130,
+      70,
+      130,
+      70,
+      130,
+      70
+    ],
+    "canvas": [
+      34,
+      34
+    ],
+    "frameBounds": [
+      [
+        6,
+        8,
+        24,
+        32
+      ],
+      [
+        5,
+        5,
+        24,
+        29
+      ],
+      [
+        5,
+        4,
+        24,
+        28
+      ],
+      [
+        5,
+        5,
+        24,
+        29
+      ],
+      [
+        6,
+        8,
+        24,
+        32
+      ],
+      [
+        7,
+        6,
+        24,
+        29
+      ],
+      [
+        7,
+        5,
+        24,
+        28
+      ],
+      [
+        7,
+        6,
+        24,
+        29
+      ]
+    ],
+    "unionBounds": [
+      5,
+      4,
+      24,
+      32
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/togedemaru.png"
+  },
+  {
+    "caseId": "togedemaru|shiny|walk|left",
+    "key": "togedemaru",
+    "color": "shiny",
+    "motion": "walk",
+    "direction": "left",
+    "directionMethod": "native-left",
+    "asset": "assets/pokemon/gen7/togedemaru/shiny_walk_left.gif",
+    "expectedSha256": "06188306a49e1a0e77dab272c873d1ec0b580a8de25ffe89fa8a842c0d006099",
+    "actualSha256": "06188306a49e1a0e77dab272c873d1ec0b580a8de25ffe89fa8a842c0d006099",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/togedemaru/shiny.png",
+    "referenceSha256": "4361c49a6a21e3a5e62cd294fe1bc3bc7574a8a5fcc7230391b55a205ff9a508",
+    "referenceExpectedSha256": "4361c49a6a21e3a5e62cd294fe1bc3bc7574a8a5fcc7230391b55a205ff9a508",
+    "frames": 8,
+    "durationMs": [
+      130,
+      70,
+      130,
+      70,
+      130,
+      70,
+      130,
+      70
+    ],
+    "canvas": [
+      34,
+      34
+    ],
+    "frameBounds": [
+      [
+        7,
+        10,
+        28,
+        32
+      ],
+      [
+        7,
+        8,
+        29,
+        29
+      ],
+      [
+        7,
+        7,
+        29,
+        28
+      ],
+      [
+        7,
+        8,
+        29,
+        29
+      ],
+      [
+        7,
+        10,
+        28,
+        32
+      ],
+      [
+        7,
+        8,
+        27,
+        29
+      ],
+      [
+        7,
+        7,
+        27,
+        28
+      ],
+      [
+        7,
+        8,
+        27,
+        29
+      ]
+    ],
+    "unionBounds": [
+      7,
+      7,
+      29,
+      32
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/togedemaru.png"
+  },
+  {
+    "caseId": "togedemaru_totem|normal|idle|front",
+    "key": "togedemaru_totem",
+    "color": "normal",
+    "motion": "idle",
+    "direction": "front",
+    "directionMethod": "front-fixed",
+    "asset": "assets/pokemon/gen7/togedemaru_totem/normal_idle.gif",
+    "expectedSha256": "71359633ef35de28fd020f7febbbf2bb85a608b0c99b69e68de65f2db56a36eb",
+    "actualSha256": "71359633ef35de28fd020f7febbbf2bb85a608b0c99b69e68de65f2db56a36eb",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/togedemaru_totem/normal.png",
+    "referenceSha256": "a616979dc6748985d1e9fe3663640e5143ffc10769bc380fe25a8b7875340daf",
+    "referenceExpectedSha256": "a616979dc6748985d1e9fe3663640e5143ffc10769bc380fe25a8b7875340daf",
+    "frames": 6,
+    "durationMs": [
+      670,
+      30,
+      50,
+      50,
+      50,
+      30
+    ],
+    "canvas": [
+      34,
+      34
+    ],
+    "frameBounds": [
+      [
+        7,
+        6,
+        25,
+        31
+      ],
+      [
+        7,
+        4,
+        27,
+        26
+      ],
+      [
+        7,
+        3,
+        27,
+        25
+      ],
+      [
+        7,
+        2,
+        27,
+        24
+      ],
+      [
+        7,
+        3,
+        27,
+        25
+      ],
+      [
+        7,
+        4,
+        27,
+        26
+      ]
+    ],
+    "unionBounds": [
+      7,
+      2,
+      27,
+      31
+    ],
+    "totemSizeReview": "True",
+    "sheet": "review-evidence/late/togedemaru_totem.png"
+  },
+  {
+    "caseId": "togedemaru_totem|normal|walk|right",
+    "key": "togedemaru_totem",
+    "color": "normal",
+    "motion": "walk",
+    "direction": "right",
+    "directionMethod": "source-right",
+    "asset": "assets/pokemon/gen7/togedemaru_totem/normal_walk.gif",
+    "expectedSha256": "34049d7f5ca60a5b78113da3f598ca688ecd1facfc6a49498553f86f447dd053",
+    "actualSha256": "34049d7f5ca60a5b78113da3f598ca688ecd1facfc6a49498553f86f447dd053",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/togedemaru_totem/normal.png",
+    "referenceSha256": "a616979dc6748985d1e9fe3663640e5143ffc10769bc380fe25a8b7875340daf",
+    "referenceExpectedSha256": "a616979dc6748985d1e9fe3663640e5143ffc10769bc380fe25a8b7875340daf",
+    "frames": 8,
+    "durationMs": [
+      130,
+      70,
+      130,
+      70,
+      130,
+      70,
+      130,
+      70
+    ],
+    "canvas": [
+      34,
+      34
+    ],
+    "frameBounds": [
+      [
+        6,
+        8,
+        24,
+        32
+      ],
+      [
+        5,
+        5,
+        24,
+        29
+      ],
+      [
+        5,
+        4,
+        24,
+        28
+      ],
+      [
+        5,
+        5,
+        24,
+        29
+      ],
+      [
+        6,
+        8,
+        24,
+        32
+      ],
+      [
+        7,
+        6,
+        24,
+        29
+      ],
+      [
+        7,
+        5,
+        24,
+        28
+      ],
+      [
+        7,
+        6,
+        24,
+        29
+      ]
+    ],
+    "unionBounds": [
+      5,
+      4,
+      24,
+      32
+    ],
+    "totemSizeReview": "True",
+    "sheet": "review-evidence/late/togedemaru_totem.png"
+  },
+  {
+    "caseId": "togedemaru_totem|normal|walk|left",
+    "key": "togedemaru_totem",
+    "color": "normal",
+    "motion": "walk",
+    "direction": "left",
+    "directionMethod": "native-left",
+    "asset": "assets/pokemon/gen7/togedemaru_totem/normal_walk_left.gif",
+    "expectedSha256": "4dcff6f2daad836da4a7c0e09533509cfded8ad5fd8ed89421b6581a160f3e22",
+    "actualSha256": "4dcff6f2daad836da4a7c0e09533509cfded8ad5fd8ed89421b6581a160f3e22",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/togedemaru_totem/normal.png",
+    "referenceSha256": "a616979dc6748985d1e9fe3663640e5143ffc10769bc380fe25a8b7875340daf",
+    "referenceExpectedSha256": "a616979dc6748985d1e9fe3663640e5143ffc10769bc380fe25a8b7875340daf",
+    "frames": 8,
+    "durationMs": [
+      130,
+      70,
+      130,
+      70,
+      130,
+      70,
+      130,
+      70
+    ],
+    "canvas": [
+      34,
+      34
+    ],
+    "frameBounds": [
+      [
+        7,
+        10,
+        28,
+        32
+      ],
+      [
+        7,
+        8,
+        29,
+        29
+      ],
+      [
+        7,
+        7,
+        29,
+        28
+      ],
+      [
+        7,
+        8,
+        29,
+        29
+      ],
+      [
+        7,
+        10,
+        28,
+        32
+      ],
+      [
+        7,
+        8,
+        27,
+        29
+      ],
+      [
+        7,
+        7,
+        27,
+        28
+      ],
+      [
+        7,
+        8,
+        27,
+        29
+      ]
+    ],
+    "unionBounds": [
+      7,
+      7,
+      29,
+      32
+    ],
+    "totemSizeReview": "True",
+    "sheet": "review-evidence/late/togedemaru_totem.png"
+  },
+  {
+    "caseId": "togedemaru_totem|shiny|idle|front",
+    "key": "togedemaru_totem",
+    "color": "shiny",
+    "motion": "idle",
+    "direction": "front",
+    "directionMethod": "front-fixed",
+    "asset": "assets/pokemon/gen7/togedemaru_totem/shiny_idle.gif",
+    "expectedSha256": "b9f77f0e07fa3c4153d376b0e30a29a38141b4790c63dcf49942ecc799c363f8",
+    "actualSha256": "b9f77f0e07fa3c4153d376b0e30a29a38141b4790c63dcf49942ecc799c363f8",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/togedemaru_totem/shiny.png",
+    "referenceSha256": "4361c49a6a21e3a5e62cd294fe1bc3bc7574a8a5fcc7230391b55a205ff9a508",
+    "referenceExpectedSha256": "4361c49a6a21e3a5e62cd294fe1bc3bc7574a8a5fcc7230391b55a205ff9a508",
+    "frames": 6,
+    "durationMs": [
+      670,
+      30,
+      50,
+      50,
+      50,
+      30
+    ],
+    "canvas": [
+      34,
+      34
+    ],
+    "frameBounds": [
+      [
+        7,
+        6,
+        25,
+        31
+      ],
+      [
+        7,
+        4,
+        27,
+        26
+      ],
+      [
+        7,
+        3,
+        27,
+        25
+      ],
+      [
+        7,
+        2,
+        27,
+        24
+      ],
+      [
+        7,
+        3,
+        27,
+        25
+      ],
+      [
+        7,
+        4,
+        27,
+        26
+      ]
+    ],
+    "unionBounds": [
+      7,
+      2,
+      27,
+      31
+    ],
+    "totemSizeReview": "True",
+    "sheet": "review-evidence/late/togedemaru_totem.png"
+  },
+  {
+    "caseId": "togedemaru_totem|shiny|walk|right",
+    "key": "togedemaru_totem",
+    "color": "shiny",
+    "motion": "walk",
+    "direction": "right",
+    "directionMethod": "source-right",
+    "asset": "assets/pokemon/gen7/togedemaru_totem/shiny_walk.gif",
+    "expectedSha256": "07ebc9649c78f76e1a5adc2fbf2079b7fd5bf4aa47a29fbffcee91c30a82aa1a",
+    "actualSha256": "07ebc9649c78f76e1a5adc2fbf2079b7fd5bf4aa47a29fbffcee91c30a82aa1a",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/togedemaru_totem/shiny.png",
+    "referenceSha256": "4361c49a6a21e3a5e62cd294fe1bc3bc7574a8a5fcc7230391b55a205ff9a508",
+    "referenceExpectedSha256": "4361c49a6a21e3a5e62cd294fe1bc3bc7574a8a5fcc7230391b55a205ff9a508",
+    "frames": 8,
+    "durationMs": [
+      130,
+      70,
+      130,
+      70,
+      130,
+      70,
+      130,
+      70
+    ],
+    "canvas": [
+      34,
+      34
+    ],
+    "frameBounds": [
+      [
+        6,
+        8,
+        24,
+        32
+      ],
+      [
+        5,
+        5,
+        24,
+        29
+      ],
+      [
+        5,
+        4,
+        24,
+        28
+      ],
+      [
+        5,
+        5,
+        24,
+        29
+      ],
+      [
+        6,
+        8,
+        24,
+        32
+      ],
+      [
+        7,
+        6,
+        24,
+        29
+      ],
+      [
+        7,
+        5,
+        24,
+        28
+      ],
+      [
+        7,
+        6,
+        24,
+        29
+      ]
+    ],
+    "unionBounds": [
+      5,
+      4,
+      24,
+      32
+    ],
+    "totemSizeReview": "True",
+    "sheet": "review-evidence/late/togedemaru_totem.png"
+  },
+  {
+    "caseId": "togedemaru_totem|shiny|walk|left",
+    "key": "togedemaru_totem",
+    "color": "shiny",
+    "motion": "walk",
+    "direction": "left",
+    "directionMethod": "native-left",
+    "asset": "assets/pokemon/gen7/togedemaru_totem/shiny_walk_left.gif",
+    "expectedSha256": "06188306a49e1a0e77dab272c873d1ec0b580a8de25ffe89fa8a842c0d006099",
+    "actualSha256": "06188306a49e1a0e77dab272c873d1ec0b580a8de25ffe89fa8a842c0d006099",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/togedemaru_totem/shiny.png",
+    "referenceSha256": "4361c49a6a21e3a5e62cd294fe1bc3bc7574a8a5fcc7230391b55a205ff9a508",
+    "referenceExpectedSha256": "4361c49a6a21e3a5e62cd294fe1bc3bc7574a8a5fcc7230391b55a205ff9a508",
+    "frames": 8,
+    "durationMs": [
+      130,
+      70,
+      130,
+      70,
+      130,
+      70,
+      130,
+      70
+    ],
+    "canvas": [
+      34,
+      34
+    ],
+    "frameBounds": [
+      [
+        7,
+        10,
+        28,
+        32
+      ],
+      [
+        7,
+        8,
+        29,
+        29
+      ],
+      [
+        7,
+        7,
+        29,
+        28
+      ],
+      [
+        7,
+        8,
+        29,
+        29
+      ],
+      [
+        7,
+        10,
+        28,
+        32
+      ],
+      [
+        7,
+        8,
+        27,
+        29
+      ],
+      [
+        7,
+        7,
+        27,
+        28
+      ],
+      [
+        7,
+        8,
+        27,
+        29
+      ]
+    ],
+    "unionBounds": [
+      7,
+      7,
+      29,
+      32
+    ],
+    "totemSizeReview": "True",
+    "sheet": "review-evidence/late/togedemaru_totem.png"
+  },
+  {
+    "caseId": "mimikyu_disguised|normal|idle|front",
+    "key": "mimikyu_disguised",
+    "color": "normal",
+    "motion": "idle",
+    "direction": "front",
+    "directionMethod": "front-fixed",
+    "asset": "assets/pokemon/gen7/mimikyu_disguised/normal_idle.gif",
+    "expectedSha256": "64e063e771b637518db2ece5734105071a220aed068c2119ea4600cc04cbe81e",
+    "actualSha256": "64e063e771b637518db2ece5734105071a220aed068c2119ea4600cc04cbe81e",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/mimikyu_disguised/normal.png",
+    "referenceSha256": "6207835e48f86fdeded3d90932b22562c889375b13e532c6b0a40e270a6a0a6a",
+    "referenceExpectedSha256": "6207835e48f86fdeded3d90932b22562c889375b13e532c6b0a40e270a6a0a6a",
+    "frames": 4,
+    "durationMs": [
+      670,
+      100,
+      100,
+      100
+    ],
+    "canvas": [
+      32,
+      32
+    ],
+    "frameBounds": [
+      [
+        10,
+        3,
+        28,
+        29
+      ],
+      [
+        10,
+        3,
+        29,
+        29
+      ],
+      [
+        10,
+        2,
+        28,
+        28
+      ],
+      [
+        9,
+        4,
+        27,
+        29
+      ]
+    ],
+    "unionBounds": [
+      9,
+      2,
+      29,
+      29
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/mimikyu_disguised.png"
+  },
+  {
+    "caseId": "mimikyu_disguised|normal|walk|right",
+    "key": "mimikyu_disguised",
+    "color": "normal",
+    "motion": "walk",
+    "direction": "right",
+    "directionMethod": "source-right",
+    "asset": "assets/pokemon/gen7/mimikyu_disguised/normal_walk.gif",
+    "expectedSha256": "3ce3d8b38f847bb7ea27a94be37f51ee64ff72da649408340928f64a5c8c91eb",
+    "actualSha256": "3ce3d8b38f847bb7ea27a94be37f51ee64ff72da649408340928f64a5c8c91eb",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/mimikyu_disguised/normal.png",
+    "referenceSha256": "6207835e48f86fdeded3d90932b22562c889375b13e532c6b0a40e270a6a0a6a",
+    "referenceExpectedSha256": "6207835e48f86fdeded3d90932b22562c889375b13e532c6b0a40e270a6a0a6a",
+    "frames": 4,
+    "durationMs": [
+      130,
+      170,
+      130,
+      170
+    ],
+    "canvas": [
+      32,
+      32
+    ],
+    "frameBounds": [
+      [
+        3,
+        4,
+        24,
+        29
+      ],
+      [
+        5,
+        5,
+        24,
+        30
+      ],
+      [
+        3,
+        4,
+        24,
+        29
+      ],
+      [
+        4,
+        5,
+        24,
+        30
+      ]
+    ],
+    "unionBounds": [
+      3,
+      4,
+      24,
+      30
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/mimikyu_disguised.png"
+  },
+  {
+    "caseId": "mimikyu_disguised|normal|walk|left",
+    "key": "mimikyu_disguised",
+    "color": "normal",
+    "motion": "walk",
+    "direction": "left",
+    "directionMethod": "horizontal-mirror",
+    "asset": "assets/pokemon/gen7/mimikyu_disguised/normal_walk.gif",
+    "expectedSha256": "3ce3d8b38f847bb7ea27a94be37f51ee64ff72da649408340928f64a5c8c91eb",
+    "actualSha256": "3ce3d8b38f847bb7ea27a94be37f51ee64ff72da649408340928f64a5c8c91eb",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/mimikyu_disguised/normal.png",
+    "referenceSha256": "6207835e48f86fdeded3d90932b22562c889375b13e532c6b0a40e270a6a0a6a",
+    "referenceExpectedSha256": "6207835e48f86fdeded3d90932b22562c889375b13e532c6b0a40e270a6a0a6a",
+    "frames": 4,
+    "durationMs": [
+      130,
+      170,
+      130,
+      170
+    ],
+    "canvas": [
+      32,
+      32
+    ],
+    "frameBounds": [
+      [
+        8,
+        4,
+        29,
+        29
+      ],
+      [
+        8,
+        5,
+        27,
+        30
+      ],
+      [
+        8,
+        4,
+        29,
+        29
+      ],
+      [
+        8,
+        5,
+        28,
+        30
+      ]
+    ],
+    "unionBounds": [
+      8,
+      4,
+      29,
+      30
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/mimikyu_disguised.png"
+  },
+  {
+    "caseId": "mimikyu_disguised|shiny|idle|front",
+    "key": "mimikyu_disguised",
+    "color": "shiny",
+    "motion": "idle",
+    "direction": "front",
+    "directionMethod": "front-fixed",
+    "asset": "assets/pokemon/gen7/mimikyu_disguised/shiny_idle.gif",
+    "expectedSha256": "7b5ed9477145f3c697a01154041cf0a2785156dc01cf9f11e136957609a3b5be",
+    "actualSha256": "7b5ed9477145f3c697a01154041cf0a2785156dc01cf9f11e136957609a3b5be",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/mimikyu_disguised/shiny.png",
+    "referenceSha256": "a956676ab551456a33545c9d11525f722cf4ee4ae1bd0a5e74bdddb62642b476",
+    "referenceExpectedSha256": "a956676ab551456a33545c9d11525f722cf4ee4ae1bd0a5e74bdddb62642b476",
+    "frames": 4,
+    "durationMs": [
+      670,
+      100,
+      100,
+      100
+    ],
+    "canvas": [
+      32,
+      32
+    ],
+    "frameBounds": [
+      [
+        10,
+        3,
+        28,
+        29
+      ],
+      [
+        10,
+        3,
+        29,
+        29
+      ],
+      [
+        10,
+        2,
+        28,
+        28
+      ],
+      [
+        9,
+        4,
+        27,
+        29
+      ]
+    ],
+    "unionBounds": [
+      9,
+      2,
+      29,
+      29
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/mimikyu_disguised.png"
+  },
+  {
+    "caseId": "mimikyu_disguised|shiny|walk|right",
+    "key": "mimikyu_disguised",
+    "color": "shiny",
+    "motion": "walk",
+    "direction": "right",
+    "directionMethod": "source-right",
+    "asset": "assets/pokemon/gen7/mimikyu_disguised/shiny_walk.gif",
+    "expectedSha256": "750dbbcccb6eb7faa8f8e75ea5c2fcf4fb1afc2f2ee7665bf7363fa345718b40",
+    "actualSha256": "750dbbcccb6eb7faa8f8e75ea5c2fcf4fb1afc2f2ee7665bf7363fa345718b40",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/mimikyu_disguised/shiny.png",
+    "referenceSha256": "a956676ab551456a33545c9d11525f722cf4ee4ae1bd0a5e74bdddb62642b476",
+    "referenceExpectedSha256": "a956676ab551456a33545c9d11525f722cf4ee4ae1bd0a5e74bdddb62642b476",
+    "frames": 4,
+    "durationMs": [
+      130,
+      170,
+      130,
+      170
+    ],
+    "canvas": [
+      32,
+      32
+    ],
+    "frameBounds": [
+      [
+        3,
+        4,
+        24,
+        29
+      ],
+      [
+        5,
+        5,
+        24,
+        30
+      ],
+      [
+        3,
+        4,
+        24,
+        29
+      ],
+      [
+        4,
+        5,
+        24,
+        30
+      ]
+    ],
+    "unionBounds": [
+      3,
+      4,
+      24,
+      30
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/mimikyu_disguised.png"
+  },
+  {
+    "caseId": "mimikyu_disguised|shiny|walk|left",
+    "key": "mimikyu_disguised",
+    "color": "shiny",
+    "motion": "walk",
+    "direction": "left",
+    "directionMethod": "horizontal-mirror",
+    "asset": "assets/pokemon/gen7/mimikyu_disguised/shiny_walk.gif",
+    "expectedSha256": "750dbbcccb6eb7faa8f8e75ea5c2fcf4fb1afc2f2ee7665bf7363fa345718b40",
+    "actualSha256": "750dbbcccb6eb7faa8f8e75ea5c2fcf4fb1afc2f2ee7665bf7363fa345718b40",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/mimikyu_disguised/shiny.png",
+    "referenceSha256": "a956676ab551456a33545c9d11525f722cf4ee4ae1bd0a5e74bdddb62642b476",
+    "referenceExpectedSha256": "a956676ab551456a33545c9d11525f722cf4ee4ae1bd0a5e74bdddb62642b476",
+    "frames": 4,
+    "durationMs": [
+      130,
+      170,
+      130,
+      170
+    ],
+    "canvas": [
+      32,
+      32
+    ],
+    "frameBounds": [
+      [
+        8,
+        4,
+        29,
+        29
+      ],
+      [
+        8,
+        5,
+        27,
+        30
+      ],
+      [
+        8,
+        4,
+        29,
+        29
+      ],
+      [
+        8,
+        5,
+        28,
+        30
+      ]
+    ],
+    "unionBounds": [
+      8,
+      4,
+      29,
+      30
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/mimikyu_disguised.png"
+  },
+  {
+    "caseId": "mimikyu_totem_disguised|normal|idle|front",
+    "key": "mimikyu_totem_disguised",
+    "color": "normal",
+    "motion": "idle",
+    "direction": "front",
+    "directionMethod": "front-fixed",
+    "asset": "assets/pokemon/gen7/mimikyu_totem_disguised/normal_idle.gif",
+    "expectedSha256": "64e063e771b637518db2ece5734105071a220aed068c2119ea4600cc04cbe81e",
+    "actualSha256": "64e063e771b637518db2ece5734105071a220aed068c2119ea4600cc04cbe81e",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/mimikyu_totem_disguised/normal.png",
+    "referenceSha256": "6207835e48f86fdeded3d90932b22562c889375b13e532c6b0a40e270a6a0a6a",
+    "referenceExpectedSha256": "6207835e48f86fdeded3d90932b22562c889375b13e532c6b0a40e270a6a0a6a",
+    "frames": 4,
+    "durationMs": [
+      670,
+      100,
+      100,
+      100
+    ],
+    "canvas": [
+      32,
+      32
+    ],
+    "frameBounds": [
+      [
+        10,
+        3,
+        28,
+        29
+      ],
+      [
+        10,
+        3,
+        29,
+        29
+      ],
+      [
+        10,
+        2,
+        28,
+        28
+      ],
+      [
+        9,
+        4,
+        27,
+        29
+      ]
+    ],
+    "unionBounds": [
+      9,
+      2,
+      29,
+      29
+    ],
+    "totemSizeReview": "True",
+    "sheet": "review-evidence/late/mimikyu_totem_disguised.png"
+  },
+  {
+    "caseId": "mimikyu_totem_disguised|normal|walk|right",
+    "key": "mimikyu_totem_disguised",
+    "color": "normal",
+    "motion": "walk",
+    "direction": "right",
+    "directionMethod": "source-right",
+    "asset": "assets/pokemon/gen7/mimikyu_totem_disguised/normal_walk.gif",
+    "expectedSha256": "3ce3d8b38f847bb7ea27a94be37f51ee64ff72da649408340928f64a5c8c91eb",
+    "actualSha256": "3ce3d8b38f847bb7ea27a94be37f51ee64ff72da649408340928f64a5c8c91eb",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/mimikyu_totem_disguised/normal.png",
+    "referenceSha256": "6207835e48f86fdeded3d90932b22562c889375b13e532c6b0a40e270a6a0a6a",
+    "referenceExpectedSha256": "6207835e48f86fdeded3d90932b22562c889375b13e532c6b0a40e270a6a0a6a",
+    "frames": 4,
+    "durationMs": [
+      130,
+      170,
+      130,
+      170
+    ],
+    "canvas": [
+      32,
+      32
+    ],
+    "frameBounds": [
+      [
+        3,
+        4,
+        24,
+        29
+      ],
+      [
+        5,
+        5,
+        24,
+        30
+      ],
+      [
+        3,
+        4,
+        24,
+        29
+      ],
+      [
+        4,
+        5,
+        24,
+        30
+      ]
+    ],
+    "unionBounds": [
+      3,
+      4,
+      24,
+      30
+    ],
+    "totemSizeReview": "True",
+    "sheet": "review-evidence/late/mimikyu_totem_disguised.png"
+  },
+  {
+    "caseId": "mimikyu_totem_disguised|normal|walk|left",
+    "key": "mimikyu_totem_disguised",
+    "color": "normal",
+    "motion": "walk",
+    "direction": "left",
+    "directionMethod": "horizontal-mirror",
+    "asset": "assets/pokemon/gen7/mimikyu_totem_disguised/normal_walk.gif",
+    "expectedSha256": "3ce3d8b38f847bb7ea27a94be37f51ee64ff72da649408340928f64a5c8c91eb",
+    "actualSha256": "3ce3d8b38f847bb7ea27a94be37f51ee64ff72da649408340928f64a5c8c91eb",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/mimikyu_totem_disguised/normal.png",
+    "referenceSha256": "6207835e48f86fdeded3d90932b22562c889375b13e532c6b0a40e270a6a0a6a",
+    "referenceExpectedSha256": "6207835e48f86fdeded3d90932b22562c889375b13e532c6b0a40e270a6a0a6a",
+    "frames": 4,
+    "durationMs": [
+      130,
+      170,
+      130,
+      170
+    ],
+    "canvas": [
+      32,
+      32
+    ],
+    "frameBounds": [
+      [
+        8,
+        4,
+        29,
+        29
+      ],
+      [
+        8,
+        5,
+        27,
+        30
+      ],
+      [
+        8,
+        4,
+        29,
+        29
+      ],
+      [
+        8,
+        5,
+        28,
+        30
+      ]
+    ],
+    "unionBounds": [
+      8,
+      4,
+      29,
+      30
+    ],
+    "totemSizeReview": "True",
+    "sheet": "review-evidence/late/mimikyu_totem_disguised.png"
+  },
+  {
+    "caseId": "mimikyu_totem_disguised|shiny|idle|front",
+    "key": "mimikyu_totem_disguised",
+    "color": "shiny",
+    "motion": "idle",
+    "direction": "front",
+    "directionMethod": "front-fixed",
+    "asset": "assets/pokemon/gen7/mimikyu_totem_disguised/shiny_idle.gif",
+    "expectedSha256": "7b5ed9477145f3c697a01154041cf0a2785156dc01cf9f11e136957609a3b5be",
+    "actualSha256": "7b5ed9477145f3c697a01154041cf0a2785156dc01cf9f11e136957609a3b5be",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/mimikyu_totem_disguised/shiny.png",
+    "referenceSha256": "a956676ab551456a33545c9d11525f722cf4ee4ae1bd0a5e74bdddb62642b476",
+    "referenceExpectedSha256": "a956676ab551456a33545c9d11525f722cf4ee4ae1bd0a5e74bdddb62642b476",
+    "frames": 4,
+    "durationMs": [
+      670,
+      100,
+      100,
+      100
+    ],
+    "canvas": [
+      32,
+      32
+    ],
+    "frameBounds": [
+      [
+        10,
+        3,
+        28,
+        29
+      ],
+      [
+        10,
+        3,
+        29,
+        29
+      ],
+      [
+        10,
+        2,
+        28,
+        28
+      ],
+      [
+        9,
+        4,
+        27,
+        29
+      ]
+    ],
+    "unionBounds": [
+      9,
+      2,
+      29,
+      29
+    ],
+    "totemSizeReview": "True",
+    "sheet": "review-evidence/late/mimikyu_totem_disguised.png"
+  },
+  {
+    "caseId": "mimikyu_totem_disguised|shiny|walk|right",
+    "key": "mimikyu_totem_disguised",
+    "color": "shiny",
+    "motion": "walk",
+    "direction": "right",
+    "directionMethod": "source-right",
+    "asset": "assets/pokemon/gen7/mimikyu_totem_disguised/shiny_walk.gif",
+    "expectedSha256": "750dbbcccb6eb7faa8f8e75ea5c2fcf4fb1afc2f2ee7665bf7363fa345718b40",
+    "actualSha256": "750dbbcccb6eb7faa8f8e75ea5c2fcf4fb1afc2f2ee7665bf7363fa345718b40",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/mimikyu_totem_disguised/shiny.png",
+    "referenceSha256": "a956676ab551456a33545c9d11525f722cf4ee4ae1bd0a5e74bdddb62642b476",
+    "referenceExpectedSha256": "a956676ab551456a33545c9d11525f722cf4ee4ae1bd0a5e74bdddb62642b476",
+    "frames": 4,
+    "durationMs": [
+      130,
+      170,
+      130,
+      170
+    ],
+    "canvas": [
+      32,
+      32
+    ],
+    "frameBounds": [
+      [
+        3,
+        4,
+        24,
+        29
+      ],
+      [
+        5,
+        5,
+        24,
+        30
+      ],
+      [
+        3,
+        4,
+        24,
+        29
+      ],
+      [
+        4,
+        5,
+        24,
+        30
+      ]
+    ],
+    "unionBounds": [
+      3,
+      4,
+      24,
+      30
+    ],
+    "totemSizeReview": "True",
+    "sheet": "review-evidence/late/mimikyu_totem_disguised.png"
+  },
+  {
+    "caseId": "mimikyu_totem_disguised|shiny|walk|left",
+    "key": "mimikyu_totem_disguised",
+    "color": "shiny",
+    "motion": "walk",
+    "direction": "left",
+    "directionMethod": "horizontal-mirror",
+    "asset": "assets/pokemon/gen7/mimikyu_totem_disguised/shiny_walk.gif",
+    "expectedSha256": "750dbbcccb6eb7faa8f8e75ea5c2fcf4fb1afc2f2ee7665bf7363fa345718b40",
+    "actualSha256": "750dbbcccb6eb7faa8f8e75ea5c2fcf4fb1afc2f2ee7665bf7363fa345718b40",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/mimikyu_totem_disguised/shiny.png",
+    "referenceSha256": "a956676ab551456a33545c9d11525f722cf4ee4ae1bd0a5e74bdddb62642b476",
+    "referenceExpectedSha256": "a956676ab551456a33545c9d11525f722cf4ee4ae1bd0a5e74bdddb62642b476",
+    "frames": 4,
+    "durationMs": [
+      130,
+      170,
+      130,
+      170
+    ],
+    "canvas": [
+      32,
+      32
+    ],
+    "frameBounds": [
+      [
+        8,
+        4,
+        29,
+        29
+      ],
+      [
+        8,
+        5,
+        27,
+        30
+      ],
+      [
+        8,
+        4,
+        29,
+        29
+      ],
+      [
+        8,
+        5,
+        28,
+        30
+      ]
+    ],
+    "unionBounds": [
+      8,
+      4,
+      29,
+      30
+    ],
+    "totemSizeReview": "True",
+    "sheet": "review-evidence/late/mimikyu_totem_disguised.png"
+  },
+  {
+    "caseId": "bruxish|normal|idle|front",
+    "key": "bruxish",
+    "color": "normal",
+    "motion": "idle",
+    "direction": "front",
+    "directionMethod": "front-fixed",
+    "asset": "assets/pokemon/gen7/bruxish/normal_idle.gif",
+    "expectedSha256": "086082e3e0b78ecc86b3c449e480fb2b016700d82ac5a2206e0e139d77864f1b",
+    "actualSha256": "086082e3e0b78ecc86b3c449e480fb2b016700d82ac5a2206e0e139d77864f1b",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/bruxish/normal.png",
+    "referenceSha256": "4c374ae577303114da579b0754cddab09565784aadf7e1285b9b3b154a57d973",
+    "referenceExpectedSha256": "4c374ae577303114da579b0754cddab09565784aadf7e1285b9b3b154a57d973",
+    "frames": 8,
+    "durationMs": [
+      570,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130
+    ],
+    "canvas": [
+      39,
+      39
+    ],
+    "frameBounds": [
+      [
+        14,
+        12,
+        28,
+        37
+      ],
+      [
+        12,
+        11,
+        28,
+        36
+      ],
+      [
+        14,
+        11,
+        28,
+        36
+      ],
+      [
+        14,
+        10,
+        30,
+        35
+      ],
+      [
+        14,
+        10,
+        28,
+        35
+      ],
+      [
+        12,
+        10,
+        28,
+        35
+      ],
+      [
+        14,
+        11,
+        28,
+        36
+      ],
+      [
+        14,
+        11,
+        30,
+        36
+      ]
+    ],
+    "unionBounds": [
+      12,
+      10,
+      30,
+      37
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/bruxish.png"
+  },
+  {
+    "caseId": "bruxish|normal|walk|right",
+    "key": "bruxish",
+    "color": "normal",
+    "motion": "walk",
+    "direction": "right",
+    "directionMethod": "source-right",
+    "asset": "assets/pokemon/gen7/bruxish/normal_walk.gif",
+    "expectedSha256": "e6b479f5e6528af3aaca3bb73177d60fb94c5d610b47574ffe464705eb7c9bbc",
+    "actualSha256": "e6b479f5e6528af3aaca3bb73177d60fb94c5d610b47574ffe464705eb7c9bbc",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/bruxish/normal.png",
+    "referenceSha256": "4c374ae577303114da579b0754cddab09565784aadf7e1285b9b3b154a57d973",
+    "referenceExpectedSha256": "4c374ae577303114da579b0754cddab09565784aadf7e1285b9b3b154a57d973",
+    "frames": 12,
+    "durationMs": [
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130
+    ],
+    "canvas": [
+      39,
+      39
+    ],
+    "frameBounds": [
+      [
+        2,
+        12,
+        37,
+        37
+      ],
+      [
+        3,
+        12,
+        37,
+        37
+      ],
+      [
+        2,
+        11,
+        37,
+        36
+      ],
+      [
+        3,
+        11,
+        37,
+        36
+      ],
+      [
+        2,
+        10,
+        37,
+        35
+      ],
+      [
+        3,
+        10,
+        37,
+        35
+      ],
+      [
+        2,
+        10,
+        37,
+        35
+      ],
+      [
+        3,
+        10,
+        37,
+        35
+      ],
+      [
+        2,
+        10,
+        37,
+        35
+      ],
+      [
+        3,
+        11,
+        37,
+        36
+      ],
+      [
+        2,
+        11,
+        37,
+        36
+      ],
+      [
+        3,
+        12,
+        37,
+        37
+      ]
+    ],
+    "unionBounds": [
+      2,
+      10,
+      37,
+      37
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/bruxish.png"
+  },
+  {
+    "caseId": "bruxish|normal|walk|left",
+    "key": "bruxish",
+    "color": "normal",
+    "motion": "walk",
+    "direction": "left",
+    "directionMethod": "horizontal-mirror",
+    "asset": "assets/pokemon/gen7/bruxish/normal_walk.gif",
+    "expectedSha256": "e6b479f5e6528af3aaca3bb73177d60fb94c5d610b47574ffe464705eb7c9bbc",
+    "actualSha256": "e6b479f5e6528af3aaca3bb73177d60fb94c5d610b47574ffe464705eb7c9bbc",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/bruxish/normal.png",
+    "referenceSha256": "4c374ae577303114da579b0754cddab09565784aadf7e1285b9b3b154a57d973",
+    "referenceExpectedSha256": "4c374ae577303114da579b0754cddab09565784aadf7e1285b9b3b154a57d973",
+    "frames": 12,
+    "durationMs": [
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130
+    ],
+    "canvas": [
+      39,
+      39
+    ],
+    "frameBounds": [
+      [
+        2,
+        12,
+        37,
+        37
+      ],
+      [
+        2,
+        12,
+        36,
+        37
+      ],
+      [
+        2,
+        11,
+        37,
+        36
+      ],
+      [
+        2,
+        11,
+        36,
+        36
+      ],
+      [
+        2,
+        10,
+        37,
+        35
+      ],
+      [
+        2,
+        10,
+        36,
+        35
+      ],
+      [
+        2,
+        10,
+        37,
+        35
+      ],
+      [
+        2,
+        10,
+        36,
+        35
+      ],
+      [
+        2,
+        10,
+        37,
+        35
+      ],
+      [
+        2,
+        11,
+        36,
+        36
+      ],
+      [
+        2,
+        11,
+        37,
+        36
+      ],
+      [
+        2,
+        12,
+        36,
+        37
+      ]
+    ],
+    "unionBounds": [
+      2,
+      10,
+      37,
+      37
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/bruxish.png"
+  },
+  {
+    "caseId": "bruxish|shiny|idle|front",
+    "key": "bruxish",
+    "color": "shiny",
+    "motion": "idle",
+    "direction": "front",
+    "directionMethod": "front-fixed",
+    "asset": "assets/pokemon/gen7/bruxish/shiny_idle.gif",
+    "expectedSha256": "991b955e0163ec8aa2bb9cc4b2f500ebfe0b6f1161e022e25d6462e99a573db9",
+    "actualSha256": "991b955e0163ec8aa2bb9cc4b2f500ebfe0b6f1161e022e25d6462e99a573db9",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/bruxish/shiny.png",
+    "referenceSha256": "ea73f55bfc38e8eff6a677b9dbc61874ef2befb192b176340db17ea2e41d9aa3",
+    "referenceExpectedSha256": "ea73f55bfc38e8eff6a677b9dbc61874ef2befb192b176340db17ea2e41d9aa3",
+    "frames": 8,
+    "durationMs": [
+      570,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130
+    ],
+    "canvas": [
+      39,
+      39
+    ],
+    "frameBounds": [
+      [
+        14,
+        12,
+        28,
+        37
+      ],
+      [
+        12,
+        11,
+        28,
+        36
+      ],
+      [
+        14,
+        11,
+        28,
+        36
+      ],
+      [
+        14,
+        10,
+        30,
+        35
+      ],
+      [
+        14,
+        10,
+        28,
+        35
+      ],
+      [
+        12,
+        10,
+        28,
+        35
+      ],
+      [
+        14,
+        11,
+        28,
+        36
+      ],
+      [
+        14,
+        11,
+        30,
+        36
+      ]
+    ],
+    "unionBounds": [
+      12,
+      10,
+      30,
+      37
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/bruxish.png"
+  },
+  {
+    "caseId": "bruxish|shiny|walk|right",
+    "key": "bruxish",
+    "color": "shiny",
+    "motion": "walk",
+    "direction": "right",
+    "directionMethod": "source-right",
+    "asset": "assets/pokemon/gen7/bruxish/shiny_walk.gif",
+    "expectedSha256": "b6efa1f2389932041e9bf656226888ef3039b4556448a2fbbc16313ca18b7d9d",
+    "actualSha256": "b6efa1f2389932041e9bf656226888ef3039b4556448a2fbbc16313ca18b7d9d",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/bruxish/shiny.png",
+    "referenceSha256": "ea73f55bfc38e8eff6a677b9dbc61874ef2befb192b176340db17ea2e41d9aa3",
+    "referenceExpectedSha256": "ea73f55bfc38e8eff6a677b9dbc61874ef2befb192b176340db17ea2e41d9aa3",
+    "frames": 12,
+    "durationMs": [
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130
+    ],
+    "canvas": [
+      39,
+      39
+    ],
+    "frameBounds": [
+      [
+        2,
+        12,
+        37,
+        37
+      ],
+      [
+        3,
+        12,
+        37,
+        37
+      ],
+      [
+        2,
+        11,
+        37,
+        36
+      ],
+      [
+        3,
+        11,
+        37,
+        36
+      ],
+      [
+        2,
+        10,
+        37,
+        35
+      ],
+      [
+        3,
+        10,
+        37,
+        35
+      ],
+      [
+        2,
+        10,
+        37,
+        35
+      ],
+      [
+        3,
+        10,
+        37,
+        35
+      ],
+      [
+        2,
+        10,
+        37,
+        35
+      ],
+      [
+        3,
+        11,
+        37,
+        36
+      ],
+      [
+        2,
+        11,
+        37,
+        36
+      ],
+      [
+        3,
+        12,
+        37,
+        37
+      ]
+    ],
+    "unionBounds": [
+      2,
+      10,
+      37,
+      37
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/bruxish.png"
+  },
+  {
+    "caseId": "bruxish|shiny|walk|left",
+    "key": "bruxish",
+    "color": "shiny",
+    "motion": "walk",
+    "direction": "left",
+    "directionMethod": "horizontal-mirror",
+    "asset": "assets/pokemon/gen7/bruxish/shiny_walk.gif",
+    "expectedSha256": "b6efa1f2389932041e9bf656226888ef3039b4556448a2fbbc16313ca18b7d9d",
+    "actualSha256": "b6efa1f2389932041e9bf656226888ef3039b4556448a2fbbc16313ca18b7d9d",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/bruxish/shiny.png",
+    "referenceSha256": "ea73f55bfc38e8eff6a677b9dbc61874ef2befb192b176340db17ea2e41d9aa3",
+    "referenceExpectedSha256": "ea73f55bfc38e8eff6a677b9dbc61874ef2befb192b176340db17ea2e41d9aa3",
+    "frames": 12,
+    "durationMs": [
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130,
+      130,
+      140,
+      130
+    ],
+    "canvas": [
+      39,
+      39
+    ],
+    "frameBounds": [
+      [
+        2,
+        12,
+        37,
+        37
+      ],
+      [
+        2,
+        12,
+        36,
+        37
+      ],
+      [
+        2,
+        11,
+        37,
+        36
+      ],
+      [
+        2,
+        11,
+        36,
+        36
+      ],
+      [
+        2,
+        10,
+        37,
+        35
+      ],
+      [
+        2,
+        10,
+        36,
+        35
+      ],
+      [
+        2,
+        10,
+        37,
+        35
+      ],
+      [
+        2,
+        10,
+        36,
+        35
+      ],
+      [
+        2,
+        10,
+        37,
+        35
+      ],
+      [
+        2,
+        11,
+        36,
+        36
+      ],
+      [
+        2,
+        11,
+        37,
+        36
+      ],
+      [
+        2,
+        12,
+        36,
+        37
+      ]
+    ],
+    "unionBounds": [
+      2,
+      10,
+      37,
+      37
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/bruxish.png"
+  },
+  {
+    "caseId": "drampa|normal|idle|front",
+    "key": "drampa",
+    "color": "normal",
+    "motion": "idle",
+    "direction": "front",
+    "directionMethod": "front-fixed",
+    "asset": "assets/pokemon/gen7/drampa/normal_idle.gif",
+    "expectedSha256": "0ba2309c2aa436a200da0b19a42c09976bacbdc89cc8a7a68be3391c813db802",
+    "actualSha256": "0ba2309c2aa436a200da0b19a42c09976bacbdc89cc8a7a68be3391c813db802",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/drampa/normal.png",
+    "referenceSha256": "51aa4712e71660fa945eefdc033effacb6fc39e226eb047483b66073b226ab87",
+    "referenceExpectedSha256": "51aa4712e71660fa945eefdc033effacb6fc39e226eb047483b66073b226ab87",
+    "frames": 4,
+    "durationMs": [
+      670,
+      200,
+      260,
+      200
+    ],
+    "canvas": [
+      65,
+      65
+    ],
+    "frameBounds": [
+      [
+        15,
+        25,
+        46,
+        63
+      ],
+      [
+        15,
+        26,
+        46,
+        62
+      ],
+      [
+        15,
+        25,
+        46,
+        63
+      ],
+      [
+        15,
+        26,
+        46,
+        62
+      ]
+    ],
+    "unionBounds": [
+      15,
+      25,
+      46,
+      63
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/drampa.png"
+  },
+  {
+    "caseId": "drampa|normal|walk|right",
+    "key": "drampa",
+    "color": "normal",
+    "motion": "walk",
+    "direction": "right",
+    "directionMethod": "source-right",
+    "asset": "assets/pokemon/gen7/drampa/normal_walk.gif",
+    "expectedSha256": "24557acab28b77aa35fc9975b9b37165be30055429468ffd1e11c71697aa91db",
+    "actualSha256": "24557acab28b77aa35fc9975b9b37165be30055429468ffd1e11c71697aa91db",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/drampa/normal.png",
+    "referenceSha256": "51aa4712e71660fa945eefdc033effacb6fc39e226eb047483b66073b226ab87",
+    "referenceExpectedSha256": "51aa4712e71660fa945eefdc033effacb6fc39e226eb047483b66073b226ab87",
+    "frames": 4,
+    "durationMs": [
+      170,
+      200,
+      160,
+      200
+    ],
+    "canvas": [
+      65,
+      65
+    ],
+    "frameBounds": [
+      [
+        3,
+        25,
+        60,
+        61
+      ],
+      [
+        6,
+        23,
+        57,
+        62
+      ],
+      [
+        3,
+        25,
+        60,
+        61
+      ],
+      [
+        2,
+        27,
+        63,
+        60
+      ]
+    ],
+    "unionBounds": [
+      2,
+      23,
+      63,
+      62
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/drampa.png"
+  },
+  {
+    "caseId": "drampa|normal|walk|left",
+    "key": "drampa",
+    "color": "normal",
+    "motion": "walk",
+    "direction": "left",
+    "directionMethod": "horizontal-mirror",
+    "asset": "assets/pokemon/gen7/drampa/normal_walk.gif",
+    "expectedSha256": "24557acab28b77aa35fc9975b9b37165be30055429468ffd1e11c71697aa91db",
+    "actualSha256": "24557acab28b77aa35fc9975b9b37165be30055429468ffd1e11c71697aa91db",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/drampa/normal.png",
+    "referenceSha256": "51aa4712e71660fa945eefdc033effacb6fc39e226eb047483b66073b226ab87",
+    "referenceExpectedSha256": "51aa4712e71660fa945eefdc033effacb6fc39e226eb047483b66073b226ab87",
+    "frames": 4,
+    "durationMs": [
+      170,
+      200,
+      160,
+      200
+    ],
+    "canvas": [
+      65,
+      65
+    ],
+    "frameBounds": [
+      [
+        5,
+        25,
+        62,
+        61
+      ],
+      [
+        8,
+        23,
+        59,
+        62
+      ],
+      [
+        5,
+        25,
+        62,
+        61
+      ],
+      [
+        2,
+        27,
+        63,
+        60
+      ]
+    ],
+    "unionBounds": [
+      2,
+      23,
+      63,
+      62
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/drampa.png"
+  },
+  {
+    "caseId": "drampa|shiny|idle|front",
+    "key": "drampa",
+    "color": "shiny",
+    "motion": "idle",
+    "direction": "front",
+    "directionMethod": "front-fixed",
+    "asset": "assets/pokemon/gen7/drampa/shiny_idle.gif",
+    "expectedSha256": "079c9fbaa6639fe41b1fd33eb74dd7070f8a98d9e97c1155b8bcd228d22d0876",
+    "actualSha256": "079c9fbaa6639fe41b1fd33eb74dd7070f8a98d9e97c1155b8bcd228d22d0876",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/drampa/shiny.png",
+    "referenceSha256": "37927132cdb9313b2f329336c2902f3f49ad449887cfc8a6799de4225a7941cf",
+    "referenceExpectedSha256": "37927132cdb9313b2f329336c2902f3f49ad449887cfc8a6799de4225a7941cf",
+    "frames": 4,
+    "durationMs": [
+      670,
+      200,
+      260,
+      200
+    ],
+    "canvas": [
+      65,
+      65
+    ],
+    "frameBounds": [
+      [
+        15,
+        25,
+        46,
+        63
+      ],
+      [
+        15,
+        26,
+        46,
+        62
+      ],
+      [
+        15,
+        25,
+        46,
+        63
+      ],
+      [
+        15,
+        26,
+        46,
+        62
+      ]
+    ],
+    "unionBounds": [
+      15,
+      25,
+      46,
+      63
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/drampa.png"
+  },
+  {
+    "caseId": "drampa|shiny|walk|right",
+    "key": "drampa",
+    "color": "shiny",
+    "motion": "walk",
+    "direction": "right",
+    "directionMethod": "source-right",
+    "asset": "assets/pokemon/gen7/drampa/shiny_walk.gif",
+    "expectedSha256": "11cb1f20d034fc65dcd46e121f9d31926c9b11113b018adb6d9fa70eed049f82",
+    "actualSha256": "11cb1f20d034fc65dcd46e121f9d31926c9b11113b018adb6d9fa70eed049f82",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/drampa/shiny.png",
+    "referenceSha256": "37927132cdb9313b2f329336c2902f3f49ad449887cfc8a6799de4225a7941cf",
+    "referenceExpectedSha256": "37927132cdb9313b2f329336c2902f3f49ad449887cfc8a6799de4225a7941cf",
+    "frames": 4,
+    "durationMs": [
+      170,
+      200,
+      160,
+      200
+    ],
+    "canvas": [
+      65,
+      65
+    ],
+    "frameBounds": [
+      [
+        3,
+        25,
+        60,
+        61
+      ],
+      [
+        6,
+        23,
+        57,
+        62
+      ],
+      [
+        3,
+        25,
+        60,
+        61
+      ],
+      [
+        2,
+        27,
+        63,
+        60
+      ]
+    ],
+    "unionBounds": [
+      2,
+      23,
+      63,
+      62
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/drampa.png"
+  },
+  {
+    "caseId": "drampa|shiny|walk|left",
+    "key": "drampa",
+    "color": "shiny",
+    "motion": "walk",
+    "direction": "left",
+    "directionMethod": "horizontal-mirror",
+    "asset": "assets/pokemon/gen7/drampa/shiny_walk.gif",
+    "expectedSha256": "11cb1f20d034fc65dcd46e121f9d31926c9b11113b018adb6d9fa70eed049f82",
+    "actualSha256": "11cb1f20d034fc65dcd46e121f9d31926c9b11113b018adb6d9fa70eed049f82",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/drampa/shiny.png",
+    "referenceSha256": "37927132cdb9313b2f329336c2902f3f49ad449887cfc8a6799de4225a7941cf",
+    "referenceExpectedSha256": "37927132cdb9313b2f329336c2902f3f49ad449887cfc8a6799de4225a7941cf",
+    "frames": 4,
+    "durationMs": [
+      170,
+      200,
+      160,
+      200
+    ],
+    "canvas": [
+      65,
+      65
+    ],
+    "frameBounds": [
+      [
+        5,
+        25,
+        62,
+        61
+      ],
+      [
+        8,
+        23,
+        59,
+        62
+      ],
+      [
+        5,
+        25,
+        62,
+        61
+      ],
+      [
+        2,
+        27,
+        63,
+        60
+      ]
+    ],
+    "unionBounds": [
+      2,
+      23,
+      63,
+      62
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/drampa.png"
+  },
+  {
+    "caseId": "dhelmise|normal|idle|front",
+    "key": "dhelmise",
+    "color": "normal",
+    "motion": "idle",
+    "direction": "front",
+    "directionMethod": "front-fixed",
+    "asset": "assets/pokemon/gen7/dhelmise/normal_idle.gif",
+    "expectedSha256": "22ca799066a0720b8173e27b73667c34ddd5f72bb358af11da247893b7f81ca1",
+    "actualSha256": "22ca799066a0720b8173e27b73667c34ddd5f72bb358af11da247893b7f81ca1",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/dhelmise/normal.png",
+    "referenceSha256": "b63fcf4e5c4189bfe4623b7681d410a2c3e07f863b7fcbc567f775883035ba7e",
+    "referenceExpectedSha256": "b63fcf4e5c4189bfe4623b7681d410a2c3e07f863b7fcbc567f775883035ba7e",
+    "frames": 8,
+    "durationMs": [
+      200,
+      170,
+      150,
+      150,
+      200,
+      160,
+      150,
+      150
+    ],
+    "canvas": [
+      48,
+      48
+    ],
+    "frameBounds": [
+      [
+        5,
+        5,
+        42,
+        45
+      ],
+      [
+        4,
+        5,
+        44,
+        45
+      ],
+      [
+        4,
+        4,
+        44,
+        44
+      ],
+      [
+        4,
+        3,
+        44,
+        43
+      ],
+      [
+        5,
+        3,
+        42,
+        43
+      ],
+      [
+        3,
+        3,
+        43,
+        43
+      ],
+      [
+        3,
+        4,
+        43,
+        44
+      ],
+      [
+        3,
+        5,
+        43,
+        45
+      ]
+    ],
+    "unionBounds": [
+      3,
+      3,
+      44,
+      45
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/dhelmise.png"
+  },
+  {
+    "caseId": "dhelmise|normal|walk|right",
+    "key": "dhelmise",
+    "color": "normal",
+    "motion": "walk",
+    "direction": "right",
+    "directionMethod": "source-right",
+    "asset": "assets/pokemon/gen7/dhelmise/normal_walk.gif",
+    "expectedSha256": "470c0e2677b02dc3879881bd0a4855a7208affffb49681de44c70654389b0b7e",
+    "actualSha256": "470c0e2677b02dc3879881bd0a4855a7208affffb49681de44c70654389b0b7e",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/dhelmise/normal.png",
+    "referenceSha256": "b63fcf4e5c4189bfe4623b7681d410a2c3e07f863b7fcbc567f775883035ba7e",
+    "referenceExpectedSha256": "b63fcf4e5c4189bfe4623b7681d410a2c3e07f863b7fcbc567f775883035ba7e",
+    "frames": 8,
+    "durationMs": [
+      170,
+      160,
+      100,
+      100,
+      170,
+      170,
+      100,
+      100
+    ],
+    "canvas": [
+      48,
+      48
+    ],
+    "frameBounds": [
+      [
+        15,
+        5,
+        32,
+        46
+      ],
+      [
+        14,
+        5,
+        31,
+        42
+      ],
+      [
+        14,
+        4,
+        31,
+        41
+      ],
+      [
+        14,
+        3,
+        31,
+        40
+      ],
+      [
+        15,
+        3,
+        32,
+        44
+      ],
+      [
+        16,
+        3,
+        33,
+        41
+      ],
+      [
+        16,
+        4,
+        33,
+        42
+      ],
+      [
+        16,
+        5,
+        33,
+        43
+      ]
+    ],
+    "unionBounds": [
+      14,
+      3,
+      33,
+      46
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/dhelmise.png"
+  },
+  {
+    "caseId": "dhelmise|normal|walk|left",
+    "key": "dhelmise",
+    "color": "normal",
+    "motion": "walk",
+    "direction": "left",
+    "directionMethod": "native-left",
+    "asset": "assets/pokemon/gen7/dhelmise/normal_walk_left.gif",
+    "expectedSha256": "f3726b758adedf1d4c108373bbb523918bbd379897b41ee841f8aeda267d7ff0",
+    "actualSha256": "f3726b758adedf1d4c108373bbb523918bbd379897b41ee841f8aeda267d7ff0",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/dhelmise/normal.png",
+    "referenceSha256": "b63fcf4e5c4189bfe4623b7681d410a2c3e07f863b7fcbc567f775883035ba7e",
+    "referenceExpectedSha256": "b63fcf4e5c4189bfe4623b7681d410a2c3e07f863b7fcbc567f775883035ba7e",
+    "frames": 8,
+    "durationMs": [
+      170,
+      160,
+      100,
+      100,
+      170,
+      170,
+      100,
+      100
+    ],
+    "canvas": [
+      48,
+      48
+    ],
+    "frameBounds": [
+      [
+        15,
+        5,
+        32,
+        46
+      ],
+      [
+        16,
+        5,
+        33,
+        42
+      ],
+      [
+        16,
+        4,
+        33,
+        41
+      ],
+      [
+        16,
+        3,
+        33,
+        40
+      ],
+      [
+        15,
+        3,
+        32,
+        44
+      ],
+      [
+        14,
+        2,
+        31,
+        40
+      ],
+      [
+        14,
+        3,
+        31,
+        41
+      ],
+      [
+        14,
+        4,
+        31,
+        42
+      ]
+    ],
+    "unionBounds": [
+      14,
+      2,
+      33,
+      46
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/dhelmise.png"
+  },
+  {
+    "caseId": "dhelmise|shiny|idle|front",
+    "key": "dhelmise",
+    "color": "shiny",
+    "motion": "idle",
+    "direction": "front",
+    "directionMethod": "front-fixed",
+    "asset": "assets/pokemon/gen7/dhelmise/shiny_idle.gif",
+    "expectedSha256": "7eca44efbdb714d95d81fad7872a00e3b181c25fb8c5923add26b2ebcd623a42",
+    "actualSha256": "7eca44efbdb714d95d81fad7872a00e3b181c25fb8c5923add26b2ebcd623a42",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/dhelmise/shiny.png",
+    "referenceSha256": "2e480ac87e8063227f7ade3daa7e65977b3d6541e955018467e27d01a5edb591",
+    "referenceExpectedSha256": "2e480ac87e8063227f7ade3daa7e65977b3d6541e955018467e27d01a5edb591",
+    "frames": 8,
+    "durationMs": [
+      200,
+      170,
+      150,
+      150,
+      200,
+      160,
+      150,
+      150
+    ],
+    "canvas": [
+      48,
+      48
+    ],
+    "frameBounds": [
+      [
+        5,
+        5,
+        42,
+        45
+      ],
+      [
+        4,
+        5,
+        44,
+        45
+      ],
+      [
+        4,
+        4,
+        44,
+        44
+      ],
+      [
+        4,
+        3,
+        44,
+        43
+      ],
+      [
+        5,
+        3,
+        42,
+        43
+      ],
+      [
+        3,
+        3,
+        43,
+        43
+      ],
+      [
+        3,
+        4,
+        43,
+        44
+      ],
+      [
+        3,
+        5,
+        43,
+        45
+      ]
+    ],
+    "unionBounds": [
+      3,
+      3,
+      44,
+      45
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/dhelmise.png"
+  },
+  {
+    "caseId": "dhelmise|shiny|walk|right",
+    "key": "dhelmise",
+    "color": "shiny",
+    "motion": "walk",
+    "direction": "right",
+    "directionMethod": "source-right",
+    "asset": "assets/pokemon/gen7/dhelmise/shiny_walk.gif",
+    "expectedSha256": "ac375a6beb1d3b70d0439644e1bf3c622b0a26f3c4222278529f66b6e7f94f73",
+    "actualSha256": "ac375a6beb1d3b70d0439644e1bf3c622b0a26f3c4222278529f66b6e7f94f73",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/dhelmise/shiny.png",
+    "referenceSha256": "2e480ac87e8063227f7ade3daa7e65977b3d6541e955018467e27d01a5edb591",
+    "referenceExpectedSha256": "2e480ac87e8063227f7ade3daa7e65977b3d6541e955018467e27d01a5edb591",
+    "frames": 8,
+    "durationMs": [
+      170,
+      160,
+      100,
+      100,
+      170,
+      170,
+      100,
+      100
+    ],
+    "canvas": [
+      48,
+      48
+    ],
+    "frameBounds": [
+      [
+        15,
+        5,
+        32,
+        46
+      ],
+      [
+        14,
+        5,
+        31,
+        42
+      ],
+      [
+        14,
+        4,
+        31,
+        41
+      ],
+      [
+        14,
+        3,
+        31,
+        40
+      ],
+      [
+        15,
+        3,
+        32,
+        44
+      ],
+      [
+        16,
+        3,
+        33,
+        41
+      ],
+      [
+        16,
+        4,
+        33,
+        42
+      ],
+      [
+        16,
+        5,
+        33,
+        43
+      ]
+    ],
+    "unionBounds": [
+      14,
+      3,
+      33,
+      46
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/dhelmise.png"
+  },
+  {
+    "caseId": "dhelmise|shiny|walk|left",
+    "key": "dhelmise",
+    "color": "shiny",
+    "motion": "walk",
+    "direction": "left",
+    "directionMethod": "native-left",
+    "asset": "assets/pokemon/gen7/dhelmise/shiny_walk_left.gif",
+    "expectedSha256": "e12e92b4e5ff82c1efd13fb3153853dc7727d94d712c2c5df743c281d77f97a2",
+    "actualSha256": "e12e92b4e5ff82c1efd13fb3153853dc7727d94d712c2c5df743c281d77f97a2",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/dhelmise/shiny.png",
+    "referenceSha256": "2e480ac87e8063227f7ade3daa7e65977b3d6541e955018467e27d01a5edb591",
+    "referenceExpectedSha256": "2e480ac87e8063227f7ade3daa7e65977b3d6541e955018467e27d01a5edb591",
+    "frames": 8,
+    "durationMs": [
+      170,
+      160,
+      100,
+      100,
+      170,
+      170,
+      100,
+      100
+    ],
+    "canvas": [
+      48,
+      48
+    ],
+    "frameBounds": [
+      [
+        15,
+        5,
+        32,
+        46
+      ],
+      [
+        16,
+        5,
+        33,
+        42
+      ],
+      [
+        16,
+        4,
+        33,
+        41
+      ],
+      [
+        16,
+        3,
+        33,
+        40
+      ],
+      [
+        15,
+        3,
+        32,
+        44
+      ],
+      [
+        14,
+        2,
+        31,
+        40
+      ],
+      [
+        14,
+        3,
+        31,
+        41
+      ],
+      [
+        14,
+        4,
+        31,
+        42
+      ]
+    ],
+    "unionBounds": [
+      14,
+      2,
+      33,
+      46
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/dhelmise.png"
+  },
+  {
+    "caseId": "jangmo_o|normal|idle|front",
+    "key": "jangmo_o",
+    "color": "normal",
+    "motion": "idle",
+    "direction": "front",
+    "directionMethod": "front-fixed",
+    "asset": "assets/pokemon/gen7/jangmo_o/normal_idle.gif",
+    "expectedSha256": "c83d57525fa1ec5320cd85f6400a07f880156abe5e678061c0e193eac8356726",
+    "actualSha256": "c83d57525fa1ec5320cd85f6400a07f880156abe5e678061c0e193eac8356726",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/jangmo_o/normal.png",
+    "referenceSha256": "b05cbcc3636909726adcc548189013014cde861167f5078e90b8dda397f4bef4",
+    "referenceExpectedSha256": "b05cbcc3636909726adcc548189013014cde861167f5078e90b8dda397f4bef4",
+    "frames": 4,
+    "durationMs": [
+      670,
+      200,
+      260,
+      200
+    ],
+    "canvas": [
+      27,
+      27
+    ],
+    "frameBounds": [
+      [
+        6,
+        3,
+        21,
+        25
+      ],
+      [
+        6,
+        4,
+        21,
+        25
+      ],
+      [
+        6,
+        3,
+        21,
+        25
+      ],
+      [
+        6,
+        4,
+        21,
+        25
+      ]
+    ],
+    "unionBounds": [
+      6,
+      3,
+      21,
+      25
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/jangmo_o.png"
+  },
+  {
+    "caseId": "jangmo_o|normal|walk|right",
+    "key": "jangmo_o",
+    "color": "normal",
+    "motion": "walk",
+    "direction": "right",
+    "directionMethod": "source-right",
+    "asset": "assets/pokemon/gen7/jangmo_o/normal_walk.gif",
+    "expectedSha256": "689ea0e129a6f688e0a9cc5b629ce673a2eb068453330b6828deb9a8fa3565de",
+    "actualSha256": "689ea0e129a6f688e0a9cc5b629ce673a2eb068453330b6828deb9a8fa3565de",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/jangmo_o/normal.png",
+    "referenceSha256": "b05cbcc3636909726adcc548189013014cde861167f5078e90b8dda397f4bef4",
+    "referenceExpectedSha256": "b05cbcc3636909726adcc548189013014cde861167f5078e90b8dda397f4bef4",
+    "frames": 4,
+    "durationMs": [
+      170,
+      160,
+      170,
+      170
+    ],
+    "canvas": [
+      27,
+      27
+    ],
+    "frameBounds": [
+      [
+        2,
+        2,
+        24,
+        24
+      ],
+      [
+        2,
+        3,
+        25,
+        25
+      ],
+      [
+        2,
+        2,
+        24,
+        24
+      ],
+      [
+        4,
+        3,
+        23,
+        25
+      ]
+    ],
+    "unionBounds": [
+      2,
+      2,
+      25,
+      25
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/jangmo_o.png"
+  },
+  {
+    "caseId": "jangmo_o|normal|walk|left",
+    "key": "jangmo_o",
+    "color": "normal",
+    "motion": "walk",
+    "direction": "left",
+    "directionMethod": "native-left",
+    "asset": "assets/pokemon/gen7/jangmo_o/normal_walk_left.gif",
+    "expectedSha256": "05135cd0b6c2e7be3971a454c971af1b42a0db0c547aed34e8cf1d05e4687ecd",
+    "actualSha256": "05135cd0b6c2e7be3971a454c971af1b42a0db0c547aed34e8cf1d05e4687ecd",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/jangmo_o/normal.png",
+    "referenceSha256": "b05cbcc3636909726adcc548189013014cde861167f5078e90b8dda397f4bef4",
+    "referenceExpectedSha256": "b05cbcc3636909726adcc548189013014cde861167f5078e90b8dda397f4bef4",
+    "frames": 4,
+    "durationMs": [
+      170,
+      160,
+      170,
+      170
+    ],
+    "canvas": [
+      27,
+      27
+    ],
+    "frameBounds": [
+      [
+        3,
+        2,
+        25,
+        24
+      ],
+      [
+        4,
+        3,
+        23,
+        25
+      ],
+      [
+        3,
+        2,
+        25,
+        24
+      ],
+      [
+        2,
+        3,
+        25,
+        25
+      ]
+    ],
+    "unionBounds": [
+      2,
+      2,
+      25,
+      25
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/jangmo_o.png"
+  },
+  {
+    "caseId": "jangmo_o|shiny|idle|front",
+    "key": "jangmo_o",
+    "color": "shiny",
+    "motion": "idle",
+    "direction": "front",
+    "directionMethod": "front-fixed",
+    "asset": "assets/pokemon/gen7/jangmo_o/shiny_idle.gif",
+    "expectedSha256": "7f48c144e3b19f9d71b6c436968a84bda12006bf4e9f8551864e698e56fcc37d",
+    "actualSha256": "7f48c144e3b19f9d71b6c436968a84bda12006bf4e9f8551864e698e56fcc37d",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/jangmo_o/shiny.png",
+    "referenceSha256": "0d691622bc485587f44a3d708014554ad9051ec8e7a7a9ff1a4f4c563030574d",
+    "referenceExpectedSha256": "0d691622bc485587f44a3d708014554ad9051ec8e7a7a9ff1a4f4c563030574d",
+    "frames": 4,
+    "durationMs": [
+      670,
+      200,
+      260,
+      200
+    ],
+    "canvas": [
+      27,
+      27
+    ],
+    "frameBounds": [
+      [
+        6,
+        3,
+        21,
+        25
+      ],
+      [
+        6,
+        4,
+        21,
+        25
+      ],
+      [
+        6,
+        3,
+        21,
+        25
+      ],
+      [
+        6,
+        4,
+        21,
+        25
+      ]
+    ],
+    "unionBounds": [
+      6,
+      3,
+      21,
+      25
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/jangmo_o.png"
+  },
+  {
+    "caseId": "jangmo_o|shiny|walk|right",
+    "key": "jangmo_o",
+    "color": "shiny",
+    "motion": "walk",
+    "direction": "right",
+    "directionMethod": "source-right",
+    "asset": "assets/pokemon/gen7/jangmo_o/shiny_walk.gif",
+    "expectedSha256": "44b7f035e0ed251c521467ca02cc49cc3408bfaec05ed815921f4c43b4aaa4ec",
+    "actualSha256": "44b7f035e0ed251c521467ca02cc49cc3408bfaec05ed815921f4c43b4aaa4ec",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/jangmo_o/shiny.png",
+    "referenceSha256": "0d691622bc485587f44a3d708014554ad9051ec8e7a7a9ff1a4f4c563030574d",
+    "referenceExpectedSha256": "0d691622bc485587f44a3d708014554ad9051ec8e7a7a9ff1a4f4c563030574d",
+    "frames": 4,
+    "durationMs": [
+      170,
+      160,
+      170,
+      170
+    ],
+    "canvas": [
+      27,
+      27
+    ],
+    "frameBounds": [
+      [
+        2,
+        2,
+        24,
+        24
+      ],
+      [
+        2,
+        3,
+        25,
+        25
+      ],
+      [
+        2,
+        2,
+        24,
+        24
+      ],
+      [
+        4,
+        3,
+        23,
+        25
+      ]
+    ],
+    "unionBounds": [
+      2,
+      2,
+      25,
+      25
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/jangmo_o.png"
+  },
+  {
+    "caseId": "jangmo_o|shiny|walk|left",
+    "key": "jangmo_o",
+    "color": "shiny",
+    "motion": "walk",
+    "direction": "left",
+    "directionMethod": "native-left",
+    "asset": "assets/pokemon/gen7/jangmo_o/shiny_walk_left.gif",
+    "expectedSha256": "1ed0f66d3bbd7a1d90b5f170f7cc27883e9fd5ed973fecf25985f211e5cc4e43",
+    "actualSha256": "1ed0f66d3bbd7a1d90b5f170f7cc27883e9fd5ed973fecf25985f211e5cc4e43",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/jangmo_o/shiny.png",
+    "referenceSha256": "0d691622bc485587f44a3d708014554ad9051ec8e7a7a9ff1a4f4c563030574d",
+    "referenceExpectedSha256": "0d691622bc485587f44a3d708014554ad9051ec8e7a7a9ff1a4f4c563030574d",
+    "frames": 4,
+    "durationMs": [
+      170,
+      160,
+      170,
+      170
+    ],
+    "canvas": [
+      27,
+      27
+    ],
+    "frameBounds": [
+      [
+        3,
+        2,
+        25,
+        24
+      ],
+      [
+        4,
+        3,
+        23,
+        25
+      ],
+      [
+        3,
+        2,
+        25,
+        24
+      ],
+      [
+        2,
+        3,
+        25,
+        25
+      ]
+    ],
+    "unionBounds": [
+      2,
+      2,
+      25,
+      25
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/jangmo_o.png"
+  },
+  {
+    "caseId": "hakamo_o|normal|idle|front",
+    "key": "hakamo_o",
+    "color": "normal",
+    "motion": "idle",
+    "direction": "front",
+    "directionMethod": "front-fixed",
+    "asset": "assets/pokemon/gen7/hakamo_o/normal_idle.gif",
+    "expectedSha256": "0fbb5321485a23812a280032f921fd1ad23af7b1e4611b849541e9572e9c118e",
+    "actualSha256": "0fbb5321485a23812a280032f921fd1ad23af7b1e4611b849541e9572e9c118e",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/hakamo_o/normal.png",
+    "referenceSha256": "0fb021142326c37d147da91b111b75f9f4d643a55ba822b07b59ecb31e50e37b",
+    "referenceExpectedSha256": "0fb021142326c37d147da91b111b75f9f4d643a55ba822b07b59ecb31e50e37b",
+    "frames": 6,
+    "durationMs": [
+      670,
+      30,
+      50,
+      50,
+      50,
+      30
+    ],
+    "canvas": [
+      39,
+      39
+    ],
+    "frameBounds": [
+      [
+        10,
+        9,
+        29,
+        36
+      ],
+      [
+        7,
+        4,
+        32,
+        33
+      ],
+      [
+        7,
+        3,
+        32,
+        32
+      ],
+      [
+        7,
+        2,
+        32,
+        31
+      ],
+      [
+        7,
+        3,
+        32,
+        32
+      ],
+      [
+        10,
+        7,
+        29,
+        34
+      ]
+    ],
+    "unionBounds": [
+      7,
+      2,
+      32,
+      36
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/hakamo_o.png"
+  },
+  {
+    "caseId": "hakamo_o|normal|walk|right",
+    "key": "hakamo_o",
+    "color": "normal",
+    "motion": "walk",
+    "direction": "right",
+    "directionMethod": "source-right",
+    "asset": "assets/pokemon/gen7/hakamo_o/normal_walk.gif",
+    "expectedSha256": "f392fbade26904d995f135991910cbb4d7b610ea465f896eb8598fcdb2187f8f",
+    "actualSha256": "f392fbade26904d995f135991910cbb4d7b610ea465f896eb8598fcdb2187f8f",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/hakamo_o/normal.png",
+    "referenceSha256": "0fb021142326c37d147da91b111b75f9f4d643a55ba822b07b59ecb31e50e37b",
+    "referenceExpectedSha256": "0fb021142326c37d147da91b111b75f9f4d643a55ba822b07b59ecb31e50e37b",
+    "frames": 4,
+    "durationMs": [
+      130,
+      170,
+      130,
+      170
+    ],
+    "canvas": [
+      39,
+      39
+    ],
+    "frameBounds": [
+      [
+        7,
+        9,
+        32,
+        37
+      ],
+      [
+        9,
+        10,
+        32,
+        37
+      ],
+      [
+        7,
+        9,
+        32,
+        37
+      ],
+      [
+        8,
+        10,
+        32,
+        37
+      ]
+    ],
+    "unionBounds": [
+      7,
+      9,
+      32,
+      37
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/hakamo_o.png"
+  },
+  {
+    "caseId": "hakamo_o|normal|walk|left",
+    "key": "hakamo_o",
+    "color": "normal",
+    "motion": "walk",
+    "direction": "left",
+    "directionMethod": "horizontal-mirror",
+    "asset": "assets/pokemon/gen7/hakamo_o/normal_walk.gif",
+    "expectedSha256": "f392fbade26904d995f135991910cbb4d7b610ea465f896eb8598fcdb2187f8f",
+    "actualSha256": "f392fbade26904d995f135991910cbb4d7b610ea465f896eb8598fcdb2187f8f",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/hakamo_o/normal.png",
+    "referenceSha256": "0fb021142326c37d147da91b111b75f9f4d643a55ba822b07b59ecb31e50e37b",
+    "referenceExpectedSha256": "0fb021142326c37d147da91b111b75f9f4d643a55ba822b07b59ecb31e50e37b",
+    "frames": 4,
+    "durationMs": [
+      130,
+      170,
+      130,
+      170
+    ],
+    "canvas": [
+      39,
+      39
+    ],
+    "frameBounds": [
+      [
+        7,
+        9,
+        32,
+        37
+      ],
+      [
+        7,
+        10,
+        30,
+        37
+      ],
+      [
+        7,
+        9,
+        32,
+        37
+      ],
+      [
+        7,
+        10,
+        31,
+        37
+      ]
+    ],
+    "unionBounds": [
+      7,
+      9,
+      32,
+      37
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/hakamo_o.png"
+  },
+  {
+    "caseId": "hakamo_o|shiny|idle|front",
+    "key": "hakamo_o",
+    "color": "shiny",
+    "motion": "idle",
+    "direction": "front",
+    "directionMethod": "front-fixed",
+    "asset": "assets/pokemon/gen7/hakamo_o/shiny_idle.gif",
+    "expectedSha256": "4f3ccbb32181abf6b7913308ddd2b89fd12d3acda1255acd395883a5eafaf530",
+    "actualSha256": "4f3ccbb32181abf6b7913308ddd2b89fd12d3acda1255acd395883a5eafaf530",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/hakamo_o/shiny.png",
+    "referenceSha256": "d55971f6b25edee99a2ecb7170dd9c546795c070117301d1a572a6a5dec1b923",
+    "referenceExpectedSha256": "d55971f6b25edee99a2ecb7170dd9c546795c070117301d1a572a6a5dec1b923",
+    "frames": 6,
+    "durationMs": [
+      670,
+      30,
+      50,
+      50,
+      50,
+      30
+    ],
+    "canvas": [
+      39,
+      39
+    ],
+    "frameBounds": [
+      [
+        10,
+        9,
+        29,
+        36
+      ],
+      [
+        7,
+        4,
+        32,
+        33
+      ],
+      [
+        7,
+        3,
+        32,
+        32
+      ],
+      [
+        7,
+        2,
+        32,
+        31
+      ],
+      [
+        7,
+        3,
+        32,
+        32
+      ],
+      [
+        10,
+        7,
+        29,
+        34
+      ]
+    ],
+    "unionBounds": [
+      7,
+      2,
+      32,
+      36
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/hakamo_o.png"
+  },
+  {
+    "caseId": "hakamo_o|shiny|walk|right",
+    "key": "hakamo_o",
+    "color": "shiny",
+    "motion": "walk",
+    "direction": "right",
+    "directionMethod": "source-right",
+    "asset": "assets/pokemon/gen7/hakamo_o/shiny_walk.gif",
+    "expectedSha256": "8ea20cb5d2f0d293e447802e4e1a06795c929326abe0657c75be93235ab99bb1",
+    "actualSha256": "8ea20cb5d2f0d293e447802e4e1a06795c929326abe0657c75be93235ab99bb1",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/hakamo_o/shiny.png",
+    "referenceSha256": "d55971f6b25edee99a2ecb7170dd9c546795c070117301d1a572a6a5dec1b923",
+    "referenceExpectedSha256": "d55971f6b25edee99a2ecb7170dd9c546795c070117301d1a572a6a5dec1b923",
+    "frames": 4,
+    "durationMs": [
+      130,
+      170,
+      130,
+      170
+    ],
+    "canvas": [
+      39,
+      39
+    ],
+    "frameBounds": [
+      [
+        7,
+        9,
+        32,
+        37
+      ],
+      [
+        9,
+        10,
+        32,
+        37
+      ],
+      [
+        7,
+        9,
+        32,
+        37
+      ],
+      [
+        8,
+        10,
+        32,
+        37
+      ]
+    ],
+    "unionBounds": [
+      7,
+      9,
+      32,
+      37
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/hakamo_o.png"
+  },
+  {
+    "caseId": "hakamo_o|shiny|walk|left",
+    "key": "hakamo_o",
+    "color": "shiny",
+    "motion": "walk",
+    "direction": "left",
+    "directionMethod": "horizontal-mirror",
+    "asset": "assets/pokemon/gen7/hakamo_o/shiny_walk.gif",
+    "expectedSha256": "8ea20cb5d2f0d293e447802e4e1a06795c929326abe0657c75be93235ab99bb1",
+    "actualSha256": "8ea20cb5d2f0d293e447802e4e1a06795c929326abe0657c75be93235ab99bb1",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/hakamo_o/shiny.png",
+    "referenceSha256": "d55971f6b25edee99a2ecb7170dd9c546795c070117301d1a572a6a5dec1b923",
+    "referenceExpectedSha256": "d55971f6b25edee99a2ecb7170dd9c546795c070117301d1a572a6a5dec1b923",
+    "frames": 4,
+    "durationMs": [
+      130,
+      170,
+      130,
+      170
+    ],
+    "canvas": [
+      39,
+      39
+    ],
+    "frameBounds": [
+      [
+        7,
+        9,
+        32,
+        37
+      ],
+      [
+        7,
+        10,
+        30,
+        37
+      ],
+      [
+        7,
+        9,
+        32,
+        37
+      ],
+      [
+        7,
+        10,
+        31,
+        37
+      ]
+    ],
+    "unionBounds": [
+      7,
+      9,
+      32,
+      37
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/hakamo_o.png"
+  },
+  {
+    "caseId": "kommo_o|normal|idle|front",
+    "key": "kommo_o",
+    "color": "normal",
+    "motion": "idle",
+    "direction": "front",
+    "directionMethod": "front-fixed",
+    "asset": "assets/pokemon/gen7/kommo_o/normal_idle.gif",
+    "expectedSha256": "5946f2ca9d17ebba11f71683bb07d149e1128f8144be221df557279780fbc547",
+    "actualSha256": "5946f2ca9d17ebba11f71683bb07d149e1128f8144be221df557279780fbc547",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/kommo_o/normal.png",
+    "referenceSha256": "5946d10cd513ff649109a76fd20bf8a663174c2a92660ebd2fd659a1d9ddc25c",
+    "referenceExpectedSha256": "5946d10cd513ff649109a76fd20bf8a663174c2a92660ebd2fd659a1d9ddc25c",
+    "frames": 6,
+    "durationMs": [
+      670,
+      100,
+      30,
+      100,
+      30,
+      100
+    ],
+    "canvas": [
+      39,
+      39
+    ],
+    "frameBounds": [
+      [
+        8,
+        2,
+        31,
+        35
+      ],
+      [
+        9,
+        2,
+        32,
+        35
+      ],
+      [
+        8,
+        2,
+        31,
+        35
+      ],
+      [
+        7,
+        2,
+        30,
+        35
+      ],
+      [
+        8,
+        2,
+        31,
+        35
+      ],
+      [
+        9,
+        2,
+        32,
+        35
+      ]
+    ],
+    "unionBounds": [
+      7,
+      2,
+      32,
+      35
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/kommo_o.png"
+  },
+  {
+    "caseId": "kommo_o|normal|walk|right",
+    "key": "kommo_o",
+    "color": "normal",
+    "motion": "walk",
+    "direction": "right",
+    "directionMethod": "source-right",
+    "asset": "assets/pokemon/gen7/kommo_o/normal_walk.gif",
+    "expectedSha256": "846a8b3081376488479de920d2bd6447bf0daebbc3a409b57743f3a24da2cc79",
+    "actualSha256": "846a8b3081376488479de920d2bd6447bf0daebbc3a409b57743f3a24da2cc79",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/kommo_o/normal.png",
+    "referenceSha256": "5946d10cd513ff649109a76fd20bf8a663174c2a92660ebd2fd659a1d9ddc25c",
+    "referenceExpectedSha256": "5946d10cd513ff649109a76fd20bf8a663174c2a92660ebd2fd659a1d9ddc25c",
+    "frames": 4,
+    "durationMs": [
+      130,
+      170,
+      130,
+      170
+    ],
+    "canvas": [
+      39,
+      39
+    ],
+    "frameBounds": [
+      [
+        4,
+        4,
+        36,
+        37
+      ],
+      [
+        5,
+        5,
+        37,
+        37
+      ],
+      [
+        4,
+        4,
+        36,
+        37
+      ],
+      [
+        2,
+        6,
+        35,
+        37
+      ]
+    ],
+    "unionBounds": [
+      2,
+      4,
+      37,
+      37
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/kommo_o.png"
+  },
+  {
+    "caseId": "kommo_o|normal|walk|left",
+    "key": "kommo_o",
+    "color": "normal",
+    "motion": "walk",
+    "direction": "left",
+    "directionMethod": "horizontal-mirror",
+    "asset": "assets/pokemon/gen7/kommo_o/normal_walk.gif",
+    "expectedSha256": "846a8b3081376488479de920d2bd6447bf0daebbc3a409b57743f3a24da2cc79",
+    "actualSha256": "846a8b3081376488479de920d2bd6447bf0daebbc3a409b57743f3a24da2cc79",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/kommo_o/normal.png",
+    "referenceSha256": "5946d10cd513ff649109a76fd20bf8a663174c2a92660ebd2fd659a1d9ddc25c",
+    "referenceExpectedSha256": "5946d10cd513ff649109a76fd20bf8a663174c2a92660ebd2fd659a1d9ddc25c",
+    "frames": 4,
+    "durationMs": [
+      130,
+      170,
+      130,
+      170
+    ],
+    "canvas": [
+      39,
+      39
+    ],
+    "frameBounds": [
+      [
+        3,
+        4,
+        35,
+        37
+      ],
+      [
+        2,
+        5,
+        34,
+        37
+      ],
+      [
+        3,
+        4,
+        35,
+        37
+      ],
+      [
+        4,
+        6,
+        37,
+        37
+      ]
+    ],
+    "unionBounds": [
+      2,
+      4,
+      37,
+      37
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/kommo_o.png"
+  },
+  {
+    "caseId": "kommo_o|shiny|idle|front",
+    "key": "kommo_o",
+    "color": "shiny",
+    "motion": "idle",
+    "direction": "front",
+    "directionMethod": "front-fixed",
+    "asset": "assets/pokemon/gen7/kommo_o/shiny_idle.gif",
+    "expectedSha256": "a15ef7a607ef50cefb60f1aca3a99102637eedbf0df8a3b5b50514d564ec3d66",
+    "actualSha256": "a15ef7a607ef50cefb60f1aca3a99102637eedbf0df8a3b5b50514d564ec3d66",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/kommo_o/shiny.png",
+    "referenceSha256": "b0930768503fe52e0ffa504e6a32c67354553e052d17cb062d690468a6592e59",
+    "referenceExpectedSha256": "b0930768503fe52e0ffa504e6a32c67354553e052d17cb062d690468a6592e59",
+    "frames": 6,
+    "durationMs": [
+      670,
+      100,
+      30,
+      100,
+      30,
+      100
+    ],
+    "canvas": [
+      39,
+      39
+    ],
+    "frameBounds": [
+      [
+        8,
+        2,
+        31,
+        35
+      ],
+      [
+        9,
+        2,
+        32,
+        35
+      ],
+      [
+        8,
+        2,
+        31,
+        35
+      ],
+      [
+        7,
+        2,
+        30,
+        35
+      ],
+      [
+        8,
+        2,
+        31,
+        35
+      ],
+      [
+        9,
+        2,
+        32,
+        35
+      ]
+    ],
+    "unionBounds": [
+      7,
+      2,
+      32,
+      35
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/kommo_o.png"
+  },
+  {
+    "caseId": "kommo_o|shiny|walk|right",
+    "key": "kommo_o",
+    "color": "shiny",
+    "motion": "walk",
+    "direction": "right",
+    "directionMethod": "source-right",
+    "asset": "assets/pokemon/gen7/kommo_o/shiny_walk.gif",
+    "expectedSha256": "95e624b236cacc8e765a892f9ab417dd89dfe2c257103de44e6e635e72e50fbe",
+    "actualSha256": "95e624b236cacc8e765a892f9ab417dd89dfe2c257103de44e6e635e72e50fbe",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/kommo_o/shiny.png",
+    "referenceSha256": "b0930768503fe52e0ffa504e6a32c67354553e052d17cb062d690468a6592e59",
+    "referenceExpectedSha256": "b0930768503fe52e0ffa504e6a32c67354553e052d17cb062d690468a6592e59",
+    "frames": 4,
+    "durationMs": [
+      130,
+      170,
+      130,
+      170
+    ],
+    "canvas": [
+      39,
+      39
+    ],
+    "frameBounds": [
+      [
+        4,
+        4,
+        36,
+        37
+      ],
+      [
+        5,
+        5,
+        37,
+        37
+      ],
+      [
+        4,
+        4,
+        36,
+        37
+      ],
+      [
+        2,
+        6,
+        35,
+        37
+      ]
+    ],
+    "unionBounds": [
+      2,
+      4,
+      37,
+      37
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/kommo_o.png"
+  },
+  {
+    "caseId": "kommo_o|shiny|walk|left",
+    "key": "kommo_o",
+    "color": "shiny",
+    "motion": "walk",
+    "direction": "left",
+    "directionMethod": "horizontal-mirror",
+    "asset": "assets/pokemon/gen7/kommo_o/shiny_walk.gif",
+    "expectedSha256": "95e624b236cacc8e765a892f9ab417dd89dfe2c257103de44e6e635e72e50fbe",
+    "actualSha256": "95e624b236cacc8e765a892f9ab417dd89dfe2c257103de44e6e635e72e50fbe",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/kommo_o/shiny.png",
+    "referenceSha256": "b0930768503fe52e0ffa504e6a32c67354553e052d17cb062d690468a6592e59",
+    "referenceExpectedSha256": "b0930768503fe52e0ffa504e6a32c67354553e052d17cb062d690468a6592e59",
+    "frames": 4,
+    "durationMs": [
+      130,
+      170,
+      130,
+      170
+    ],
+    "canvas": [
+      39,
+      39
+    ],
+    "frameBounds": [
+      [
+        3,
+        4,
+        35,
+        37
+      ],
+      [
+        2,
+        5,
+        34,
+        37
+      ],
+      [
+        3,
+        4,
+        35,
+        37
+      ],
+      [
+        4,
+        6,
+        37,
+        37
+      ]
+    ],
+    "unionBounds": [
+      2,
+      4,
+      37,
+      37
+    ],
+    "totemSizeReview": "False",
+    "sheet": "review-evidence/late/kommo_o.png"
+  },
+  {
+    "caseId": "kommo_o_totem|normal|idle|front",
+    "key": "kommo_o_totem",
+    "color": "normal",
+    "motion": "idle",
+    "direction": "front",
+    "directionMethod": "front-fixed",
+    "asset": "assets/pokemon/gen7/kommo_o_totem/normal_idle.gif",
+    "expectedSha256": "5946f2ca9d17ebba11f71683bb07d149e1128f8144be221df557279780fbc547",
+    "actualSha256": "5946f2ca9d17ebba11f71683bb07d149e1128f8144be221df557279780fbc547",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/kommo_o_totem/normal.png",
+    "referenceSha256": "5946d10cd513ff649109a76fd20bf8a663174c2a92660ebd2fd659a1d9ddc25c",
+    "referenceExpectedSha256": "5946d10cd513ff649109a76fd20bf8a663174c2a92660ebd2fd659a1d9ddc25c",
+    "frames": 6,
+    "durationMs": [
+      670,
+      100,
+      30,
+      100,
+      30,
+      100
+    ],
+    "canvas": [
+      39,
+      39
+    ],
+    "frameBounds": [
+      [
+        8,
+        2,
+        31,
+        35
+      ],
+      [
+        9,
+        2,
+        32,
+        35
+      ],
+      [
+        8,
+        2,
+        31,
+        35
+      ],
+      [
+        7,
+        2,
+        30,
+        35
+      ],
+      [
+        8,
+        2,
+        31,
+        35
+      ],
+      [
+        9,
+        2,
+        32,
+        35
+      ]
+    ],
+    "unionBounds": [
+      7,
+      2,
+      32,
+      35
+    ],
+    "totemSizeReview": "True",
+    "sheet": "review-evidence/late/kommo_o_totem.png"
+  },
+  {
+    "caseId": "kommo_o_totem|normal|walk|right",
+    "key": "kommo_o_totem",
+    "color": "normal",
+    "motion": "walk",
+    "direction": "right",
+    "directionMethod": "source-right",
+    "asset": "assets/pokemon/gen7/kommo_o_totem/normal_walk.gif",
+    "expectedSha256": "846a8b3081376488479de920d2bd6447bf0daebbc3a409b57743f3a24da2cc79",
+    "actualSha256": "846a8b3081376488479de920d2bd6447bf0daebbc3a409b57743f3a24da2cc79",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/kommo_o_totem/normal.png",
+    "referenceSha256": "5946d10cd513ff649109a76fd20bf8a663174c2a92660ebd2fd659a1d9ddc25c",
+    "referenceExpectedSha256": "5946d10cd513ff649109a76fd20bf8a663174c2a92660ebd2fd659a1d9ddc25c",
+    "frames": 4,
+    "durationMs": [
+      130,
+      170,
+      130,
+      170
+    ],
+    "canvas": [
+      39,
+      39
+    ],
+    "frameBounds": [
+      [
+        4,
+        4,
+        36,
+        37
+      ],
+      [
+        5,
+        5,
+        37,
+        37
+      ],
+      [
+        4,
+        4,
+        36,
+        37
+      ],
+      [
+        2,
+        6,
+        35,
+        37
+      ]
+    ],
+    "unionBounds": [
+      2,
+      4,
+      37,
+      37
+    ],
+    "totemSizeReview": "True",
+    "sheet": "review-evidence/late/kommo_o_totem.png"
+  },
+  {
+    "caseId": "kommo_o_totem|normal|walk|left",
+    "key": "kommo_o_totem",
+    "color": "normal",
+    "motion": "walk",
+    "direction": "left",
+    "directionMethod": "horizontal-mirror",
+    "asset": "assets/pokemon/gen7/kommo_o_totem/normal_walk.gif",
+    "expectedSha256": "846a8b3081376488479de920d2bd6447bf0daebbc3a409b57743f3a24da2cc79",
+    "actualSha256": "846a8b3081376488479de920d2bd6447bf0daebbc3a409b57743f3a24da2cc79",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/kommo_o_totem/normal.png",
+    "referenceSha256": "5946d10cd513ff649109a76fd20bf8a663174c2a92660ebd2fd659a1d9ddc25c",
+    "referenceExpectedSha256": "5946d10cd513ff649109a76fd20bf8a663174c2a92660ebd2fd659a1d9ddc25c",
+    "frames": 4,
+    "durationMs": [
+      130,
+      170,
+      130,
+      170
+    ],
+    "canvas": [
+      39,
+      39
+    ],
+    "frameBounds": [
+      [
+        3,
+        4,
+        35,
+        37
+      ],
+      [
+        2,
+        5,
+        34,
+        37
+      ],
+      [
+        3,
+        4,
+        35,
+        37
+      ],
+      [
+        4,
+        6,
+        37,
+        37
+      ]
+    ],
+    "unionBounds": [
+      2,
+      4,
+      37,
+      37
+    ],
+    "totemSizeReview": "True",
+    "sheet": "review-evidence/late/kommo_o_totem.png"
+  },
+  {
+    "caseId": "kommo_o_totem|shiny|idle|front",
+    "key": "kommo_o_totem",
+    "color": "shiny",
+    "motion": "idle",
+    "direction": "front",
+    "directionMethod": "front-fixed",
+    "asset": "assets/pokemon/gen7/kommo_o_totem/shiny_idle.gif",
+    "expectedSha256": "a15ef7a607ef50cefb60f1aca3a99102637eedbf0df8a3b5b50514d564ec3d66",
+    "actualSha256": "a15ef7a607ef50cefb60f1aca3a99102637eedbf0df8a3b5b50514d564ec3d66",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/kommo_o_totem/shiny.png",
+    "referenceSha256": "b0930768503fe52e0ffa504e6a32c67354553e052d17cb062d690468a6592e59",
+    "referenceExpectedSha256": "b0930768503fe52e0ffa504e6a32c67354553e052d17cb062d690468a6592e59",
+    "frames": 6,
+    "durationMs": [
+      670,
+      100,
+      30,
+      100,
+      30,
+      100
+    ],
+    "canvas": [
+      39,
+      39
+    ],
+    "frameBounds": [
+      [
+        8,
+        2,
+        31,
+        35
+      ],
+      [
+        9,
+        2,
+        32,
+        35
+      ],
+      [
+        8,
+        2,
+        31,
+        35
+      ],
+      [
+        7,
+        2,
+        30,
+        35
+      ],
+      [
+        8,
+        2,
+        31,
+        35
+      ],
+      [
+        9,
+        2,
+        32,
+        35
+      ]
+    ],
+    "unionBounds": [
+      7,
+      2,
+      32,
+      35
+    ],
+    "totemSizeReview": "True",
+    "sheet": "review-evidence/late/kommo_o_totem.png"
+  },
+  {
+    "caseId": "kommo_o_totem|shiny|walk|right",
+    "key": "kommo_o_totem",
+    "color": "shiny",
+    "motion": "walk",
+    "direction": "right",
+    "directionMethod": "source-right",
+    "asset": "assets/pokemon/gen7/kommo_o_totem/shiny_walk.gif",
+    "expectedSha256": "95e624b236cacc8e765a892f9ab417dd89dfe2c257103de44e6e635e72e50fbe",
+    "actualSha256": "95e624b236cacc8e765a892f9ab417dd89dfe2c257103de44e6e635e72e50fbe",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/kommo_o_totem/shiny.png",
+    "referenceSha256": "b0930768503fe52e0ffa504e6a32c67354553e052d17cb062d690468a6592e59",
+    "referenceExpectedSha256": "b0930768503fe52e0ffa504e6a32c67354553e052d17cb062d690468a6592e59",
+    "frames": 4,
+    "durationMs": [
+      130,
+      170,
+      130,
+      170
+    ],
+    "canvas": [
+      39,
+      39
+    ],
+    "frameBounds": [
+      [
+        4,
+        4,
+        36,
+        37
+      ],
+      [
+        5,
+        5,
+        37,
+        37
+      ],
+      [
+        4,
+        4,
+        36,
+        37
+      ],
+      [
+        2,
+        6,
+        35,
+        37
+      ]
+    ],
+    "unionBounds": [
+      2,
+      4,
+      37,
+      37
+    ],
+    "totemSizeReview": "True",
+    "sheet": "review-evidence/late/kommo_o_totem.png"
+  },
+  {
+    "caseId": "kommo_o_totem|shiny|walk|left",
+    "key": "kommo_o_totem",
+    "color": "shiny",
+    "motion": "walk",
+    "direction": "left",
+    "directionMethod": "horizontal-mirror",
+    "asset": "assets/pokemon/gen7/kommo_o_totem/shiny_walk.gif",
+    "expectedSha256": "95e624b236cacc8e765a892f9ab417dd89dfe2c257103de44e6e635e72e50fbe",
+    "actualSha256": "95e624b236cacc8e765a892f9ab417dd89dfe2c257103de44e6e635e72e50fbe",
+    "referenceImage": "research/gen5-9-sprites/references/gen7/kommo_o_totem/shiny.png",
+    "referenceSha256": "b0930768503fe52e0ffa504e6a32c67354553e052d17cb062d690468a6592e59",
+    "referenceExpectedSha256": "b0930768503fe52e0ffa504e6a32c67354553e052d17cb062d690468a6592e59",
+    "frames": 4,
+    "durationMs": [
+      130,
+      170,
+      130,
+      170
+    ],
+    "canvas": [
+      39,
+      39
+    ],
+    "frameBounds": [
+      [
+        3,
+        4,
+        35,
+        37
+      ],
+      [
+        2,
+        5,
+        34,
+        37
+      ],
+      [
+        3,
+        4,
+        35,
+        37
+      ],
+      [
+        4,
+        6,
+        37,
+        37
+      ]
+    ],
+    "unionBounds": [
+      2,
+      4,
+      37,
+      37
+    ],
+    "totemSizeReview": "True",
+    "sheet": "review-evidence/late/kommo_o_totem.png"
+  }
+]
