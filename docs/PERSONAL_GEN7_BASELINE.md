@@ -9,12 +9,21 @@
 - 앱 자산: 7세대 157모습/782GIF, 전체 1006모습/전국도감 809종. `python -X utf8 -B tools/VerifyGen7Integration.py --built-root dist`에서 생성된 `dist/assets`의 데이터 CSV·Sun/Moon 테마·782GIF가 원본 해시와 일치했다.
 - `-LocalOnly`는 ZIP·설치기를 만들지 않는다. 기존 설치 앱이나 바탕화면 바로가기를 갱신하지 않았고 `dist/Pokechi.exe`도 실행하지 않았다. 재현할 다른 Windows PC에서는 이 브랜치를 받은 뒤 같은 명령을 실행한다.
 
+## 비화면 패키지 빌드 · 2026-10-16
+
+- 같은 소스에서 `powershell -ExecutionPolicy Bypass -File .\build.ps1`을 실행해 ZIP과 설치기를 새로 만들었다. 실행·설치는 하지 않았다. 이전 2026-10-08 산출물은 덮어쓰기 전에 `diagnostics/previous-package-20261008/`에 각각 복사해 보존했다.
+- 새 `dist/Pokechi.exe`: 254,976바이트, SHA-256 `E4E86380DBAD6E8B700718C116752BF2615CBBD89B2988868A143B24261B265D`.
+- 새 `Pokechi-Windows.zip`: 45,509,320바이트, SHA-256 `A324132BD3EC073DD0F09123C4F84422E38CA18DDC755049528D4962D845EAFE`.
+- 새 `Pokechi-Setup.exe`: 45,594,624바이트, SHA-256 `FEA0158124C1C83BCCB9E4083350846A15128FD8CA1AC2E52085A258B9DEEF2B`.
+- ZIP의 7세대 GIF 782개, 카탈로그 CSV 2개, Sun/Moon 테마와 실행 파일 등 786개 지정 파일의 해시가 `dist` 원본과 일치한다. ZIP 전체 CRC 검사에서 손상 항목이 없었다. 설치기를 **실행하지 않고** 어셈블리 리소스 `PokechiPayload.zip`을 읽어 해시를 비교했으며, 위 ZIP 해시와 동일했다. `VerifyGen7Integration.py --built-root dist`도 재통과했다.
+- 설치 후 경로·바로가기·실제 화면·사용자 저장·계정 연동 검사는 여전히 수행하지 않았다. 이 패키지의 존재는 외형 전수검수 또는 공개 재배포 승인 근거가 아니다.
+
 ## 실행한 검사와 실행하지 않은 검사
 
 - 통과: `powershell -ExecutionPolicy Bypass -File .\tests\gen7-headless.ps1`(원본·앱 자산 942검수행, 782GIF, 314회 7세대 일반/이로치별 독립 뽑기 및 선택/격리 저장 복원, 1~4세대 레거시 카탈로그, 구형 저장 읽기/백업, 5세대 전용 필터·별도 저장 경로, 전체 1006개 한국어 이름/226개 폼명 폭). dot 검수표에 기입된 판정은 재검증해도 보존하고, 원본 해시가 바뀌면 덮어쓰지 않고 실패하는 별도 회귀도 통과했다.
 - 통과: 기존 `tests/Gen6CatalogTests.cs` 창 없는 회귀. 6세대 119모습, 진화, 좌우 자산, 희귀 색상·테마가 유지된다.
 - 컴파일만 확인: `CatalogTests`, `AutoRerollTests`, `Gen5PreviewTests`, `Gen6CatalogTests`, `NameLayoutTests`, `SpriteDirectionTests`, `SpriteAnimationTests`, `Gen5ModeTests` 8개 테스트 진입점. 화면이나 WinForms 컨트롤을 여는 테스트 본문은 실행하지 않았다.
-- 미실행: 앱/도감 창의 직접 클릭·스크롤·GIF 실제 동작·주인 크기·DPI, 7세대 942행 전체 외형/폼/색상/좌우 시각 판정, `tests/run.ps1`의 창이 뜨는 UI 테스트, 자동 리롤의 실제 창 동작, 실제 계정/다른 PC 동기화, 설치기·ZIP, 외부 재배포 권리 판정. 이 항목은 위 통과 검사로 대체하지 않는다. HAN-68의 실제 시각 전수 검수는 dot의 클라우드 PC에서 진행한다.
+- 미실행: 앱/도감 창의 직접 클릭·스크롤·GIF 실제 동작·주인 크기·DPI, 7세대 942행 전체 외형/폼/색상/좌우 시각 판정, `tests/run.ps1`의 창이 뜨는 UI 테스트, 자동 리롤의 실제 창 동작, 실제 계정/다른 PC 동기화, 설치기 실행·실제 설치, 외부 재배포 권리 판정. ZIP·설치기 파일 구조와 내장 ZIP 해시만 위와 같이 창 없이 확인했다. 이 항목은 통과한 구조 검사로 대체하지 않는다. HAN-68의 실제 시각 전수 검수는 dot의 클라우드 PC에서 진행한다.
 - 이번 빌드에서 이전부터 있던 `CloudWindow.cs`의 CS4014 비동기 호출 경고와 `Pokechi.cs`의 CS0414 필드 경고가 표시됐다. 컴파일 실패는 없었고, 두 경고의 동작 적합성을 새로 판정하지는 않았다.
 
 ## 저장 보존과 구버전 복귀
