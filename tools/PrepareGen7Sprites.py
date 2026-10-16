@@ -141,7 +141,7 @@ def main():
     manifest = {'scope': 'gen7-scope.csv', 'sourceAudit': 'gen7-asset-audit.csv',
                 'supplement': 'supplement-gen7-20261016/manifest.json',
                 'method': 'source-pixel crop and transparent canvas normalization',
-                'entries': results, 'visualReview': 'pending-on-dot', 'appIntegrated': False}
+                'entries': results, 'visualReview': 'pending-on-dot'}
     (ROOT / 'gen7-prepared-manifest.json').write_bytes((json.dumps(manifest, ensure_ascii=False, indent=2) + '\n').encode('utf-8'))
     print('Prepared:', len(results), 'forms,', sum(len(row['outputs']) for row in results), 'GIFs')
 

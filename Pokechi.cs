@@ -70,7 +70,9 @@ namespace PokechiDesktop
             var state = new PetState();
             if (!File.Exists(path))
             {
-                string[] starters = catalog.Gen5Only ? new[] { "snivy", "tepig", "oshawott" } : catalog.HasGen6
+                string[] starters = catalog.Gen5Only ? new[] { "snivy", "tepig", "oshawott" } : catalog.HasGen7
+                    ? new[] { "bulbasaur", "charmander", "squirtle", "chikorita", "cyndaquil", "totodile", "treecko", "torchic", "mudkip", "turtwig", "chimchar", "piplup", "snivy", "tepig", "oshawott", "chespin", "fennekin", "froakie", "rowlet", "litten", "popplio" }
+                    : catalog.HasGen6
                     ? new[] { "bulbasaur", "charmander", "squirtle", "chikorita", "cyndaquil", "totodile", "treecko", "torchic", "mudkip", "turtwig", "chimchar", "piplup", "snivy", "tepig", "oshawott", "chespin", "fennekin", "froakie" }
                     : catalog.HasGen5
                     ? new[] { "bulbasaur", "charmander", "squirtle", "chikorita", "cyndaquil", "totodile", "treecko", "torchic", "mudkip", "turtwig", "chimchar", "piplup", "snivy", "tepig", "oshawott" }
@@ -514,6 +516,15 @@ namespace PokechiDesktop
         // idle and walk). A stable viewport retains motion offsets and source pixels.
         internal static Rectangle SpriteViewport(string key)
         { return key == "hoopa" ? new Rectangle(19, 36, 27, 26) : Rectangle.Empty; }
+
+        internal static float FittedFontSize(Graphics graphics, string value, float preferred, float minimum, float width)
+        {
+            using (var format = new StringFormat { FormatFlags = StringFormatFlags.NoWrap })
+                for (float size = preferred; size >= minimum; size -= .25f)
+                    using (var font = new Font("Malgun Gothic", size, FontStyle.Bold))
+                        if (graphics.MeasureString(value, font, 10000, format).Width <= width) return size;
+            return minimum;
+        }
     }
 
     internal sealed class PixelPictureBox : PictureBox
@@ -776,9 +787,21 @@ namespace PokechiDesktop
             { 648, new FramePalette(0xD7C3B1, 0x69ABC5) }, { 649, new FramePalette(0x92789B, 0xC55E79) },
             { 716, new FramePalette(0x3A587B, 0xD8CA90) }, { 717, new FramePalette(0x252C37, 0xB43F4C) },
             { 718, new FramePalette(0x4C8567, 0x272D34) }, { 719, new FramePalette(0xE6D5E2, 0x90D3DB) },
-            { 720, new FramePalette(0xC29783, 0x6F4FA0) }, { 721, new FramePalette(0xB75F3D, 0x3997B3) }
+            { 720, new FramePalette(0xC29783, 0x6F4FA0) }, { 721, new FramePalette(0xB75F3D, 0x3997B3) },
+            { 772, new FramePalette(0x777887, 0xC7B783) }, { 773, new FramePalette(0xD3D5D0, 0xB75C61) },
+            { 785, new FramePalette(0xE4C34E, 0x34333E) }, { 786, new FramePalette(0xD78BB7, 0x674D86) },
+            { 787, new FramePalette(0xB74C4D, 0x35383A) }, { 788, new FramePalette(0x735D98, 0x80C6CF) },
+            { 789, new FramePalette(0x9C8EBD, 0x86B9D4) }, { 790, new FramePalette(0xC5A35A, 0x385B90) },
+            { 791, new FramePalette(0xE5E2D2, 0xC49243) }, { 792, new FramePalette(0x343B5C, 0xB59DD1) },
+            { 800, new FramePalette(0x333442, 0x9382C1) }, { 801, new FramePalette(0xC9CDCE, 0xD17F92) },
+            { 802, new FramePalette(0x464656, 0xB47DAF) }, { 807, new FramePalette(0xD6C34E, 0x34425C) },
+            { 808, new FramePalette(0xC4D2D3, 0xD19A62) }, { 809, new FramePalette(0xAEB8B9, 0xB7744C) }
         };
-        private static readonly HashSet<int> superLegendaries = new HashSet<int> { 150, 249, 250, 382, 383, 384, 483, 484, 487, 643, 644, 646, 716, 717, 718 };
+        private static readonly Dictionary<string, FramePalette> formPalettes = new Dictionary<string, FramePalette>(StringComparer.Ordinal) {
+            { "necrozma_dusk", new FramePalette(0x6A6258, 0xDBBC75) },
+            { "necrozma_dawn", new FramePalette(0x354B70, 0x91AEDD) }
+        };
+        private static readonly HashSet<int> superLegendaries = new HashSet<int> { 150, 249, 250, 382, 383, 384, 483, 484, 487, 643, 644, 646, 716, 717, 718, 791, 792, 800 };
         private static readonly Dictionary<string, Color> typeInlays = new Dictionary<string, Color>(StringComparer.Ordinal) {
             { "normal", Rgb(0xB4B2A6) }, { "fighting", Rgb(0xB45E48) }, { "flying", Rgb(0x8FA9CC) },
             { "poison", Rgb(0xA56BBB) }, { "ground", Rgb(0xB99465) }, { "rock", Rgb(0xA9976F) },
@@ -792,7 +815,8 @@ namespace PokechiDesktop
         internal static bool TryGetColors(PokemonSpecies species, out Color body, out Color signature)
         {
             FramePalette palette;
-            if (species != null && species.IsRare && palettes.TryGetValue(species.Number, out palette))
+            if (species != null && species.IsRare &&
+                (formPalettes.TryGetValue(species.Key, out palette) || palettes.TryGetValue(species.Number, out palette)))
             {
                 body = palette.Body;
                 signature = palette.Signature;
@@ -831,7 +855,7 @@ namespace PokechiDesktop
             if (species.Number != 144)
             {
                 FramePalette palette;
-                if (!palettes.TryGetValue(species.Number, out palette)) return false;
+                if (!formPalettes.TryGetValue(species.Key, out palette) && !palettes.TryGetValue(species.Number, out palette)) return false;
                 DrawMaterialFrame(graphics, card, species, palette);
                 return true;
             }
@@ -1150,7 +1174,7 @@ namespace PokechiDesktop
         private readonly int[] required = { 500, 1000, 2000, 0 };
         private readonly PixelPictureBox sprite = new PixelPictureBox();
         private readonly NotifyIcon tray = new NotifyIcon();
-        private readonly Image[] cardThemes = new Image[7];
+        private readonly Image[] cardThemes = new Image[8];
         private readonly System.Windows.Forms.Timer saveTimer = new System.Windows.Forms.Timer();
         private readonly System.Windows.Forms.Timer walkTimer = new System.Windows.Forms.Timer();
         private KeyboardHook keyboard;
@@ -1341,8 +1365,11 @@ namespace PokechiDesktop
                 }
             }
             string[] nameLines = PokemonNameLayout.Split(name);
-            using (var title = new Font("Malgun Gothic", nameLines[0].Length > 6 ? 8f : 10.5f, FontStyle.Bold))
+            using (var title = new Font("Malgun Gothic", PokemonNameLayout.FittedFontSize(graphics,
+                nameLines[0], nameLines[0].Length > 6 ? 8f : 10.5f, 6f, shiny ? 91 : 104), FontStyle.Bold))
             using (var small = new Font("Malgun Gothic", 7.5f, FontStyle.Bold))
+            using (var formFont = new Font("Malgun Gothic", PokemonNameLayout.FittedFontSize(graphics,
+                nameLines[1], 7.5f, 5.5f, 104), FontStyle.Bold))
             using (var white = new SolidBrush(Color.White))
             using (var shinyGold = new SolidBrush(Color.FromArgb(255, 219, 93)))
             using (var gray = new SolidBrush(Color.FromArgb(174, 188, 211)))
@@ -1353,7 +1380,7 @@ namespace PokechiDesktop
                     graphics.DrawString(nameLines[0], title, shiny ? shinyGold : white,
                         new RectangleF(shiny ? 32 : 19, nameLines[1].Length > 0 ? 9 : 11, shiny ? 91 : 104, 21), format);
                     if (nameLines[1].Length > 0)
-                        graphics.DrawString(nameLines[1], small, shiny ? shinyGold : gray, new RectangleF(19, 26, 104, 12), format);
+                        graphics.DrawString(nameLines[1], formFont, shiny ? shinyGold : gray, new RectangleF(19, 26, 104, 12), format);
                 }
                 using (var format = new StringFormat { FormatFlags = StringFormatFlags.NoWrap, Trimming = StringTrimming.EllipsisCharacter })
                     graphics.DrawString(stageText + " · 누적 " + total.ToString("N0"), small, gray, new RectangleF(20, 38, 159, 16), format);
@@ -1390,7 +1417,7 @@ namespace PokechiDesktop
 
         private void LoadCardThemes()
         {
-            string[] names = { "egg-center-v2.png", "gen1-version-v2.png", "gen2-version-v2.png", "gen3-oras-v3.png", "gen4-version-v2.png", "gen5-black-white.png", "gen6-xy.png" };
+            string[] names = { "egg-center-v2.png", "gen1-version-v2.png", "gen2-version-v2.png", "gen3-oras-v3.png", "gen4-version-v2.png", "gen5-black-white.png", "gen6-xy.png", "gen7-sun-moon.png" };
             for (int i = 0; i < names.Length; i++)
             {
                 string path = Path.Combine(basePath, "assets", "generation-themes", names[i]);
@@ -1439,7 +1466,7 @@ namespace PokechiDesktop
 
         private void UpdateSprite()
         {
-            int size = state.Stage == 0 ? 32 : 50;
+            int size = state.Stage == 0 ? 32 : state.ActiveKey.IndexOf("totem", StringComparison.OrdinalIgnoreCase) >= 0 ? 58 : 50;
             sprite.Size = new Size(size, size);
             sprite.Location = new Point((ClientSize.Width - size) / 2, state.Stage == 0 ? 87 : 84);
             isIdle = false;
@@ -1503,7 +1530,7 @@ namespace PokechiDesktop
             if (next <= minX) { next = minX; walkDirection = 1; }
             else if (next >= maxX) { next = maxX; walkDirection = -1; }
             sprite.Left = next;
-            bool nativeLeft = string.Equals(state.ActiveKey, "furfrou_debutante", StringComparison.OrdinalIgnoreCase);
+            bool nativeLeft = catalog.HasNativeLeft(state.ActiveKey, state.ActiveShiny);
             if (nativeLeft && oldDirection != walkDirection) ChangeAnimation(true);
             sprite.FlipHorizontal = nativeLeft ? false : FlipWalkSpriteForDirection(state.ActiveKey, walkDirection);
             sprite.Invalidate();
@@ -1757,7 +1784,7 @@ namespace PokechiDesktop
         private readonly List<PokedexRegionButton> regionButtons = new List<PokedexRegionButton>();
         private readonly PokedexGrid grid = new PokedexGrid();
         private readonly CheckBox discoveredOnly = new CheckBox();
-        private readonly Image[] themes = new Image[7];
+        private readonly Image[] themes = new Image[8];
         private readonly Rectangle minimizeBounds = new Rectangle(716, 22, 27, 27);
         private readonly Rectangle closeBounds = new Rectangle(749, 22, 27, 27);
         private int selectedGeneration;
@@ -1780,7 +1807,9 @@ namespace PokechiDesktop
             DoubleBuffered = true;
 
             LoadThemes();
-            string[] labels = catalog.HasGen6
+            string[] labels = catalog.HasGen7
+                ? new[] { "전체 도감", "1세대 · 관동", "2세대 · 성도", "3세대 · 호연", "4세대 · 신오", "5세대 · 하나", "6세대 · 칼로스", "7세대 · 알로라" }
+                : catalog.HasGen6
                 ? new[] { "전체 도감", "1세대 · 관동", "2세대 · 성도", "3세대 · 호연", "4세대 · 신오", "5세대 · 하나", "6세대 · 칼로스" }
                 : catalog.HasGen5
                     ? new[] { "전체 도감", "1세대 · 관동", "2세대 · 성도", "3세대 · 호연", "4세대 · 신오", "5세대 · 하나" }
@@ -1791,8 +1820,8 @@ namespace PokechiDesktop
                 if (catalog.Gen5Only) selectedGeneration = 5;
                 int generation = i;
                 var button = new PokedexRegionButton(i, labels[i])
-                { Location = new Point(19, 186 + (catalog.Gen5Only ? 0 : i * (catalog.HasGen6 ? 30 : catalog.HasGen5 ? 34 : 38))),
-                  Size = new Size(151, catalog.HasGen6 ? 28 : 32), Selected = catalog.Gen5Only || i == 0 };
+                { Location = new Point(19, 186 + (catalog.Gen5Only ? 0 : i * (catalog.HasGen7 ? 27 : catalog.HasGen6 ? 30 : catalog.HasGen5 ? 34 : 38))),
+                  Size = new Size(151, catalog.HasGen7 ? 25 : catalog.HasGen6 ? 28 : 32), Selected = catalog.Gen5Only || i == 0 };
                 button.Click += delegate { SelectGeneration(generation); };
                 regionButtons.Add(button);
                 Controls.Add(button);
@@ -1800,7 +1829,7 @@ namespace PokechiDesktop
 
             discoveredOnly.Name = "DiscoveredOnly";
             discoveredOnly.Text = "발견한 포켓몬만 보기";
-            discoveredOnly.Location = new Point(19, catalog.HasGen6 ? 411 : catalog.HasGen5 ? 408 : 390);
+            discoveredOnly.Location = new Point(19, catalog.HasGen7 || catalog.HasGen6 ? 411 : catalog.HasGen5 ? 408 : 390);
             discoveredOnly.Size = new Size(160, 30);
             discoveredOnly.Font = new Font("Malgun Gothic", 8.5f, FontStyle.Bold);
             discoveredOnly.ForeColor = Color.FromArgb(248, 237, 225);
@@ -1876,7 +1905,7 @@ namespace PokechiDesktop
 
         private void LoadThemes()
         {
-            string[] names = { null, "gen1-version-v2.png", "gen2-version-v2.png", "gen3-oras-v3.png", "gen4-version-v2.png", "gen5-black-white.png", "gen6-xy.png" };
+            string[] names = { null, "gen1-version-v2.png", "gen2-version-v2.png", "gen3-oras-v3.png", "gen4-version-v2.png", "gen5-black-white.png", "gen6-xy.png", "gen7-sun-moon.png" };
             for (int i = 1; i < names.Length; i++)
             {
                 string path = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "assets", "generation-themes", names[i]);
@@ -1920,7 +1949,7 @@ namespace PokechiDesktop
             }
             using (var scan = new SolidBrush(Color.FromArgb(78, 142, 131))) g.FillRectangle(scan, 29, 156, 82, 3);
             using (var scan = new SolidBrush(Color.FromArgb(146, 197, 165))) g.FillRectangle(scan, 111, 156, 17, 3);
-            int dividerY = catalog.HasGen6 ? 403 : catalog.HasGen5 ? 400 : 384;
+            int dividerY = catalog.HasGen7 || catalog.HasGen6 ? 403 : catalog.HasGen5 ? 400 : 384;
             using (var line = new Pen(Color.FromArgb(178, 105, 105), 2)) g.DrawLine(line, 19, dividerY, 169, dividerY);
             using (var pad = new SolidBrush(Color.FromArgb(38, 30, 42)))
             {
@@ -1972,7 +2001,9 @@ namespace PokechiDesktop
 
         private void ApplyFilters()
         {
-            grid.SetCards(cards.Where(card => (selectedGeneration == 0 || catalog.Get(card.Key).Generation == selectedGeneration)
+            var generationKeys = new HashSet<string>(catalog.ForGeneration(selectedGeneration).Select(species => species.Key),
+                StringComparer.OrdinalIgnoreCase);
+            grid.SetCards(cards.Where(card => generationKeys.Contains(card.Key)
                 && (!discoveredOnly.Checked || card.IsDiscovered)));
         }
 
@@ -2021,7 +2052,8 @@ namespace PokechiDesktop
             using (var border = new Pen(selected ? Color.FromArgb(240, 217, 147) : Color.FromArgb(198, 128, 117), 2)) g.DrawRectangle(border, 1, 1, Width - 3, Height - 3);
             if (selected) using (var gold = new SolidBrush(Color.FromArgb(255, 227, 94))) g.FillRectangle(gold, 3, 3, 4, Height - 6);
             using (var font = new Font("Malgun Gothic", 8.5f, FontStyle.Bold))
-            using (var brush = new SolidBrush(Color.FromArgb(240, 232, 223))) g.DrawString(label, font, brush, 12, 7);
+            using (var brush = new SolidBrush(Color.FromArgb(240, 232, 223)))
+                g.DrawString(label, font, brush, 12, Height <= 25 ? 4 : 7);
             if (Focused) ControlPaint.DrawFocusRectangle(g, new Rectangle(7, 5, Width - 14, Height - 10));
         }
     }
@@ -2233,7 +2265,7 @@ namespace PokechiDesktop
 
     internal sealed class PokedexCard : Control
     {
-        private static readonly string[] regionNames = { "", "관동", "성도", "호연", "신오", "하나", "칼로스" };
+        private static readonly string[] regionNames = { "", "관동", "성도", "호연", "신오", "하나", "칼로스", "알로라" };
         public readonly string Key;
         private readonly int number;
         private readonly string pokemonName;
@@ -2410,9 +2442,10 @@ namespace PokechiDesktop
                 ImageAnimator.UpdateFrames(sprite);
                 Rectangle source = PokemonNameLayout.SpriteViewport(Key);
                 if (source.IsEmpty) source = new Rectangle(0, 0, sprite.Width, sprite.Height);
-                float scale = Math.Min(64f / source.Width, 64f / source.Height);
+                int spriteArea = Key.IndexOf("totem", StringComparison.OrdinalIgnoreCase) >= 0 ? 70 : 64;
+                float scale = Math.Min(spriteArea / (float)source.Width, spriteArea / (float)source.Height);
                 int width = (int)Math.Round(source.Width * scale), height = (int)Math.Round(source.Height * scale);
-                e.Graphics.DrawImage(sprite, new Rectangle(12 + (64 - width) / 2, 30 + (64 - height) / 2, width, height), source, GraphicsUnit.Pixel);
+                e.Graphics.DrawImage(sprite, new Rectangle(9 + (70 - width) / 2, 27 + (70 - height) / 2, width, height), source, GraphicsUnit.Pixel);
             }
             else
             {
