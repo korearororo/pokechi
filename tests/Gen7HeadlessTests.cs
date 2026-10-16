@@ -82,6 +82,13 @@ namespace PokechiDesktop
                 Check(dawnBody != duskBody && dawnAccent != duskAccent, "Necrozma form palettes must differ");
                 foreach (PokemonSpecies species in gen7)
                 {
+                    var undiscoveredOne = new HashSet<string>(allFound, StringComparer.OrdinalIgnoreCase);
+                    undiscoveredOne.Remove(species.Key);
+                    Check(catalog.Draw(undiscoveredOne).Key == species.Key,
+                        "Normal form no longer independently drawable: " + species.Key);
+                    bool remainingShiny;
+                    Check(catalog.Draw(allFound, undiscoveredOne, out remainingShiny).Key == species.Key && remainingShiny,
+                        "Shiny form no longer independently drawable: " + species.Key);
                     Check(species.Tier < int.MaxValue && species.Types.Length >= 1 && species.Types.Length <= 2,
                         "Invalid Gen7 record: " + species.Key);
                     Check(!string.IsNullOrWhiteSpace(species.Name) && species.Name.Any(character => character > 127),
@@ -160,7 +167,7 @@ namespace PokechiDesktop
                     "Legacy save migration");
                 ancient.Save(ancientSave);
                 Check(File.Exists(ancientSave + ".legacy.bak"), "Legacy save backup");
-                Console.WriteLine("PASS: 157 Gen7 forms, 314 selection/save restores, all sprites/directions, Gen5 isolation");
+                Console.WriteLine("PASS: 157 Gen7 forms, 314 isolated draws and selection/save restores, all sprites/directions, Gen5 isolation");
                 return 0;
             }
             catch (Exception error)
