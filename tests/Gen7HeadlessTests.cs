@@ -35,6 +35,9 @@ namespace PokechiDesktop
                       gen7.Count(species => species.Number < 722) == 28, "New/older-number Gen7 appearances");
                 Check(catalog.Species.Where(species => species.Generation <= 6).Count() == 849,
                     "Existing generations changed");
+                var legacyCatalog = new PokemonCatalog(root, false);
+                Check(!legacyCatalog.HasGen5 && !legacyCatalog.HasGen7 && legacyCatalog.Species.Count == 554,
+                    "Original Gen1-4 catalog changed");
                 Check(catalog.Get("rattata_alola").Generation == 7 && catalog.Get("rattata").Generation == 1,
                     "Introduced generation for Alolan forms");
                 Check(catalog.Get("raichu_alola").Name == "라이츄 (알로라의 모습)" &&
@@ -139,6 +142,24 @@ namespace PokechiDesktop
                 Check(catalog.Get("nihilego").Rarity == "normal" && catalog.Get("poipole").Rarity == "normal" &&
                       catalog.Get("tapu_koko").Rarity == "legendary" &&
                       catalog.Get("magearna").Rarity == "mythical", "Pinned rarity classification");
+                string previousSave = Path.Combine(testDirectory, "previous.txt");
+                File.WriteAllLines(previousSave, new[] {
+                    "stage=2", "activeKey=ivysaur", "hatchKey=bulbasaur",
+                    "activePath=bulbasaur,ivysaur,venusaur", "discoveredKeys=bulbasaur,ivysaur",
+                    "shinyKeys=", "progress=bulbasaur,ivysaur,venusaur;ivysaur;73;0"
+                });
+                PetState previous = PetState.Load(previousSave, catalog);
+                Check(previous.ActiveKey == "ivysaur" && previous.Stage == 2 &&
+                      previous.DiscoveredKeys.Contains("bulbasaur") &&
+                      previous.Progress["bulbasaur,ivysaur,venusaur"].Xp == 73,
+                    "Prior-format Gen1-6 save compatibility");
+                string ancientSave = Path.Combine(testDirectory, "ancient.txt");
+                File.WriteAllLines(ancientSave, new[] { "stage=1", "line=0", "xp=12", "discovered=1" });
+                PetState ancient = PetState.Load(ancientSave, catalog);
+                Check(ancient.ActiveKey == "bulbasaur" && ancient.DiscoveredKeys.Contains("bulbasaur"),
+                    "Legacy save migration");
+                ancient.Save(ancientSave);
+                Check(File.Exists(ancientSave + ".legacy.bak"), "Legacy save backup");
                 Console.WriteLine("PASS: 157 Gen7 forms, 314 selection/save restores, all sprites/directions, Gen5 isolation");
                 return 0;
             }
@@ -149,8 +170,7 @@ namespace PokechiDesktop
             }
             finally
             {
-                string file = Path.Combine(testDirectory, "state.txt");
-                if (File.Exists(file)) File.Delete(file);
+                foreach (string file in Directory.GetFiles(testDirectory)) File.Delete(file);
                 Directory.Delete(testDirectory);
             }
         }

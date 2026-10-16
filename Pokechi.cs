@@ -1509,6 +1509,8 @@ namespace PokechiDesktop
                 if (now >= walkAgainAt)
                 {
                     isIdle = false;
+                    sprite.FlipHorizontal = !catalog.HasNativeLeft(state.ActiveKey, state.ActiveShiny) &&
+                        FlipWalkSpriteForDirection(state.ActiveKey, walkDirection);
                     ChangeAnimation(true);
                     nextIdleAt = now.AddMilliseconds(motionRandom.Next(4000, 8500));
                 }

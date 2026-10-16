@@ -3,6 +3,7 @@
 Structure, metadata, hash and GIF checks here do not replace visual review.
 """
 
+import argparse
 import csv
 import hashlib
 import json
@@ -30,6 +31,9 @@ def digest(path):
 
 
 def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--built-root', type=Path, help='also audit a built personal app folder')
+    args = parser.parse_args()
     scope = [row for row in rows(RESEARCH / 'gen7-scope.csv') if row['decision'] == 'include']
     data = rows(ASSETS / 'pokemon-gen7-data.csv')
     paths = rows(ASSETS / 'pokemon-gen7-paths.csv')
@@ -107,13 +111,23 @@ def main():
     assert len(matrix) == 942 and all(counts[kind] == 157 for kind in KINDS)
     assert counts['normal_walk_left'] + counts['shiny_walk_left'] == 154
     assert Counter(row['directionMethod'] for row in matrix)['native-left'] == 154
+    if args.built_root:
+        built = args.built_root.resolve()
+        assert (built / 'Pokechi.exe').is_file()
+        for name in ('pokemon-gen7-data.csv', 'pokemon-gen7-paths.csv'):
+            assert digest(built / 'assets' / name) == digest(ASSETS / name)
+        assert digest(built / 'assets/generation-themes/gen7-sun-moon.png') == theme_hash
+        for record in provenance:
+            relative = Path(record['target']).relative_to('assets')
+            assert digest(built / 'assets' / relative) == record['sha256']
     destination = RESEARCH / 'gen7-app-review-matrix.csv'
     with destination.open('w', encoding='utf-8', newline='') as stream:
         writer = csv.DictWriter(stream, fieldnames=list(matrix[0]), lineterminator='\n')
         writer.writeheader()
         writer.writerows(matrix)
     print('Verified app:', len(scope), 'forms,', len(provenance), 'GIFs,',
-          len(matrix), 'review cases; screen review pending')
+          len(matrix), 'review cases;' + (' built tree checked;' if args.built_root else ''),
+          'screen review pending')
 
 
 if __name__ == '__main__':
