@@ -33,6 +33,53 @@ namespace PokechiDesktop
                 Check(pairedRestored.ColorProgress[PetState.ColorProgressId(path, false)].Xp == 100 &&
                       pairedRestored.ColorProgress[PetState.ColorProgressId(path, true)].Xp == 300,
                       "Cloud merge must restore both color progress records");
+                var alolaPath = catalog.PickPath("raichu_alola", null);
+                Check(alolaPath != null && alolaPath.IndexOf("raichu_alola") == 1,
+                      "Gen7 Alolan branch is unavailable to cloud progress");
+                var alola = new PetState { ActivePath = alolaPath.Id, ActiveKey = "raichu_alola",
+                    Stage = 2, ActiveShiny = true, Xp = 27 };
+                alola.ShinyKeys.Add("raichu_alola");
+                alola.ColorProgress[PetState.ColorProgressId(alolaPath.Id, false)] =
+                    new PokemonProgress { Key = "raichu_alola", Xp = 13 };
+                alola.ColorProgress[PetState.ColorProgressId(alolaPath.Id, true)] =
+                    new PokemonProgress { Key = "raichu_alola", Xp = 27, IsShiny = true };
+                var alolaSnapshot = CloudProgress.Capture(alola, catalog);
+                var alolaParsed = CloudSyncProtocol.Parse(CloudSyncProtocol.Serialize(alolaSnapshot), catalog, "normal");
+                Check(alolaParsed.Discovered.Contains("raichu_alola") && alolaParsed.Shiny.Contains("raichu_alola") &&
+                      alolaParsed.Experience[CloudProgress.ProgressId(alolaPath.Id, "raichu_alola", false, false)] == 13 &&
+                      alolaParsed.Experience[CloudProgress.ProgressId(alolaPath.Id, "raichu_alola", true, false)] == 27,
+                      "Gen7 Alolan form/color progress was lost in account snapshot");
+                var alolaRestored = new PetState { ActivePath = alolaPath.Id, ActiveKey = "raichu_alola",
+                    Stage = 2, ActiveShiny = true };
+                CloudStateBridge.Apply(alolaRestored, alolaParsed, catalog);
+                CloudStateBridge.RestoreSelection(alolaRestored, alolaParsed, catalog);
+                Check(alolaRestored.ActiveKey == "raichu_alola" && alolaRestored.ActiveShiny &&
+                      alolaRestored.Xp == 0 && alolaRestored.DiscoveredKeys.Contains("raichu_alola") &&
+                      alolaRestored.ShinyKeys.Contains("raichu_alola") &&
+                      alolaRestored.ColorProgress[PetState.ColorProgressId(alolaPath.Id, false)].Xp == 0,
+                      "Gen7 final Alolan form/color selection was not restored or XP was not capped");
+                try { CloudSyncProtocol.Parse(CloudSyncProtocol.Serialize(alolaSnapshot), catalog, "gen5-test");
+                    throw new Exception("Gen7 progress entered Gen5-only mode"); }
+                catch (InvalidDataException) { }
+                var rowletPath = catalog.PickPath("rowlet", null);
+                var rowlet = new PetState { ActivePath = rowletPath.Id, ActiveKey = "rowlet",
+                    Stage = 1, ActiveShiny = true, Xp = 27 };
+                rowlet.ShinyKeys.Add("rowlet");
+                rowlet.ColorProgress[PetState.ColorProgressId(rowletPath.Id, false)] =
+                    new PokemonProgress { Key = "rowlet", Xp = 13 };
+                rowlet.ColorProgress[PetState.ColorProgressId(rowletPath.Id, true)] =
+                    new PokemonProgress { Key = "rowlet", Xp = 27, IsShiny = true };
+                var rowletParsed = CloudSyncProtocol.Parse(
+                    CloudSyncProtocol.Serialize(CloudProgress.Capture(rowlet, catalog)), catalog, "normal");
+                var rowletRestored = new PetState { ActivePath = rowletPath.Id, ActiveKey = "rowlet",
+                    Stage = 1, ActiveShiny = true };
+                CloudStateBridge.Apply(rowletRestored, rowletParsed, catalog);
+                CloudStateBridge.RestoreSelection(rowletRestored, rowletParsed, catalog);
+                Check(rowletRestored.ActiveKey == "rowlet" && rowletRestored.ActiveShiny &&
+                      rowletRestored.Xp == 27 && rowletRestored.DiscoveredKeys.Contains("rowlet") &&
+                      rowletRestored.ShinyKeys.Contains("rowlet") &&
+                      rowletRestored.ColorProgress[PetState.ColorProgressId(rowletPath.Id, false)].Xp == 13,
+                      "Gen7 evolving form/color XP was not restored");
                 var aState = new PetState { ActivePath = path, ActiveKey = "snivy", Stage = 1, Xp = 80 };
                 aState.DiscoveredKeys.Add("snivy");
                 var bState = new PetState { ActivePath = path, ActiveKey = "servine", Stage = 2, Xp = 20, ActiveShiny = true };
@@ -106,7 +153,7 @@ namespace PokechiDesktop
                     }, CancellationToken.None).GetAwaiter().GetResult();
                     throw new Exception("Unbounded contention accepted");
                 } catch (IOException) { Check(requests == 8, "Retry limit failed"); }
-                Console.WriteLine("PASS: offline snapshot merge, discoveries, shiny, color/stage/egg progress, stale-device replay, commutativity, idempotence and associativity. Network sync not tested.");
+                Console.WriteLine("PASS: offline snapshot merge, Gen7 Alolan form/shiny and Rowlet XP, Gen5 isolation, stale-device replay, commutativity, idempotence and associativity. Network sync not tested.");
                 return 0;
             }
             catch (Exception ex) { Console.Error.WriteLine(ex); return 1; }
