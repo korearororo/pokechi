@@ -216,6 +216,11 @@ def main():
                                 sum(changed for _, _, changed in converted)))
 
     assert len(records) == 33  # 8 plant, 21 Minior, 4 Marshadow GIFs
+    # Preserve the separately reproducible GIF color-table correction.
+    existing = OUT / 'manifest.json'
+    if existing.exists():
+        records.extend(r for r in json.loads(existing.read_text(encoding='utf-8'))['records']
+                       if r['key'] == 'minior_meteor')
     manifest = {'originalPreparedManifest': 'gen7-prepared-manifest.json',
                 'sourceCommit': '53e446556fbe5b63b503da41b38db1ae7a795a5a',
                 'note': 'Original GIFs are untouched; no generated silhouette or new dot art.',

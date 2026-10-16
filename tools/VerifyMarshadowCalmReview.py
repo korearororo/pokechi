@@ -50,8 +50,14 @@ def main():
         assert digest(REVIEW / 'before' / name) == expected
     original_manifest = json.loads((REVIEW / 'before/correction-manifest.json').read_text(encoding='utf-8'))
     current_manifest = json.loads((PROJECT / 'research/gen5-9-sprites/review-corrections-gen7/manifest.json').read_text(encoding='utf-8'))
-    assert len(original_manifest['records']) == len(current_manifest['records']) == 33
-    for previous, current in zip(original_manifest['records'], current_manifest['records']):
+    assert len(original_manifest['records']) == 33
+    current_by_key = {(r['key'], r['kind']): r for r in current_manifest['records']}
+    assert len(current_by_key) == len(current_manifest['records']) == 36
+    original_keys = {(r['key'], r['kind']) for r in original_manifest['records']}
+    assert set(current_by_key) - original_keys == {
+        ('minior_meteor', 'shiny_' + motion) for motion in ('idle', 'walk', 'walk_left')}
+    for previous in original_manifest['records']:
+        current = current_by_key[(previous['key'], previous['kind'])]
         if current['key'] != 'marshadow':
             assert previous == current
     results = []
@@ -90,7 +96,14 @@ def main():
     assert len(prior_rows) == len(rows) == 942
     for previous, current in zip(prior_rows, rows):
         assert all(previous[field] == current[field] for field in ('key', 'color', 'motion', 'direction'))
-        if current['key'] != 'marshadow':
+        if current['key'] == 'minior_meteor' and current['color'] == 'shiny':
+            changed_fields = {'sha256', 'source', 'reviewDecision', 'visualReview', 'reviewNote'}
+            assert all(previous[field] == current[field] for field in previous if field not in changed_fields)
+            from CorrectMiniorMeteorPalette import palette_only
+            kind = 'shiny_' + current['motion'] + ('_left' if current['direction'] == 'left' else '')
+            correction = current_by_key[('minior_meteor', kind)]
+            assert (PROJECT / current['asset']).read_bytes() == palette_only((PROJECT / correction['source']).read_bytes())
+        elif current['key'] != 'marshadow':
             assert all(previous[field] == current[field] for field in previous)
     target = [row for row in rows if row['key'] == 'marshadow']
     assert len(target) == 6

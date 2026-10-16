@@ -4378,26 +4378,32 @@
   {
     "form": "minior_meteor",
     "kind": "shiny_idle",
-    "source": "research/gen5-9-sprites/prepared/gen7/minior_meteor/shiny_idle.gif",
+    "source": "research/gen5-9-sprites/review-corrections-gen7/minior_meteor/shiny_idle.gif",
     "target": "assets/pokemon/gen7/minior_meteor/shiny_idle.gif",
-    "sha256": "7422c36d7f09ea7ce6e9e5deeac72c497eeff4d59eb2afbeb169163de9d4aa05",
-    "sourceKind": "pinned-prepared"
+    "sha256": "e128cf0a0335e0c0b18839619868b6451bde721a2cab1fcf5aaf58b8104dcff5",
+    "sourceKind": "review-correction",
+    "baseSource": "research/gen5-9-sprites/prepared/gen7/minior_meteor/shiny_idle.gif",
+    "baseSha256": "7422c36d7f09ea7ce6e9e5deeac72c497eeff4d59eb2afbeb169163de9d4aa05"
   },
   {
     "form": "minior_meteor",
     "kind": "shiny_walk",
-    "source": "research/gen5-9-sprites/prepared/gen7/minior_meteor/shiny_walk.gif",
+    "source": "research/gen5-9-sprites/review-corrections-gen7/minior_meteor/shiny_walk.gif",
     "target": "assets/pokemon/gen7/minior_meteor/shiny_walk.gif",
-    "sha256": "918fc274b3f1e0e782b57f8bea9aa1de911083ee38e3373e1b7728954c973350",
-    "sourceKind": "pinned-prepared"
+    "sha256": "3293c68f23831c5618dd677874687bb183c88805467b2c2912e9e804f4a690ed",
+    "sourceKind": "review-correction",
+    "baseSource": "research/gen5-9-sprites/prepared/gen7/minior_meteor/shiny_walk.gif",
+    "baseSha256": "918fc274b3f1e0e782b57f8bea9aa1de911083ee38e3373e1b7728954c973350"
   },
   {
     "form": "minior_meteor",
     "kind": "shiny_walk_left",
-    "source": "research/gen5-9-sprites/prepared/gen7/minior_meteor/shiny_walk_left.gif",
+    "source": "research/gen5-9-sprites/review-corrections-gen7/minior_meteor/shiny_walk_left.gif",
     "target": "assets/pokemon/gen7/minior_meteor/shiny_walk_left.gif",
-    "sha256": "7626d2bf68e3d55ac57ef60eb560637109eaf55f03a5bb84784bb18eb28fbb74",
-    "sourceKind": "pinned-prepared"
+    "sha256": "dd867ce581bac8097084d1ede157f5037f72ad3a241d99fd12c5d262c612ccaa",
+    "sourceKind": "review-correction",
+    "baseSource": "research/gen5-9-sprites/prepared/gen7/minior_meteor/shiny_walk_left.gif",
+    "baseSha256": "7626d2bf68e3d55ac57ef60eb560637109eaf55f03a5bb84784bb18eb28fbb74"
   },
   {
     "form": "minior_red",

@@ -76,7 +76,7 @@ def main():
     before, now = rows(ORIGINAL), rows(CURRENT)
     assert len(before) == len(now) == 942
     decisions = Counter(row['reviewDecision'] for row in now)
-    assert decisions == Counter({'outside-51': 891, 'corrected': 36, 'hold': 9, 'maintain': 6})
+    assert decisions == Counter({'outside-51': 891, 'corrected': 39, 'hold': 6, 'maintain': 6})
     changed = 0
     for old, current in zip(before, now):
         assert all(old[field] == current[field] for field in
@@ -96,10 +96,10 @@ def main():
                 changed += 1
         elif current['reviewDecision'] in ('maintain', 'hold'):
             assert current['sha256'] == old['sha256']
-    assert changed == 33
+    assert changed == 36
 
     manifest = json.loads((OUT / 'manifest.json').read_text(encoding='utf-8'))
-    assert len(manifest['records']) == 33
+    assert len(manifest['records']) == 36
     for record in manifest['records']:
         source = PROJECT / record['source']
         result = PROJECT / record['file']
@@ -115,6 +115,9 @@ def main():
             assert all(a.size == b.size and ta == tb and
                        a.getchannel('A').tobytes() == b.getchannel('A').tobytes()
                        for (a, ta), (b, tb) in zip(old, current))
+        elif record['key'] == 'minior_meteor':
+            from CorrectMiniorMeteorPalette import palette_only
+            assert result.read_bytes() == palette_only(source.read_bytes())
         elif record['key'].startswith('minior_'):
             normal_kind = 'normal_' + record['kind'][6:]
             normal = frames(PROJECT / 'assets/pokemon/gen7' / record['key'] /
@@ -136,9 +139,9 @@ def main():
     path = OUT / 'comparison-manifest.json'
     with path.open('w', encoding='utf-8', newline='\n') as stream:
         stream.write(json.dumps({'sheets': comparisons, 'verifiedChangedCases': changed,
-                                 'correctedDecisionCases': 36, 'restoredOriginalCases': 3,
-                                 'maintainedCases': 6, 'heldCases': 9}, indent=2) + '\n')
-    print('Verified 51 decisions, 33 correction GIFs and 3 before/after sheets')
+                                 'correctedDecisionCases': 39, 'restoredOriginalCases': 3,
+                                 'maintainedCases': 6, 'heldCases': 6}, indent=2) + '\n')
+    print('Verified 51 decisions, 36 correction GIFs and 3 before/after sheets')
 
 
 if __name__ == '__main__':

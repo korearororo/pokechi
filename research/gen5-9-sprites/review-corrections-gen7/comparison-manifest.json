@@ -13,9 +13,9 @@
       "sha256": "7c711d0cac6615d0669d30a50cadfe8ca22d791bf97742aa14b6d10662136eea"
     }
   ],
-  "verifiedChangedCases": 33,
-  "correctedDecisionCases": 36,
+  "verifiedChangedCases": 36,
+  "correctedDecisionCases": 39,
   "restoredOriginalCases": 3,
   "maintainedCases": 6,
-  "heldCases": 9
+  "heldCases": 6
 }

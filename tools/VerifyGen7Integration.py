@@ -92,7 +92,7 @@ def main():
     by_reference = {(row['appKey'], row['color']): row for row in references['results']}
     assert len(scope) == len(data) == len(prepared) == 157
     assert len(provenance) == len(records) == 789
-    assert len(corrections) == len(correction_manifest['records']) == 33
+    assert len(corrections) == len(correction_manifest['records']) == 36
     assert len(by_reference) == 314
     assert len({int(row['number']) for row in scope}) == 108
     assert len(paths) == 117
@@ -124,7 +124,7 @@ def main():
         outputs = dict(prepared[key]['outputs'])
         for (form, kind), correction in corrections.items():
             if form == key:
-                base_kind = ('normal_' + kind[6:]) if (key.startswith('minior_') or key == 'marshadow') and kind.startswith('shiny_') else kind
+                base_kind = ('normal_' + kind[6:]) if ((key.startswith('minior_') and key != 'minior_meteor') or key == 'marshadow') and kind.startswith('shiny_') else kind
                 base = prepared[key]['outputs'][base_kind]
                 assert correction['source'] == base['file'] and correction['sourceSha256'] == base['sha256']
                 outputs[kind] = {'file': correction['file'], 'sha256': correction['sha256'],

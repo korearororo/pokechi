@@ -77,7 +77,7 @@ def main():
     assert len(scope) == len(source) == 157
     correction_manifest = json.loads(CORRECTIONS.read_text(encoding='utf-8'))
     corrections = {(row['key'], row['kind']): row for row in correction_manifest['records']}
-    assert len(corrections) == len(correction_manifest['records']) == 33
+    assert len(corrections) == len(correction_manifest['records']) == 36
     provenance_path = TARGET / 'provenance.json'
     previous = json.loads(provenance_path.read_text(encoding='utf-8'))
     previous_by_key = {(row['form'], row['kind']): row for row in previous}
@@ -111,7 +111,7 @@ def main():
             correction = corrections.get((key, kind))
             target = TARGET / key / (kind + '.gif')
             if correction:
-                base_kind = ('normal_' + kind[6:]) if (key.startswith('minior_') or key == 'marshadow') and kind.startswith('shiny_') else kind
+                base_kind = ('normal_' + kind[6:]) if ((key.startswith('minior_') and key != 'minior_meteor') or key == 'marshadow') and kind.startswith('shiny_') else kind
                 base = source[key]['outputs'][base_kind]
                 assert correction['source'] == base['file'] and correction['sourceSha256'] == base['sha256']
                 prior = previous_by_key.get((key, kind))
