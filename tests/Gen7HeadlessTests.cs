@@ -25,6 +25,17 @@ namespace PokechiDesktop
                 Check(catalog.HasGen5 && catalog.HasGen6 && catalog.HasGen7 && !catalog.Gen5Only,
                     "Full generation catalog missing");
                 Check(catalog.Species.Count == 1006 && gen7.Count == 157, "Form count");
+                var reviewPages = Enumerable.Range(0, 27)
+                    .SelectMany(page => PetUiPreview.ReviewSpecies(catalog, 7, page)).ToList();
+                Check(reviewPages.Select(species => species.Key).SequenceEqual(gen7
+                    .OrderBy(species => species.Number).ThenBy(species => species.Key)
+                    .Select(species => species.Key)), "Gen7 review pages must cover each form exactly once");
+                Check(PetUiPreview.ReviewSpecies(catalog, 7, 26).Length == 1,
+                    "Gen7 final review page must contain the last form");
+                bool outsideReviewPageRejected = false;
+                try { PetUiPreview.ReviewSpecies(catalog, 7, 27); }
+                catch (ArgumentException) { outsideReviewPageRejected = true; }
+                Check(outsideReviewPageRejected, "Out-of-range Gen7 review page accepted");
                 Check(catalog.ForGeneration(7).Select(species => species.Key).SequenceEqual(
                     gen7.Select(species => species.Key)), "Gen7 Pokedex filter roster");
                 Check(catalog.ForGeneration(0).Count() == 1006, "All-generation Pokedex filter roster");

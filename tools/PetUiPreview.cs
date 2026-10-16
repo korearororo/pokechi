@@ -9,6 +9,15 @@ namespace PokechiDesktop
 {
     internal static class PetUiPreview
     {
+        internal static PokemonSpecies[] ReviewSpecies(PokemonCatalog catalog, int generation, int page)
+        {
+            if (page < 0) throw new ArgumentException("Review page must be nonnegative");
+            var species = catalog.Species.Where(item => item.Generation == generation)
+                .OrderBy(item => item.Number).ThenBy(item => item.Key).Skip(page * 6).Take(6).ToArray();
+            if (species.Length == 0) throw new ArgumentException("Review page is outside the selected generation catalog");
+            return species;
+        }
+
         [STAThread]
         private static void Main(string[] args)
         {
@@ -19,13 +28,23 @@ namespace PokechiDesktop
             Directory.CreateDirectory(output);
             string save = Path.Combine(output, "ui-preview-state-" + Guid.NewGuid().ToString("N") + ".txt");
             var catalog = new PokemonCatalog(root);
-            bool gen6Review = args.Length > 0 && args[0].StartsWith("--gen6-review-page=");
-            string pagePrefix = gen6Review ? "--gen6-review-page=" : "--review-page=";
-            int reviewPage = args.Length > 0 && args[0].StartsWith(pagePrefix)
+            int reviewGeneration = 5;
+            string pagePrefix = "--review-page=";
+            if (args.Length > 0 && args[0].StartsWith("--gen6-review-page="))
+            {
+                reviewGeneration = 6;
+                pagePrefix = "--gen6-review-page=";
+            }
+            else if (args.Length > 0 && args[0].StartsWith("--gen7-review-page="))
+            {
+                reviewGeneration = 7;
+                pagePrefix = "--gen7-review-page=";
+            }
+            bool reviewRequested = args.Length > 0 && args[0].StartsWith(pagePrefix);
+            int reviewPage = reviewRequested
                 ? int.Parse(args[0].Substring(pagePrefix.Length)) : -1;
-            var reviewSpecies = catalog.Species.Where(item => item.Generation == (gen6Review ? 6 : 5))
-                .OrderBy(item => item.Number).ThenBy(item => item.Key).Skip(Math.Max(0, reviewPage) * 6).Take(6).ToArray();
-            if (reviewPage >= 0 && reviewSpecies.Length == 0) throw new ArgumentException("Review page is outside the selected generation catalog");
+            var reviewSpecies = reviewRequested ? ReviewSpecies(catalog, reviewGeneration, reviewPage)
+                                                : new PokemonSpecies[0];
             string key = reviewPage >= 0 ? reviewSpecies[0].Key
                 : args.Length > 0 ? (args[0] == "auto" ? "ditto" : args[0]) : "snivy";
             if (catalog.Get(key) == null) throw new ArgumentException("Unknown preview Pokemon: " + key);
