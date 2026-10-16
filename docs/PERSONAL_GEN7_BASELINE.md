@@ -13,6 +13,7 @@
 
 - 통과: `powershell -ExecutionPolicy Bypass -File .\tests\gen7-headless.ps1`(원본·앱 자산 942검수행, 782GIF, 314회 7세대 색상별 선택/격리 저장 복원, 1~4세대 레거시 카탈로그, 구형 저장 읽기/백업, 5세대 전용 필터·별도 저장 경로, 전체 1006개 한국어 이름/226개 폼명 폭).
 - 통과: 기존 `tests/Gen6CatalogTests.cs` 창 없는 회귀. 6세대 119모습, 진화, 좌우 자산, 희귀 색상·테마가 유지된다.
+- 컴파일만 확인: `CatalogTests`, `AutoRerollTests`, `Gen5PreviewTests`, `Gen6CatalogTests`, `NameLayoutTests`, `SpriteDirectionTests`, `SpriteAnimationTests`, `Gen5ModeTests` 8개 테스트 진입점. 화면이나 WinForms 컨트롤을 여는 테스트 본문은 실행하지 않았다.
 - 미실행: 앱/도감 창의 직접 클릭·스크롤·GIF 실제 동작·주인 크기·DPI, 7세대 942행 전체 외형/폼/색상/좌우 시각 판정, `tests/run.ps1`의 창이 뜨는 UI 테스트, 자동 리롤의 실제 창 동작, 실제 계정/다른 PC 동기화, 설치기·ZIP, 외부 재배포 권리 판정. 이 항목은 위 통과 검사로 대체하지 않는다. HAN-68의 실제 시각 전수 검수는 dot의 클라우드 PC에서 진행한다.
 - 이번 빌드에서 이전부터 있던 `CloudWindow.cs`의 CS4014 비동기 호출 경고와 `Pokechi.cs`의 CS0414 필드 경고가 표시됐다. 컴파일 실패는 없었고, 두 경고의 동작 적합성을 새로 판정하지는 않았다.
 
