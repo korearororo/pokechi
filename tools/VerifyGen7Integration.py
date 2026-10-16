@@ -30,6 +30,32 @@ def digest(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
+def verify_evolution_paths(scope, data, paths):
+    path_groups = [tuple(value for value in (row['base'], row['stage1'], row['stage2']) if value)
+                   for row in paths]
+    assert len(path_groups) == len(set(path_groups))
+    assert all(len(path) == len(set(path)) for path in path_groups), 'Cycle in Gen7 path'
+    registered = {row['key'] for row in data}
+    assert registered <= {key for path in path_groups for key in path}
+    assert {'pikachu', 'exeggcute', 'cubone'} <= {key for path in path_groups for key in path}
+    actual_edges = {(left, right) for path in path_groups for left, right in zip(path, path[1:])}
+    expected_edges = {(row['evolution_from'], row['app_key']) for row in scope
+                      if row['evolution_from']}
+    expected_edges.update((row['app_key'], next_key) for row in scope
+                          for next_key in row['evolution_to'].split('|') if next_key)
+    assert actual_edges == expected_edges, 'Gen7 evolution edges differ from approved scope'
+    positions = defaultdict(set)
+    for path in path_groups:
+        for index, key in enumerate(path):
+            positions[key].add(index)
+    assert all(len(positions[row['app_key']]) == 1 for row in scope), \
+        'Gen7 form appears at multiple evolution stages'
+    assert all((0 in positions[row['app_key']]) ==
+               (row['selection_rule'] in ('egg', 'independent-form')) for row in scope), \
+        'Gen7 egg/evolution selection order differs from approved scope'
+    return actual_edges
+
+
 def save_review_matrix(destination, matrix):
     prior = rows(destination) if destination.exists() else []
     review_fields = ('visualReview', 'reviewer', 'reviewedAt', 'reviewNote')
@@ -72,12 +98,7 @@ def main():
     type_source = defaultdict(dict)
     for row in rows(RESEARCH / 'metadata/pokemon_types.csv'):
         type_source[int(row['pokemon_id'])][int(row['slot'])] = TYPE_NAMES[int(row['type_id'])]
-    path_groups = [tuple(value for value in (row['base'], row['stage1'], row['stage2']) if value)
-                   for row in paths]
-    assert len(path_groups) == len(set(path_groups))
-    registered = {row['key'] for row in data}
-    assert registered <= {key for path in path_groups for key in path}
-    assert {'pikachu', 'exeggcute', 'cubone'} <= {key for path in path_groups for key in path}
+    verify_evolution_paths(scope, data, paths)
     theme = ASSETS / 'generation-themes/gen7-sun-moon.png'
     theme_hash = digest(theme)
     matrix = []
