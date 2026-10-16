@@ -16,7 +16,7 @@
 - 새 `Pokechi-Windows.zip`: 45,509,320바이트, SHA-256 `A324132BD3EC073DD0F09123C4F84422E38CA18DDC755049528D4962D845EAFE`.
 - 새 `Pokechi-Setup.exe`: 45,594,624바이트, SHA-256 `FEA0158124C1C83BCCB9E4083350846A15128FD8CA1AC2E52085A258B9DEEF2B`.
 - ZIP의 7세대 GIF 782개, 카탈로그 CSV 2개, Sun/Moon 테마와 실행 파일 등 786개 지정 파일의 해시가 `dist` 원본과 일치한다. ZIP 전체 CRC 검사에서 손상 항목이 없었다. 설치기를 **실행하지 않고** 어셈블리 리소스 `PokechiPayload.zip`을 읽어 해시를 비교했으며, 위 ZIP 해시와 동일했다. `VerifyGen7Integration.py --built-root dist`도 재통과했다.
-- 재검증 명령: `powershell -ExecutionPolicy Bypass -File .\tests\gen7-package.ps1`. 이 스크립트는 ZIP의 모든 파일 4,317개와 `dist`의 파일 목록·내용 해시를 대조하고, 중복/누락·위험한 경로·7세대 GIF 782개·설치기 내장 ZIP 동일성을 검사했다. 결과 `PASS`. 별도로 `tests/gen7-headless.ps1`도 재통과했다. 둘 다 앱/설치기의 진입점을 실행하지 않는다.
+- 재검증 명령: `powershell -ExecutionPolicy Bypass -File .\tests\gen7-package.ps1`. 이 스크립트는 ZIP의 모든 파일 4,317개를 `dist` 및 저장소의 현재 `assets/`·README·라이선스·공개 클라우드 설정과 목록·내용 해시로 대조한다. 오래된 빌드 자산이 남거나 빠진 파일, 중복·위험한 ZIP 경로, 7세대 GIF 782개, 설치기 내장 ZIP 동일성도 검사했다. 결과 `PASS`(원본 자산 4,313개와 빌드 자산 4,313개가 정확히 일치). 별도로 `tests/gen7-headless.ps1`도 재통과했다. 둘 다 앱/설치기의 진입점을 실행하지 않는다.
 - `powershell -ExecutionPolicy Bypass -File .\tests\installer-paths.ps1`도 통과했다. 사용자 지정 경로, 기존 앱 폴더 갱신, 패키지 범위 제거, ZIP 경로 탈출 거부, 격리 폴더 안에서 바로가기 생성·갱신 8회와 오류 진단을 확인했다. 실제 설치나 사용자 바로가기는 변경하지 않았다.
 - 7세대 진화 경로 117개에서 실제 간선 63개를 추출해 `gen7-scope.csv`의 모든 진화 전·후 연결과 정확히 대조한다. 각 폼의 알 출발/진화 단계도 선택 정책과 비교한다. `tests/VerifyGen7EvolutionPaths.py`는 링크 두 개를 맞바꿔 간선 개수가 유지되는 오류와 알 출발 단계 오류를 각각 주입해 검출을 확인했다. `tests/gen7-headless.ps1`에 포함되어 재통과했다.
 - 설치 후 경로·바로가기·실제 화면·사용자 저장·계정 연동 검사는 여전히 수행하지 않았다. 이 패키지의 존재는 외형 전수검수 또는 공개 재배포 승인 근거가 아니다.
