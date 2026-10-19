@@ -168,11 +168,21 @@ namespace PokechiDesktop
                     restored.ShinyKeys.Contains("snivy"), "Gen5 save roundtrip");
                 using (var dex = new PokedexWindow(catalog, restored, null))
                 {
-                    Check(dex.Controls.OfType<PokedexRegionButton>().Count() == 7, "Generation region filters missing");
+                    var regions = dex.Controls.OfType<PokedexRegionButton>().OrderBy(button => button.GenerationIndex).ToArray();
+                    Check(regions.Select(button => button.GenerationIndex).SequenceEqual(Enumerable.Range(0, 8)),
+                          "Expected All and each Gen1-Gen7 region filter exactly once");
                     Check(dex.Controls.OfType<PokedexRegionButton>().Max(button => button.Bottom) <
                           dex.Controls.OfType<CheckBox>().Single().Top, "Gen5 sidebar controls overlap");
                     var grid = dex.Controls.OfType<PokedexGrid>().Single();
                     Check(grid.Controls.Count == 1006, "Dex cards missing");
+                    foreach (var region in regions)
+                    {
+                        typeof(PokedexWindow).GetMethod("SelectGeneration", BindingFlags.NonPublic | BindingFlags.Instance)
+                            .Invoke(dex, new object[] { region.GenerationIndex });
+                        Check(region.Selected && regions.Count(button => button.Selected) == 1 &&
+                              grid.FilteredCount == catalog.ForGeneration(region.GenerationIndex).Count(),
+                              "Region selection/card count mismatch: " + region.GenerationIndex);
+                    }
                     typeof(PokedexWindow).GetMethod("SelectGeneration", BindingFlags.NonPublic | BindingFlags.Instance)
                         .Invoke(dex, new object[] { 5 });
                     Check(dex.Controls.OfType<PokedexRegionButton>().Single(button => button.GenerationIndex == 5).Selected &&
