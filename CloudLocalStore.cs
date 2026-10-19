@@ -1,7 +1,10 @@
 using System;
+using System.Collections;
 using System.IO;
+using System.Linq;
 using System.Security.Cryptography;
 using System.Text;
+using System.Threading;
 using System.Web.Script.Serialization;
 
 namespace PokechiDesktop
@@ -11,7 +14,9 @@ namespace PokechiDesktop
     internal sealed class CloudLocalStore
     {
         private readonly string root;
+        private readonly string scope;
         private readonly byte[] entropy;
+        private const string RewardId = "2026-10-shiny-3";
         internal CloudLocalStore(string dataDirectory, string serverUrl)
         {
             Uri uri;
@@ -19,7 +24,7 @@ namespace PokechiDesktop
                 !string.IsNullOrEmpty(uri.UserInfo) || !string.IsNullOrEmpty(uri.Query) || !string.IsNullOrEmpty(uri.Fragment))
                 throw new ArgumentException("Invalid server URL");
             using (var sha = SHA256.Create()) entropy = sha.ComputeHash(Encoding.UTF8.GetBytes(uri.AbsoluteUri.TrimEnd('/')));
-            string scope = BitConverter.ToString(entropy).Replace("-", "").ToLowerInvariant();
+            scope = BitConverter.ToString(entropy).Replace("-", "").ToLowerInvariant();
             root = Path.Combine(dataDirectory, "cloud", scope);
         }
 
@@ -47,6 +52,102 @@ namespace PokechiDesktop
         {
             string path = ProgressPath(userId, mode);
             return ReadWithBackup(path, value => CloudSyncProtocol.Parse(value, catalog, mode));
+        }
+
+        private string RewardPath(string userId)
+        {
+            return Path.Combine(root, User(userId), "reward-" + RewardId + ".bin");
+        }
+
+        private T WithRewardLock<T>(Func<T> action)
+        {
+            using (var mutex = new Mutex(false, @"Local\PokechiReward-" + scope))
+            {
+                bool acquired = false;
+                try
+                {
+                    try { acquired = mutex.WaitOne(TimeSpan.FromSeconds(10)); }
+                    catch (AbandonedMutexException) { acquired = true; }
+                    if (!acquired) throw new IOException("선물 저장소가 사용 중입니다. 잠시 후 다시 시도해 주세요.");
+                    return action();
+                }
+                finally { if (acquired) mutex.ReleaseMutex(); }
+            }
+        }
+
+        private static void ValidateReward(UpdateRewardReceipt receipt, PokemonCatalog catalog)
+        {
+            if (receipt == null || receipt.Keys == null || receipt.Keys.Length != 3 ||
+                receipt.Keys.Any(key => key == null || catalog.Get(key) == null || catalog.Get(key).Key != key) ||
+                receipt.Keys.Select(key => catalog.Get(key).Number).Distinct().Count() != 3)
+                throw new ArgumentException("선물 포켓몬 3종의 기록이 올바르지 않습니다.");
+        }
+
+        internal UpdateRewardReceipt LoadReward(string userId, PokemonCatalog catalog)
+        {
+            return ReadWithBackup(RewardPath(userId), value => {
+                var data = new JavaScriptSerializer().Deserialize<System.Collections.Generic.Dictionary<string, object>>(value);
+                object id, keysValue, revealed;
+                if (data == null || !data.TryGetValue("id", out id) || id as string != RewardId ||
+                    !data.TryGetValue("keys", out keysValue) || !(keysValue is IList) ||
+                    !data.TryGetValue("revealed", out revealed) || !(revealed is bool))
+                    throw new ArgumentException("선물 수령 기록 형식이 올바르지 않습니다.");
+                var receipt = new UpdateRewardReceipt {
+                    Keys = ((IList)keysValue).Cast<object>().Select(item => item as string).ToArray(),
+                    Revealed = (bool)revealed
+                };
+                ValidateReward(receipt, catalog);
+                return receipt;
+            });
+        }
+
+        private void SaveReward(string userId, UpdateRewardReceipt receipt)
+        {
+            Write(RewardPath(userId), new JavaScriptSerializer().Serialize(
+                new { id = RewardId, keys = receipt.Keys, revealed = receipt.Revealed }));
+        }
+
+        internal UpdateRewardReceipt ClaimReward(string userId, string[] proposedKeys,
+            UpdateRewardReceipt legacy, PokemonCatalog catalog)
+        {
+            return WithRewardLock(() => {
+                var existing = LoadReward(userId, catalog);
+                if (existing != null) return existing;
+                var receipt = new UpdateRewardReceipt { Keys = proposedKeys, Revealed = false };
+                ValidateReward(receipt, catalog);
+                if (legacy != null)
+                {
+                    ValidateReward(legacy, catalog);
+                    string ownerPath = Path.Combine(root, "reward-" + RewardId + "-legacy-owner.bin");
+                    string owner = ReadWithBackup(ownerPath, value => {
+                        Guid parsed;
+                        if (!Guid.TryParse(value, out parsed)) throw new ArgumentException("이전 선물 연결 기록이 올바르지 않습니다.");
+                        return parsed.ToString("D");
+                    });
+                    if (owner == null)
+                    {
+                        owner = User(userId);
+                        Write(ownerPath, owner);
+                    }
+                    if (owner == User(userId)) receipt = legacy;
+                }
+                SaveReward(userId, receipt);
+                return LoadReward(userId, catalog);
+            });
+        }
+
+        internal UpdateRewardReceipt FinishReward(string userId, PokemonCatalog catalog)
+        {
+            return WithRewardLock(() => {
+                var receipt = LoadReward(userId, catalog);
+                if (receipt == null) throw new InvalidOperationException("수령하지 않은 선물입니다.");
+                if (!receipt.Revealed)
+                {
+                    receipt.Revealed = true;
+                    SaveReward(userId, receipt);
+                }
+                return receipt;
+            });
         }
 
         internal void SaveSession(CloudSession session)

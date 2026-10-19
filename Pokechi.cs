@@ -223,7 +223,7 @@ namespace PokechiDesktop
 
     internal static class UpdateNoticePreferences
     {
-        private const string MarkerName = "update-notice-2026-10.dismissed";
+        private const string MarkerName = "update-notice-2026-10-local-reward.dismissed";
 
         internal static string MarkerPath(string statePath)
         {
@@ -236,21 +236,21 @@ namespace PokechiDesktop
         {
             string marker = MarkerPath(statePath);
             Directory.CreateDirectory(Path.GetDirectoryName(marker));
-            File.WriteAllText(marker, "2026-10");
+            File.WriteAllText(marker, "2026-10-local-reward");
         }
     }
 
     internal sealed class UpdateNoticeWindow : Form
     {
         internal const string SummaryText =
-            "• 5세대 추가: 156종, 176가지 모습과 일반·이로치 대기/걷기 도트 704개\n\n" +
-            "• 전설·환상 연출: 1~5세대 종별 액자와 등장 파티클, 아르세우스 18타입 수집 보상 액자\n\n" +
-            "• 자동 리롤: 최종 진화하거나 더 진화하지 않는 포켓몬을 잠시 보여준 뒤 새 알로 전환\n\n" +
-            "• 계정 동기화: Google로 로그인해 발견·이로치·성장 기록을 같은 계정의 PC에서 이어받을 수 있습니다.\n\n" +
-            "• 수집 개선: 일반색과 이로치를 별개로 모을 수 있습니다. 이로치를 먼저 얻으면 일반색도 함께 등록됩니다.\n\n" +
-            "• 새 알 확률: 일반색 일반 90% · 일반색 희귀 5% · 이로치 일반 4.5% · 이로치 희귀 0.5% (후보 소진 시 남은 그룹에 재분배)\n\n" +
-            "• 첫 계정 연동 선물: 계정에 처음 연결하면 이로치 포켓몬 3마리. 계정당 한 번만 받을 수 있습니다.\n\n" +
-            "• 사용성 개선: 조작 버튼 정리, 도감 스크롤 및 GIF 표시 성능 개선";
+            "• 도감 확장: 1~7세대 포켓몬과 폼, 한국어 이름, 세대별·발견 포켓몬 필터를 지원합니다.\n\n" +
+            "• 5~7세대 스프라이트 추가: 일반·이로치 대기와 걷기 애니메이션, 좌우 방향 표시를 연결했습니다.\n\n" +
+            "• 전설·환상 연출: 지원되는 포켓몬의 전용 액자와 파티클을 적용했습니다. 아르세우스는 18타입을 모으면 보상 액자가 열립니다.\n\n" +
+            "• 자동 리롤: 최종 진화하거나 더 진화하지 않는 포켓몬을 잠시 보여준 뒤 새 알로 전환합니다.\n\n" +
+            "• 수집·확률 개선: 일반색과 이로치를 별개로 모읍니다. 새 알 확률은 일반색 일반 90% · 일반색 희귀 5% · 이로치 일반 4.5% · 이로치 희귀 0.5%이며, 후보가 없는 그룹의 확률은 남은 그룹에 재분배됩니다.\n\n" +
+            "• 계정 동기화: Google 계정에 발견·이로치·성장 기록을 연결해 다른 PC에서 이어갈 수 있습니다.\n\n" +
+            "• 첫 계정 연동 선물: 로그인한 계정별로 이 PC에서 이로치 3마리를 한 번 받을 수 있습니다. 다른 PC의 수령 기록과는 공유되지 않습니다.\n\n" +
+            "• 표시·조작 개선: 도감 스크롤과 GIF 재생을 다듬고, 세대 전체 외형·움직임 검수에서 발견한 메테노와 마샤도 표시 문제를 수정했습니다.";
 
         private readonly string statePath;
         private readonly CheckBox dismissCheck;
@@ -312,16 +312,16 @@ namespace PokechiDesktop
     internal sealed class UpdateRewardReceipt
     {
         internal string[] Keys = new string[0];
+        internal bool Revealed;
     }
 
     internal static class UpdateRewardManager
     {
         private const string MarkerName = "update-reward-shiny-2026-10.claim";
 
-        // A few local test builds used a device receipt before the account
-        // reward existed. Reuse those exact keys when that device links an
-        // account, but never create a new local receipt.
-        internal static string[] LegacyKeys(string dataDirectory, PokemonCatalog catalog)
+        // Preserve an earlier device gift for the first linked account. The
+        // account store records which account received this migration.
+        internal static UpdateRewardReceipt LegacyReceipt(string dataDirectory, PokemonCatalog catalog)
         {
             string marker = Path.Combine(dataDirectory, MarkerName);
             if (!File.Exists(marker)) return null;
@@ -330,7 +330,7 @@ namespace PokechiDesktop
                 !Path.IsPathRooted(lines[2]) || lines[3] == lines[4] || lines[3] == lines[5] || lines[4] == lines[5] ||
                 lines.Skip(3).Any(key => catalog.Get(key) == null))
                 throw new InvalidDataException("업데이트 보상 수령 기록을 읽을 수 없습니다. 원본은 보존했습니다.");
-            return lines.Skip(3).ToArray();
+            return new UpdateRewardReceipt { Keys = lines.Skip(3).ToArray(), Revealed = lines[1] == "shown=1" };
         }
 
         internal static string[] PickThree(PokemonCatalog catalog, PetState state)
@@ -366,6 +366,19 @@ namespace PokechiDesktop
                 if (catalog.Get(key) == null) throw new InvalidDataException("보상 포켓몬을 도감에서 찾지 못했습니다.");
                 changed |= state.ShinyKeys.Add(key);
                 changed |= state.DiscoveredKeys.Add(key);
+            }
+            return changed;
+        }
+
+        internal static bool ApplyReceipt(PetState state, UpdateRewardReceipt receipt, string statePath, PokemonCatalog catalog)
+        {
+            bool changed = Apply(state, receipt.Keys, catalog);
+            if (changed || !state.UpdateRewardClaimed)
+            {
+                bool previouslyClaimed = state.UpdateRewardClaimed;
+                state.UpdateRewardClaimed = true;
+                try { state.Save(statePath); }
+                catch { state.UpdateRewardClaimed = previouslyClaimed; throw; }
             }
             return changed;
         }

@@ -58,20 +58,21 @@ namespace PokechiDesktop
             Color victiniBody, victiniSignature;
             LegendaryFrameRenderer.TryGetColors(catalog.Get("victini"), out victiniBody, out victiniSignature);
             Check(victiniBody.ToArgb() == Color.FromArgb(0xEC, 0xA7, 0x65).ToArgb(), "Gen5 palette board not applied");
-            Check(UpdateNoticeWindow.SummaryText.Contains("5세대") &&
+            Check(UpdateNoticeWindow.SummaryText.Contains("1~7세대") &&
                   UpdateNoticeWindow.SummaryText.Contains("자동 리롤") &&
                   UpdateNoticeWindow.SummaryText.Contains("전설·환상") &&
-                  UpdateNoticeWindow.SummaryText.Contains("Google로 로그인") &&
+                  UpdateNoticeWindow.SummaryText.Contains("Google 계정") &&
                   UpdateNoticeWindow.SummaryText.Contains("90%") &&
                   UpdateNoticeWindow.SummaryText.Contains("4.5%") &&
                   UpdateNoticeWindow.SummaryText.Contains("계정 연동 선물") &&
-                  UpdateNoticeWindow.SummaryText.Contains("이로치 포켓몬 3마리"),
-                  "Update notice must summarize the new odds and three-shiny reward");
+                  UpdateNoticeWindow.SummaryText.Contains("이로치 3마리") &&
+                  UpdateNoticeWindow.SummaryText.Contains("이 PC에서"),
+                  "Update notice must match the current release and local account reward");
             string noticeFolder = Path.Combine(Path.GetTempPath(), "pokechi-notice-" + Guid.NewGuid().ToString("N"));
             string noticeStatePath = Path.Combine(noticeFolder, "state.txt");
             try
             {
-                Check(UpdateNoticePreferences.ShouldShow(noticeStatePath), "3.0 notice should appear before dismissal");
+                Check(UpdateNoticePreferences.ShouldShow(noticeStatePath), "Current notice should appear before dismissal");
                 using (var notice = new UpdateNoticeWindow(noticeStatePath))
                 {
                     var optOut = notice.Controls.OfType<CheckBox>().Single();

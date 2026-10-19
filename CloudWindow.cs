@@ -65,7 +65,7 @@ namespace PokechiDesktop
             if (pokedex != null && !pokedex.IsDisposed) pokedex.Close();
             pokedex = null;
             state = next; statePath = path; displayedAccount = user;
-            rewardReady = false; rewardChecked = false;
+            rewardReady = true; rewardChecked = false;
             autoRerollAt = null;
             if (state.AutoRerollPending) ScheduleAutoReroll(DateTime.UtcNow);
             UpdateAutoRerollButton(); UpdateSprite();
@@ -119,12 +119,12 @@ namespace PokechiDesktop
                 cloudNextPoll = cloudRetryAfter;
             }
             finally { cloudBusy = false; }
-            if (rewardReady && startupNoticeHandled) await TryAccountReward();
+            if (rewardReady && startupNoticeHandled) TryAccountReward();
         }
 
         partial void ContinueAccountReward() { if (rewardReady) TryAccountReward(); }
 
-        private async Task TryAccountReward()
+        private void TryAccountReward()
         {
             if (rewardBusy || rewardChecked || !rewardReady || !startupNoticeHandled ||
                 displayedAccount == null || catalog.Gen5Only || cloudLifetime.IsCancellationRequested) return;
@@ -132,13 +132,17 @@ namespace PokechiDesktop
             string user = displayedAccount;
             try
             {
-                string[] proposed = UpdateRewardManager.LegacyKeys(rewardDirectory, catalog) ??
-                    UpdateRewardManager.PickThree(catalog, state);
-                var claim = await cloudAccount.ClaimReward(user, proposed, cloudLifetime.Token);
-                if (IsDisposed || displayedAccount != user) return;
-                if (UpdateRewardManager.Apply(state, claim.Keys, catalog))
+                var claim = cloudStore.LoadReward(user, catalog);
+                if (claim == null)
                 {
-                    state.Save(statePath);
+                    if (state.UpdateRewardClaimed) { rewardChecked = true; return; }
+                    var legacy = UpdateRewardManager.LegacyReceipt(rewardDirectory, catalog);
+                    claim = cloudStore.ClaimReward(user, UpdateRewardManager.PickThree(catalog, state), legacy, catalog);
+                }
+                if (IsDisposed || displayedAccount != user) return;
+                bool changed = UpdateRewardManager.ApplyReceipt(state, claim, statePath, catalog);
+                if (changed)
+                {
                     SaveCloudProgress();
                     if (pokedex != null && !pokedex.IsDisposed) pokedex.RefreshDiscoveries();
                 }
@@ -149,7 +153,7 @@ namespace PokechiDesktop
                     {
                         reward.ShowDialog(this);
                         if (reward.AllRevealed && !IsDisposed && displayedAccount == user)
-                            await cloudAccount.FinishReward(user, cloudLifetime.Token);
+                            cloudStore.FinishReward(user, catalog);
                     }
                 }
                 cloudRequested = true;
@@ -231,6 +235,7 @@ namespace PokechiDesktop
             }
             catch (Exception ex) { if (!IsDisposed) MessageBox.Show(this, ex is CloudRequestException ? ex.Message : "계정 연결 또는 저장에 실패했습니다. 이메일 인증·로그인 정보·네트워크를 확인해 주세요. 기존 저장은 보관됩니다.", "Pokechi 동기화"); }
             finally { cloudDialogOpen = false; }
+            if (rewardReady && startupNoticeHandled) TryAccountReward();
             await SyncCloud();
         }
 
