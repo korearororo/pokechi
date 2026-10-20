@@ -1,4 +1,4 @@
-"""Source availability for all 147 appearances/882 cases; never art approval.
+"""Source availability for all 139 appearances/834 cases; never art approval.
 
 --fetch collects exact listed animations from the pinned artist repository.
 Unlisted forms/genders stay missing; legacy approximate recolors stay separate.
@@ -207,7 +207,7 @@ def main():
     tracker = json.loads((META/'sprite-tracker.json').read_text(encoding='utf-8'))
     plan = make_plan(scope, tracker); files = download(plan, source['commit']) if args.fetch else []
     matrix = audit(plan, source['commit']); gaps = [row for row in matrix if row['availability']!='available-source']
-    assert len(matrix)==882 and len({(r['app_key'],r['color'],r['motion'],r['direction']) for r in matrix})==882
+    assert len(matrix)==834 and len({(r['app_key'],r['color'],r['motion'],r['direction']) for r in matrix})==834
     write_csv(ROOT/'gen9-asset-audit.csv', matrix)
     write_csv(ROOT/'gen9-asset-gaps.csv', gaps)
     payload = dict(source=source, scopeSha256=sha(ROOT/'gen9-scope.csv'), entries=plan)

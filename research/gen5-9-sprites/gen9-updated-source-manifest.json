@@ -4,7 +4,7 @@
     "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/209eb143d6f354f40c32f592440d5ba92b2cc36d/tracker.json",
     "sha256": "4064b726c851352c070e373668dce0415807592d82e3e669d96f1853071872cb"
   },
-  "originalAuditSha256": "dbdc47af1be90107a848687e77ff7c3dbd85d9888ea2984c871ed20e695bf460",
+  "originalAuditSha256": "f65bc86c2ced4b4323253ab76edb89705be0757f987f551d4717c321ffdf5963",
   "entries": [
     {
       "appKey": "oinkologne_male",
@@ -1317,174 +1317,6 @@
       ]
     },
     {
-      "appKey": "koraidon_limited_build",
-      "number": 1007,
-      "color": "normal",
-      "region": "paldea",
-      "sourceIdentifier": "koraidon-limited-build",
-      "sourcePath": "1007/0001",
-      "sourceFolder": "forms-updated/gen9/koraidon_limited_build/normal",
-      "formListed": true,
-      "sourceListed": {
-        "Idle": false,
-        "Walk": false
-      },
-      "credits": {
-        "primary": "",
-        "secondary": [],
-        "total": 0
-      },
-      "reason": "",
-      "requestedAnimations": [
-        "Idle",
-        "Walk"
-      ]
-    },
-    {
-      "appKey": "koraidon_limited_build",
-      "number": 1007,
-      "color": "shiny",
-      "region": "paldea",
-      "sourceIdentifier": "koraidon-limited-build",
-      "sourcePath": "1007/0001/0001",
-      "sourceFolder": "forms-updated/gen9/koraidon_limited_build/shiny",
-      "formListed": true,
-      "sourceListed": {
-        "Idle": false,
-        "Walk": false
-      },
-      "credits": {
-        "primary": "",
-        "secondary": [],
-        "total": 0
-      },
-      "reason": "",
-      "requestedAnimations": [
-        "Idle",
-        "Walk"
-      ]
-    },
-    {
-      "appKey": "koraidon_sprinting_build",
-      "number": 1007,
-      "color": "normal",
-      "region": "paldea",
-      "sourceIdentifier": "koraidon-sprinting-build",
-      "sourcePath": "",
-      "sourceFolder": "forms-updated/gen9/koraidon_sprinting_build/normal",
-      "formListed": false,
-      "sourceListed": {
-        "Idle": false,
-        "Walk": false
-      },
-      "credits": {},
-      "reason": "Exact form subgroup is not cataloged in pinned tracker",
-      "requestedAnimations": [
-        "Idle",
-        "Walk"
-      ]
-    },
-    {
-      "appKey": "koraidon_sprinting_build",
-      "number": 1007,
-      "color": "shiny",
-      "region": "paldea",
-      "sourceIdentifier": "koraidon-sprinting-build",
-      "sourcePath": "",
-      "sourceFolder": "forms-updated/gen9/koraidon_sprinting_build/shiny",
-      "formListed": false,
-      "sourceListed": {
-        "Idle": false,
-        "Walk": false
-      },
-      "credits": {},
-      "reason": "Exact form subgroup is not cataloged in pinned tracker",
-      "requestedAnimations": [
-        "Idle",
-        "Walk"
-      ]
-    },
-    {
-      "appKey": "koraidon_swimming_build",
-      "number": 1007,
-      "color": "normal",
-      "region": "paldea",
-      "sourceIdentifier": "koraidon-swimming-build",
-      "sourcePath": "",
-      "sourceFolder": "forms-updated/gen9/koraidon_swimming_build/normal",
-      "formListed": false,
-      "sourceListed": {
-        "Idle": false,
-        "Walk": false
-      },
-      "credits": {},
-      "reason": "Exact form subgroup is not cataloged in pinned tracker",
-      "requestedAnimations": [
-        "Idle",
-        "Walk"
-      ]
-    },
-    {
-      "appKey": "koraidon_swimming_build",
-      "number": 1007,
-      "color": "shiny",
-      "region": "paldea",
-      "sourceIdentifier": "koraidon-swimming-build",
-      "sourcePath": "",
-      "sourceFolder": "forms-updated/gen9/koraidon_swimming_build/shiny",
-      "formListed": false,
-      "sourceListed": {
-        "Idle": false,
-        "Walk": false
-      },
-      "credits": {},
-      "reason": "Exact form subgroup is not cataloged in pinned tracker",
-      "requestedAnimations": [
-        "Idle",
-        "Walk"
-      ]
-    },
-    {
-      "appKey": "koraidon_gliding_build",
-      "number": 1007,
-      "color": "normal",
-      "region": "paldea",
-      "sourceIdentifier": "koraidon-gliding-build",
-      "sourcePath": "",
-      "sourceFolder": "forms-updated/gen9/koraidon_gliding_build/normal",
-      "formListed": false,
-      "sourceListed": {
-        "Idle": false,
-        "Walk": false
-      },
-      "credits": {},
-      "reason": "Exact form subgroup is not cataloged in pinned tracker",
-      "requestedAnimations": [
-        "Idle",
-        "Walk"
-      ]
-    },
-    {
-      "appKey": "koraidon_gliding_build",
-      "number": 1007,
-      "color": "shiny",
-      "region": "paldea",
-      "sourceIdentifier": "koraidon-gliding-build",
-      "sourcePath": "",
-      "sourceFolder": "forms-updated/gen9/koraidon_gliding_build/shiny",
-      "formListed": false,
-      "sourceListed": {
-        "Idle": false,
-        "Walk": false
-      },
-      "credits": {},
-      "reason": "Exact form subgroup is not cataloged in pinned tracker",
-      "requestedAnimations": [
-        "Idle",
-        "Walk"
-      ]
-    },
-    {
       "appKey": "miraidon_ultimate_mode",
       "number": 1008,
       "color": "normal",
@@ -1527,126 +1359,6 @@
         "total": 0
       },
       "reason": "",
-      "requestedAnimations": [
-        "Idle",
-        "Walk"
-      ]
-    },
-    {
-      "appKey": "miraidon_drive_mode",
-      "number": 1008,
-      "color": "normal",
-      "region": "paldea",
-      "sourceIdentifier": "miraidon-drive-mode",
-      "sourcePath": "",
-      "sourceFolder": "forms-updated/gen9/miraidon_drive_mode/normal",
-      "formListed": false,
-      "sourceListed": {
-        "Idle": false,
-        "Walk": false
-      },
-      "credits": {},
-      "reason": "Exact form subgroup is not cataloged in pinned tracker",
-      "requestedAnimations": [
-        "Idle",
-        "Walk"
-      ]
-    },
-    {
-      "appKey": "miraidon_drive_mode",
-      "number": 1008,
-      "color": "shiny",
-      "region": "paldea",
-      "sourceIdentifier": "miraidon-drive-mode",
-      "sourcePath": "",
-      "sourceFolder": "forms-updated/gen9/miraidon_drive_mode/shiny",
-      "formListed": false,
-      "sourceListed": {
-        "Idle": false,
-        "Walk": false
-      },
-      "credits": {},
-      "reason": "Exact form subgroup is not cataloged in pinned tracker",
-      "requestedAnimations": [
-        "Idle",
-        "Walk"
-      ]
-    },
-    {
-      "appKey": "miraidon_aquatic_mode",
-      "number": 1008,
-      "color": "normal",
-      "region": "paldea",
-      "sourceIdentifier": "miraidon-aquatic-mode",
-      "sourcePath": "",
-      "sourceFolder": "forms-updated/gen9/miraidon_aquatic_mode/normal",
-      "formListed": false,
-      "sourceListed": {
-        "Idle": false,
-        "Walk": false
-      },
-      "credits": {},
-      "reason": "Exact form subgroup is not cataloged in pinned tracker",
-      "requestedAnimations": [
-        "Idle",
-        "Walk"
-      ]
-    },
-    {
-      "appKey": "miraidon_aquatic_mode",
-      "number": 1008,
-      "color": "shiny",
-      "region": "paldea",
-      "sourceIdentifier": "miraidon-aquatic-mode",
-      "sourcePath": "",
-      "sourceFolder": "forms-updated/gen9/miraidon_aquatic_mode/shiny",
-      "formListed": false,
-      "sourceListed": {
-        "Idle": false,
-        "Walk": false
-      },
-      "credits": {},
-      "reason": "Exact form subgroup is not cataloged in pinned tracker",
-      "requestedAnimations": [
-        "Idle",
-        "Walk"
-      ]
-    },
-    {
-      "appKey": "miraidon_glide_mode",
-      "number": 1008,
-      "color": "normal",
-      "region": "paldea",
-      "sourceIdentifier": "miraidon-glide-mode",
-      "sourcePath": "",
-      "sourceFolder": "forms-updated/gen9/miraidon_glide_mode/normal",
-      "formListed": false,
-      "sourceListed": {
-        "Idle": false,
-        "Walk": false
-      },
-      "credits": {},
-      "reason": "Exact form subgroup is not cataloged in pinned tracker",
-      "requestedAnimations": [
-        "Idle",
-        "Walk"
-      ]
-    },
-    {
-      "appKey": "miraidon_glide_mode",
-      "number": 1008,
-      "color": "shiny",
-      "region": "paldea",
-      "sourceIdentifier": "miraidon-glide-mode",
-      "sourcePath": "",
-      "sourceFolder": "forms-updated/gen9/miraidon_glide_mode/shiny",
-      "formListed": false,
-      "sourceListed": {
-        "Idle": false,
-        "Walk": false
-      },
-      "credits": {},
-      "reason": "Exact form subgroup is not cataloged in pinned tracker",
       "requestedAnimations": [
         "Idle",
         "Walk"
@@ -2093,15 +1805,15 @@
     }
   ],
   "summary": {
-    "cases": 245,
-    "variants": 87,
+    "cases": 203,
+    "variants": 73,
     "statuses": {
-      "source-unlisted": 189,
+      "source-unlisted": 183,
       "structurally-valid": 8,
-      "form-source-unlisted": 48
+      "form-source-unlisted": 12
     },
     "availability": {
-      "missing-source": 237,
+      "missing-source": 195,
       "needs-review": 8
     },
     "newlyAvailableStructure": 0,

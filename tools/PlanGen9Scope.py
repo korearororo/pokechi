@@ -31,6 +31,7 @@ REFERENCES = {
  'bloodmoon':'https://www.pokemon.co.jp/ex/sv_dlc/ja/pokemon/231207_02/',
  'gimmighoul-roaming-evolution':'https://www.pokemonkorea.co.kr/sv/menu189?mode=view&number=2817',
 }
+BASE_ONLY_SPECIES = {1007:'koraidon-apex-build',1008:'miraidon-ultimate-mode'}
 
 def existing():
  from PlanGen8Scope import existing_keys
@@ -52,7 +53,8 @@ def build():
  keys,canonical=existing(); planned=[]
  for r in candidates:
   n=int(r['number']); identifier=r['identifier']; f=forms[int(r['form_id'])]; s=species[n]
-  decision='exclude' if r['status']=='excluded-temporary' else 'include'
+  base_only_exclusion=n in BASE_ONLY_SPECIES and identifier!=BASE_ONLY_SPECIES[n]
+  decision='exclude' if r['status']=='excluded-temporary' or base_only_exclusion else 'include'
   label=labels.get(int(r['form_id']), '') or LABELS.get(identifier,'')
   source='pinned-pokeapi-ko' if labels.get(int(r['form_id'])) else 'app-description-of-source-form' if label else 'none'
   t=types[int(f['pokemon_id'])]
@@ -62,7 +64,7 @@ def build():
    korean_species_name=names[n],korean_form_name=label,form_label_source=source,type1=t[0],type2=t[1] if len(t)>1 else '',
    rarity='mythical' if s['is_mythical']=='1' else 'legendary' if n in (1007,1008,1024) else 'sub-legendary' if s['is_legendary']=='1' else 'normal',
    evolution_from='',evolution_to='',selection_rule='',color_rule='normal-and-shiny-independent' if decision=='include' else '',
-   reason='Temporary battle transformation' if decision=='exclude' else 'Persistent visible appearance; field ride modes included'))
+   reason='User decision 2026-10-20: Koraidon/Miraidon base form only' if base_only_exclusion else 'Temporary battle transformation' if decision=='exclude' else 'Persistent visible appearance'))
  included=[r for r in planned if r['decision']=='include']; by_key={r['app_key']:r for r in included}
  assert len(by_key)==len(included) and not keys.intersection(by_key)
  default={r['number']:r['app_key'] for r in reversed(included)}
@@ -102,7 +104,7 @@ def main():
  report=dict(pokeapiCommit=commit,candidateRows=len(planned),includedForms=len(included),includedNationalSpecies=len({r['number'] for r in included}),
   newSpecies=120,excludedForms=len(planned)-len(included),sixCombinationRows=len(included)*6,evolutionEdges=len(edges),
   formLabels=dict(Counter(r['form_label_source'] for r in included)),officialReferences=REFERENCES,scopeSha256=digest(target),
-  policy='Persistent appearance/gender/regional and field ride forms included; temporary battle changes excluded.',
+  policy='Persistent appearance/gender/regional included; Koraidon/Miraidon base only by user decision; temporary battle changes excluded.',
   limitations=['Art readiness and visual acceptance are separate stages.', 'Korean descriptive labels are distinguished from pinned localized form labels.',
   'Bloodmoon Ursaluna is an independent special individual, not an Ursaring evolution.', 'Both Gimmighoul forms evolve to Gholdengo; tea authenticity lineages stay separate.'])
  (RESEARCH/'gen9-scope-summary.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')

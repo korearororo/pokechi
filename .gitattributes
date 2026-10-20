@@ -55,3 +55,6 @@ research/gen5-9-sprites/gen9-*.csv -text
 research/gen5-9-sprites/gen9-*.json -text
 research/gen5-9-sprites/pmd/gen9/** -text -whitespace
 research/gen5-9-sprites/forms/gen9/** -text -whitespace
+research/gen5-9-sprites/forms-updated/gen9/** -text -whitespace
+research/gen5-9-sprites/gen9-updated-tracker.json -text -whitespace
+research/gen5-9-sprites/supplement-gen9-20261020/** -text -whitespace

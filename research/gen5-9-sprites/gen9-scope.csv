@@ -4,13 +4,13 @@ exclude,26,1,9,paldea,1,scarlet-violet,raichu-mega-y,10530,10305,,라이츄,,non
 exclude,36,1,9,paldea,1,scarlet-violet,clefable-mega,10503,10278,,픽시,,none,fairy,flying,normal,,,,,Temporary battle transformation
 exclude,71,1,9,paldea,1,scarlet-violet,victreebel-mega,10504,10279,,우츠보트,,none,grass,poison,normal,,,,,Temporary battle transformation
 exclude,121,1,9,paldea,1,scarlet-violet,starmie-mega,10505,10280,,아쿠스타,,none,water,psychic,normal,,,,,Temporary battle transformation
-include,128,1,9,paldea,1,scarlet-violet,tauros-paldea-combat-breed,10419,10250,tauros_paldea_combat_breed,켄타로스,팔데아의 모습 · 컴뱃종,app-description-of-source-form,fighting,,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,128,1,9,paldea,1,scarlet-violet,tauros-paldea-blaze-breed,10420,10251,tauros_paldea_blaze_breed,켄타로스,팔데아의 모습 · 블레이즈종,app-description-of-source-form,fighting,fire,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,128,1,9,paldea,1,scarlet-violet,tauros-paldea-aqua-breed,10421,10252,tauros_paldea_aqua_breed,켄타로스,팔데아의 모습 · 워터종,app-description-of-source-form,fighting,water,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
+include,128,1,9,paldea,1,scarlet-violet,tauros-paldea-combat-breed,10419,10250,tauros_paldea_combat_breed,켄타로스,팔데아의 모습 · 컴뱃종,app-description-of-source-form,fighting,,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,128,1,9,paldea,1,scarlet-violet,tauros-paldea-blaze-breed,10420,10251,tauros_paldea_blaze_breed,켄타로스,팔데아의 모습 · 블레이즈종,app-description-of-source-form,fighting,fire,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,128,1,9,paldea,1,scarlet-violet,tauros-paldea-aqua-breed,10421,10252,tauros_paldea_aqua_breed,켄타로스,팔데아의 모습 · 워터종,app-description-of-source-form,fighting,water,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance
 exclude,149,1,9,paldea,1,scarlet-violet,dragonite-mega,10506,10281,,망나뇽,,none,dragon,flying,normal,,,,,Temporary battle transformation
 exclude,154,2,9,paldea,1,scarlet-violet,meganium-mega,10507,10282,,메가니움,,none,grass,fairy,normal,,,,,Temporary battle transformation
 exclude,160,2,9,paldea,1,scarlet-violet,feraligatr-mega,10508,10283,,장크로다일,,none,water,dragon,normal,,,,,Temporary battle transformation
-include,194,2,9,paldea,1,scarlet-violet,wooper-paldea,10422,10253,wooper_paldea,우파,팔데아의 모습,app-description-of-source-form,poison,ground,normal,,clodsire,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
+include,194,2,9,paldea,1,scarlet-violet,wooper-paldea,10422,10253,wooper_paldea,우파,팔데아의 모습,app-description-of-source-form,poison,ground,normal,,clodsire,egg,normal-and-shiny-independent,Persistent visible appearance
 exclude,227,2,9,paldea,1,scarlet-violet,skarmory-mega,10509,10284,,무장조,,none,steel,flying,normal,,,,,Temporary battle transformation
 exclude,358,3,9,paldea,1,scarlet-violet,chimecho-mega,10531,10306,,치렁,,none,psychic,steel,normal,,,,,Temporary battle transformation
 exclude,359,3,9,paldea,1,scarlet-violet,absol-mega-z,10532,10307,,앱솔,,none,dark,ghost,normal,,,,,Temporary battle transformation
@@ -46,155 +46,155 @@ exclude,801,7,9,paldea,1,scarlet-violet,magearna-mega,10542,10317,,마기아나,
 exclude,801,7,9,paldea,1,scarlet-violet,magearna-original-mega,10543,10318,,마기아나,,none,steel,fairy,mythical,,,,,Temporary battle transformation
 exclude,807,7,9,paldea,1,scarlet-violet,zeraora-mega,10544,10319,,제라오라,,none,electric,,mythical,,,,,Temporary battle transformation
 exclude,870,8,9,paldea,1,scarlet-violet,falinks-mega,10528,10303,,대여르,,none,fighting,,normal,,,,,Temporary battle transformation
-include,901,8,9,paldea,1,scarlet-violet,ursaluna-bloodmoon,10441,10272,ursaluna_bloodmoon,다투곰,붉은 달,pinned-pokeapi-ko,ground,normal,normal,,,independent-form,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,906,9,9,paldea,1,scarlet-violet,sprigatito,906,906,sprigatito,나오하,,none,grass,,normal,,floragato,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,907,9,9,paldea,1,scarlet-violet,floragato,907,907,floragato,나로테,,none,grass,,normal,sprigatito,meowscarada,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,908,9,9,paldea,1,scarlet-violet,meowscarada,908,908,meowscarada,마스카나,,none,grass,dark,normal,floragato,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,909,9,9,paldea,1,scarlet-violet,fuecoco,909,909,fuecoco,뜨아거,,none,fire,,normal,,crocalor,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,910,9,9,paldea,1,scarlet-violet,crocalor,910,910,crocalor,악뜨거,,none,fire,,normal,fuecoco,skeledirge,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,911,9,9,paldea,1,scarlet-violet,skeledirge,911,911,skeledirge,라우드본,,none,fire,ghost,normal,crocalor,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,912,9,9,paldea,1,scarlet-violet,quaxly,912,912,quaxly,꾸왁스,,none,water,,normal,,quaxwell,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,913,9,9,paldea,1,scarlet-violet,quaxwell,913,913,quaxwell,아꾸왁,,none,water,,normal,quaxly,quaquaval,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,914,9,9,paldea,1,scarlet-violet,quaquaval,914,914,quaquaval,웨이니발,,none,water,fighting,normal,quaxwell,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,915,9,9,paldea,1,scarlet-violet,lechonk,915,915,lechonk,맛보돈,,none,normal,,normal,,oinkologne_female|oinkologne_male,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,916,9,9,paldea,1,scarlet-violet,oinkologne-male,916,916,oinkologne_male,퍼퓨돈,수컷의 모습,app-description-of-source-form,normal,,normal,lechonk,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,916,9,9,paldea,1,scarlet-violet,oinkologne-female,10423,10254,oinkologne_female,퍼퓨돈,암컷의 모습,app-description-of-source-form,normal,,normal,lechonk,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,917,9,9,paldea,1,scarlet-violet,tarountula,917,917,tarountula,타랜툴라,,none,bug,,normal,,spidops,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,918,9,9,paldea,1,scarlet-violet,spidops,918,918,spidops,트래피더,,none,bug,,normal,tarountula,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,919,9,9,paldea,1,scarlet-violet,nymble,919,919,nymble,콩알뚜기,,none,bug,,normal,,lokix,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,920,9,9,paldea,1,scarlet-violet,lokix,920,920,lokix,엑스레그,,none,bug,dark,normal,nymble,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,921,9,9,paldea,1,scarlet-violet,pawmi,921,921,pawmi,빠모,,none,electric,,normal,,pawmo,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,922,9,9,paldea,1,scarlet-violet,pawmo,922,922,pawmo,빠모트,,none,electric,fighting,normal,pawmi,pawmot,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,923,9,9,paldea,1,scarlet-violet,pawmot,923,923,pawmot,빠르모트,,none,electric,fighting,normal,pawmo,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,924,9,9,paldea,1,scarlet-violet,tandemaus,924,924,tandemaus,두리쥐,,none,normal,,normal,,maushold_family_of_four|maushold_family_of_three,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,925,9,9,paldea,1,scarlet-violet,maushold-family-of-four,925,925,maushold_family_of_four,파밀리쥐,네 식구,app-description-of-source-form,normal,,normal,tandemaus,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,925,9,9,paldea,1,scarlet-violet,maushold-family-of-three,10426,10257,maushold_family_of_three,파밀리쥐,세 식구,app-description-of-source-form,normal,,normal,tandemaus,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,926,9,9,paldea,1,scarlet-violet,fidough,926,926,fidough,쫀도기,,none,fairy,,normal,,dachsbun,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,927,9,9,paldea,1,scarlet-violet,dachsbun,927,927,dachsbun,바우첼,,none,fairy,,normal,fidough,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,928,9,9,paldea,1,scarlet-violet,smoliv,928,928,smoliv,미니브,,none,grass,normal,normal,,dolliv,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,929,9,9,paldea,1,scarlet-violet,dolliv,929,929,dolliv,올리뇨,,none,grass,normal,normal,smoliv,arboliva,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,930,9,9,paldea,1,scarlet-violet,arboliva,930,930,arboliva,올리르바,,none,grass,normal,normal,dolliv,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,931,9,9,paldea,1,scarlet-violet,squawkabilly-green-plumage,931,931,squawkabilly_green_plumage,시비꼬,그린 페더,app-description-of-source-form,normal,flying,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,931,9,9,paldea,1,scarlet-violet,squawkabilly-blue-plumage,10429,10260,squawkabilly_blue_plumage,시비꼬,블루 페더,app-description-of-source-form,normal,flying,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,931,9,9,paldea,1,scarlet-violet,squawkabilly-yellow-plumage,10430,10261,squawkabilly_yellow_plumage,시비꼬,옐로 페더,app-description-of-source-form,normal,flying,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,931,9,9,paldea,1,scarlet-violet,squawkabilly-white-plumage,10431,10262,squawkabilly_white_plumage,시비꼬,화이트 페더,app-description-of-source-form,normal,flying,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,932,9,9,paldea,1,scarlet-violet,nacli,932,932,nacli,베베솔트,,none,rock,,normal,,naclstack,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,933,9,9,paldea,1,scarlet-violet,naclstack,933,933,naclstack,스태솔트,,none,rock,,normal,nacli,garganacl,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,934,9,9,paldea,1,scarlet-violet,garganacl,934,934,garganacl,콜로솔트,,none,rock,,normal,naclstack,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,935,9,9,paldea,1,scarlet-violet,charcadet,935,935,charcadet,카르본,,none,fire,,normal,,armarouge|ceruledge,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,936,9,9,paldea,1,scarlet-violet,armarouge,936,936,armarouge,카디나르마,,none,fire,psychic,normal,charcadet,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,937,9,9,paldea,1,scarlet-violet,ceruledge,937,937,ceruledge,파라블레이즈,,none,fire,ghost,normal,charcadet,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,938,9,9,paldea,1,scarlet-violet,tadbulb,938,938,tadbulb,빈나두,,none,electric,,normal,,bellibolt,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,939,9,9,paldea,1,scarlet-violet,bellibolt,939,939,bellibolt,찌리배리,,none,electric,,normal,tadbulb,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,940,9,9,paldea,1,scarlet-violet,wattrel,940,940,wattrel,찌리비,,none,electric,flying,normal,,kilowattrel,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,941,9,9,paldea,1,scarlet-violet,kilowattrel,941,941,kilowattrel,찌리비크,,none,electric,flying,normal,wattrel,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,942,9,9,paldea,1,scarlet-violet,maschiff,942,942,maschiff,오라티프,,none,dark,,normal,,mabosstiff,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,943,9,9,paldea,1,scarlet-violet,mabosstiff,943,943,mabosstiff,마피티프,,none,dark,,normal,maschiff,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,944,9,9,paldea,1,scarlet-violet,shroodle,944,944,shroodle,땃쭈르,,none,poison,normal,normal,,grafaiai,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,945,9,9,paldea,1,scarlet-violet,grafaiai,945,945,grafaiai,태깅구르,,none,poison,normal,normal,shroodle,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,946,9,9,paldea,1,scarlet-violet,bramblin,946,946,bramblin,그푸리,,none,grass,ghost,normal,,brambleghast,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,947,9,9,paldea,1,scarlet-violet,brambleghast,947,947,brambleghast,공푸리,,none,grass,ghost,normal,bramblin,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,948,9,9,paldea,1,scarlet-violet,toedscool,948,948,toedscool,들눈해,,none,ground,grass,normal,,toedscruel,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,949,9,9,paldea,1,scarlet-violet,toedscruel,949,949,toedscruel,육파리,,none,ground,grass,normal,toedscool,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,950,9,9,paldea,1,scarlet-violet,klawf,950,950,klawf,절벼게,,none,rock,,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,951,9,9,paldea,1,scarlet-violet,capsakid,951,951,capsakid,캡싸이,,none,grass,,normal,,scovillain,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,952,9,9,paldea,1,scarlet-violet,scovillain,952,952,scovillain,스코빌런,,none,grass,fire,normal,capsakid,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
+include,901,8,9,paldea,1,scarlet-violet,ursaluna-bloodmoon,10441,10272,ursaluna_bloodmoon,다투곰,붉은 달,pinned-pokeapi-ko,ground,normal,normal,,,independent-form,normal-and-shiny-independent,Persistent visible appearance
+include,906,9,9,paldea,1,scarlet-violet,sprigatito,906,906,sprigatito,나오하,,none,grass,,normal,,floragato,egg,normal-and-shiny-independent,Persistent visible appearance
+include,907,9,9,paldea,1,scarlet-violet,floragato,907,907,floragato,나로테,,none,grass,,normal,sprigatito,meowscarada,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,908,9,9,paldea,1,scarlet-violet,meowscarada,908,908,meowscarada,마스카나,,none,grass,dark,normal,floragato,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,909,9,9,paldea,1,scarlet-violet,fuecoco,909,909,fuecoco,뜨아거,,none,fire,,normal,,crocalor,egg,normal-and-shiny-independent,Persistent visible appearance
+include,910,9,9,paldea,1,scarlet-violet,crocalor,910,910,crocalor,악뜨거,,none,fire,,normal,fuecoco,skeledirge,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,911,9,9,paldea,1,scarlet-violet,skeledirge,911,911,skeledirge,라우드본,,none,fire,ghost,normal,crocalor,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,912,9,9,paldea,1,scarlet-violet,quaxly,912,912,quaxly,꾸왁스,,none,water,,normal,,quaxwell,egg,normal-and-shiny-independent,Persistent visible appearance
+include,913,9,9,paldea,1,scarlet-violet,quaxwell,913,913,quaxwell,아꾸왁,,none,water,,normal,quaxly,quaquaval,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,914,9,9,paldea,1,scarlet-violet,quaquaval,914,914,quaquaval,웨이니발,,none,water,fighting,normal,quaxwell,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,915,9,9,paldea,1,scarlet-violet,lechonk,915,915,lechonk,맛보돈,,none,normal,,normal,,oinkologne_female|oinkologne_male,egg,normal-and-shiny-independent,Persistent visible appearance
+include,916,9,9,paldea,1,scarlet-violet,oinkologne-male,916,916,oinkologne_male,퍼퓨돈,수컷의 모습,app-description-of-source-form,normal,,normal,lechonk,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,916,9,9,paldea,1,scarlet-violet,oinkologne-female,10423,10254,oinkologne_female,퍼퓨돈,암컷의 모습,app-description-of-source-form,normal,,normal,lechonk,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,917,9,9,paldea,1,scarlet-violet,tarountula,917,917,tarountula,타랜툴라,,none,bug,,normal,,spidops,egg,normal-and-shiny-independent,Persistent visible appearance
+include,918,9,9,paldea,1,scarlet-violet,spidops,918,918,spidops,트래피더,,none,bug,,normal,tarountula,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,919,9,9,paldea,1,scarlet-violet,nymble,919,919,nymble,콩알뚜기,,none,bug,,normal,,lokix,egg,normal-and-shiny-independent,Persistent visible appearance
+include,920,9,9,paldea,1,scarlet-violet,lokix,920,920,lokix,엑스레그,,none,bug,dark,normal,nymble,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,921,9,9,paldea,1,scarlet-violet,pawmi,921,921,pawmi,빠모,,none,electric,,normal,,pawmo,egg,normal-and-shiny-independent,Persistent visible appearance
+include,922,9,9,paldea,1,scarlet-violet,pawmo,922,922,pawmo,빠모트,,none,electric,fighting,normal,pawmi,pawmot,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,923,9,9,paldea,1,scarlet-violet,pawmot,923,923,pawmot,빠르모트,,none,electric,fighting,normal,pawmo,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,924,9,9,paldea,1,scarlet-violet,tandemaus,924,924,tandemaus,두리쥐,,none,normal,,normal,,maushold_family_of_four|maushold_family_of_three,egg,normal-and-shiny-independent,Persistent visible appearance
+include,925,9,9,paldea,1,scarlet-violet,maushold-family-of-four,925,925,maushold_family_of_four,파밀리쥐,네 식구,app-description-of-source-form,normal,,normal,tandemaus,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,925,9,9,paldea,1,scarlet-violet,maushold-family-of-three,10426,10257,maushold_family_of_three,파밀리쥐,세 식구,app-description-of-source-form,normal,,normal,tandemaus,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,926,9,9,paldea,1,scarlet-violet,fidough,926,926,fidough,쫀도기,,none,fairy,,normal,,dachsbun,egg,normal-and-shiny-independent,Persistent visible appearance
+include,927,9,9,paldea,1,scarlet-violet,dachsbun,927,927,dachsbun,바우첼,,none,fairy,,normal,fidough,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,928,9,9,paldea,1,scarlet-violet,smoliv,928,928,smoliv,미니브,,none,grass,normal,normal,,dolliv,egg,normal-and-shiny-independent,Persistent visible appearance
+include,929,9,9,paldea,1,scarlet-violet,dolliv,929,929,dolliv,올리뇨,,none,grass,normal,normal,smoliv,arboliva,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,930,9,9,paldea,1,scarlet-violet,arboliva,930,930,arboliva,올리르바,,none,grass,normal,normal,dolliv,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,931,9,9,paldea,1,scarlet-violet,squawkabilly-green-plumage,931,931,squawkabilly_green_plumage,시비꼬,그린 페더,app-description-of-source-form,normal,flying,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,931,9,9,paldea,1,scarlet-violet,squawkabilly-blue-plumage,10429,10260,squawkabilly_blue_plumage,시비꼬,블루 페더,app-description-of-source-form,normal,flying,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,931,9,9,paldea,1,scarlet-violet,squawkabilly-yellow-plumage,10430,10261,squawkabilly_yellow_plumage,시비꼬,옐로 페더,app-description-of-source-form,normal,flying,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,931,9,9,paldea,1,scarlet-violet,squawkabilly-white-plumage,10431,10262,squawkabilly_white_plumage,시비꼬,화이트 페더,app-description-of-source-form,normal,flying,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,932,9,9,paldea,1,scarlet-violet,nacli,932,932,nacli,베베솔트,,none,rock,,normal,,naclstack,egg,normal-and-shiny-independent,Persistent visible appearance
+include,933,9,9,paldea,1,scarlet-violet,naclstack,933,933,naclstack,스태솔트,,none,rock,,normal,nacli,garganacl,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,934,9,9,paldea,1,scarlet-violet,garganacl,934,934,garganacl,콜로솔트,,none,rock,,normal,naclstack,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,935,9,9,paldea,1,scarlet-violet,charcadet,935,935,charcadet,카르본,,none,fire,,normal,,armarouge|ceruledge,egg,normal-and-shiny-independent,Persistent visible appearance
+include,936,9,9,paldea,1,scarlet-violet,armarouge,936,936,armarouge,카디나르마,,none,fire,psychic,normal,charcadet,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,937,9,9,paldea,1,scarlet-violet,ceruledge,937,937,ceruledge,파라블레이즈,,none,fire,ghost,normal,charcadet,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,938,9,9,paldea,1,scarlet-violet,tadbulb,938,938,tadbulb,빈나두,,none,electric,,normal,,bellibolt,egg,normal-and-shiny-independent,Persistent visible appearance
+include,939,9,9,paldea,1,scarlet-violet,bellibolt,939,939,bellibolt,찌리배리,,none,electric,,normal,tadbulb,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,940,9,9,paldea,1,scarlet-violet,wattrel,940,940,wattrel,찌리비,,none,electric,flying,normal,,kilowattrel,egg,normal-and-shiny-independent,Persistent visible appearance
+include,941,9,9,paldea,1,scarlet-violet,kilowattrel,941,941,kilowattrel,찌리비크,,none,electric,flying,normal,wattrel,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,942,9,9,paldea,1,scarlet-violet,maschiff,942,942,maschiff,오라티프,,none,dark,,normal,,mabosstiff,egg,normal-and-shiny-independent,Persistent visible appearance
+include,943,9,9,paldea,1,scarlet-violet,mabosstiff,943,943,mabosstiff,마피티프,,none,dark,,normal,maschiff,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,944,9,9,paldea,1,scarlet-violet,shroodle,944,944,shroodle,땃쭈르,,none,poison,normal,normal,,grafaiai,egg,normal-and-shiny-independent,Persistent visible appearance
+include,945,9,9,paldea,1,scarlet-violet,grafaiai,945,945,grafaiai,태깅구르,,none,poison,normal,normal,shroodle,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,946,9,9,paldea,1,scarlet-violet,bramblin,946,946,bramblin,그푸리,,none,grass,ghost,normal,,brambleghast,egg,normal-and-shiny-independent,Persistent visible appearance
+include,947,9,9,paldea,1,scarlet-violet,brambleghast,947,947,brambleghast,공푸리,,none,grass,ghost,normal,bramblin,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,948,9,9,paldea,1,scarlet-violet,toedscool,948,948,toedscool,들눈해,,none,ground,grass,normal,,toedscruel,egg,normal-and-shiny-independent,Persistent visible appearance
+include,949,9,9,paldea,1,scarlet-violet,toedscruel,949,949,toedscruel,육파리,,none,ground,grass,normal,toedscool,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,950,9,9,paldea,1,scarlet-violet,klawf,950,950,klawf,절벼게,,none,rock,,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,951,9,9,paldea,1,scarlet-violet,capsakid,951,951,capsakid,캡싸이,,none,grass,,normal,,scovillain,egg,normal-and-shiny-independent,Persistent visible appearance
+include,952,9,9,paldea,1,scarlet-violet,scovillain,952,952,scovillain,스코빌런,,none,grass,fire,normal,capsakid,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
 exclude,952,9,9,paldea,1,scarlet-violet,scovillain-mega,10545,10320,,스코빌런,,none,grass,fire,normal,,,,,Temporary battle transformation
-include,953,9,9,paldea,1,scarlet-violet,rellor,953,953,rellor,구르데,,none,bug,,normal,,rabsca,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,954,9,9,paldea,1,scarlet-violet,rabsca,954,954,rabsca,베라카스,,none,bug,psychic,normal,rellor,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,955,9,9,paldea,1,scarlet-violet,flittle,955,955,flittle,하느라기,,none,psychic,,normal,,espathra,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,956,9,9,paldea,1,scarlet-violet,espathra,956,956,espathra,클레스퍼트라,,none,psychic,,normal,flittle,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,957,9,9,paldea,1,scarlet-violet,tinkatink,957,957,tinkatink,어리짱,,none,fairy,steel,normal,,tinkatuff,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,958,9,9,paldea,1,scarlet-violet,tinkatuff,958,958,tinkatuff,벼리짱,,none,fairy,steel,normal,tinkatink,tinkaton,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,959,9,9,paldea,1,scarlet-violet,tinkaton,959,959,tinkaton,두드리짱,,none,fairy,steel,normal,tinkatuff,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,960,9,9,paldea,1,scarlet-violet,wiglett,960,960,wiglett,바다그다,,none,water,,normal,,wugtrio,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,961,9,9,paldea,1,scarlet-violet,wugtrio,961,961,wugtrio,바닥트리오,,none,water,,normal,wiglett,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,962,9,9,paldea,1,scarlet-violet,bombirdier,962,962,bombirdier,떨구새,,none,flying,dark,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,963,9,9,paldea,1,scarlet-violet,finizen,963,963,finizen,맨돌핀,,none,water,,normal,,palafin_zero,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,964,9,9,paldea,1,scarlet-violet,palafin-zero,964,964,palafin_zero,돌핀맨,나이브폼,app-description-of-source-form,water,,normal,finizen,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
+include,953,9,9,paldea,1,scarlet-violet,rellor,953,953,rellor,구르데,,none,bug,,normal,,rabsca,egg,normal-and-shiny-independent,Persistent visible appearance
+include,954,9,9,paldea,1,scarlet-violet,rabsca,954,954,rabsca,베라카스,,none,bug,psychic,normal,rellor,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,955,9,9,paldea,1,scarlet-violet,flittle,955,955,flittle,하느라기,,none,psychic,,normal,,espathra,egg,normal-and-shiny-independent,Persistent visible appearance
+include,956,9,9,paldea,1,scarlet-violet,espathra,956,956,espathra,클레스퍼트라,,none,psychic,,normal,flittle,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,957,9,9,paldea,1,scarlet-violet,tinkatink,957,957,tinkatink,어리짱,,none,fairy,steel,normal,,tinkatuff,egg,normal-and-shiny-independent,Persistent visible appearance
+include,958,9,9,paldea,1,scarlet-violet,tinkatuff,958,958,tinkatuff,벼리짱,,none,fairy,steel,normal,tinkatink,tinkaton,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,959,9,9,paldea,1,scarlet-violet,tinkaton,959,959,tinkaton,두드리짱,,none,fairy,steel,normal,tinkatuff,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,960,9,9,paldea,1,scarlet-violet,wiglett,960,960,wiglett,바다그다,,none,water,,normal,,wugtrio,egg,normal-and-shiny-independent,Persistent visible appearance
+include,961,9,9,paldea,1,scarlet-violet,wugtrio,961,961,wugtrio,바닥트리오,,none,water,,normal,wiglett,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,962,9,9,paldea,1,scarlet-violet,bombirdier,962,962,bombirdier,떨구새,,none,flying,dark,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,963,9,9,paldea,1,scarlet-violet,finizen,963,963,finizen,맨돌핀,,none,water,,normal,,palafin_zero,egg,normal-and-shiny-independent,Persistent visible appearance
+include,964,9,9,paldea,1,scarlet-violet,palafin-zero,964,964,palafin_zero,돌핀맨,나이브폼,app-description-of-source-form,water,,normal,finizen,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
 exclude,964,9,9,paldea,1,scarlet-violet,palafin-hero,10425,10256,,돌핀맨,,none,water,,normal,,,,,Temporary battle transformation
-include,965,9,9,paldea,1,scarlet-violet,varoom,965,965,varoom,부르롱,,none,steel,poison,normal,,revavroom,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,966,9,9,paldea,1,scarlet-violet,revavroom,966,966,revavroom,부르르룸,,none,steel,poison,normal,varoom,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,967,9,9,paldea,1,scarlet-violet,cyclizar,967,967,cyclizar,모토마,,none,dragon,normal,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,968,9,9,paldea,1,scarlet-violet,orthworm,968,968,orthworm,꿈트렁,,none,steel,,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,969,9,9,paldea,1,scarlet-violet,glimmet,969,969,glimmet,초롱순,,none,rock,poison,normal,,glimmora,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,970,9,9,paldea,1,scarlet-violet,glimmora,970,970,glimmora,킬라플로르,,none,rock,poison,normal,glimmet,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
+include,965,9,9,paldea,1,scarlet-violet,varoom,965,965,varoom,부르롱,,none,steel,poison,normal,,revavroom,egg,normal-and-shiny-independent,Persistent visible appearance
+include,966,9,9,paldea,1,scarlet-violet,revavroom,966,966,revavroom,부르르룸,,none,steel,poison,normal,varoom,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,967,9,9,paldea,1,scarlet-violet,cyclizar,967,967,cyclizar,모토마,,none,dragon,normal,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,968,9,9,paldea,1,scarlet-violet,orthworm,968,968,orthworm,꿈트렁,,none,steel,,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,969,9,9,paldea,1,scarlet-violet,glimmet,969,969,glimmet,초롱순,,none,rock,poison,normal,,glimmora,egg,normal-and-shiny-independent,Persistent visible appearance
+include,970,9,9,paldea,1,scarlet-violet,glimmora,970,970,glimmora,킬라플로르,,none,rock,poison,normal,glimmet,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
 exclude,970,9,9,paldea,1,scarlet-violet,glimmora-mega,10546,10321,,킬라플로르,,none,rock,poison,normal,,,,,Temporary battle transformation
-include,971,9,9,paldea,1,scarlet-violet,greavard,971,971,greavard,망망이,,none,ghost,,normal,,houndstone,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,972,9,9,paldea,1,scarlet-violet,houndstone,972,972,houndstone,묘두기,,none,ghost,,normal,greavard,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,973,9,9,paldea,1,scarlet-violet,flamigo,973,973,flamigo,꼬이밍고,,none,flying,fighting,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,974,9,9,paldea,1,scarlet-violet,cetoddle,974,974,cetoddle,터벅고래,,none,ice,,normal,,cetitan,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,975,9,9,paldea,1,scarlet-violet,cetitan,975,975,cetitan,우락고래,,none,ice,,normal,cetoddle,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,976,9,9,paldea,1,scarlet-violet,veluza,976,976,veluza,가비루사,,none,water,psychic,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,977,9,9,paldea,1,scarlet-violet,dondozo,977,977,dondozo,어써러셔,,none,water,,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,978,9,9,paldea,1,scarlet-violet,tatsugiri-curly,978,978,tatsugiri_curly,싸리용,젖힌 모습,app-description-of-source-form,dragon,water,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,978,9,9,paldea,1,scarlet-violet,tatsugiri-droopy,10427,10258,tatsugiri_droopy,싸리용,늘어진 모습,app-description-of-source-form,dragon,water,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,978,9,9,paldea,1,scarlet-violet,tatsugiri-stretchy,10428,10259,tatsugiri_stretchy,싸리용,뻗은 모습,app-description-of-source-form,dragon,water,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
+include,971,9,9,paldea,1,scarlet-violet,greavard,971,971,greavard,망망이,,none,ghost,,normal,,houndstone,egg,normal-and-shiny-independent,Persistent visible appearance
+include,972,9,9,paldea,1,scarlet-violet,houndstone,972,972,houndstone,묘두기,,none,ghost,,normal,greavard,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,973,9,9,paldea,1,scarlet-violet,flamigo,973,973,flamigo,꼬이밍고,,none,flying,fighting,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,974,9,9,paldea,1,scarlet-violet,cetoddle,974,974,cetoddle,터벅고래,,none,ice,,normal,,cetitan,egg,normal-and-shiny-independent,Persistent visible appearance
+include,975,9,9,paldea,1,scarlet-violet,cetitan,975,975,cetitan,우락고래,,none,ice,,normal,cetoddle,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,976,9,9,paldea,1,scarlet-violet,veluza,976,976,veluza,가비루사,,none,water,psychic,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,977,9,9,paldea,1,scarlet-violet,dondozo,977,977,dondozo,어써러셔,,none,water,,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,978,9,9,paldea,1,scarlet-violet,tatsugiri-curly,978,978,tatsugiri_curly,싸리용,젖힌 모습,app-description-of-source-form,dragon,water,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,978,9,9,paldea,1,scarlet-violet,tatsugiri-droopy,10427,10258,tatsugiri_droopy,싸리용,늘어진 모습,app-description-of-source-form,dragon,water,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,978,9,9,paldea,1,scarlet-violet,tatsugiri-stretchy,10428,10259,tatsugiri_stretchy,싸리용,뻗은 모습,app-description-of-source-form,dragon,water,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance
 exclude,978,9,9,paldea,1,scarlet-violet,tatsugiri-curly-mega,10547,10322,,싸리용,,none,dragon,water,normal,,,,,Temporary battle transformation
 exclude,978,9,9,paldea,1,scarlet-violet,tatsugiri-droopy-mega,10548,10323,,싸리용,,none,dragon,water,normal,,,,,Temporary battle transformation
 exclude,978,9,9,paldea,1,scarlet-violet,tatsugiri-stretchy-mega,10549,10324,,싸리용,,none,dragon,water,normal,,,,,Temporary battle transformation
-include,979,9,9,paldea,1,scarlet-violet,annihilape,979,979,annihilape,저승갓숭,,none,fighting,ghost,normal,primeape,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,980,9,9,paldea,1,scarlet-violet,clodsire,980,980,clodsire,토오,,none,poison,ground,normal,wooper_paldea,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,981,9,9,paldea,1,scarlet-violet,farigiraf,981,981,farigiraf,키키링,,none,normal,psychic,normal,girafarig,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,982,9,9,paldea,1,scarlet-violet,dudunsparce-two-segment,982,982,dudunsparce_two_segment,노고고치,두 마디 폼,app-description-of-source-form,normal,,normal,dunsparce,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,982,9,9,paldea,1,scarlet-violet,dudunsparce-three-segment,10424,10255,dudunsparce_three_segment,노고고치,세 마디 폼,app-description-of-source-form,normal,,normal,dunsparce,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,983,9,9,paldea,1,scarlet-violet,kingambit,983,983,kingambit,대도각참,,none,dark,steel,normal,bisharp,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,984,9,9,paldea,1,scarlet-violet,great-tusk,984,984,great_tusk,위대한엄니,,none,ground,fighting,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,985,9,9,paldea,1,scarlet-violet,scream-tail,985,985,scream_tail,우렁찬꼬리,,none,fairy,psychic,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,986,9,9,paldea,1,scarlet-violet,brute-bonnet,986,986,brute_bonnet,사나운버섯,,none,grass,dark,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,987,9,9,paldea,1,scarlet-violet,flutter-mane,987,987,flutter_mane,날개치는머리,,none,ghost,fairy,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,988,9,9,paldea,1,scarlet-violet,slither-wing,988,988,slither_wing,땅을기는날개,,none,bug,fighting,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,989,9,9,paldea,1,scarlet-violet,sandy-shocks,989,989,sandy_shocks,모래털가죽,,none,electric,ground,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,990,9,9,paldea,1,scarlet-violet,iron-treads,990,990,iron_treads,무쇠바퀴,,none,ground,steel,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,991,9,9,paldea,1,scarlet-violet,iron-bundle,991,991,iron_bundle,무쇠보따리,,none,ice,water,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,992,9,9,paldea,1,scarlet-violet,iron-hands,992,992,iron_hands,무쇠손,,none,fighting,electric,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,993,9,9,paldea,1,scarlet-violet,iron-jugulis,993,993,iron_jugulis,무쇠머리,,none,dark,flying,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,994,9,9,paldea,1,scarlet-violet,iron-moth,994,994,iron_moth,무쇠독나방,,none,fire,poison,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,995,9,9,paldea,1,scarlet-violet,iron-thorns,995,995,iron_thorns,무쇠가시,,none,rock,electric,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,996,9,9,paldea,1,scarlet-violet,frigibax,996,996,frigibax,드니차,,none,dragon,ice,normal,,arctibax,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,997,9,9,paldea,1,scarlet-violet,arctibax,997,997,arctibax,드니꽁,,none,dragon,ice,normal,frigibax,baxcalibur,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,998,9,9,paldea,1,scarlet-violet,baxcalibur,998,998,baxcalibur,드닐레이브,,none,dragon,ice,normal,arctibax,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
+include,979,9,9,paldea,1,scarlet-violet,annihilape,979,979,annihilape,저승갓숭,,none,fighting,ghost,normal,primeape,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,980,9,9,paldea,1,scarlet-violet,clodsire,980,980,clodsire,토오,,none,poison,ground,normal,wooper_paldea,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,981,9,9,paldea,1,scarlet-violet,farigiraf,981,981,farigiraf,키키링,,none,normal,psychic,normal,girafarig,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,982,9,9,paldea,1,scarlet-violet,dudunsparce-two-segment,982,982,dudunsparce_two_segment,노고고치,두 마디 폼,app-description-of-source-form,normal,,normal,dunsparce,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,982,9,9,paldea,1,scarlet-violet,dudunsparce-three-segment,10424,10255,dudunsparce_three_segment,노고고치,세 마디 폼,app-description-of-source-form,normal,,normal,dunsparce,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,983,9,9,paldea,1,scarlet-violet,kingambit,983,983,kingambit,대도각참,,none,dark,steel,normal,bisharp,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,984,9,9,paldea,1,scarlet-violet,great-tusk,984,984,great_tusk,위대한엄니,,none,ground,fighting,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,985,9,9,paldea,1,scarlet-violet,scream-tail,985,985,scream_tail,우렁찬꼬리,,none,fairy,psychic,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,986,9,9,paldea,1,scarlet-violet,brute-bonnet,986,986,brute_bonnet,사나운버섯,,none,grass,dark,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,987,9,9,paldea,1,scarlet-violet,flutter-mane,987,987,flutter_mane,날개치는머리,,none,ghost,fairy,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,988,9,9,paldea,1,scarlet-violet,slither-wing,988,988,slither_wing,땅을기는날개,,none,bug,fighting,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,989,9,9,paldea,1,scarlet-violet,sandy-shocks,989,989,sandy_shocks,모래털가죽,,none,electric,ground,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,990,9,9,paldea,1,scarlet-violet,iron-treads,990,990,iron_treads,무쇠바퀴,,none,ground,steel,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,991,9,9,paldea,1,scarlet-violet,iron-bundle,991,991,iron_bundle,무쇠보따리,,none,ice,water,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,992,9,9,paldea,1,scarlet-violet,iron-hands,992,992,iron_hands,무쇠손,,none,fighting,electric,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,993,9,9,paldea,1,scarlet-violet,iron-jugulis,993,993,iron_jugulis,무쇠머리,,none,dark,flying,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,994,9,9,paldea,1,scarlet-violet,iron-moth,994,994,iron_moth,무쇠독나방,,none,fire,poison,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,995,9,9,paldea,1,scarlet-violet,iron-thorns,995,995,iron_thorns,무쇠가시,,none,rock,electric,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,996,9,9,paldea,1,scarlet-violet,frigibax,996,996,frigibax,드니차,,none,dragon,ice,normal,,arctibax,egg,normal-and-shiny-independent,Persistent visible appearance
+include,997,9,9,paldea,1,scarlet-violet,arctibax,997,997,arctibax,드니꽁,,none,dragon,ice,normal,frigibax,baxcalibur,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,998,9,9,paldea,1,scarlet-violet,baxcalibur,998,998,baxcalibur,드닐레이브,,none,dragon,ice,normal,arctibax,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
 exclude,998,9,9,paldea,1,scarlet-violet,baxcalibur-mega,10550,10325,,드닐레이브,,none,dragon,ice,normal,,,,,Temporary battle transformation
-include,999,9,9,paldea,1,scarlet-violet,gimmighoul-chest,999,999,gimmighoul_chest,모으령,상자폼,app-description-of-source-form,ghost,,normal,,gholdengo,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,999,9,9,paldea,1,scarlet-violet,gimmighoul-roaming,10432,10263,gimmighoul_roaming,모으령,도보폼,app-description-of-source-form,ghost,,normal,,gholdengo,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,1000,9,9,paldea,1,scarlet-violet,gholdengo,1000,1000,gholdengo,타부자고,,none,steel,ghost,normal,gimmighoul_chest|gimmighoul_roaming,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,1001,9,9,paldea,1,scarlet-violet,wo-chien,1001,1001,wo_chien,총지엔,,none,dark,grass,sub-legendary,,,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,1002,9,9,paldea,1,scarlet-violet,chien-pao,1002,1002,chien_pao,파오젠,,none,dark,ice,sub-legendary,,,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,1003,9,9,paldea,1,scarlet-violet,ting-lu,1003,1003,ting_lu,딩루,,none,dark,ground,sub-legendary,,,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,1004,9,9,paldea,1,scarlet-violet,chi-yu,1004,1004,chi_yu,위유이,,none,dark,fire,sub-legendary,,,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,1005,9,9,paldea,1,scarlet-violet,roaring-moon,1005,1005,roaring_moon,고동치는달,,none,dragon,dark,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,1006,9,9,paldea,1,scarlet-violet,iron-valiant,1006,1006,iron_valiant,무쇠무인,,none,fairy,fighting,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,1007,9,9,paldea,1,scarlet-violet,koraidon-apex-build,1007,1007,koraidon_apex_build,코라이돈,완전형태,app-description-of-source-form,fighting,dragon,legendary,,,independent-form,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,1007,9,9,paldea,1,scarlet-violet,koraidon-limited-build,10433,10264,koraidon_limited_build,코라이돈,제한형태,app-description-of-source-form,fighting,dragon,legendary,,,independent-form,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,1007,9,9,paldea,1,scarlet-violet,koraidon-sprinting-build,10434,10265,koraidon_sprinting_build,코라이돈,질주형태,app-description-of-source-form,fighting,dragon,legendary,,,independent-form,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,1007,9,9,paldea,1,scarlet-violet,koraidon-swimming-build,10435,10266,koraidon_swimming_build,코라이돈,유영형태,app-description-of-source-form,fighting,dragon,legendary,,,independent-form,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,1007,9,9,paldea,1,scarlet-violet,koraidon-gliding-build,10436,10267,koraidon_gliding_build,코라이돈,활공형태,app-description-of-source-form,fighting,dragon,legendary,,,independent-form,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,1008,9,9,paldea,1,scarlet-violet,miraidon-ultimate-mode,1008,1008,miraidon_ultimate_mode,미라이돈,컴플리트모드,app-description-of-source-form,electric,dragon,legendary,,,independent-form,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,1008,9,9,paldea,1,scarlet-violet,miraidon-low-power-mode,10437,10268,miraidon_low_power_mode,미라이돈,리미티드모드,app-description-of-source-form,electric,dragon,legendary,,,independent-form,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,1008,9,9,paldea,1,scarlet-violet,miraidon-drive-mode,10438,10269,miraidon_drive_mode,미라이돈,드라이브모드,app-description-of-source-form,electric,dragon,legendary,,,independent-form,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,1008,9,9,paldea,1,scarlet-violet,miraidon-aquatic-mode,10439,10270,miraidon_aquatic_mode,미라이돈,플로트모드,app-description-of-source-form,electric,dragon,legendary,,,independent-form,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,1008,9,9,paldea,1,scarlet-violet,miraidon-glide-mode,10440,10271,miraidon_glide_mode,미라이돈,글라이드모드,app-description-of-source-form,electric,dragon,legendary,,,independent-form,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,1009,9,9,paldea,1,scarlet-violet,walking-wake,1009,1009,walking_wake,굽이치는물결,,none,water,dragon,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,1010,9,9,paldea,1,scarlet-violet,iron-leaves,1010,1010,iron_leaves,무쇠잎새,,none,grass,psychic,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,1011,9,9,paldea,1,scarlet-violet,dipplin,1011,1011,dipplin,과미르,,none,grass,dragon,normal,applin,hydrapple,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,1012,9,9,paldea,1,scarlet-violet,poltchageist-counterfeit,1012,1012,poltchageist_counterfeit,차데스,가짜배기의 모습,pinned-pokeapi-ko,grass,ghost,normal,,sinistcha_unremarkable,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,1012,9,9,paldea,1,scarlet-violet,poltchageist-artisan,10447,1012,poltchageist_artisan,차데스,알짜배기의 모습,pinned-pokeapi-ko,grass,ghost,normal,,sinistcha_masterpiece,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,1013,9,9,paldea,1,scarlet-violet,sinistcha-unremarkable,1013,1013,sinistcha_unremarkable,그우린차,범작의 모습,pinned-pokeapi-ko,grass,ghost,normal,poltchageist_counterfeit,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,1013,9,9,paldea,1,scarlet-violet,sinistcha-masterpiece,10448,1013,sinistcha_masterpiece,그우린차,걸작의 모습,pinned-pokeapi-ko,grass,ghost,normal,poltchageist_artisan,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,1014,9,9,paldea,1,scarlet-violet,okidogi,1014,1014,okidogi,조타구,,none,poison,fighting,sub-legendary,,,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,1015,9,9,paldea,1,scarlet-violet,munkidori,1015,1015,munkidori,이야후,,none,poison,psychic,sub-legendary,,,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,1016,9,9,paldea,1,scarlet-violet,fezandipiti,1016,1016,fezandipiti,기로치,,none,poison,fairy,sub-legendary,,,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,1017,9,9,paldea,1,scarlet-violet,ogerpon,1017,1017,ogerpon,오거폰,벽록의가면,pinned-pokeapi-ko,grass,,sub-legendary,,,independent-form,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,1017,9,9,paldea,1,scarlet-violet,ogerpon-wellspring-mask,10442,10273,ogerpon_wellspring_mask,오거폰,우물의가면,pinned-pokeapi-ko,grass,water,sub-legendary,,,independent-form,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,1017,9,9,paldea,1,scarlet-violet,ogerpon-hearthflame-mask,10443,10274,ogerpon_hearthflame_mask,오거폰,화덕의가면,pinned-pokeapi-ko,grass,fire,sub-legendary,,,independent-form,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,1017,9,9,paldea,1,scarlet-violet,ogerpon-cornerstone-mask,10444,10275,ogerpon_cornerstone_mask,오거폰,주춧돌의가면,pinned-pokeapi-ko,grass,rock,sub-legendary,,,independent-form,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,1018,9,9,paldea,1,scarlet-violet,archaludon,1018,1018,archaludon,브리두라스,,none,steel,dragon,normal,duraludon,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,1019,9,9,paldea,1,scarlet-violet,hydrapple,1019,1019,hydrapple,과미드라,,none,grass,dragon,normal,dipplin,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,1020,9,9,paldea,1,scarlet-violet,gouging-fire,1020,1020,gouging_fire,꿰뚫는화염,,none,fire,dragon,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,1021,9,9,paldea,1,scarlet-violet,raging-bolt,1021,1021,raging_bolt,날뛰는우레,,none,electric,dragon,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,1022,9,9,paldea,1,scarlet-violet,iron-boulder,1022,1022,iron_boulder,무쇠암석,,none,rock,psychic,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,1023,9,9,paldea,1,scarlet-violet,iron-crown,1023,1023,iron_crown,무쇠감투,,none,steel,psychic,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
-include,1024,9,9,paldea,1,scarlet-violet,terapagos,1024,1024,terapagos,테라파고스,노말폼,app-description-of-source-form,normal,,legendary,,,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
+include,999,9,9,paldea,1,scarlet-violet,gimmighoul-chest,999,999,gimmighoul_chest,모으령,상자폼,app-description-of-source-form,ghost,,normal,,gholdengo,egg,normal-and-shiny-independent,Persistent visible appearance
+include,999,9,9,paldea,1,scarlet-violet,gimmighoul-roaming,10432,10263,gimmighoul_roaming,모으령,도보폼,app-description-of-source-form,ghost,,normal,,gholdengo,egg,normal-and-shiny-independent,Persistent visible appearance
+include,1000,9,9,paldea,1,scarlet-violet,gholdengo,1000,1000,gholdengo,타부자고,,none,steel,ghost,normal,gimmighoul_chest|gimmighoul_roaming,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,1001,9,9,paldea,1,scarlet-violet,wo-chien,1001,1001,wo_chien,총지엔,,none,dark,grass,sub-legendary,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,1002,9,9,paldea,1,scarlet-violet,chien-pao,1002,1002,chien_pao,파오젠,,none,dark,ice,sub-legendary,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,1003,9,9,paldea,1,scarlet-violet,ting-lu,1003,1003,ting_lu,딩루,,none,dark,ground,sub-legendary,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,1004,9,9,paldea,1,scarlet-violet,chi-yu,1004,1004,chi_yu,위유이,,none,dark,fire,sub-legendary,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,1005,9,9,paldea,1,scarlet-violet,roaring-moon,1005,1005,roaring_moon,고동치는달,,none,dragon,dark,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,1006,9,9,paldea,1,scarlet-violet,iron-valiant,1006,1006,iron_valiant,무쇠무인,,none,fairy,fighting,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,1007,9,9,paldea,1,scarlet-violet,koraidon-apex-build,1007,1007,koraidon_apex_build,코라이돈,완전형태,app-description-of-source-form,fighting,dragon,legendary,,,independent-form,normal-and-shiny-independent,Persistent visible appearance
+exclude,1007,9,9,paldea,1,scarlet-violet,koraidon-limited-build,10433,10264,,코라이돈,제한형태,app-description-of-source-form,fighting,dragon,legendary,,,,,User decision 2026-10-20: Koraidon/Miraidon base form only
+exclude,1007,9,9,paldea,1,scarlet-violet,koraidon-sprinting-build,10434,10265,,코라이돈,질주형태,app-description-of-source-form,fighting,dragon,legendary,,,,,User decision 2026-10-20: Koraidon/Miraidon base form only
+exclude,1007,9,9,paldea,1,scarlet-violet,koraidon-swimming-build,10435,10266,,코라이돈,유영형태,app-description-of-source-form,fighting,dragon,legendary,,,,,User decision 2026-10-20: Koraidon/Miraidon base form only
+exclude,1007,9,9,paldea,1,scarlet-violet,koraidon-gliding-build,10436,10267,,코라이돈,활공형태,app-description-of-source-form,fighting,dragon,legendary,,,,,User decision 2026-10-20: Koraidon/Miraidon base form only
+include,1008,9,9,paldea,1,scarlet-violet,miraidon-ultimate-mode,1008,1008,miraidon_ultimate_mode,미라이돈,컴플리트모드,app-description-of-source-form,electric,dragon,legendary,,,independent-form,normal-and-shiny-independent,Persistent visible appearance
+exclude,1008,9,9,paldea,1,scarlet-violet,miraidon-low-power-mode,10437,10268,,미라이돈,리미티드모드,app-description-of-source-form,electric,dragon,legendary,,,,,User decision 2026-10-20: Koraidon/Miraidon base form only
+exclude,1008,9,9,paldea,1,scarlet-violet,miraidon-drive-mode,10438,10269,,미라이돈,드라이브모드,app-description-of-source-form,electric,dragon,legendary,,,,,User decision 2026-10-20: Koraidon/Miraidon base form only
+exclude,1008,9,9,paldea,1,scarlet-violet,miraidon-aquatic-mode,10439,10270,,미라이돈,플로트모드,app-description-of-source-form,electric,dragon,legendary,,,,,User decision 2026-10-20: Koraidon/Miraidon base form only
+exclude,1008,9,9,paldea,1,scarlet-violet,miraidon-glide-mode,10440,10271,,미라이돈,글라이드모드,app-description-of-source-form,electric,dragon,legendary,,,,,User decision 2026-10-20: Koraidon/Miraidon base form only
+include,1009,9,9,paldea,1,scarlet-violet,walking-wake,1009,1009,walking_wake,굽이치는물결,,none,water,dragon,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,1010,9,9,paldea,1,scarlet-violet,iron-leaves,1010,1010,iron_leaves,무쇠잎새,,none,grass,psychic,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,1011,9,9,paldea,1,scarlet-violet,dipplin,1011,1011,dipplin,과미르,,none,grass,dragon,normal,applin,hydrapple,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,1012,9,9,paldea,1,scarlet-violet,poltchageist-counterfeit,1012,1012,poltchageist_counterfeit,차데스,가짜배기의 모습,pinned-pokeapi-ko,grass,ghost,normal,,sinistcha_unremarkable,egg,normal-and-shiny-independent,Persistent visible appearance
+include,1012,9,9,paldea,1,scarlet-violet,poltchageist-artisan,10447,1012,poltchageist_artisan,차데스,알짜배기의 모습,pinned-pokeapi-ko,grass,ghost,normal,,sinistcha_masterpiece,egg,normal-and-shiny-independent,Persistent visible appearance
+include,1013,9,9,paldea,1,scarlet-violet,sinistcha-unremarkable,1013,1013,sinistcha_unremarkable,그우린차,범작의 모습,pinned-pokeapi-ko,grass,ghost,normal,poltchageist_counterfeit,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,1013,9,9,paldea,1,scarlet-violet,sinistcha-masterpiece,10448,1013,sinistcha_masterpiece,그우린차,걸작의 모습,pinned-pokeapi-ko,grass,ghost,normal,poltchageist_artisan,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,1014,9,9,paldea,1,scarlet-violet,okidogi,1014,1014,okidogi,조타구,,none,poison,fighting,sub-legendary,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,1015,9,9,paldea,1,scarlet-violet,munkidori,1015,1015,munkidori,이야후,,none,poison,psychic,sub-legendary,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,1016,9,9,paldea,1,scarlet-violet,fezandipiti,1016,1016,fezandipiti,기로치,,none,poison,fairy,sub-legendary,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,1017,9,9,paldea,1,scarlet-violet,ogerpon,1017,1017,ogerpon,오거폰,벽록의가면,pinned-pokeapi-ko,grass,,sub-legendary,,,independent-form,normal-and-shiny-independent,Persistent visible appearance
+include,1017,9,9,paldea,1,scarlet-violet,ogerpon-wellspring-mask,10442,10273,ogerpon_wellspring_mask,오거폰,우물의가면,pinned-pokeapi-ko,grass,water,sub-legendary,,,independent-form,normal-and-shiny-independent,Persistent visible appearance
+include,1017,9,9,paldea,1,scarlet-violet,ogerpon-hearthflame-mask,10443,10274,ogerpon_hearthflame_mask,오거폰,화덕의가면,pinned-pokeapi-ko,grass,fire,sub-legendary,,,independent-form,normal-and-shiny-independent,Persistent visible appearance
+include,1017,9,9,paldea,1,scarlet-violet,ogerpon-cornerstone-mask,10444,10275,ogerpon_cornerstone_mask,오거폰,주춧돌의가면,pinned-pokeapi-ko,grass,rock,sub-legendary,,,independent-form,normal-and-shiny-independent,Persistent visible appearance
+include,1018,9,9,paldea,1,scarlet-violet,archaludon,1018,1018,archaludon,브리두라스,,none,steel,dragon,normal,duraludon,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,1019,9,9,paldea,1,scarlet-violet,hydrapple,1019,1019,hydrapple,과미드라,,none,grass,dragon,normal,dipplin,,evolution-or-egg,normal-and-shiny-independent,Persistent visible appearance
+include,1020,9,9,paldea,1,scarlet-violet,gouging-fire,1020,1020,gouging_fire,꿰뚫는화염,,none,fire,dragon,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,1021,9,9,paldea,1,scarlet-violet,raging-bolt,1021,1021,raging_bolt,날뛰는우레,,none,electric,dragon,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,1022,9,9,paldea,1,scarlet-violet,iron-boulder,1022,1022,iron_boulder,무쇠암석,,none,rock,psychic,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,1023,9,9,paldea,1,scarlet-violet,iron-crown,1023,1023,iron_crown,무쇠감투,,none,steel,psychic,normal,,,egg,normal-and-shiny-independent,Persistent visible appearance
+include,1024,9,9,paldea,1,scarlet-violet,terapagos,1024,1024,terapagos,테라파고스,노말폼,app-description-of-source-form,normal,,legendary,,,egg,normal-and-shiny-independent,Persistent visible appearance
 exclude,1024,9,9,paldea,1,scarlet-violet,terapagos-terastal,10445,10276,,테라파고스,,none,normal,,legendary,,,,,Temporary battle transformation
 exclude,1024,9,9,paldea,1,scarlet-violet,terapagos-stellar,10446,10277,,테라파고스,,none,normal,,legendary,,,,,Temporary battle transformation
-include,1025,9,9,paldea,1,scarlet-violet,pecharunt,1025,1025,pecharunt,복숭악동,,none,poison,ghost,mythical,,,egg,normal-and-shiny-independent,Persistent visible appearance; field ride modes included
+include,1025,9,9,paldea,1,scarlet-violet,pecharunt,1025,1025,pecharunt,복숭악동,,none,poison,ghost,mythical,,,egg,normal-and-shiny-independent,Persistent visible appearance

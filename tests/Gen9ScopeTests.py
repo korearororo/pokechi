@@ -7,10 +7,10 @@ from PlanGen9Scope import build, existing, RESEARCH, META, read, digest
 
 _,plan,children=build()
 inc=[r for r in plan if r['decision']=='include']; by={r['app_key']:r for r in inc}
-assert len(plan)==199 and len(inc)==147 and len(by)==147
+assert len(plan)==199 and len(inc)==139 and len(by)==139
 assert len({r['number'] for r in inc})==123
 assert {r['number'] for r in inc if r['number']>=906}==set(range(906,1026))
-assert len([r for r in plan if r['decision']=='exclude'])==52
+assert len([r for r in plan if r['decision']=='exclude'])==60
 assert not existing()[0].intersection(by)
 assert len(by)==len({(r['pokemon_form_id'],r['source_identifier']) for r in inc})
 source=[r for r in read(RESEARCH/'FORM_SCOPE.csv') if r['introduced_generation']=='9']
@@ -24,7 +24,7 @@ for r in plan:
  else: assert not r['app_key'] and not r['evolution_from']
 for key in ['palafin_hero','terapagos_terastal','terapagos_stellar']:
  assert key not in by
-for n,count in [(128,3),(194,1),(901,1),(916,2),(925,2),(931,4),(978,3),(982,2),(999,2),(1007,5),(1008,5),(1012,2),(1013,2),(1017,4),(1024,1)]:
+for n,count in [(128,3),(194,1),(901,1),(916,2),(925,2),(931,4),(978,3),(982,2),(999,2),(1007,1),(1008,1),(1012,2),(1013,2),(1017,4),(1024,1)]:
  assert len([r for r in inc if r['number']==n])==count,n
 expected={'clodsire':'wooper_paldea','annihilape':'primeape','farigiraf':'girafarig',
  'kingambit':'bisharp','archaludon':'duraludon','dipplin':'applin','hydrapple':'dipplin',
@@ -39,5 +39,5 @@ for a,b,c in [('sprigatito','floragato','meowscarada'),('fuecoco','crocalor','sk
  assert by[b]['evolution_from']==a and by[c]['evolution_from']==b
 summary=json.loads((RESEARCH/'gen9-scope-summary.json').read_text(encoding='utf-8'))
 assert summary['scopeSha256']==digest(RESEARCH/'gen9-scope.csv')
-assert summary['sixCombinationRows']==882
-print('Gen9 scope: 199 candidates,147 appearances,123 species,120 new species,52 exclusions,53 edges; passed')
+assert summary['sixCombinationRows']==834
+print('Gen9 scope: 199 candidates,139 appearances,123 species,120 new species,60 exclusions,53 edges; passed')

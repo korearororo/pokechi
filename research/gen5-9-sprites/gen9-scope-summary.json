@@ -1,14 +1,14 @@
 {
   "pokeapiCommit": "89289e314ae20a34e8159a34a5fe646e656d6149",
   "candidateRows": 199,
-  "includedForms": 147,
+  "includedForms": 139,
   "includedNationalSpecies": 123,
   "newSpecies": 120,
-  "excludedForms": 52,
-  "sixCombinationRows": 882,
+  "excludedForms": 60,
+  "sixCombinationRows": 834,
   "evolutionEdges": 53,
   "formLabels": {
-    "app-description-of-source-form": 31,
+    "app-description-of-source-form": 23,
     "pinned-pokeapi-ko": 9,
     "none": 107
   },
@@ -19,8 +19,8 @@
     "bloodmoon": "https://www.pokemon.co.jp/ex/sv_dlc/ja/pokemon/231207_02/",
     "gimmighoul-roaming-evolution": "https://www.pokemonkorea.co.kr/sv/menu189?mode=view&number=2817"
   },
-  "scopeSha256": "4f347c32574305703d166a1532e0c41efefe75aec96d8b276d6cf5d7b0576672",
-  "policy": "Persistent appearance/gender/regional and field ride forms included; temporary battle changes excluded.",
+  "scopeSha256": "614f0373747891aaae742dbca07752707ae544b7f96e3347bb2273eed74cfd48",
+  "policy": "Persistent appearance/gender/regional included; Koraidon/Miraidon base only by user decision; temporary battle changes excluded.",
   "limitations": [
     "Art readiness and visual acceptance are separate stages.",
     "Korean descriptive labels are distinguished from pinned localized form labels.",

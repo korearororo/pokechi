@@ -19,7 +19,7 @@ def main():
     expected = {(key, color, motion, direction) for key in scope for color in ('normal','shiny')
                 for motion, direction in [('idle','front'),('walk','right'),('walk','left')]}
     actual = {(row['app_key'],row['color'],row['motion'],row['direction']) for row in matrix}
-    assert len(matrix)==len(actual)==882 and actual==expected
+    assert len(matrix)==len(actual)==834 and actual==expected
     checked = {}
     def verify(file, expected_hash):
         if file not in checked:
@@ -50,17 +50,17 @@ def main():
     assert summary['matrixSha256']==hashlib.sha256((ROOT/'gen9-asset-audit.csv').read_bytes()).hexdigest()
     gaps = rows('gen9-asset-gaps.csv')
     assert gaps==[row for row in matrix if row['availability']!='available-source']
-    assert len(gaps)==245 and sum(row['availability']=='missing-source' for row in gaps)==237
+    assert len(gaps)==203 and sum(row['availability']=='missing-source' for row in gaps)==195
     plan = json.loads((ROOT/'gen9-source-plan.json').read_text(encoding='utf-8'))
-    assert len(plan['entries'])==294
+    assert len(plan['entries'])==278
     by_case={(row['app_key'],row['color'],row['direction']):row for row in matrix}
     for color in ('normal','shiny'):
         for key in ('tauros_paldea_combat_breed','tauros_paldea_blaze_breed','tauros_paldea_aqua_breed','wooper_paldea','ursaluna_bloodmoon'):
             assert by_case[key,color,'front']['status']=='structurally-valid'
-        for key in ('poltchageist_artisan','sinistcha_masterpiece','koraidon_gliding_build'):
+        for key in ('poltchageist_artisan','sinistcha_masterpiece'):
             assert by_case[key,color,'front']['status']=='form-source-unlisted'
     inventory = json.loads((ROOT/'gen9-source-files.json').read_text(encoding='utf-8'))
-    assert len(inventory['files'])==880 and all(row['status']=='present' for row in inventory['files'])
+    assert len(inventory['files'])==872 and all(row['status']=='present' for row in inventory['files'])
     for row in inventory['files']:
         verify(row['file'],row['sha256'])
     references = json.loads((ROOT/'gen9-reference-inventory.json').read_text(encoding='utf-8'))
@@ -69,7 +69,7 @@ def main():
         verify(row['file'],row['sha256'])
         assert row['frames']==len(row['durationsMs']) and row['frames']>0
         assert 'not walking' in row['role']
-    print('PASS Gen9 asset audit:882 cases;637 source-available,237 missing,8 held;880 source files and212 base-form battle reference hashes;no visual approval.')
+    print('PASS Gen9 asset audit:834 cases;631 source-available,195 missing,8 held;872 source files and212 base-form battle reference hashes;no visual approval.')
 
 
 if __name__=='__main__': main()

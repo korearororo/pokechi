@@ -1,28 +1,28 @@
 {
-  "forms": 147,
-  "variants": 294,
-  "cases": 882,
+  "forms": 139,
+  "variants": 278,
+  "cases": 834,
   "statuses": {
-    "structurally-valid": 645,
-    "source-unlisted": 189,
-    "form-source-unlisted": 48
+    "structurally-valid": 639,
+    "source-unlisted": 183,
+    "form-source-unlisted": 12
   },
   "availability": {
-    "available-source": 637,
-    "missing-source": 237,
+    "available-source": 631,
+    "missing-source": 195,
     "needs-review": 8
   },
-  "gapCases": 245,
+  "gapCases": 203,
   "alphaStatuses": {
-    "binary-transparent": 645
+    "binary-transparent": 639
   },
   "motionReview": {
-    "pending": 874,
+    "pending": 826,
     "static-walk-needs-review": 8
   },
   "visualReview": "pending for all cases",
   "downloads": {
-    "present": 880
+    "present": 872
   },
   "additionalCandidates": {
     "legacyDescription": "Existing approximate recolors, not accepted production art",
@@ -245,7 +245,7 @@
       }
     ],
     "authoredGen9Exists": false,
-    "preparedGen9Exists": false
+    "preparedGen9Exists": true
   },
-  "matrixSha256": "dbdc47af1be90107a848687e77ff7c3dbd85d9888ea2984c871ed20e695bf460"
+  "matrixSha256": "f65bc86c2ced4b4323253ab76edb89705be0757f987f551d4717c321ffdf5963"
 }

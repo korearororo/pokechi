@@ -4446,54 +4446,6 @@
       "sha256": "07a72e386a5a16072045b5551291d5224c8ca985d1d0b68c29be50e3992bbd19"
     },
     {
-      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/1008/0001/AnimData.xml",
-      "file": "forms/gen9/miraidon_low_power_mode/normal/AnimData.xml",
-      "status": "present",
-      "sha256": "06c2a3181c8b10eebba7582533ca53693c9f39a7d29a3eef3f058b7532f05702"
-    },
-    {
-      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/1008/0001/Idle-Anim.png",
-      "file": "forms/gen9/miraidon_low_power_mode/normal/Idle-Anim.png",
-      "status": "present",
-      "sha256": "defd8a7f1e043d038dd2e9caff1963692a6295423e190711f58729f76511a68a"
-    },
-    {
-      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/1008/0001/Walk-Anim.png",
-      "file": "forms/gen9/miraidon_low_power_mode/normal/Walk-Anim.png",
-      "status": "present",
-      "sha256": "d99c46dd5a529bd003b19c598e8583a53312bc660c5d8c39225d7c3c15434f9a"
-    },
-    {
-      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/1008/0001/credits.txt",
-      "file": "forms/gen9/miraidon_low_power_mode/normal/credits.txt",
-      "status": "present",
-      "sha256": "450a1c6bf915debebab9f8acd1676e7532e23c1bbb46de879ae585990869acbe"
-    },
-    {
-      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/1008/0001/0001/AnimData.xml",
-      "file": "forms/gen9/miraidon_low_power_mode/shiny/AnimData.xml",
-      "status": "present",
-      "sha256": "06c2a3181c8b10eebba7582533ca53693c9f39a7d29a3eef3f058b7532f05702"
-    },
-    {
-      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/1008/0001/0001/Idle-Anim.png",
-      "file": "forms/gen9/miraidon_low_power_mode/shiny/Idle-Anim.png",
-      "status": "present",
-      "sha256": "5201aa2b2ba3f2eda4b272eda0d2c30f9d4a8f9f2cd2b944646b2d4c99f8fa63"
-    },
-    {
-      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/1008/0001/0001/Walk-Anim.png",
-      "file": "forms/gen9/miraidon_low_power_mode/shiny/Walk-Anim.png",
-      "status": "present",
-      "sha256": "3d1b7811fbbae62af404e8431180e0fd99c8c163d74c595844ac6931e034e165"
-    },
-    {
-      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/1008/0001/0001/credits.txt",
-      "file": "forms/gen9/miraidon_low_power_mode/shiny/credits.txt",
-      "status": "present",
-      "sha256": "3f11e72f6d7c8d9a583542cd1dc5e71e7c20bcca5c4dfc72cc7663b7752ecb1c"
-    },
-    {
       "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/1009/AnimData.xml",
       "file": "pmd/gen9/1009/normal/AnimData.xml",
       "status": "present",
