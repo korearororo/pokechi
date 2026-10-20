@@ -1,0 +1,140 @@
+key,number,name,type1,type2,rarity,sprite,region,theme
+tauros_paldea_combat_breed,128,켄타로스 (팔데아의 모습 · 컴뱃종),fighting,,normal,tauros_paldea_combat_breed,paldea,scarlet-violet
+tauros_paldea_blaze_breed,128,켄타로스 (팔데아의 모습 · 블레이즈종),fighting,fire,normal,tauros_paldea_blaze_breed,paldea,scarlet-violet
+tauros_paldea_aqua_breed,128,켄타로스 (팔데아의 모습 · 워터종),fighting,water,normal,tauros_paldea_aqua_breed,paldea,scarlet-violet
+wooper_paldea,194,우파 (팔데아의 모습),poison,ground,normal,wooper_paldea,paldea,scarlet-violet
+ursaluna_bloodmoon,901,다투곰 (붉은 달),ground,normal,normal,ursaluna_bloodmoon,paldea,scarlet-violet
+sprigatito,906,나오하,grass,,normal,sprigatito,paldea,scarlet-violet
+floragato,907,나로테,grass,,normal,floragato,paldea,scarlet-violet
+meowscarada,908,마스카나,grass,dark,normal,meowscarada,paldea,scarlet-violet
+fuecoco,909,뜨아거,fire,,normal,fuecoco,paldea,scarlet-violet
+crocalor,910,악뜨거,fire,,normal,crocalor,paldea,scarlet-violet
+skeledirge,911,라우드본,fire,ghost,normal,skeledirge,paldea,scarlet-violet
+quaxly,912,꾸왁스,water,,normal,quaxly,paldea,scarlet-violet
+quaxwell,913,아꾸왁,water,,normal,quaxwell,paldea,scarlet-violet
+quaquaval,914,웨이니발,water,fighting,normal,quaquaval,paldea,scarlet-violet
+lechonk,915,맛보돈,normal,,normal,lechonk,paldea,scarlet-violet
+oinkologne_male,916,퍼퓨돈 (수컷의 모습),normal,,normal,oinkologne_male,paldea,scarlet-violet
+oinkologne_female,916,퍼퓨돈 (암컷의 모습),normal,,normal,oinkologne_female,paldea,scarlet-violet
+tarountula,917,타랜툴라,bug,,normal,tarountula,paldea,scarlet-violet
+spidops,918,트래피더,bug,,normal,spidops,paldea,scarlet-violet
+nymble,919,콩알뚜기,bug,,normal,nymble,paldea,scarlet-violet
+lokix,920,엑스레그,bug,dark,normal,lokix,paldea,scarlet-violet
+pawmi,921,빠모,electric,,normal,pawmi,paldea,scarlet-violet
+pawmo,922,빠모트,electric,fighting,normal,pawmo,paldea,scarlet-violet
+pawmot,923,빠르모트,electric,fighting,normal,pawmot,paldea,scarlet-violet
+tandemaus,924,두리쥐,normal,,normal,tandemaus,paldea,scarlet-violet
+maushold_family_of_four,925,파밀리쥐 (네 식구),normal,,normal,maushold_family_of_four,paldea,scarlet-violet
+maushold_family_of_three,925,파밀리쥐 (세 식구),normal,,normal,maushold_family_of_three,paldea,scarlet-violet
+fidough,926,쫀도기,fairy,,normal,fidough,paldea,scarlet-violet
+dachsbun,927,바우첼,fairy,,normal,dachsbun,paldea,scarlet-violet
+smoliv,928,미니브,grass,normal,normal,smoliv,paldea,scarlet-violet
+dolliv,929,올리뇨,grass,normal,normal,dolliv,paldea,scarlet-violet
+arboliva,930,올리르바,grass,normal,normal,arboliva,paldea,scarlet-violet
+squawkabilly_green_plumage,931,시비꼬 (그린 페더),normal,flying,normal,squawkabilly_green_plumage,paldea,scarlet-violet
+squawkabilly_blue_plumage,931,시비꼬 (블루 페더),normal,flying,normal,squawkabilly_blue_plumage,paldea,scarlet-violet
+squawkabilly_yellow_plumage,931,시비꼬 (옐로 페더),normal,flying,normal,squawkabilly_yellow_plumage,paldea,scarlet-violet
+squawkabilly_white_plumage,931,시비꼬 (화이트 페더),normal,flying,normal,squawkabilly_white_plumage,paldea,scarlet-violet
+nacli,932,베베솔트,rock,,normal,nacli,paldea,scarlet-violet
+naclstack,933,스태솔트,rock,,normal,naclstack,paldea,scarlet-violet
+garganacl,934,콜로솔트,rock,,normal,garganacl,paldea,scarlet-violet
+charcadet,935,카르본,fire,,normal,charcadet,paldea,scarlet-violet
+armarouge,936,카디나르마,fire,psychic,normal,armarouge,paldea,scarlet-violet
+ceruledge,937,파라블레이즈,fire,ghost,normal,ceruledge,paldea,scarlet-violet
+tadbulb,938,빈나두,electric,,normal,tadbulb,paldea,scarlet-violet
+bellibolt,939,찌리배리,electric,,normal,bellibolt,paldea,scarlet-violet
+wattrel,940,찌리비,electric,flying,normal,wattrel,paldea,scarlet-violet
+kilowattrel,941,찌리비크,electric,flying,normal,kilowattrel,paldea,scarlet-violet
+maschiff,942,오라티프,dark,,normal,maschiff,paldea,scarlet-violet
+mabosstiff,943,마피티프,dark,,normal,mabosstiff,paldea,scarlet-violet
+shroodle,944,땃쭈르,poison,normal,normal,shroodle,paldea,scarlet-violet
+grafaiai,945,태깅구르,poison,normal,normal,grafaiai,paldea,scarlet-violet
+bramblin,946,그푸리,grass,ghost,normal,bramblin,paldea,scarlet-violet
+brambleghast,947,공푸리,grass,ghost,normal,brambleghast,paldea,scarlet-violet
+toedscool,948,들눈해,ground,grass,normal,toedscool,paldea,scarlet-violet
+toedscruel,949,육파리,ground,grass,normal,toedscruel,paldea,scarlet-violet
+klawf,950,절벼게,rock,,normal,klawf,paldea,scarlet-violet
+capsakid,951,캡싸이,grass,,normal,capsakid,paldea,scarlet-violet
+scovillain,952,스코빌런,grass,fire,normal,scovillain,paldea,scarlet-violet
+rellor,953,구르데,bug,,normal,rellor,paldea,scarlet-violet
+rabsca,954,베라카스,bug,psychic,normal,rabsca,paldea,scarlet-violet
+flittle,955,하느라기,psychic,,normal,flittle,paldea,scarlet-violet
+espathra,956,클레스퍼트라,psychic,,normal,espathra,paldea,scarlet-violet
+tinkatink,957,어리짱,fairy,steel,normal,tinkatink,paldea,scarlet-violet
+tinkatuff,958,벼리짱,fairy,steel,normal,tinkatuff,paldea,scarlet-violet
+tinkaton,959,두드리짱,fairy,steel,normal,tinkaton,paldea,scarlet-violet
+wiglett,960,바다그다,water,,normal,wiglett,paldea,scarlet-violet
+wugtrio,961,바닥트리오,water,,normal,wugtrio,paldea,scarlet-violet
+bombirdier,962,떨구새,flying,dark,normal,bombirdier,paldea,scarlet-violet
+finizen,963,맨돌핀,water,,normal,finizen,paldea,scarlet-violet
+palafin_zero,964,돌핀맨 (나이브폼),water,,normal,palafin_zero,paldea,scarlet-violet
+varoom,965,부르롱,steel,poison,normal,varoom,paldea,scarlet-violet
+revavroom,966,부르르룸,steel,poison,normal,revavroom,paldea,scarlet-violet
+cyclizar,967,모토마,dragon,normal,normal,cyclizar,paldea,scarlet-violet
+orthworm,968,꿈트렁,steel,,normal,orthworm,paldea,scarlet-violet
+glimmet,969,초롱순,rock,poison,normal,glimmet,paldea,scarlet-violet
+glimmora,970,킬라플로르,rock,poison,normal,glimmora,paldea,scarlet-violet
+greavard,971,망망이,ghost,,normal,greavard,paldea,scarlet-violet
+houndstone,972,묘두기,ghost,,normal,houndstone,paldea,scarlet-violet
+flamigo,973,꼬이밍고,flying,fighting,normal,flamigo,paldea,scarlet-violet
+cetoddle,974,터벅고래,ice,,normal,cetoddle,paldea,scarlet-violet
+cetitan,975,우락고래,ice,,normal,cetitan,paldea,scarlet-violet
+veluza,976,가비루사,water,psychic,normal,veluza,paldea,scarlet-violet
+dondozo,977,어써러셔,water,,normal,dondozo,paldea,scarlet-violet
+tatsugiri_curly,978,싸리용 (젖힌 모습),dragon,water,normal,tatsugiri_curly,paldea,scarlet-violet
+tatsugiri_droopy,978,싸리용 (늘어진 모습),dragon,water,normal,tatsugiri_droopy,paldea,scarlet-violet
+tatsugiri_stretchy,978,싸리용 (뻗은 모습),dragon,water,normal,tatsugiri_stretchy,paldea,scarlet-violet
+annihilape,979,저승갓숭,fighting,ghost,normal,annihilape,paldea,scarlet-violet
+clodsire,980,토오,poison,ground,normal,clodsire,paldea,scarlet-violet
+farigiraf,981,키키링,normal,psychic,normal,farigiraf,paldea,scarlet-violet
+dudunsparce_two_segment,982,노고고치 (두 마디 폼),normal,,normal,dudunsparce_two_segment,paldea,scarlet-violet
+dudunsparce_three_segment,982,노고고치 (세 마디 폼),normal,,normal,dudunsparce_three_segment,paldea,scarlet-violet
+kingambit,983,대도각참,dark,steel,normal,kingambit,paldea,scarlet-violet
+great_tusk,984,위대한엄니,ground,fighting,normal,great_tusk,paldea,scarlet-violet
+scream_tail,985,우렁찬꼬리,fairy,psychic,normal,scream_tail,paldea,scarlet-violet
+brute_bonnet,986,사나운버섯,grass,dark,normal,brute_bonnet,paldea,scarlet-violet
+flutter_mane,987,날개치는머리,ghost,fairy,normal,flutter_mane,paldea,scarlet-violet
+slither_wing,988,땅을기는날개,bug,fighting,normal,slither_wing,paldea,scarlet-violet
+sandy_shocks,989,모래털가죽,electric,ground,normal,sandy_shocks,paldea,scarlet-violet
+iron_treads,990,무쇠바퀴,ground,steel,normal,iron_treads,paldea,scarlet-violet
+iron_bundle,991,무쇠보따리,ice,water,normal,iron_bundle,paldea,scarlet-violet
+iron_hands,992,무쇠손,fighting,electric,normal,iron_hands,paldea,scarlet-violet
+iron_jugulis,993,무쇠머리,dark,flying,normal,iron_jugulis,paldea,scarlet-violet
+iron_moth,994,무쇠독나방,fire,poison,normal,iron_moth,paldea,scarlet-violet
+iron_thorns,995,무쇠가시,rock,electric,normal,iron_thorns,paldea,scarlet-violet
+frigibax,996,드니차,dragon,ice,normal,frigibax,paldea,scarlet-violet
+arctibax,997,드니꽁,dragon,ice,normal,arctibax,paldea,scarlet-violet
+baxcalibur,998,드닐레이브,dragon,ice,normal,baxcalibur,paldea,scarlet-violet
+gimmighoul_chest,999,모으령 (상자폼),ghost,,normal,gimmighoul_chest,paldea,scarlet-violet
+gimmighoul_roaming,999,모으령 (도보폼),ghost,,normal,gimmighoul_roaming,paldea,scarlet-violet
+gholdengo,1000,타부자고,steel,ghost,normal,gholdengo,paldea,scarlet-violet
+wo_chien,1001,총지엔,dark,grass,sub-legendary,wo_chien,paldea,scarlet-violet
+chien_pao,1002,파오젠,dark,ice,sub-legendary,chien_pao,paldea,scarlet-violet
+ting_lu,1003,딩루,dark,ground,sub-legendary,ting_lu,paldea,scarlet-violet
+chi_yu,1004,위유이,dark,fire,sub-legendary,chi_yu,paldea,scarlet-violet
+roaring_moon,1005,고동치는달,dragon,dark,normal,roaring_moon,paldea,scarlet-violet
+iron_valiant,1006,무쇠무인,fairy,fighting,normal,iron_valiant,paldea,scarlet-violet
+koraidon_apex_build,1007,코라이돈 (완전형태),fighting,dragon,legendary,koraidon_apex_build,paldea,scarlet-violet
+miraidon_ultimate_mode,1008,미라이돈 (컴플리트모드),electric,dragon,legendary,miraidon_ultimate_mode,paldea,scarlet-violet
+walking_wake,1009,굽이치는물결,water,dragon,normal,walking_wake,paldea,scarlet-violet
+iron_leaves,1010,무쇠잎새,grass,psychic,normal,iron_leaves,paldea,scarlet-violet
+dipplin,1011,과미르,grass,dragon,normal,dipplin,paldea,scarlet-violet
+poltchageist_counterfeit,1012,차데스 (가짜배기의 모습),grass,ghost,normal,poltchageist_counterfeit,paldea,scarlet-violet
+poltchageist_artisan,1012,차데스 (알짜배기의 모습),grass,ghost,normal,poltchageist_artisan,paldea,scarlet-violet
+sinistcha_unremarkable,1013,그우린차 (범작의 모습),grass,ghost,normal,sinistcha_unremarkable,paldea,scarlet-violet
+sinistcha_masterpiece,1013,그우린차 (걸작의 모습),grass,ghost,normal,sinistcha_masterpiece,paldea,scarlet-violet
+okidogi,1014,조타구,poison,fighting,sub-legendary,okidogi,paldea,scarlet-violet
+munkidori,1015,이야후,poison,psychic,sub-legendary,munkidori,paldea,scarlet-violet
+fezandipiti,1016,기로치,poison,fairy,sub-legendary,fezandipiti,paldea,scarlet-violet
+ogerpon,1017,오거폰 (벽록의가면),grass,,sub-legendary,ogerpon,paldea,scarlet-violet
+ogerpon_wellspring_mask,1017,오거폰 (우물의가면),grass,water,sub-legendary,ogerpon_wellspring_mask,paldea,scarlet-violet
+ogerpon_hearthflame_mask,1017,오거폰 (화덕의가면),grass,fire,sub-legendary,ogerpon_hearthflame_mask,paldea,scarlet-violet
+ogerpon_cornerstone_mask,1017,오거폰 (주춧돌의가면),grass,rock,sub-legendary,ogerpon_cornerstone_mask,paldea,scarlet-violet
+archaludon,1018,브리두라스,steel,dragon,normal,archaludon,paldea,scarlet-violet
+hydrapple,1019,과미드라,grass,dragon,normal,hydrapple,paldea,scarlet-violet
+gouging_fire,1020,꿰뚫는화염,fire,dragon,normal,gouging_fire,paldea,scarlet-violet
+raging_bolt,1021,날뛰는우레,electric,dragon,normal,raging_bolt,paldea,scarlet-violet
+iron_boulder,1022,무쇠암석,rock,psychic,normal,iron_boulder,paldea,scarlet-violet
+iron_crown,1023,무쇠감투,steel,psychic,normal,iron_crown,paldea,scarlet-violet
+terapagos,1024,테라파고스 (노말폼),normal,,legendary,terapagos,paldea,scarlet-violet
+pecharunt,1025,복숭악동,poison,ghost,mythical,pecharunt,paldea,scarlet-violet

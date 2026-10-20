@@ -39,6 +39,7 @@ namespace PokechiDesktop
         public bool HasGen6 { get; private set; }
         public bool HasGen7 { get; private set; }
         public bool HasGen8 { get; private set; }
+        public bool HasGen9 { get; private set; }
         public bool Gen5Only { get; private set; }
         public const string ModeFile = "pokechi-mode.txt";
         public static bool IsGen5Only(string basePath)
@@ -134,6 +135,7 @@ namespace PokechiDesktop
                 LoadGen6Assets(basePath);
                 LoadGen7Assets(basePath);
                 LoadGen8Assets(basePath);
+                LoadGen9Assets(basePath);
             }
             Gen5Only = includeGen5 && IsGen5Only(basePath);
         }
@@ -331,6 +333,57 @@ namespace PokechiDesktop
             HasGen8 = true;
         }
 
+        private void LoadGen9Assets(string basePath)
+        {
+            string spriteRoot = Path.Combine(basePath, "assets", "pokemon", "gen9");
+            string dataPath = Path.Combine(basePath, "assets", "pokemon-gen9-data.csv");
+            string pathPath = Path.Combine(basePath, "assets", "pokemon-gen9-paths.csv");
+            if (!File.Exists(dataPath) || !File.Exists(pathPath))
+                throw new InvalidDataException("Gen9 app data not found in assets/. Run tools/PromoteGen9Assets.py.");
+            int added = 0;
+            foreach (string line in File.ReadAllLines(dataPath).Skip(1))
+            {
+                if (string.IsNullOrWhiteSpace(line)) continue;
+                string[] fields = line.Split(',');
+                if (fields.Length != 9) throw new InvalidDataException("Invalid Gen9 app row: " + line);
+                var species = new PokemonSpecies
+                {
+                    Key = fields[0], Number = int.Parse(fields[1]), Name = fields[2],
+                    Types = string.IsNullOrEmpty(fields[4]) ? new[] { fields[3] } : new[] { fields[3], fields[4] },
+                    Rarity = fields[5], Folder = Path.Combine(spriteRoot, fields[6]), IntroducedGeneration = 9,
+                    Region = fields[7], ThemeKey = fields[8]
+                };
+                if (species.Region != "paldea" ||
+                    species.ThemeKey != "scarlet-violet" || species.Number < 1 || species.Number > 1025 || species.Types.Any(type => !KnownTypes.Contains(type)) ||
+                    !Directory.Exists(species.Folder) || byKey.ContainsKey(species.Key) ||
+                    (species.Rarity != "normal" && species.Rarity != "legendary" && species.Rarity != "sub-legendary" && species.Rarity != "mythical"))
+                    throw new InvalidDataException("Invalid Gen9 app species: " + species.Key);
+                foreach (string color in new[] { "normal", "shiny" })
+                    foreach (string motion in new[] { "idle", "walk", "walk_left" })
+                        if (!File.Exists(Path.Combine(species.Folder, color + "_" + motion + ".gif")))
+                            throw new InvalidDataException("Missing Gen9 app sprite: " + species.Key + " " + color + " " + motion);
+                Species.Add(species);
+                byKey.Add(species.Key, species);
+                added++;
+            }
+            foreach (string line in File.ReadAllLines(pathPath).Skip(1))
+            {
+                if (string.IsNullOrWhiteSpace(line)) continue;
+                string[] keys = line.Split(',').Where(key => !string.IsNullOrEmpty(key)).ToArray();
+                if (keys.Length < 1 || keys.Length > 3 || keys.Any(key => !byKey.ContainsKey(key)))
+                    throw new InvalidDataException("Invalid Gen9 app evolution: " + line);
+                var path = new EvolutionPath { Keys = keys };
+                if (byPath.ContainsKey(path.Id)) throw new InvalidDataException("Duplicate Gen9 evolution: " + line);
+                Paths.Add(path);
+                byPath[path.Id] = path;
+                for (int i = 0; i < keys.Length; i++) byKey[keys[i]].Tier = Math.Min(byKey[keys[i]].Tier, i);
+            }
+            if (added != 139 || Species.Count != 1353 || Species.Any(species => species.Tier == int.MaxValue) ||
+                Species.Select(species => species.Number).Distinct().Count() != 1025)
+                throw new InvalidDataException("Incomplete Gen9 app catalog.");
+            HasGen9 = true;
+        }
+
         private static readonly HashSet<string> KnownTypes = new HashSet<string>(StringComparer.Ordinal)
         {
             "normal", "fighting", "flying", "poison", "ground", "rock", "bug", "ghost", "steel",
@@ -459,7 +512,7 @@ namespace PokechiDesktop
             PokemonSpecies species = Get(key);
             if (species == null) return null;
             if ((HasGen5 && species.Generation == 5) || (HasGen6 && species.Generation == 6) ||
-                (HasGen7 && species.Generation == 7) || (HasGen8 && species.Generation == 8))
+                (HasGen7 && species.Generation == 7) || (HasGen8 && species.Generation == 8) || (HasGen9 && species.Generation == 9))
             {
                 string previewColor = shiny ? "shiny" : "normal";
                 return Path.Combine(species.Folder, previewColor + (walking ? "_walk.gif" : "_idle.gif"));

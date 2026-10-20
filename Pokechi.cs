@@ -78,6 +78,7 @@ namespace PokechiDesktop
                     ? new[] { "bulbasaur", "charmander", "squirtle", "chikorita", "cyndaquil", "totodile", "treecko", "torchic", "mudkip", "turtwig", "chimchar", "piplup", "snivy", "tepig", "oshawott" }
                     : new[] { "bulbasaur", "charmander", "squirtle", "chikorita", "cyndaquil", "totodile", "treecko", "torchic", "mudkip", "turtwig", "chimchar", "piplup" };
                 if (catalog.HasGen8 && !catalog.Gen5Only) starters = starters.Concat(new[] { "grookey", "scorbunny", "sobble" }).ToArray();
+                if (catalog.HasGen9 && !catalog.Gen5Only) starters = starters.Concat(new[] { "sprigatito", "fuecoco", "quaxly" }).ToArray();
                 state.HatchKey = starters[new Random().Next(starters.Length)];
                 state.HatchShiny = catalog.RollShiny();
                 state.ActivePath = catalog.PickPath(state.HatchKey, null).Id;
@@ -2216,7 +2217,9 @@ namespace PokechiDesktop
             DoubleBuffered = true;
 
             LoadThemes();
-            string[] labels = catalog.HasGen8
+            string[] labels = catalog.HasGen9
+                ? new[] { "전체 도감", "1세대 · 관동", "2세대 · 성도", "3세대 · 호연", "4세대 · 신오", "5세대 · 하나", "6세대 · 칼로스", "7세대 · 알로라", "8세대 · 가라르/히스이", "9세대 · 팔데아" }
+                : catalog.HasGen8
                 ? new[] { "전체 도감", "1세대 · 관동", "2세대 · 성도", "3세대 · 호연", "4세대 · 신오", "5세대 · 하나", "6세대 · 칼로스", "7세대 · 알로라", "8세대 · 가라르/히스이" }
                 : catalog.HasGen7
                 ? new[] { "전체 도감", "1세대 · 관동", "2세대 · 성도", "3세대 · 호연", "4세대 · 신오", "5세대 · 하나", "6세대 · 칼로스", "7세대 · 알로라" }
@@ -2231,8 +2234,8 @@ namespace PokechiDesktop
                 if (catalog.Gen5Only) selectedGeneration = 5;
                 int generation = i;
                 var button = new PokedexRegionButton(i, labels[i])
-                { Location = new Point(19, 186 + (catalog.Gen5Only ? 0 : i * (catalog.HasGen8 ? 24 : catalog.HasGen7 ? 27 : catalog.HasGen6 ? 30 : catalog.HasGen5 ? 34 : 38))),
-                  Size = new Size(151, catalog.HasGen8 ? 22 : catalog.HasGen7 ? 25 : catalog.HasGen6 ? 28 : 32), Selected = catalog.Gen5Only || i == 0 };
+                { Location = new Point(19, 186 + (catalog.Gen5Only ? 0 : i * (catalog.HasGen9 ? 22 : catalog.HasGen8 ? 24 : catalog.HasGen7 ? 27 : catalog.HasGen6 ? 30 : catalog.HasGen5 ? 34 : 38))),
+                  Size = new Size(151, catalog.HasGen9 ? 20 : catalog.HasGen8 ? 22 : catalog.HasGen7 ? 25 : catalog.HasGen6 ? 28 : 32), Selected = catalog.Gen5Only || i == 0 };
                 button.Click += delegate { SelectGeneration(generation); };
                 regionButtons.Add(button);
                 Controls.Add(button);
