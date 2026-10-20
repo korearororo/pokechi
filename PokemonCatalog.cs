@@ -15,6 +15,8 @@ namespace PokechiDesktop
         public string Rarity = "normal";
         public bool IsRare { get { return Rarity == "sub-legendary" || Rarity == "legendary" || Rarity == "mythical"; } }
         public int IntroducedGeneration;
+        public string Region = "";
+        public string ThemeKey = "";
         public int Generation { get { return IntroducedGeneration != 0 ? IntroducedGeneration : Number <= 151 ? 1 : Number <= 251 ? 2 : Number <= 386 ? 3 : Number <= 493 ? 4 : Number <= 649 ? 5 : 6; } }
         public string Folder;
         public int Tier = int.MaxValue;
@@ -35,6 +37,7 @@ namespace PokechiDesktop
         public bool HasGen5 { get; private set; }
         public bool HasGen6 { get; private set; }
         public bool HasGen7 { get; private set; }
+        public bool HasGen8 { get; private set; }
         public bool Gen5Only { get; private set; }
         public const string ModeFile = "pokechi-mode.txt";
         public static bool IsGen5Only(string basePath)
@@ -129,6 +132,7 @@ namespace PokechiDesktop
                 LoadGen5Assets(basePath);
                 LoadGen6Assets(basePath);
                 LoadGen7Assets(basePath);
+                LoadGen8Assets(basePath);
             }
             Gen5Only = includeGen5 && IsGen5Only(basePath);
         }
@@ -275,6 +279,57 @@ namespace PokechiDesktop
             HasGen7 = true;
         }
 
+        private void LoadGen8Assets(string basePath)
+        {
+            string spriteRoot = Path.Combine(basePath, "assets", "pokemon", "gen8");
+            string dataPath = Path.Combine(basePath, "assets", "pokemon-gen8-data.csv");
+            string pathPath = Path.Combine(basePath, "assets", "pokemon-gen8-paths.csv");
+            if (!File.Exists(dataPath) || !File.Exists(pathPath))
+                throw new InvalidDataException("Gen8 app data not found in assets/. Run tools/PromoteGen8Assets.py.");
+            int added = 0;
+            foreach (string line in File.ReadAllLines(dataPath).Skip(1))
+            {
+                if (string.IsNullOrWhiteSpace(line)) continue;
+                string[] fields = line.Split(',');
+                if (fields.Length != 9) throw new InvalidDataException("Invalid Gen8 app row: " + line);
+                var species = new PokemonSpecies
+                {
+                    Key = fields[0], Number = int.Parse(fields[1]), Name = fields[2],
+                    Types = string.IsNullOrEmpty(fields[4]) ? new[] { fields[3] } : new[] { fields[3], fields[4] },
+                    Rarity = fields[5], Folder = Path.Combine(spriteRoot, fields[6]), IntroducedGeneration = 8,
+                    Region = fields[7], ThemeKey = fields[8]
+                };
+                if ((species.Region != "galar" && species.Region != "hisui") ||
+                    species.ThemeKey != (species.Region == "hisui" ? "legends-arceus" : "sword-shield") || species.Number < 1 || species.Number > 905 || species.Types.Any(type => !KnownTypes.Contains(type)) ||
+                    !Directory.Exists(species.Folder) || byKey.ContainsKey(species.Key) ||
+                    (species.Rarity != "normal" && species.Rarity != "legendary" && species.Rarity != "sub-legendary" && species.Rarity != "mythical"))
+                    throw new InvalidDataException("Invalid Gen8 app species: " + species.Key);
+                foreach (string color in new[] { "normal", "shiny" })
+                    foreach (string motion in new[] { "idle", "walk", "walk_left" })
+                        if (!File.Exists(Path.Combine(species.Folder, color + "_" + motion + ".gif")))
+                            throw new InvalidDataException("Missing Gen8 app sprite: " + species.Key + " " + color + " " + motion);
+                Species.Add(species);
+                byKey.Add(species.Key, species);
+                added++;
+            }
+            foreach (string line in File.ReadAllLines(pathPath).Skip(1))
+            {
+                if (string.IsNullOrWhiteSpace(line)) continue;
+                string[] keys = line.Split(',').Where(key => !string.IsNullOrEmpty(key)).ToArray();
+                if (keys.Length < 1 || keys.Length > 3 || keys.Any(key => !byKey.ContainsKey(key)))
+                    throw new InvalidDataException("Invalid Gen8 app evolution: " + line);
+                var path = new EvolutionPath { Keys = keys };
+                if (byPath.ContainsKey(path.Id)) throw new InvalidDataException("Duplicate Gen8 evolution: " + line);
+                Paths.Add(path);
+                byPath[path.Id] = path;
+                for (int i = 0; i < keys.Length; i++) byKey[keys[i]].Tier = Math.Min(byKey[keys[i]].Tier, i);
+            }
+            if (added != 208 || Species.Count != 1214 || Species.Any(species => species.Tier == int.MaxValue) ||
+                Species.Select(species => species.Number).Distinct().Count() != 905)
+                throw new InvalidDataException("Incomplete Gen8 app catalog.");
+            HasGen8 = true;
+        }
+
         private static readonly HashSet<string> KnownTypes = new HashSet<string>(StringComparer.Ordinal)
         {
             "normal", "fighting", "flying", "poison", "ground", "rock", "bug", "ghost", "steel",
@@ -403,7 +458,7 @@ namespace PokechiDesktop
             PokemonSpecies species = Get(key);
             if (species == null) return null;
             if ((HasGen5 && species.Generation == 5) || (HasGen6 && species.Generation == 6) ||
-                (HasGen7 && species.Generation == 7))
+                (HasGen7 && species.Generation == 7) || (HasGen8 && species.Generation == 8))
             {
                 string previewColor = shiny ? "shiny" : "normal";
                 return Path.Combine(species.Folder, previewColor + (walking ? "_walk.gif" : "_idle.gif"));

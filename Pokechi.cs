@@ -77,6 +77,7 @@ namespace PokechiDesktop
                     : catalog.HasGen5
                     ? new[] { "bulbasaur", "charmander", "squirtle", "chikorita", "cyndaquil", "totodile", "treecko", "torchic", "mudkip", "turtwig", "chimchar", "piplup", "snivy", "tepig", "oshawott" }
                     : new[] { "bulbasaur", "charmander", "squirtle", "chikorita", "cyndaquil", "totodile", "treecko", "torchic", "mudkip", "turtwig", "chimchar", "piplup" };
+                if (catalog.HasGen8 && !catalog.Gen5Only) starters = starters.Concat(new[] { "grookey", "scorbunny", "sobble" }).ToArray();
                 state.HatchKey = starters[new Random().Next(starters.Length)];
                 state.HatchShiny = catalog.RollShiny();
                 state.ActivePath = catalog.PickPath(state.HatchKey, null).Id;
@@ -619,32 +620,169 @@ namespace PokechiDesktop
         }
     }
 
+    [Flags]
+    internal enum InputRecoveryReason { Startup = 1, Manual = 2, SessionReturn = 4, Resume = 8, CallbackFault = 16, InstallRetry = 32 }
+
+    internal interface IKeyboardHookApi
+    {
+        IntPtr Install(KeyboardHook.HookProc callback);
+        void Remove(IntPtr hook);
+        IntPtr Next(int code, IntPtr message, IntPtr data);
+        int ReadKey(IntPtr data);
+    }
+
     internal sealed class KeyboardHook : IDisposable
     {
-        private const int WhKeyboardLl = 13;
-        private const int WmKeyDown = 0x0100;
-        private const int WmSysKeyDown = 0x0104;
+        internal delegate IntPtr HookProc(int code, IntPtr message, IntPtr data);
+        private readonly IKeyboardHookApi api;
+        private readonly Func<long> clock;
+        private readonly long recoveryDelay;
         private readonly HookProc callback;
+        private readonly object workerLock = new object();
+        private readonly System.Collections.Concurrent.ConcurrentQueue<string> diagnostics = new System.Collections.Concurrent.ConcurrentQueue<string>();
+        private Thread worker;
+        private Control dispatcher;
         private IntPtr hook;
-        public event Action Typed;
+        private long pending, nextAttempt;
+        private int disposed, recovery = (int)InputRecoveryReason.Startup, diagnosticCount;
+        private readonly bool observeSession;
 
-        public KeyboardHook()
+        public KeyboardHook() : this(new NativeHookApi(),
+            () => (long)(Stopwatch.GetTimestamp() * (1000.0 / Stopwatch.Frequency)), 5000, true) { }
+
+        internal KeyboardHook(IKeyboardHookApi api, Func<long> clock, long recoveryDelay, bool observeSession)
         {
+            this.api = api; this.clock = clock; this.recoveryDelay = recoveryDelay; this.observeSession = observeSession;
             callback = OnKeyboard;
-            using (var process = Process.GetCurrentProcess())
-            using (var module = process.MainModule)
-                hook = SetWindowsHookEx(WhKeyboardLl, callback, GetModuleHandle(module.ModuleName), 0);
-            if (hook == IntPtr.Zero) throw new System.ComponentModel.Win32Exception();
+            if (observeSession)
+            {
+                SystemEvents.SessionSwitch += SessionChanged;
+                SystemEvents.PowerModeChanged += PowerChanged;
+            }
+            Maintain();
         }
+
+        internal bool IsRegistered { get { return Interlocked.CompareExchange(ref hook, IntPtr.Zero, IntPtr.Zero) != IntPtr.Zero; } }
+        internal bool IsWorkerAlive { get { lock (workerLock) return worker != null && worker.IsAlive; } }
+
+        internal void RequestRecovery(InputRecoveryReason reason)
+        {
+            if (Interlocked.CompareExchange(ref disposed, 0, 0) != 0) return;
+            int before;
+            do { before = Interlocked.CompareExchange(ref recovery, 0, 0); }
+            while (Interlocked.CompareExchange(ref recovery, before | (int)reason, before) != before);
+        }
+
+        internal void Maintain()
+        {
+            if (Interlocked.CompareExchange(ref disposed, 0, 0) != 0) return;
+            lock (workerLock)
+            {
+                if (disposed != 0 || (worker != null && worker.IsAlive) || clock() < Interlocked.Read(ref nextAttempt)) return;
+                worker = new Thread(Run) { IsBackground = true, Name = "Pokechi input" };
+                worker.SetApartmentState(ApartmentState.STA);
+                worker.Start();
+            }
+        }
+
+        private void Run()
+        {
+            try
+            {
+                using (var control = new Control())
+                using (var timer = new System.Windows.Forms.Timer { Interval = 200 })
+                {
+                    control.CreateControl();
+                    lock (workerLock) dispatcher = control;
+                    if (disposed != 0) return;
+                    timer.Tick += delegate { Reconnect(); };
+                    Reconnect(); timer.Start();
+                    if (disposed == 0) Application.Run();
+                }
+            }
+            catch (Exception error)
+            {
+                Report("worker-failed", 0, error);
+                Interlocked.Exchange(ref nextAttempt, clock() + recoveryDelay);
+                RequestRecovery(InputRecoveryReason.InstallRetry);
+            }
+            finally
+            {
+                var previous = Interlocked.Exchange(ref hook, IntPtr.Zero);
+                if (previous != IntPtr.Zero) try { api.Remove(previous); } catch (Exception error) { Report("cleanup-failed", 0, error); }
+                lock (workerLock) dispatcher = null;
+            }
+        }
+
+        private void Reconnect()
+        {
+            if (disposed != 0) { Application.ExitThread(); return; }
+            if (!IsRegistered) RequestRecovery(InputRecoveryReason.InstallRetry);
+            if (clock() < Interlocked.Read(ref nextAttempt)) return;
+            int reasons = Interlocked.Exchange(ref recovery, 0);
+            if (reasons == 0) return;
+            Interlocked.Exchange(ref nextAttempt, clock() + recoveryDelay);
+            try
+            {
+                var previous = Interlocked.CompareExchange(ref hook, IntPtr.Zero, IntPtr.Zero);
+                // Do not register a second listener if removal of the first one failed.
+                if (previous != IntPtr.Zero) api.Remove(previous);
+                Interlocked.Exchange(ref hook, IntPtr.Zero);
+                IntPtr installed = api.Install(callback);
+                if (installed == IntPtr.Zero) throw new System.ComponentModel.Win32Exception();
+                Interlocked.Exchange(ref hook, installed);
+                Report("registered", reasons, null);
+            }
+            catch (Exception error)
+            {
+                Report("reconnect-failed", reasons, error);
+                RequestRecovery((InputRecoveryReason)reasons | InputRecoveryReason.InstallRetry);
+            }
+        }
+
+        internal int TakePending(int maximum)
+        {
+            if (maximum < 1) throw new ArgumentOutOfRangeException("maximum");
+            long before; int count;
+            do { before = Interlocked.Read(ref pending); count = (int)Math.Min(before, maximum); }
+            while (Interlocked.CompareExchange(ref pending, before - count, before) != before);
+            return count;
+        }
+
+        internal string[] TakeDiagnostics()
+        {
+            var items = new List<string>(); string item;
+            while (diagnostics.TryDequeue(out item)) { Interlocked.Decrement(ref diagnosticCount); items.Add(item); }
+            return items.ToArray();
+        }
+
+        private void Report(string action, int reasons, Exception error)
+        {
+            if (Interlocked.Increment(ref diagnosticCount) > 32) { Interlocked.Decrement(ref diagnosticCount); return; }
+            var native = error as System.ComponentModel.Win32Exception;
+            diagnostics.Enqueue(DateTime.UtcNow.ToString("o") + " " + action + " reason=" + reasons +
+                                " error=" + (error == null ? 0 : native != null ? native.NativeErrorCode : error.HResult));
+        }
+
+        private void SessionChanged(object sender, SessionSwitchEventArgs args)
+        {
+            if (args.Reason == SessionSwitchReason.SessionUnlock || args.Reason == SessionSwitchReason.SessionLogon ||
+                args.Reason == SessionSwitchReason.ConsoleConnect || args.Reason == SessionSwitchReason.RemoteConnect)
+                RequestRecovery(InputRecoveryReason.SessionReturn);
+        }
+        private void PowerChanged(object sender, PowerModeChangedEventArgs args)
+        { if (args.Mode == PowerModes.Resume) RequestRecovery(InputRecoveryReason.Resume); }
 
         private IntPtr OnKeyboard(int code, IntPtr message, IntPtr data)
         {
-            if (code >= 0 && (message == (IntPtr)WmKeyDown || message == (IntPtr)WmSysKeyDown))
+            try
             {
-                int vk = Marshal.ReadInt32(data);
-                if (IsTypingKey(vk) && Typed != null) Typed();
+                if (disposed == 0 && code >= 0 && (message == (IntPtr)0x0100 || message == (IntPtr)0x0104) && IsTypingKey(api.ReadKey(data)))
+                    Interlocked.Increment(ref pending);
             }
-            return CallNextHookEx(hook, code, message, data);
+            catch (Exception error) { Report("callback-failed", (int)InputRecoveryReason.CallbackFault, error); RequestRecovery(InputRecoveryReason.CallbackFault); }
+            try { return api.Next(code, message, data); }
+            catch (Exception error) { Report("next-failed", (int)InputRecoveryReason.CallbackFault, error); RequestRecovery(InputRecoveryReason.CallbackFault); return IntPtr.Zero; }
         }
 
         private static bool IsTypingKey(int key)
@@ -656,15 +794,39 @@ namespace PokechiDesktop
 
         public void Dispose()
         {
-            if (hook != IntPtr.Zero) UnhookWindowsHookEx(hook);
-            hook = IntPtr.Zero;
+            if (Interlocked.Exchange(ref disposed, 1) != 0) return;
+            if (observeSession) { SystemEvents.SessionSwitch -= SessionChanged; SystemEvents.PowerModeChanged -= PowerChanged; }
+            Thread thread; Control target;
+            lock (workerLock) { thread = worker; target = dispatcher; }
+            if (target != null && !target.IsDisposed)
+                try { target.BeginInvoke((Action)(() => Application.ExitThread())); } catch (InvalidOperationException) { }
+            if (thread != null && thread != Thread.CurrentThread) thread.Join(2000);
+            Interlocked.Exchange(ref pending, 0);
         }
 
-        private delegate IntPtr HookProc(int code, IntPtr message, IntPtr data);
-        [DllImport("user32.dll", SetLastError = true)] private static extern IntPtr SetWindowsHookEx(int id, HookProc callback, IntPtr module, uint threadId);
-        [DllImport("user32.dll")] private static extern bool UnhookWindowsHookEx(IntPtr hook);
-        [DllImport("user32.dll")] private static extern IntPtr CallNextHookEx(IntPtr hook, int code, IntPtr message, IntPtr data);
-        [DllImport("kernel32.dll", CharSet = CharSet.Auto)] private static extern IntPtr GetModuleHandle(string name);
+        private sealed class NativeHookApi : IKeyboardHookApi
+        {
+            public IntPtr Install(HookProc proc)
+            {
+                var result = SetWindowsHookEx(13, proc, GetModuleHandle(null), 0);
+                if (result == IntPtr.Zero) throw new System.ComponentModel.Win32Exception();
+                return result;
+            }
+            public void Remove(IntPtr handle)
+            {
+                if (!UnhookWindowsHookEx(handle))
+                {
+                    int error = Marshal.GetLastWin32Error();
+                    if (error != 1404) throw new System.ComponentModel.Win32Exception(error);
+                }
+            }
+            public IntPtr Next(int code, IntPtr message, IntPtr data) { return CallNextHookEx(IntPtr.Zero, code, message, data); }
+            public int ReadKey(IntPtr data) { return Marshal.ReadInt32(data); }
+            [DllImport("user32.dll", SetLastError = true)] private static extern IntPtr SetWindowsHookEx(int id, HookProc callback, IntPtr module, uint threadId);
+            [DllImport("user32.dll", SetLastError = true)] private static extern bool UnhookWindowsHookEx(IntPtr hook);
+            [DllImport("user32.dll")] private static extern IntPtr CallNextHookEx(IntPtr hook, int code, IntPtr message, IntPtr data);
+            [DllImport("kernel32.dll", CharSet = CharSet.Auto)] private static extern IntPtr GetModuleHandle(string name);
+        }
     }
 
     internal static class PokemonNameLayout
@@ -1341,10 +1503,13 @@ namespace PokechiDesktop
         private readonly int[] required = { 500, 1000, 2000, 0 };
         private readonly PixelPictureBox sprite = new PixelPictureBox();
         private readonly NotifyIcon tray = new NotifyIcon();
-        private readonly Image[] cardThemes = new Image[8];
+        private readonly Image[] cardThemes = new Image[9];
         private readonly System.Windows.Forms.Timer saveTimer = new System.Windows.Forms.Timer();
         private readonly System.Windows.Forms.Timer walkTimer = new System.Windows.Forms.Timer();
+        private readonly System.Windows.Forms.Timer inputTimer = new System.Windows.Forms.Timer { Interval = 100 };
         private KeyboardHook keyboard;
+        private string inputHealthPath;
+        private bool runtimeStopped;
         private PetState state;
         private PokedexWindow pokedex;
         private bool dirty;
@@ -1428,6 +1593,10 @@ namespace PokechiDesktop
             startup.CheckedChanged += delegate { SetStartup(startup.Checked); };
             menu.Items.Add(startup);
             menu.Items.Add("새 포켓몬", null, delegate { ResetPokemon(); });
+            var recoverInput = menu.Items.Add("입력 연결 복구", null, delegate {
+                if (keyboard != null) keyboard.RequestRecovery(InputRecoveryReason.Manual);
+            });
+            recoverInput.Enabled = enableKeyboard;
             menu.Items.Add(new ToolStripSeparator());
             menu.Items.Add("종료", null, delegate { Close(); });
 
@@ -1449,7 +1618,14 @@ namespace PokechiDesktop
             if (enableKeyboard)
             {
                 keyboard = new KeyboardHook();
-                keyboard.Typed += OnTyped;
+                inputHealthPath = Path.Combine(Path.GetDirectoryName(statePath), "input-health.log");
+                WriteInputDiagnostic(DateTime.UtcNow.ToString("o") + " start build=" + typeof(PetWindow).Assembly.ManifestModule.ModuleVersionId);
+                inputTimer.Tick += delegate {
+                    keyboard.Maintain();
+                    ApplyPendingInput(256);
+                    foreach (string diagnostic in keyboard.TakeDiagnostics()) WriteInputDiagnostic(diagnostic);
+                };
+                inputTimer.Start();
                 Shown += delegate {
                     BeginInvoke((MethodInvoker)delegate {
                         if (IsDisposed || !Visible) return;
@@ -1584,7 +1760,7 @@ namespace PokechiDesktop
 
         private void LoadCardThemes()
         {
-            string[] names = { "egg-center-v2.png", "gen1-version-v2.png", "gen2-version-v2.png", "gen3-oras-v3.png", "gen4-version-v2.png", "gen5-black-white.png", "gen6-xy.png", "gen7-sun-moon.png" };
+            string[] names = { "egg-center-v2.png", "gen1-version-v2.png", "gen2-version-v2.png", "gen3-oras-v3.png", "gen4-version-v2.png", "gen5-black-white.png", "gen6-xy.png", "gen7-sun-moon.png", "gen8-sword-shield.png" };
             for (int i = 0; i < names.Length; i++)
             {
                 string path = Path.Combine(basePath, "assets", "generation-themes", names[i]);
@@ -1629,6 +1805,26 @@ namespace PokechiDesktop
             }
             dirty = true;
             Invalidate();
+        }
+
+        private void ApplyPendingInput(int maximum)
+        {
+            if (keyboard == null) return;
+            int count = keyboard.TakePending(maximum);
+            for (int index = 0; index < count; index++) OnTyped();
+        }
+
+        private void WriteInputDiagnostic(string line)
+        {
+            try
+            {
+                // Connection events only. Never write keys, typed content, app names or input counts.
+                if (File.Exists(inputHealthPath) && new FileInfo(inputHealthPath).Length > 32768)
+                    File.WriteAllText(inputHealthPath, "");
+                File.AppendAllText(inputHealthPath, line + Environment.NewLine);
+            }
+            catch (IOException) { }
+            catch (UnauthorizedAccessException) { }
         }
 
         private void UpdateSprite()
@@ -1905,7 +2101,7 @@ namespace PokechiDesktop
         private bool TrySaveState()
         {
             state.Left = Left; state.Top = Top;
-            try { SaveCloudProgress(); state.Save(statePath); dirty = false; return true; } catch { return false; }
+            try { ApplyPendingInput(int.MaxValue); SaveCloudProgress(); state.Save(statePath); dirty = false; return true; } catch { return false; }
         }
 
         protected override void OnFormClosing(FormClosingEventArgs e)
@@ -1917,7 +2113,23 @@ namespace PokechiDesktop
                     "Pokechi 저장 오류", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
+            // Windows can ask whether shutdown is allowed, then cancel it.
+            // Keep the running app intact until closure is actually confirmed.
+            base.OnFormClosing(e);
+        }
+
+        protected override void OnFormClosed(FormClosedEventArgs e)
+        {
+            StopRuntime();
+            base.OnFormClosed(e);
+        }
+
+        private void StopRuntime()
+        {
+            if (runtimeStopped) return;
+            runtimeStopped = true;
             saveTimer.Stop();
+            inputTimer.Stop();
             StopCloud();
             walkTimer.Stop();
             actionToolTip.Dispose();
@@ -1925,7 +2137,19 @@ namespace PokechiDesktop
             if (pokedex != null && !pokedex.IsDisposed) pokedex.Close();
             foreach (Image theme in cardThemes) if (theme != null) theme.Dispose();
             tray.Visible = false;
-            base.OnFormClosing(e);
+        }
+
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing)
+            {
+                StopRuntime();
+                inputTimer.Dispose();
+                saveTimer.Dispose();
+                walkTimer.Dispose();
+                tray.Dispose();
+            }
+            base.Dispose(disposing);
         }
 
         private Point DefaultLocation()
@@ -1953,7 +2177,7 @@ namespace PokechiDesktop
         private readonly List<PokedexRegionButton> regionButtons = new List<PokedexRegionButton>();
         private readonly PokedexGrid grid = new PokedexGrid();
         private readonly CheckBox discoveredOnly = new CheckBox();
-        private readonly Image[] themes = new Image[8];
+        private readonly Image[] themes = new Image[9];
         private readonly Rectangle minimizeBounds = new Rectangle(716, 22, 27, 27);
         private readonly Rectangle closeBounds = new Rectangle(749, 22, 27, 27);
         private int selectedGeneration;
@@ -1976,7 +2200,9 @@ namespace PokechiDesktop
             DoubleBuffered = true;
 
             LoadThemes();
-            string[] labels = catalog.HasGen7
+            string[] labels = catalog.HasGen8
+                ? new[] { "전체 도감", "1세대 · 관동", "2세대 · 성도", "3세대 · 호연", "4세대 · 신오", "5세대 · 하나", "6세대 · 칼로스", "7세대 · 알로라", "8세대 · 가라르/히스이" }
+                : catalog.HasGen7
                 ? new[] { "전체 도감", "1세대 · 관동", "2세대 · 성도", "3세대 · 호연", "4세대 · 신오", "5세대 · 하나", "6세대 · 칼로스", "7세대 · 알로라" }
                 : catalog.HasGen6
                 ? new[] { "전체 도감", "1세대 · 관동", "2세대 · 성도", "3세대 · 호연", "4세대 · 신오", "5세대 · 하나", "6세대 · 칼로스" }
@@ -1989,8 +2215,8 @@ namespace PokechiDesktop
                 if (catalog.Gen5Only) selectedGeneration = 5;
                 int generation = i;
                 var button = new PokedexRegionButton(i, labels[i])
-                { Location = new Point(19, 186 + (catalog.Gen5Only ? 0 : i * (catalog.HasGen7 ? 27 : catalog.HasGen6 ? 30 : catalog.HasGen5 ? 34 : 38))),
-                  Size = new Size(151, catalog.HasGen7 ? 25 : catalog.HasGen6 ? 28 : 32), Selected = catalog.Gen5Only || i == 0 };
+                { Location = new Point(19, 186 + (catalog.Gen5Only ? 0 : i * (catalog.HasGen8 ? 24 : catalog.HasGen7 ? 27 : catalog.HasGen6 ? 30 : catalog.HasGen5 ? 34 : 38))),
+                  Size = new Size(151, catalog.HasGen8 ? 22 : catalog.HasGen7 ? 25 : catalog.HasGen6 ? 28 : 32), Selected = catalog.Gen5Only || i == 0 };
                 button.Click += delegate { SelectGeneration(generation); };
                 regionButtons.Add(button);
                 Controls.Add(button);
@@ -2074,7 +2300,7 @@ namespace PokechiDesktop
 
         private void LoadThemes()
         {
-            string[] names = { null, "gen1-version-v2.png", "gen2-version-v2.png", "gen3-oras-v3.png", "gen4-version-v2.png", "gen5-black-white.png", "gen6-xy.png", "gen7-sun-moon.png" };
+            string[] names = { null, "gen1-version-v2.png", "gen2-version-v2.png", "gen3-oras-v3.png", "gen4-version-v2.png", "gen5-black-white.png", "gen6-xy.png", "gen7-sun-moon.png", "gen8-sword-shield.png" };
             for (int i = 1; i < names.Length; i++)
             {
                 string path = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "assets", "generation-themes", names[i]);

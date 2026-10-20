@@ -1,0 +1,209 @@
+key,number,name,type1,type2,rarity,sprite,region,theme
+pikachu_world_cap,25,피카츄 (월드캡),electric,,normal,pikachu_world_cap,galar,sword-shield
+meowth_galar,52,나옹 (가라르의 모습),steel,,normal,meowth_galar,galar,sword-shield
+ponyta_galar,77,포니타 (가라르의 모습),psychic,,normal,ponyta_galar,galar,sword-shield
+rapidash_galar,78,날쌩마 (가라르의 모습),psychic,fairy,normal,rapidash_galar,galar,sword-shield
+slowpoke_galar,79,야돈 (가라르의 모습),psychic,,normal,slowpoke_galar,galar,sword-shield
+slowbro_galar,80,야도란 (가라르의 모습),poison,psychic,normal,slowbro_galar,galar,sword-shield
+farfetchd_galar,83,파오리 (가라르의 모습),fighting,,normal,farfetchd_galar,galar,sword-shield
+weezing_galar,110,또도가스 (가라르의 모습),poison,fairy,normal,weezing_galar,galar,sword-shield
+mr_mime_galar,122,마임맨 (가라르의 모습),ice,psychic,normal,mr_mime_galar,galar,sword-shield
+articuno_galar,144,프리져 (가라르의 모습),psychic,flying,sub-legendary,articuno_galar,galar,sword-shield
+zapdos_galar,145,썬더 (가라르의 모습),fighting,flying,sub-legendary,zapdos_galar,galar,sword-shield
+moltres_galar,146,파이어 (가라르의 모습),dark,flying,sub-legendary,moltres_galar,galar,sword-shield
+slowking_galar,199,야도킹 (가라르의 모습),poison,psychic,normal,slowking_galar,galar,sword-shield
+corsola_galar,222,코산호 (가라르의 모습),ghost,,normal,corsola_galar,galar,sword-shield
+zigzagoon_galar,263,지그제구리 (가라르의 모습),dark,normal,normal,zigzagoon_galar,galar,sword-shield
+linoone_galar,264,직구리 (가라르의 모습),dark,normal,normal,linoone_galar,galar,sword-shield
+darumaka_galar,554,달막화 (가라르의 모습),ice,,normal,darumaka_galar,galar,sword-shield
+darmanitan_galar_standard,555,불비달마 (가라르의 모습),ice,,normal,darmanitan_galar_standard,galar,sword-shield
+yamask_galar,562,데스마스 (가라르의 모습),ground,ghost,normal,yamask_galar,galar,sword-shield
+stunfisk_galar,618,메더 (가라르의 모습),ground,steel,normal,stunfisk_galar,galar,sword-shield
+grookey,810,흥나숭,grass,,normal,grookey,galar,sword-shield
+thwackey,811,채키몽,grass,,normal,thwackey,galar,sword-shield
+rillaboom,812,고릴타,grass,,normal,rillaboom,galar,sword-shield
+scorbunny,813,염버니,fire,,normal,scorbunny,galar,sword-shield
+raboot,814,래비풋,fire,,normal,raboot,galar,sword-shield
+cinderace,815,에이스번,fire,,normal,cinderace,galar,sword-shield
+sobble,816,울머기,water,,normal,sobble,galar,sword-shield
+drizzile,817,누겔레온,water,,normal,drizzile,galar,sword-shield
+inteleon,818,인텔리레온,water,,normal,inteleon,galar,sword-shield
+skwovet,819,탐리스,normal,,normal,skwovet,galar,sword-shield
+greedent,820,요씽리스,normal,,normal,greedent,galar,sword-shield
+rookidee,821,파라꼬,flying,,normal,rookidee,galar,sword-shield
+corvisquire,822,파크로우,flying,,normal,corvisquire,galar,sword-shield
+corviknight,823,아머까오,flying,steel,normal,corviknight,galar,sword-shield
+blipbug,824,두루지벌레,bug,,normal,blipbug,galar,sword-shield
+dottler,825,레돔벌레,bug,psychic,normal,dottler,galar,sword-shield
+orbeetle,826,이올브,bug,psychic,normal,orbeetle,galar,sword-shield
+nickit,827,훔처우,dark,,normal,nickit,galar,sword-shield
+thievul,828,폭슬라이,dark,,normal,thievul,galar,sword-shield
+gossifleur,829,꼬모카,grass,,normal,gossifleur,galar,sword-shield
+eldegoss,830,백솜모카,grass,,normal,eldegoss,galar,sword-shield
+wooloo,831,우르,normal,,normal,wooloo,galar,sword-shield
+dubwool,832,배우르,normal,,normal,dubwool,galar,sword-shield
+chewtle,833,깨물부기,water,,normal,chewtle,galar,sword-shield
+drednaw,834,갈가부기,water,rock,normal,drednaw,galar,sword-shield
+yamper,835,멍파치,electric,,normal,yamper,galar,sword-shield
+boltund,836,펄스멍,electric,,normal,boltund,galar,sword-shield
+rolycoly,837,탄동,rock,,normal,rolycoly,galar,sword-shield
+carkol,838,탄차곤,rock,fire,normal,carkol,galar,sword-shield
+coalossal,839,석탄산,rock,fire,normal,coalossal,galar,sword-shield
+applin,840,과사삭벌레,grass,dragon,normal,applin,galar,sword-shield
+flapple,841,애프룡,grass,dragon,normal,flapple,galar,sword-shield
+appletun,842,단지래플,grass,dragon,normal,appletun,galar,sword-shield
+silicobra,843,모래뱀,ground,,normal,silicobra,galar,sword-shield
+sandaconda,844,사다이사,ground,,normal,sandaconda,galar,sword-shield
+cramorant,845,윽우지,flying,water,normal,cramorant,galar,sword-shield
+arrokuda,846,찌로꼬치,water,,normal,arrokuda,galar,sword-shield
+barraskewda,847,꼬치조,water,,normal,barraskewda,galar,sword-shield
+toxel,848,일레즌,electric,poison,normal,toxel,galar,sword-shield
+toxtricity_amped,849,스트린더 (하이한 모습),electric,poison,normal,toxtricity_amped,galar,sword-shield
+toxtricity_low_key,849,스트린더 (로우한 모습),electric,poison,normal,toxtricity_low_key,galar,sword-shield
+sizzlipede,850,태우지네,fire,bug,normal,sizzlipede,galar,sword-shield
+centiskorch,851,다태우지네,fire,bug,normal,centiskorch,galar,sword-shield
+clobbopus,852,때때무노,fighting,,normal,clobbopus,galar,sword-shield
+grapploct,853,케오퍼스,fighting,,normal,grapploct,galar,sword-shield
+sinistea_antique,854,데인차 (진짜 모습),ghost,,normal,sinistea_antique,galar,sword-shield
+sinistea_phony,854,데인차 (가짜 모습),ghost,,normal,sinistea_phony,galar,sword-shield
+polteageist_antique,855,포트데스 (진짜 모습),ghost,,normal,polteageist_antique,galar,sword-shield
+polteageist_phony,855,포트데스 (가짜 모습),ghost,,normal,polteageist_phony,galar,sword-shield
+hatenna,856,몸지브림,psychic,,normal,hatenna,galar,sword-shield
+hattrem,857,손지브림,psychic,,normal,hattrem,galar,sword-shield
+hatterene,858,브리무음,psychic,fairy,normal,hatterene,galar,sword-shield
+impidimp,859,메롱꿍,dark,fairy,normal,impidimp,galar,sword-shield
+morgrem,860,쏘겨모,dark,fairy,normal,morgrem,galar,sword-shield
+grimmsnarl,861,오롱털,dark,fairy,normal,grimmsnarl,galar,sword-shield
+obstagoon,862,가로막구리,dark,normal,normal,obstagoon,galar,sword-shield
+perrserker,863,나이킹,steel,,normal,perrserker,galar,sword-shield
+cursola,864,산호르곤,ghost,,normal,cursola,galar,sword-shield
+sirfetchd,865,창파나이트,fighting,,normal,sirfetchd,galar,sword-shield
+mr_rime,866,마임꽁꽁,ice,psychic,normal,mr_rime,galar,sword-shield
+runerigus,867,데스판,ground,ghost,normal,runerigus,galar,sword-shield
+milcery,868,마빌크,fairy,,normal,milcery,galar,sword-shield
+alcremie_caramel_swirl_berry_sweet,869,마휘핑 (캐러멜믹스 · 베리사탕공예),fairy,,normal,alcremie_caramel_swirl_berry_sweet,galar,sword-shield
+alcremie_caramel_swirl_clover_sweet,869,마휘핑 (캐러멜믹스 · 네잎사탕공예),fairy,,normal,alcremie_caramel_swirl_clover_sweet,galar,sword-shield
+alcremie_caramel_swirl_flower_sweet,869,마휘핑 (캐러멜믹스 · 꽃사탕공예),fairy,,normal,alcremie_caramel_swirl_flower_sweet,galar,sword-shield
+alcremie_caramel_swirl_love_sweet,869,마휘핑 (캐러멜믹스 · 하트사탕공예),fairy,,normal,alcremie_caramel_swirl_love_sweet,galar,sword-shield
+alcremie_caramel_swirl_ribbon_sweet,869,마휘핑 (캐러멜믹스 · 리본사탕공예),fairy,,normal,alcremie_caramel_swirl_ribbon_sweet,galar,sword-shield
+alcremie_caramel_swirl_star_sweet,869,마휘핑 (캐러멜믹스 · 스타사탕공예),fairy,,normal,alcremie_caramel_swirl_star_sweet,galar,sword-shield
+alcremie_caramel_swirl_strawberry_sweet,869,마휘핑 (캐러멜믹스 · 딸기사탕공예),fairy,,normal,alcremie_caramel_swirl_strawberry_sweet,galar,sword-shield
+alcremie_lemon_cream_berry_sweet,869,마휘핑 (밀키레몬 · 베리사탕공예),fairy,,normal,alcremie_lemon_cream_berry_sweet,galar,sword-shield
+alcremie_lemon_cream_clover_sweet,869,마휘핑 (밀키레몬 · 네잎사탕공예),fairy,,normal,alcremie_lemon_cream_clover_sweet,galar,sword-shield
+alcremie_lemon_cream_flower_sweet,869,마휘핑 (밀키레몬 · 꽃사탕공예),fairy,,normal,alcremie_lemon_cream_flower_sweet,galar,sword-shield
+alcremie_lemon_cream_love_sweet,869,마휘핑 (밀키레몬 · 하트사탕공예),fairy,,normal,alcremie_lemon_cream_love_sweet,galar,sword-shield
+alcremie_lemon_cream_ribbon_sweet,869,마휘핑 (밀키레몬 · 리본사탕공예),fairy,,normal,alcremie_lemon_cream_ribbon_sweet,galar,sword-shield
+alcremie_lemon_cream_star_sweet,869,마휘핑 (밀키레몬 · 스타사탕공예),fairy,,normal,alcremie_lemon_cream_star_sweet,galar,sword-shield
+alcremie_lemon_cream_strawberry_sweet,869,마휘핑 (밀키레몬 · 딸기사탕공예),fairy,,normal,alcremie_lemon_cream_strawberry_sweet,galar,sword-shield
+alcremie_matcha_cream_berry_sweet,869,마휘핑 (밀키말차 · 베리사탕공예),fairy,,normal,alcremie_matcha_cream_berry_sweet,galar,sword-shield
+alcremie_matcha_cream_clover_sweet,869,마휘핑 (밀키말차 · 네잎사탕공예),fairy,,normal,alcremie_matcha_cream_clover_sweet,galar,sword-shield
+alcremie_matcha_cream_flower_sweet,869,마휘핑 (밀키말차 · 꽃사탕공예),fairy,,normal,alcremie_matcha_cream_flower_sweet,galar,sword-shield
+alcremie_matcha_cream_love_sweet,869,마휘핑 (밀키말차 · 하트사탕공예),fairy,,normal,alcremie_matcha_cream_love_sweet,galar,sword-shield
+alcremie_matcha_cream_ribbon_sweet,869,마휘핑 (밀키말차 · 리본사탕공예),fairy,,normal,alcremie_matcha_cream_ribbon_sweet,galar,sword-shield
+alcremie_matcha_cream_star_sweet,869,마휘핑 (밀키말차 · 스타사탕공예),fairy,,normal,alcremie_matcha_cream_star_sweet,galar,sword-shield
+alcremie_matcha_cream_strawberry_sweet,869,마휘핑 (밀키말차 · 딸기사탕공예),fairy,,normal,alcremie_matcha_cream_strawberry_sweet,galar,sword-shield
+alcremie_mint_cream_berry_sweet,869,마휘핑 (밀키민트 · 베리사탕공예),fairy,,normal,alcremie_mint_cream_berry_sweet,galar,sword-shield
+alcremie_mint_cream_clover_sweet,869,마휘핑 (밀키민트 · 네잎사탕공예),fairy,,normal,alcremie_mint_cream_clover_sweet,galar,sword-shield
+alcremie_mint_cream_flower_sweet,869,마휘핑 (밀키민트 · 꽃사탕공예),fairy,,normal,alcremie_mint_cream_flower_sweet,galar,sword-shield
+alcremie_mint_cream_love_sweet,869,마휘핑 (밀키민트 · 하트사탕공예),fairy,,normal,alcremie_mint_cream_love_sweet,galar,sword-shield
+alcremie_mint_cream_ribbon_sweet,869,마휘핑 (밀키민트 · 리본사탕공예),fairy,,normal,alcremie_mint_cream_ribbon_sweet,galar,sword-shield
+alcremie_mint_cream_star_sweet,869,마휘핑 (밀키민트 · 스타사탕공예),fairy,,normal,alcremie_mint_cream_star_sweet,galar,sword-shield
+alcremie_mint_cream_strawberry_sweet,869,마휘핑 (밀키민트 · 딸기사탕공예),fairy,,normal,alcremie_mint_cream_strawberry_sweet,galar,sword-shield
+alcremie_rainbow_swirl_berry_sweet,869,마휘핑 (트리플믹스 · 베리사탕공예),fairy,,normal,alcremie_rainbow_swirl_berry_sweet,galar,sword-shield
+alcremie_rainbow_swirl_clover_sweet,869,마휘핑 (트리플믹스 · 네잎사탕공예),fairy,,normal,alcremie_rainbow_swirl_clover_sweet,galar,sword-shield
+alcremie_rainbow_swirl_flower_sweet,869,마휘핑 (트리플믹스 · 꽃사탕공예),fairy,,normal,alcremie_rainbow_swirl_flower_sweet,galar,sword-shield
+alcremie_rainbow_swirl_love_sweet,869,마휘핑 (트리플믹스 · 하트사탕공예),fairy,,normal,alcremie_rainbow_swirl_love_sweet,galar,sword-shield
+alcremie_rainbow_swirl_ribbon_sweet,869,마휘핑 (트리플믹스 · 리본사탕공예),fairy,,normal,alcremie_rainbow_swirl_ribbon_sweet,galar,sword-shield
+alcremie_rainbow_swirl_star_sweet,869,마휘핑 (트리플믹스 · 스타사탕공예),fairy,,normal,alcremie_rainbow_swirl_star_sweet,galar,sword-shield
+alcremie_rainbow_swirl_strawberry_sweet,869,마휘핑 (트리플믹스 · 딸기사탕공예),fairy,,normal,alcremie_rainbow_swirl_strawberry_sweet,galar,sword-shield
+alcremie_ruby_cream_berry_sweet,869,마휘핑 (밀키루비 · 베리사탕공예),fairy,,normal,alcremie_ruby_cream_berry_sweet,galar,sword-shield
+alcremie_ruby_cream_clover_sweet,869,마휘핑 (밀키루비 · 네잎사탕공예),fairy,,normal,alcremie_ruby_cream_clover_sweet,galar,sword-shield
+alcremie_ruby_cream_flower_sweet,869,마휘핑 (밀키루비 · 꽃사탕공예),fairy,,normal,alcremie_ruby_cream_flower_sweet,galar,sword-shield
+alcremie_ruby_cream_love_sweet,869,마휘핑 (밀키루비 · 하트사탕공예),fairy,,normal,alcremie_ruby_cream_love_sweet,galar,sword-shield
+alcremie_ruby_cream_ribbon_sweet,869,마휘핑 (밀키루비 · 리본사탕공예),fairy,,normal,alcremie_ruby_cream_ribbon_sweet,galar,sword-shield
+alcremie_ruby_cream_star_sweet,869,마휘핑 (밀키루비 · 스타사탕공예),fairy,,normal,alcremie_ruby_cream_star_sweet,galar,sword-shield
+alcremie_ruby_cream_strawberry_sweet,869,마휘핑 (밀키루비 · 딸기사탕공예),fairy,,normal,alcremie_ruby_cream_strawberry_sweet,galar,sword-shield
+alcremie_ruby_swirl_berry_sweet,869,마휘핑 (루비믹스 · 베리사탕공예),fairy,,normal,alcremie_ruby_swirl_berry_sweet,galar,sword-shield
+alcremie_ruby_swirl_clover_sweet,869,마휘핑 (루비믹스 · 네잎사탕공예),fairy,,normal,alcremie_ruby_swirl_clover_sweet,galar,sword-shield
+alcremie_ruby_swirl_flower_sweet,869,마휘핑 (루비믹스 · 꽃사탕공예),fairy,,normal,alcremie_ruby_swirl_flower_sweet,galar,sword-shield
+alcremie_ruby_swirl_love_sweet,869,마휘핑 (루비믹스 · 하트사탕공예),fairy,,normal,alcremie_ruby_swirl_love_sweet,galar,sword-shield
+alcremie_ruby_swirl_ribbon_sweet,869,마휘핑 (루비믹스 · 리본사탕공예),fairy,,normal,alcremie_ruby_swirl_ribbon_sweet,galar,sword-shield
+alcremie_ruby_swirl_star_sweet,869,마휘핑 (루비믹스 · 스타사탕공예),fairy,,normal,alcremie_ruby_swirl_star_sweet,galar,sword-shield
+alcremie_ruby_swirl_strawberry_sweet,869,마휘핑 (루비믹스 · 딸기사탕공예),fairy,,normal,alcremie_ruby_swirl_strawberry_sweet,galar,sword-shield
+alcremie_salted_cream_berry_sweet,869,마휘핑 (밀키솔트 · 베리사탕공예),fairy,,normal,alcremie_salted_cream_berry_sweet,galar,sword-shield
+alcremie_salted_cream_clover_sweet,869,마휘핑 (밀키솔트 · 네잎사탕공예),fairy,,normal,alcremie_salted_cream_clover_sweet,galar,sword-shield
+alcremie_salted_cream_flower_sweet,869,마휘핑 (밀키솔트 · 꽃사탕공예),fairy,,normal,alcremie_salted_cream_flower_sweet,galar,sword-shield
+alcremie_salted_cream_love_sweet,869,마휘핑 (밀키솔트 · 하트사탕공예),fairy,,normal,alcremie_salted_cream_love_sweet,galar,sword-shield
+alcremie_salted_cream_ribbon_sweet,869,마휘핑 (밀키솔트 · 리본사탕공예),fairy,,normal,alcremie_salted_cream_ribbon_sweet,galar,sword-shield
+alcremie_salted_cream_star_sweet,869,마휘핑 (밀키솔트 · 스타사탕공예),fairy,,normal,alcremie_salted_cream_star_sweet,galar,sword-shield
+alcremie_salted_cream_strawberry_sweet,869,마휘핑 (밀키솔트 · 딸기사탕공예),fairy,,normal,alcremie_salted_cream_strawberry_sweet,galar,sword-shield
+alcremie_vanilla_cream_berry_sweet,869,마휘핑 (밀키바닐라 · 베리사탕공예),fairy,,normal,alcremie_vanilla_cream_berry_sweet,galar,sword-shield
+alcremie_vanilla_cream_clover_sweet,869,마휘핑 (밀키바닐라 · 네잎사탕공예),fairy,,normal,alcremie_vanilla_cream_clover_sweet,galar,sword-shield
+alcremie_vanilla_cream_flower_sweet,869,마휘핑 (밀키바닐라 · 꽃사탕공예),fairy,,normal,alcremie_vanilla_cream_flower_sweet,galar,sword-shield
+alcremie_vanilla_cream_love_sweet,869,마휘핑 (밀키바닐라 · 하트사탕공예),fairy,,normal,alcremie_vanilla_cream_love_sweet,galar,sword-shield
+alcremie_vanilla_cream_ribbon_sweet,869,마휘핑 (밀키바닐라 · 리본사탕공예),fairy,,normal,alcremie_vanilla_cream_ribbon_sweet,galar,sword-shield
+alcremie_vanilla_cream_star_sweet,869,마휘핑 (밀키바닐라 · 스타사탕공예),fairy,,normal,alcremie_vanilla_cream_star_sweet,galar,sword-shield
+alcremie_vanilla_cream_strawberry_sweet,869,마휘핑 (밀키바닐라 · 딸기사탕공예),fairy,,normal,alcremie_vanilla_cream_strawberry_sweet,galar,sword-shield
+falinks,870,대여르,fighting,,normal,falinks,galar,sword-shield
+pincurchin,871,찌르성게,electric,,normal,pincurchin,galar,sword-shield
+snom,872,누니머기,ice,bug,normal,snom,galar,sword-shield
+frosmoth,873,모스노우,ice,bug,normal,frosmoth,galar,sword-shield
+stonjourner,874,돌헨진,rock,,normal,stonjourner,galar,sword-shield
+eiscue_ice,875,빙큐보 (아이스페이스),ice,,normal,eiscue_ice,galar,sword-shield
+indeedee_female,876,에써르 (암컷의 모습),psychic,normal,normal,indeedee_female,galar,sword-shield
+indeedee_male,876,에써르 (수컷의 모습),psychic,normal,normal,indeedee_male,galar,sword-shield
+morpeko_full_belly,877,모르페코 (배부른 모양),electric,dark,normal,morpeko_full_belly,galar,sword-shield
+cufant,878,끼리동,steel,,normal,cufant,galar,sword-shield
+copperajah,879,대왕끼리동,steel,,normal,copperajah,galar,sword-shield
+dracozolt,880,파치래곤,electric,dragon,normal,dracozolt,galar,sword-shield
+arctozolt,881,파치르돈,electric,ice,normal,arctozolt,galar,sword-shield
+dracovish,882,어래곤,water,dragon,normal,dracovish,galar,sword-shield
+arctovish,883,어치르돈,water,ice,normal,arctovish,galar,sword-shield
+duraludon,884,두랄루돈,steel,dragon,normal,duraludon,galar,sword-shield
+dreepy,885,드라꼰,dragon,ghost,normal,dreepy,galar,sword-shield
+drakloak,886,드래런치,dragon,ghost,normal,drakloak,galar,sword-shield
+dragapult,887,드래펄트,dragon,ghost,normal,dragapult,galar,sword-shield
+zacian,888,자시안 (역전의 용사),fairy,,legendary,zacian,galar,sword-shield
+zamazenta,889,자마젠타 (역전의 용사),fighting,,legendary,zamazenta,galar,sword-shield
+eternatus,890,무한다이노,poison,dragon,legendary,eternatus,galar,sword-shield
+kubfu,891,치고마,fighting,,sub-legendary,kubfu,galar,sword-shield
+urshifu_rapid_strike,892,우라오스 (연격의 태세),fighting,water,sub-legendary,urshifu_rapid_strike,galar,sword-shield
+urshifu_single_strike,892,우라오스 (일격의 태세),fighting,dark,sub-legendary,urshifu_single_strike,galar,sword-shield
+zarude,893,자루도,dark,grass,mythical,zarude,galar,sword-shield
+zarude_dada,893,자루도 (아빠),dark,grass,mythical,zarude_dada,galar,sword-shield
+regieleki,894,레지에레키,electric,,sub-legendary,regieleki,galar,sword-shield
+regidrago,895,레지드래고,dragon,,sub-legendary,regidrago,galar,sword-shield
+glastrier,896,블리자포스,ice,,sub-legendary,glastrier,galar,sword-shield
+spectrier,897,레이스포스,ghost,,sub-legendary,spectrier,galar,sword-shield
+calyrex,898,버드렉스,psychic,grass,legendary,calyrex,galar,sword-shield
+calyrex_ice,898,버드렉스 (백마 탄 모습),psychic,ice,legendary,calyrex_ice,galar,sword-shield
+calyrex_shadow,898,버드렉스 (흑마 탄 모습),psychic,ghost,legendary,calyrex_shadow,galar,sword-shield
+growlithe_hisui,58,가디 (히스이의 모습),fire,rock,normal,growlithe_hisui,hisui,legends-arceus
+arcanine_hisui,59,윈디 (히스이의 모습),fire,rock,normal,arcanine_hisui,hisui,legends-arceus
+voltorb_hisui,100,찌리리공 (히스이의 모습),electric,grass,normal,voltorb_hisui,hisui,legends-arceus
+electrode_hisui,101,붐볼 (히스이의 모습),electric,grass,normal,electrode_hisui,hisui,legends-arceus
+typhlosion_hisui,157,블레이범 (히스이의 모습),fire,ghost,normal,typhlosion_hisui,hisui,legends-arceus
+qwilfish_hisui,211,침바루 (히스이의 모습),dark,poison,normal,qwilfish_hisui,hisui,legends-arceus
+sneasel_hisui,215,포푸니 (히스이의 모습),fighting,poison,normal,sneasel_hisui,hisui,legends-arceus
+sneasel_hisui_female,215,포푸니 (히스이의 모습 · 암컷),fighting,poison,normal,sneasel_hisui_female,hisui,legends-arceus
+dialga_origin,483,디아루가 (오리진폼),steel,dragon,sub-legendary,dialga_origin,hisui,legends-arceus
+palkia_origin,484,펄기아 (오리진폼),water,dragon,sub-legendary,palkia_origin,hisui,legends-arceus
+samurott_hisui,503,대검귀 (히스이의 모습),water,dark,normal,samurott_hisui,hisui,legends-arceus
+lilligant_hisui,549,드레디어 (히스이의 모습),grass,fighting,normal,lilligant_hisui,hisui,legends-arceus
+basculin_white_striped,550,배쓰나이 (백색근),water,,normal,basculin_white_striped,hisui,legends-arceus
+zorua_hisui,570,조로아 (히스이의 모습),normal,ghost,normal,zorua_hisui,hisui,legends-arceus
+zoroark_hisui,571,조로아크 (히스이의 모습),normal,ghost,normal,zoroark_hisui,hisui,legends-arceus
+braviary_hisui,628,워글 (히스이의 모습),psychic,flying,normal,braviary_hisui,hisui,legends-arceus
+sliggoo_hisui,705,미끄네일 (히스이의 모습),steel,dragon,normal,sliggoo_hisui,hisui,legends-arceus
+goodra_hisui,706,미끄래곤 (히스이의 모습),steel,dragon,normal,goodra_hisui,hisui,legends-arceus
+avalugg_hisui,713,크레베이스 (히스이의 모습),ice,rock,normal,avalugg_hisui,hisui,legends-arceus
+decidueye_hisui,724,모크나이퍼 (히스이의 모습),grass,fighting,normal,decidueye_hisui,hisui,legends-arceus
+wyrdeer,899,신비록,normal,psychic,normal,wyrdeer,hisui,legends-arceus
+kleavor,900,사마자르,bug,rock,normal,kleavor,hisui,legends-arceus
+ursaluna,901,다투곰,ground,normal,normal,ursaluna,hisui,legends-arceus
+basculegion_female,902,대쓰여너 (암컷의 모습),water,ghost,normal,basculegion_female,hisui,legends-arceus
+basculegion_male,902,대쓰여너 (수컷의 모습),water,ghost,normal,basculegion_male,hisui,legends-arceus
+sneasler,903,포푸니크,fighting,poison,normal,sneasler,hisui,legends-arceus
+overqwil,904,장침바루,dark,poison,normal,overqwil,hisui,legends-arceus
+enamorus_incarnate,905,러브로스 (화신폼),fairy,flying,sub-legendary,enamorus_incarnate,hisui,legends-arceus
+enamorus_therian,905,러브로스 (영물폼),fairy,flying,sub-legendary,enamorus_therian,hisui,legends-arceus
