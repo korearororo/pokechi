@@ -1,0 +1,74 @@
+{
+  "sourceCommit": "f7e706fecfc45b6f36b71a1dd4e1ca5ea64fa6f8",
+  "branch": "codex/pokedex-name-search",
+  "binaries": [
+    {
+      "file": "dist/Pokechi.exe",
+      "bytes": 275968,
+      "sha256": "f5dce350b4f0ba82824795be92deb950b074b3439dd969a896322b44946565eb"
+    },
+    {
+      "file": "Pokechi-Windows.zip",
+      "bytes": 48274986,
+      "sha256": "1221adb17411fa91ecc3d0a06b73315ea19d5f0054a55338b0ee6d3d95c8ff37"
+    },
+    {
+      "file": "Pokechi-Setup.exe",
+      "bytes": 48360448,
+      "sha256": "7b437c57cce21fd03115fbce31967a9c1b96d9a56d33ed045cf98d4cec3ac53f"
+    }
+  ],
+  "sourceFiles": [
+    {
+      "file": "Pokechi.cs",
+      "bytes": 163485,
+      "sha256": "0a8dd8c823f9077a9fea089b42be9954a638dd98b284482553920411fda8628a"
+    },
+    {
+      "file": "PokemonCatalog.cs",
+      "bytes": 35024,
+      "sha256": "a2e80057b439c482cc9cbc35156202f220a87f7ff6af7069514987abd02d9379"
+    },
+    {
+      "file": "README.md",
+      "bytes": 15358,
+      "sha256": "bdc16cf2a65f5cbccb20c086922014215f9e93a87bb5ff15c015a56c2c245ce5"
+    }
+  ],
+  "evidence": [
+    {
+      "file": "diagnostics/dex-search/form-name.png",
+      "bytes": 22787,
+      "sha256": "afbbc4901748e5341c698a976178769089ca5d5b2902913c39d1401efb90ddd0"
+    },
+    {
+      "file": "diagnostics/dex-search/gen9.png",
+      "bytes": 18898,
+      "sha256": "b782174f31139a57191e7a5fca696cdff4c434e8238fb5e6e4b594eb3fa320f7"
+    },
+    {
+      "file": "diagnostics/dex-search/name-and-regional-form.png",
+      "bytes": 20908,
+      "sha256": "bbafbf38642ee122ca5376d723e3bca7afb270b84f3ba43af214c629a7166f71"
+    },
+    {
+      "file": "diagnostics/dex-search/no-results.png",
+      "bytes": 18541,
+      "sha256": "893cecbc71edc5092e55c470ff72d51f363dc5d6b1dabf7527d0c6cd66ce534a"
+    }
+  ],
+  "searchChecks": 19,
+  "packageFiles": 6414,
+  "passed": [
+    "tests/dex-search.ps1",
+    "tests/run.ps1",
+    "tests/gen5-mode.ps1",
+    "build.ps1",
+    "tests/gen9-package.ps1"
+  ],
+  "limits": [
+    "Physical IME input not exercised",
+    "125/150%DPI canceled by user",
+    "Real installed app and cloud account unchanged"
+  ]
+}
