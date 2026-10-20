@@ -33,7 +33,7 @@ namespace PokechiDesktop
                         forms++;
                         // Form-specific identifiers also cover the one retained form
                         // of species whose temporary battle forms are out of scope.
-                        Check(catalog.Species.Count(s => s.Number == species.Number) > 1 || species.Key.Contains("_") || species.Generation == 8, "Unexpected parenthetical label: " + species.Key);
+                        Check(catalog.Species.Count(s => s.Number == species.Number) > 1 || species.Key.Contains("_") || species.Generation >= 8, "Unexpected parenthetical label: " + species.Key);
                         Check(lines[0] + " (" + lines[1] + ")" == species.Name, "Name data changed: " + species.Key);
                         string displayForm = PokemonNameLayout.DisplayForm(lines[1]);
                         using (var fitted = new Font("Malgun Gothic", PokemonNameLayout.FittedFontSize(graphics,

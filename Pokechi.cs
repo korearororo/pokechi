@@ -1140,13 +1140,25 @@ namespace PokechiDesktop
             { 896, new FramePalette(0xBFC9D4, 0xD2AE6A) },
             { 897, new FramePalette(0x8D7C9F, 0x6BD0C1) },
             { 898, new FramePalette(0xA9B6A8, 0xE7A9C0) },
-            { 905, new FramePalette(0xC8ABC0, 0xD9B765) }
+            { 905, new FramePalette(0xC8ABC0, 0xD9B765) },
+            { 1001, new FramePalette(0x797E62, 0xCA6560) },
+            { 1002, new FramePalette(0xB3C9D0, 0xE2A86B) },
+            { 1003, new FramePalette(0xA18C6D, 0x609DA7) },
+            { 1004, new FramePalette(0xB08765, 0xE0C45B) },
+            { 1007, new FramePalette(0xB47A68, 0x68C4AC) },
+            { 1008, new FramePalette(0x8398BD, 0xED7DA9) },
+            { 1014, new FramePalette(0x938081, 0x84C896) },
+            { 1015, new FramePalette(0x9D9AB5, 0xE8B553) },
+            { 1016, new FramePalette(0xB3A6AC, 0x65B9C4) },
+            { 1017, new FramePalette(0xA9A776, 0xE15862) },
+            { 1024, new FramePalette(0xC9D5DA, 0xE8ACCA) },
+            { 1025, new FramePalette(0xB8A4AD, 0xD9B85B) }
         };
         private static readonly Dictionary<string, FramePalette> formPalettes = new Dictionary<string, FramePalette>(StringComparer.Ordinal) {
             { "necrozma_dusk", new FramePalette(0x6A6258, 0xDBBC75) },
             { "necrozma_dawn", new FramePalette(0x354B70, 0x91AEDD) }
         };
-        private static readonly HashSet<int> superLegendaries = new HashSet<int> { 150, 249, 250, 382, 383, 384, 483, 484, 487, 643, 644, 646, 716, 717, 718, 791, 792, 800, 888, 889, 890, 898 };
+        private static readonly HashSet<int> superLegendaries = new HashSet<int> { 150, 249, 250, 382, 383, 384, 483, 484, 487, 643, 644, 646, 716, 717, 718, 791, 792, 800, 888, 889, 890, 898, 1007, 1008, 1024 };
         private static readonly Dictionary<string, Color> typeInlays = new Dictionary<string, Color>(StringComparer.Ordinal) {
             { "normal", Rgb(0xB4B2A6) }, { "fighting", Rgb(0xB45E48) }, { "flying", Rgb(0x8FA9CC) },
             { "poison", Rgb(0xA56BBB) }, { "ground", Rgb(0xB99465) }, { "rock", Rgb(0xA9976F) },
@@ -1519,7 +1531,7 @@ namespace PokechiDesktop
         private readonly int[] required = { 500, 1000, 2000, 0 };
         private readonly PixelPictureBox sprite = new PixelPictureBox();
         private readonly NotifyIcon tray = new NotifyIcon();
-        private readonly Image[] cardThemes = new Image[10];
+        private readonly Image[] cardThemes = new Image[11];
         private readonly System.Windows.Forms.Timer saveTimer = new System.Windows.Forms.Timer();
         private readonly System.Windows.Forms.Timer walkTimer = new System.Windows.Forms.Timer();
         private readonly System.Windows.Forms.Timer inputTimer = new System.Windows.Forms.Timer { Interval = 100 };
@@ -1777,7 +1789,7 @@ namespace PokechiDesktop
 
         private void LoadCardThemes()
         {
-            string[] names = { "egg-center-v2.png", "gen1-version-v2.png", "gen2-version-v2.png", "gen3-oras-v3.png", "gen4-version-v2.png", "gen5-black-white.png", "gen6-xy.png", "gen7-sun-moon.png", "gen8-sword-shield.png", "legends-arceus.png" };
+            string[] names = { "egg-center-v2.png", "gen1-version-v2.png", "gen2-version-v2.png", "gen3-oras-v3.png", "gen4-version-v2.png", "gen5-black-white.png", "gen6-xy.png", "gen7-sun-moon.png", "gen8-sword-shield.png", "legends-arceus.png", "gen9-scarlet-violet.png" };
             for (int i = 0; i < names.Length; i++)
             {
                 string path = Path.Combine(basePath, "assets", "generation-themes", names[i]);
@@ -2194,7 +2206,7 @@ namespace PokechiDesktop
         private readonly List<PokedexRegionButton> regionButtons = new List<PokedexRegionButton>();
         private readonly PokedexGrid grid = new PokedexGrid();
         private readonly CheckBox discoveredOnly = new CheckBox();
-        private readonly Image[] themes = new Image[10];
+        private readonly Image[] themes = new Image[11];
         private readonly Rectangle minimizeBounds = new Rectangle(716, 22, 27, 27);
         private readonly Rectangle closeBounds = new Rectangle(749, 22, 27, 27);
         private int selectedGeneration;
@@ -2319,7 +2331,7 @@ namespace PokechiDesktop
 
         private void LoadThemes()
         {
-            string[] names = { null, "gen1-version-v2.png", "gen2-version-v2.png", "gen3-oras-v3.png", "gen4-version-v2.png", "gen5-black-white.png", "gen6-xy.png", "gen7-sun-moon.png", "gen8-sword-shield.png", "legends-arceus.png" };
+            string[] names = { null, "gen1-version-v2.png", "gen2-version-v2.png", "gen3-oras-v3.png", "gen4-version-v2.png", "gen5-black-white.png", "gen6-xy.png", "gen7-sun-moon.png", "gen8-sword-shield.png", "legends-arceus.png", "gen9-scarlet-violet.png" };
             for (int i = 1; i < names.Length; i++)
             {
                 string path = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "assets", "generation-themes", names[i]);
@@ -2679,7 +2691,7 @@ namespace PokechiDesktop
 
     internal sealed class PokedexCard : Control
     {
-        private static readonly string[] regionNames = { "", "관동", "성도", "호연", "신오", "하나", "칼로스", "알로라", "가라르/히스이" };
+        private static readonly string[] regionNames = { "", "관동", "성도", "호연", "신오", "하나", "칼로스", "알로라", "가라르/히스이", "팔데아" };
         public readonly string Key;
         private readonly int number;
         private readonly string pokemonName;

@@ -1,0 +1,140 @@
+key,region,theme,rarity,frame_body,frame_accent,display_form,render_file
+tauros_paldea_combat_breed,paldea,gen9-scarlet-violet.png,normal,,,팔데아의 모습 · 컴뱃종,page-00.png
+tauros_paldea_blaze_breed,paldea,gen9-scarlet-violet.png,normal,,,팔데아의 모습 · 블레이즈종,page-00.png
+tauros_paldea_aqua_breed,paldea,gen9-scarlet-violet.png,normal,,,팔데아의 모습 · 워터종,page-00.png
+wooper_paldea,paldea,gen9-scarlet-violet.png,normal,,,팔데아의 모습,page-00.png
+ursaluna_bloodmoon,paldea,gen9-scarlet-violet.png,normal,,,붉은 달,page-00.png
+sprigatito,paldea,gen9-scarlet-violet.png,normal,,,,page-00.png
+floragato,paldea,gen9-scarlet-violet.png,normal,,,,page-00.png
+meowscarada,paldea,gen9-scarlet-violet.png,normal,,,,page-00.png
+fuecoco,paldea,gen9-scarlet-violet.png,normal,,,,page-01.png
+crocalor,paldea,gen9-scarlet-violet.png,normal,,,,page-01.png
+skeledirge,paldea,gen9-scarlet-violet.png,normal,,,,page-01.png
+quaxly,paldea,gen9-scarlet-violet.png,normal,,,,page-01.png
+quaxwell,paldea,gen9-scarlet-violet.png,normal,,,,page-01.png
+quaquaval,paldea,gen9-scarlet-violet.png,normal,,,,page-01.png
+lechonk,paldea,gen9-scarlet-violet.png,normal,,,,page-01.png
+oinkologne_male,paldea,gen9-scarlet-violet.png,normal,,,수컷의 모습,page-01.png
+oinkologne_female,paldea,gen9-scarlet-violet.png,normal,,,암컷의 모습,page-02.png
+tarountula,paldea,gen9-scarlet-violet.png,normal,,,,page-02.png
+spidops,paldea,gen9-scarlet-violet.png,normal,,,,page-02.png
+nymble,paldea,gen9-scarlet-violet.png,normal,,,,page-02.png
+lokix,paldea,gen9-scarlet-violet.png,normal,,,,page-02.png
+pawmi,paldea,gen9-scarlet-violet.png,normal,,,,page-02.png
+pawmo,paldea,gen9-scarlet-violet.png,normal,,,,page-02.png
+pawmot,paldea,gen9-scarlet-violet.png,normal,,,,page-02.png
+tandemaus,paldea,gen9-scarlet-violet.png,normal,,,,page-03.png
+maushold_family_of_four,paldea,gen9-scarlet-violet.png,normal,,,네 식구,page-03.png
+maushold_family_of_three,paldea,gen9-scarlet-violet.png,normal,,,세 식구,page-03.png
+fidough,paldea,gen9-scarlet-violet.png,normal,,,,page-03.png
+dachsbun,paldea,gen9-scarlet-violet.png,normal,,,,page-03.png
+smoliv,paldea,gen9-scarlet-violet.png,normal,,,,page-03.png
+dolliv,paldea,gen9-scarlet-violet.png,normal,,,,page-03.png
+arboliva,paldea,gen9-scarlet-violet.png,normal,,,,page-03.png
+squawkabilly_green_plumage,paldea,gen9-scarlet-violet.png,normal,,,그린 페더,page-04.png
+squawkabilly_blue_plumage,paldea,gen9-scarlet-violet.png,normal,,,블루 페더,page-04.png
+squawkabilly_yellow_plumage,paldea,gen9-scarlet-violet.png,normal,,,옐로 페더,page-04.png
+squawkabilly_white_plumage,paldea,gen9-scarlet-violet.png,normal,,,화이트 페더,page-04.png
+nacli,paldea,gen9-scarlet-violet.png,normal,,,,page-04.png
+naclstack,paldea,gen9-scarlet-violet.png,normal,,,,page-04.png
+garganacl,paldea,gen9-scarlet-violet.png,normal,,,,page-04.png
+charcadet,paldea,gen9-scarlet-violet.png,normal,,,,page-04.png
+armarouge,paldea,gen9-scarlet-violet.png,normal,,,,page-05.png
+ceruledge,paldea,gen9-scarlet-violet.png,normal,,,,page-05.png
+tadbulb,paldea,gen9-scarlet-violet.png,normal,,,,page-05.png
+bellibolt,paldea,gen9-scarlet-violet.png,normal,,,,page-05.png
+wattrel,paldea,gen9-scarlet-violet.png,normal,,,,page-05.png
+kilowattrel,paldea,gen9-scarlet-violet.png,normal,,,,page-05.png
+maschiff,paldea,gen9-scarlet-violet.png,normal,,,,page-05.png
+mabosstiff,paldea,gen9-scarlet-violet.png,normal,,,,page-05.png
+shroodle,paldea,gen9-scarlet-violet.png,normal,,,,page-06.png
+grafaiai,paldea,gen9-scarlet-violet.png,normal,,,,page-06.png
+bramblin,paldea,gen9-scarlet-violet.png,normal,,,,page-06.png
+brambleghast,paldea,gen9-scarlet-violet.png,normal,,,,page-06.png
+toedscool,paldea,gen9-scarlet-violet.png,normal,,,,page-06.png
+toedscruel,paldea,gen9-scarlet-violet.png,normal,,,,page-06.png
+klawf,paldea,gen9-scarlet-violet.png,normal,,,,page-06.png
+capsakid,paldea,gen9-scarlet-violet.png,normal,,,,page-06.png
+scovillain,paldea,gen9-scarlet-violet.png,normal,,,,page-07.png
+rellor,paldea,gen9-scarlet-violet.png,normal,,,,page-07.png
+rabsca,paldea,gen9-scarlet-violet.png,normal,,,,page-07.png
+flittle,paldea,gen9-scarlet-violet.png,normal,,,,page-07.png
+espathra,paldea,gen9-scarlet-violet.png,normal,,,,page-07.png
+tinkatink,paldea,gen9-scarlet-violet.png,normal,,,,page-07.png
+tinkatuff,paldea,gen9-scarlet-violet.png,normal,,,,page-07.png
+tinkaton,paldea,gen9-scarlet-violet.png,normal,,,,page-07.png
+wiglett,paldea,gen9-scarlet-violet.png,normal,,,,page-08.png
+wugtrio,paldea,gen9-scarlet-violet.png,normal,,,,page-08.png
+bombirdier,paldea,gen9-scarlet-violet.png,normal,,,,page-08.png
+finizen,paldea,gen9-scarlet-violet.png,normal,,,,page-08.png
+palafin_zero,paldea,gen9-scarlet-violet.png,normal,,,나이브폼,page-08.png
+varoom,paldea,gen9-scarlet-violet.png,normal,,,,page-08.png
+revavroom,paldea,gen9-scarlet-violet.png,normal,,,,page-08.png
+cyclizar,paldea,gen9-scarlet-violet.png,normal,,,,page-08.png
+orthworm,paldea,gen9-scarlet-violet.png,normal,,,,page-09.png
+glimmet,paldea,gen9-scarlet-violet.png,normal,,,,page-09.png
+glimmora,paldea,gen9-scarlet-violet.png,normal,,,,page-09.png
+greavard,paldea,gen9-scarlet-violet.png,normal,,,,page-09.png
+houndstone,paldea,gen9-scarlet-violet.png,normal,,,,page-09.png
+flamigo,paldea,gen9-scarlet-violet.png,normal,,,,page-09.png
+cetoddle,paldea,gen9-scarlet-violet.png,normal,,,,page-09.png
+cetitan,paldea,gen9-scarlet-violet.png,normal,,,,page-09.png
+veluza,paldea,gen9-scarlet-violet.png,normal,,,,page-10.png
+dondozo,paldea,gen9-scarlet-violet.png,normal,,,,page-10.png
+tatsugiri_curly,paldea,gen9-scarlet-violet.png,normal,,,젖힌 모습,page-10.png
+tatsugiri_droopy,paldea,gen9-scarlet-violet.png,normal,,,늘어진 모습,page-10.png
+tatsugiri_stretchy,paldea,gen9-scarlet-violet.png,normal,,,뻗은 모습,page-10.png
+annihilape,paldea,gen9-scarlet-violet.png,normal,,,,page-10.png
+clodsire,paldea,gen9-scarlet-violet.png,normal,,,,page-10.png
+farigiraf,paldea,gen9-scarlet-violet.png,normal,,,,page-10.png
+dudunsparce_two_segment,paldea,gen9-scarlet-violet.png,normal,,,두 마디 폼,page-11.png
+dudunsparce_three_segment,paldea,gen9-scarlet-violet.png,normal,,,세 마디 폼,page-11.png
+kingambit,paldea,gen9-scarlet-violet.png,normal,,,,page-11.png
+great_tusk,paldea,gen9-scarlet-violet.png,normal,,,,page-11.png
+scream_tail,paldea,gen9-scarlet-violet.png,normal,,,,page-11.png
+brute_bonnet,paldea,gen9-scarlet-violet.png,normal,,,,page-11.png
+flutter_mane,paldea,gen9-scarlet-violet.png,normal,,,,page-11.png
+slither_wing,paldea,gen9-scarlet-violet.png,normal,,,,page-11.png
+sandy_shocks,paldea,gen9-scarlet-violet.png,normal,,,,page-12.png
+iron_treads,paldea,gen9-scarlet-violet.png,normal,,,,page-12.png
+iron_bundle,paldea,gen9-scarlet-violet.png,normal,,,,page-12.png
+iron_hands,paldea,gen9-scarlet-violet.png,normal,,,,page-12.png
+iron_jugulis,paldea,gen9-scarlet-violet.png,normal,,,,page-12.png
+iron_moth,paldea,gen9-scarlet-violet.png,normal,,,,page-12.png
+iron_thorns,paldea,gen9-scarlet-violet.png,normal,,,,page-12.png
+frigibax,paldea,gen9-scarlet-violet.png,normal,,,,page-12.png
+arctibax,paldea,gen9-scarlet-violet.png,normal,,,,page-13.png
+baxcalibur,paldea,gen9-scarlet-violet.png,normal,,,,page-13.png
+gimmighoul_chest,paldea,gen9-scarlet-violet.png,normal,,,상자폼,page-13.png
+gimmighoul_roaming,paldea,gen9-scarlet-violet.png,normal,,,도보폼,page-13.png
+gholdengo,paldea,gen9-scarlet-violet.png,normal,,,,page-13.png
+wo_chien,paldea,gen9-scarlet-violet.png,sub-legendary,FF797E62,FFCA6560,,page-13.png
+chien_pao,paldea,gen9-scarlet-violet.png,sub-legendary,FFB3C9D0,FFE2A86B,,page-13.png
+ting_lu,paldea,gen9-scarlet-violet.png,sub-legendary,FFA18C6D,FF609DA7,,page-13.png
+chi_yu,paldea,gen9-scarlet-violet.png,sub-legendary,FFB08765,FFE0C45B,,page-14.png
+roaring_moon,paldea,gen9-scarlet-violet.png,normal,,,,page-14.png
+iron_valiant,paldea,gen9-scarlet-violet.png,normal,,,,page-14.png
+koraidon_apex_build,paldea,gen9-scarlet-violet.png,legendary,FFB47A68,FF68C4AC,완전형태,page-14.png
+miraidon_ultimate_mode,paldea,gen9-scarlet-violet.png,legendary,FF8398BD,FFED7DA9,컴플리트모드,page-14.png
+walking_wake,paldea,gen9-scarlet-violet.png,normal,,,,page-14.png
+iron_leaves,paldea,gen9-scarlet-violet.png,normal,,,,page-14.png
+dipplin,paldea,gen9-scarlet-violet.png,normal,,,,page-14.png
+poltchageist_counterfeit,paldea,gen9-scarlet-violet.png,normal,,,가짜배기의 모습,page-15.png
+poltchageist_artisan,paldea,gen9-scarlet-violet.png,normal,,,알짜배기의 모습,page-15.png
+sinistcha_unremarkable,paldea,gen9-scarlet-violet.png,normal,,,범작의 모습,page-15.png
+sinistcha_masterpiece,paldea,gen9-scarlet-violet.png,normal,,,걸작의 모습,page-15.png
+okidogi,paldea,gen9-scarlet-violet.png,sub-legendary,FF938081,FF84C896,,page-15.png
+munkidori,paldea,gen9-scarlet-violet.png,sub-legendary,FF9D9AB5,FFE8B553,,page-15.png
+fezandipiti,paldea,gen9-scarlet-violet.png,sub-legendary,FFB3A6AC,FF65B9C4,,page-15.png
+ogerpon,paldea,gen9-scarlet-violet.png,sub-legendary,FFA9A776,FFE15862,벽록의가면,page-15.png
+ogerpon_wellspring_mask,paldea,gen9-scarlet-violet.png,sub-legendary,FFA9A776,FFE15862,우물의가면,page-16.png
+ogerpon_hearthflame_mask,paldea,gen9-scarlet-violet.png,sub-legendary,FFA9A776,FFE15862,화덕의가면,page-16.png
+ogerpon_cornerstone_mask,paldea,gen9-scarlet-violet.png,sub-legendary,FFA9A776,FFE15862,주춧돌의가면,page-16.png
+archaludon,paldea,gen9-scarlet-violet.png,normal,,,,page-16.png
+hydrapple,paldea,gen9-scarlet-violet.png,normal,,,,page-16.png
+gouging_fire,paldea,gen9-scarlet-violet.png,normal,,,,page-16.png
+raging_bolt,paldea,gen9-scarlet-violet.png,normal,,,,page-16.png
+iron_boulder,paldea,gen9-scarlet-violet.png,normal,,,,page-16.png
+iron_crown,paldea,gen9-scarlet-violet.png,normal,,,,page-17.png
+terapagos,paldea,gen9-scarlet-violet.png,legendary,FFC9D5DA,FFE8ACCA,노말폼,page-17.png
+pecharunt,paldea,gen9-scarlet-violet.png,mythical,FFB8A4AD,FFD9B85B,,page-17.png

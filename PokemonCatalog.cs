@@ -17,7 +17,7 @@ namespace PokechiDesktop
         public int IntroducedGeneration;
         public string Region = "";
         public string ThemeKey = "";
-        public int ThemeIndex { get { return Generation == 8 && Region == "hisui" ? 9 : Generation; } }
+        public int ThemeIndex { get { return Generation == 9 ? 10 : Generation == 8 && Region == "hisui" ? 9 : Generation; } }
         public int Generation { get { return IntroducedGeneration != 0 ? IntroducedGeneration : Number <= 151 ? 1 : Number <= 251 ? 2 : Number <= 386 ? 3 : Number <= 493 ? 4 : Number <= 649 ? 5 : 6; } }
         public string Folder;
         public int Tier = int.MaxValue;
