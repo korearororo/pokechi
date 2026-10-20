@@ -1,0 +1,116 @@
+{
+  "scope": "208 appearances / 416 color pet info+dex renders; 26 sheets inspected directly. Source first walking frames are comparison thumbnails; timed playback and full-frame review are separate.",
+  "records": [
+    {
+      "file": "research/gen5-9-sprites/gen8-ui-review-20261020/mapping.csv",
+      "sha256": "e75c18b1d5407d10f267d8cc018a6057a04c603165d2454bacef45419953cfe3"
+    },
+    {
+      "file": "research/gen5-9-sprites/gen8-ui-review-20261020/page-00.png",
+      "sha256": "f3049a2df1746e498ee088dfd09abbd422402ab240f38c0ff12362eeb5438189"
+    },
+    {
+      "file": "research/gen5-9-sprites/gen8-ui-review-20261020/page-01.png",
+      "sha256": "c1eb23b46010c645070f3ac86d370554ab1cfbfee817d7766ff83dff37cf295d"
+    },
+    {
+      "file": "research/gen5-9-sprites/gen8-ui-review-20261020/page-02.png",
+      "sha256": "c4079c6a75aef0c93ccfb217b83e1c97893a9d9768497ffe9108797fde274242"
+    },
+    {
+      "file": "research/gen5-9-sprites/gen8-ui-review-20261020/page-03.png",
+      "sha256": "c2a42e796d62d1755e1ddb51f8f56b926188016f2963627fc593c7954ec2254d"
+    },
+    {
+      "file": "research/gen5-9-sprites/gen8-ui-review-20261020/page-04.png",
+      "sha256": "bfc17bc105a8876dffcb8d96629c9ef1ca3ce5eb20523ff215eb2f4836227c22"
+    },
+    {
+      "file": "research/gen5-9-sprites/gen8-ui-review-20261020/page-05.png",
+      "sha256": "a4b79c99471c6cab5fa49d983e4d40e9fabb66c8519314e2352be349549ba0a8"
+    },
+    {
+      "file": "research/gen5-9-sprites/gen8-ui-review-20261020/page-06.png",
+      "sha256": "d0c101b2fbba7165aaea9b724a56ba497fce28f6c945f18d1461d99bd4b9dcd3"
+    },
+    {
+      "file": "research/gen5-9-sprites/gen8-ui-review-20261020/page-07.png",
+      "sha256": "ff64edfe8bdd92a678776bc2c8abb7339f1d228b5b859bf693f69aaf49a2a980"
+    },
+    {
+      "file": "research/gen5-9-sprites/gen8-ui-review-20261020/page-08.png",
+      "sha256": "b6a46921b3fe02950f027df3cb1b87f88e0f2c08b4dfc27df89fbb01f8330ef9"
+    },
+    {
+      "file": "research/gen5-9-sprites/gen8-ui-review-20261020/page-09.png",
+      "sha256": "531790d5504a708f252f11f2f5634576663f68b309da1ee0cb82eb30000e312b"
+    },
+    {
+      "file": "research/gen5-9-sprites/gen8-ui-review-20261020/page-10.png",
+      "sha256": "f53372be8c253ce21bd47871ff073c0a5fb9d6bc001bb352789a06477e0e9062"
+    },
+    {
+      "file": "research/gen5-9-sprites/gen8-ui-review-20261020/page-11.png",
+      "sha256": "5e8b09e52717dcf5d2a795fb2d8e2715ef5dc9ef4f93c2b9775c297a7b1a7df2"
+    },
+    {
+      "file": "research/gen5-9-sprites/gen8-ui-review-20261020/page-12.png",
+      "sha256": "7ed640828aaee934ad2abd8399396b322aabf890587df836c39242fb4f188e99"
+    },
+    {
+      "file": "research/gen5-9-sprites/gen8-ui-review-20261020/page-13.png",
+      "sha256": "2477d37f77fc1e86eb07c85e206b26e856ed43bf3a48943870c2e586929ef304"
+    },
+    {
+      "file": "research/gen5-9-sprites/gen8-ui-review-20261020/page-14.png",
+      "sha256": "3a78c5252d3638a9da1e07e28ff9e8f439a450454d438652473a3401b73333c5"
+    },
+    {
+      "file": "research/gen5-9-sprites/gen8-ui-review-20261020/page-15.png",
+      "sha256": "cf9efd2d742b88885965e89588ae5f13c2be3c97fc59c7f951eb67db66651ed5"
+    },
+    {
+      "file": "research/gen5-9-sprites/gen8-ui-review-20261020/page-16.png",
+      "sha256": "6c180cc198cee263d94a45900b24f71d313bab442e34dfb25e2b08496e8d12a1"
+    },
+    {
+      "file": "research/gen5-9-sprites/gen8-ui-review-20261020/page-17.png",
+      "sha256": "fd7a5defdda9fb508880a4accb6c82e0716587ace46a4078c37ee1b18bef1730"
+    },
+    {
+      "file": "research/gen5-9-sprites/gen8-ui-review-20261020/page-18.png",
+      "sha256": "8323654a3ec01931c306b5d7a31672b2e3bcda65e0157179018504ffeca0034c"
+    },
+    {
+      "file": "research/gen5-9-sprites/gen8-ui-review-20261020/page-19.png",
+      "sha256": "ad4700defb4b88345c5cefb0bfaadcf5de5946e77ec0d4d025e872edaf4524e7"
+    },
+    {
+      "file": "research/gen5-9-sprites/gen8-ui-review-20261020/page-20.png",
+      "sha256": "122349eaad138eb9e65c52403bb782b1c599018340337b49f52bd20bc7c58b70"
+    },
+    {
+      "file": "research/gen5-9-sprites/gen8-ui-review-20261020/page-21.png",
+      "sha256": "869a8910d276e3e4eafe1ec1fbfb68a6140f0dcf0d5ec123839ecd3326b1c4ef"
+    },
+    {
+      "file": "research/gen5-9-sprites/gen8-ui-review-20261020/page-22.png",
+      "sha256": "8bc1d7ddfffe83b6ad2e3cb1742d3663b06f0199a148b2efc82ccc25ccae6ec7"
+    },
+    {
+      "file": "research/gen5-9-sprites/gen8-ui-review-20261020/page-23.png",
+      "sha256": "06dc73e8557e3592b9e077b8da7a42d42bd4f648d0b7ef4350b5bbfc36e94c28"
+    },
+    {
+      "file": "research/gen5-9-sprites/gen8-ui-review-20261020/page-24.png",
+      "sha256": "13780cabbc00c4e2bbd7ee67c1125db1f881e3f373eb1e30fa5132a3e0d0a280"
+    },
+    {
+      "file": "research/gen5-9-sprites/gen8-ui-review-20261020/page-25.png",
+      "sha256": "b94a70d706cd8922fea52c8e3faf8e89deff0ecc91364f28628f9e1b2b47d800"
+    }
+  ],
+  "testChecks": 1753,
+  "nativeWindowsReview": "not-run",
+  "DPI125150": "cancelled-by-user"
+}

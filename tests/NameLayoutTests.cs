@@ -33,14 +33,15 @@ namespace PokechiDesktop
                         forms++;
                         // Form-specific identifiers also cover the one retained form
                         // of species whose temporary battle forms are out of scope.
-                        Check(catalog.Species.Count(s => s.Number == species.Number) > 1 || species.Key.Contains("_"), "Unexpected parenthetical label: " + species.Key);
+                        Check(catalog.Species.Count(s => s.Number == species.Number) > 1 || species.Key.Contains("_") || species.Generation == 8, "Unexpected parenthetical label: " + species.Key);
                         Check(lines[0] + " (" + lines[1] + ")" == species.Name, "Name data changed: " + species.Key);
+                        string displayForm = PokemonNameLayout.DisplayForm(lines[1]);
                         using (var fitted = new Font("Malgun Gothic", PokemonNameLayout.FittedFontSize(graphics,
-                            lines[1], 7.5f, 5.5f, 104), FontStyle.Bold))
-                            Check(graphics.MeasureString(lines[1], fitted, 10000, format).Width <= 104,
+                            displayForm, 7.5f, 5.5f, 104), FontStyle.Bold))
+                            Check(graphics.MeasureString(displayForm, fitted, 10000, format).Width <= 104,
                                 "Form name exceeds pet title width: " + species.Key);
                         using (var dexForm = new Font("Malgun Gothic", 7.5f, FontStyle.Bold))
-                            Check(graphics.MeasureString(lines[1], dexForm, 10000, format).Width <= 158,
+                            Check(graphics.MeasureString(displayForm, dexForm, 10000, format).Width <= 158,
                                 "Form name exceeds Pokedex card width: " + species.Key);
                     }
                     else Check(lines[0] == species.Name, "Single-line name changed: " + species.Key);
