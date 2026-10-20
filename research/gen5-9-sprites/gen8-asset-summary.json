@@ -1,0 +1,132 @@
+{
+  "forms": 208,
+  "variants": 416,
+  "cases": 1248,
+  "statuses": {
+    "source-unlisted": 264,
+    "structurally-valid": 972,
+    "form-source-unlisted": 12
+  },
+  "availability": {
+    "missing-source": 276,
+    "available-source": 955,
+    "needs-review": 17
+  },
+  "gapCases": 293,
+  "alphaStatuses": {
+    "binary-transparent": 963,
+    "needs-review": 9
+  },
+  "motionReview": {
+    "pending": 1240,
+    "static-walk-needs-review": 8
+  },
+  "visualReview": "pending for all cases",
+  "downloads": {
+    "present": 1296
+  },
+  "additionalCandidates": {
+    "legacyDescription": "Existing approximate recolors, not accepted production art",
+    "legacyFiles": [
+      {
+        "file": "completed-17/gen8/0820/normal/AnimData.xml",
+        "sha256": "23867c0048a52338f9b2933a0e936c78a6b6e3936d0fd12f6c1319448470cde4"
+      },
+      {
+        "file": "completed-17/gen8/0820/normal/Idle-Anim.png",
+        "sha256": "05dec5011499de0e6e32dfe1359c2f900e639d38983c0ed4d46cf9dd8255a93c"
+      },
+      {
+        "file": "completed-17/gen8/0820/normal/Walk-Anim.png",
+        "sha256": "0f7e8c26e217ec4c9259d527f7b086280e9ec54dc0e835841dae2b13f4c77f2b"
+      },
+      {
+        "file": "completed-17/gen8/0820/shiny/AnimData.xml",
+        "sha256": "23867c0048a52338f9b2933a0e936c78a6b6e3936d0fd12f6c1319448470cde4"
+      },
+      {
+        "file": "completed-17/gen8/0820/shiny/Idle-Anim.png",
+        "sha256": "2eb93782a8ddf2d28f9f09b5bce3c9cf74f4f60f6c08a3310b1761a9c9e5b13b"
+      },
+      {
+        "file": "completed-17/gen8/0820/shiny/Walk-Anim.png",
+        "sha256": "9354f75035bbe8b4b3d928a684ef236e8693ab638cbf88e4991924e1027c2577"
+      },
+      {
+        "file": "completed-17/gen8/0847/normal/AnimData.xml",
+        "sha256": "f10db1f741cbedaac4eefb1358ff9c745d9380e2f1379ee37f1d73d8115cfd68"
+      },
+      {
+        "file": "completed-17/gen8/0847/normal/Idle-Anim.png",
+        "sha256": "48c729ae1c44918b254bf6fe36f151f8f90beda585b6cc2cb803b1629285ffa4"
+      },
+      {
+        "file": "completed-17/gen8/0847/normal/Walk-Anim.png",
+        "sha256": "62bf6ead29089633ea9a123d98f080069d92c03047992a2fcda9e820d83f20a6"
+      },
+      {
+        "file": "completed-17/gen8/0847/shiny/AnimData.xml",
+        "sha256": "f10db1f741cbedaac4eefb1358ff9c745d9380e2f1379ee37f1d73d8115cfd68"
+      },
+      {
+        "file": "completed-17/gen8/0847/shiny/Idle-Anim.png",
+        "sha256": "f17eac96925a935111d972bea1a7116d663271feaa5db04ed3bff24c09bf1a38"
+      },
+      {
+        "file": "completed-17/gen8/0847/shiny/Walk-Anim.png",
+        "sha256": "34da7536880a777989842ae68cd9cc9225ccf02092ad2cf042b0aa82f5f70e7a"
+      },
+      {
+        "file": "completed-17/gen8/0868/normal/AnimData.xml",
+        "sha256": "f9f8bb11b50cf7bed158d0ec905705a8f473a9124ef14c9f2a63e983243a0c70"
+      },
+      {
+        "file": "completed-17/gen8/0868/normal/Idle-Anim.png",
+        "sha256": "f9adad19074c5c413c8393a06bf2d9592ea534187a8d3c69f6a9159a098c8a55"
+      },
+      {
+        "file": "completed-17/gen8/0868/normal/Walk-Anim.png",
+        "sha256": "2ec66cdea7eb80583b2b7a8c0c7d34c432c4a1ae80da600faf21da4bb3c2f38e"
+      },
+      {
+        "file": "completed-17/gen8/0868/shiny/AnimData.xml",
+        "sha256": "f9f8bb11b50cf7bed158d0ec905705a8f473a9124ef14c9f2a63e983243a0c70"
+      },
+      {
+        "file": "completed-17/gen8/0868/shiny/Idle-Anim.png",
+        "sha256": "a63feddd9290fd5a6af1a0141b135fc18797fc7ed00fc82557adcf6c07322cdb"
+      },
+      {
+        "file": "completed-17/gen8/0868/shiny/Walk-Anim.png",
+        "sha256": "a214499334296233659916775f09f106feb3e09ca7734c9d9f23ca3963f43e6a"
+      },
+      {
+        "file": "completed-17/gen8/0896/normal/AnimData.xml",
+        "sha256": "e1bb35ab9d554851a8fed3fb13b32facd8f7448e89b4b5ede3b3420dad324aad"
+      },
+      {
+        "file": "completed-17/gen8/0896/normal/Idle-Anim.png",
+        "sha256": "d58ea186ccd44ea9d71a2a33d0d7e707edfab49d250a1e26a78ffd72503d06ae"
+      },
+      {
+        "file": "completed-17/gen8/0896/normal/Walk-Anim.png",
+        "sha256": "31c5fab0160216ee227a94f5bd5621ea7af080b431aca4823a0df1786ec38903"
+      },
+      {
+        "file": "completed-17/gen8/0896/shiny/AnimData.xml",
+        "sha256": "e1bb35ab9d554851a8fed3fb13b32facd8f7448e89b4b5ede3b3420dad324aad"
+      },
+      {
+        "file": "completed-17/gen8/0896/shiny/Idle-Anim.png",
+        "sha256": "769fd1ab7c8df1476bdfc1882b0194c86e3a5582932febe3cd1307e5a290741f"
+      },
+      {
+        "file": "completed-17/gen8/0896/shiny/Walk-Anim.png",
+        "sha256": "13b2d29e64b269940f6692e047338e29c84266b271e18992a60131e7f959a6f7"
+      }
+    ],
+    "authoredGen8Exists": false,
+    "preparedGen8Exists": false
+  },
+  "matrixSha256": "ea50a18a77ddfc34e9a3f6d8b67862355096144cd4a0d4ab2362caa6fcda18f3"
+}

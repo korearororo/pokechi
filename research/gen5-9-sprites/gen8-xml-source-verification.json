@@ -1,0 +1,1224 @@
+{
+  "sourceCommit": "53e446556fbe5b63b503da41b38db1ae7a795a5a",
+  "files": [
+    {
+      "file": "pmd/gen8/0810/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0810/AnimData.xml",
+      "sha256": "69fb8d8755d8d3933f9e7d26e6f80065afa175253d1388134218746ead029c4a",
+      "localWasExact": true,
+      "crlf": 505
+    },
+    {
+      "file": "pmd/gen8/0810/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0810/0000/0001/AnimData.xml",
+      "sha256": "ad9cc3257aad2cde421cc05e4ddc38c377a49a844ff86194b99811a5dd4eb268",
+      "localWasExact": true,
+      "crlf": 213
+    },
+    {
+      "file": "pmd/gen8/0811/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0811/AnimData.xml",
+      "sha256": "81386aa13ef6bbdf8cad014a2a8900be1e84be201636e145c18a1cfe6899f1af",
+      "localWasExact": true,
+      "crlf": 261
+    },
+    {
+      "file": "pmd/gen8/0811/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0811/0000/0001/AnimData.xml",
+      "sha256": "81386aa13ef6bbdf8cad014a2a8900be1e84be201636e145c18a1cfe6899f1af",
+      "localWasExact": true,
+      "crlf": 261
+    },
+    {
+      "file": "pmd/gen8/0812/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0812/AnimData.xml",
+      "sha256": "0df61b6cd0164b4b433f869d3a2794fede01362f49efa112b1546742edc4ef75",
+      "localWasExact": true,
+      "crlf": 222
+    },
+    {
+      "file": "pmd/gen8/0812/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0812/0000/0001/AnimData.xml",
+      "sha256": "0df61b6cd0164b4b433f869d3a2794fede01362f49efa112b1546742edc4ef75",
+      "localWasExact": true,
+      "crlf": 222
+    },
+    {
+      "file": "pmd/gen8/0813/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0813/AnimData.xml",
+      "sha256": "a978ca98ba92a9b42240e0a6f912eaf32ddb793c6dfe4e163dd91227a8d75cd0",
+      "localWasExact": true,
+      "crlf": 504
+    },
+    {
+      "file": "pmd/gen8/0813/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0813/0000/0001/AnimData.xml",
+      "sha256": "a978ca98ba92a9b42240e0a6f912eaf32ddb793c6dfe4e163dd91227a8d75cd0",
+      "localWasExact": true,
+      "crlf": 504
+    },
+    {
+      "file": "pmd/gen8/0814/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0814/AnimData.xml",
+      "sha256": "08e122159820f9395dbb3f8eccaed836bd7b58f259e259ba4a43deb4cea26d1a",
+      "localWasExact": true,
+      "crlf": 492
+    },
+    {
+      "file": "pmd/gen8/0814/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0814/0000/0001/AnimData.xml",
+      "sha256": "08e122159820f9395dbb3f8eccaed836bd7b58f259e259ba4a43deb4cea26d1a",
+      "localWasExact": true,
+      "crlf": 492
+    },
+    {
+      "file": "pmd/gen8/0815/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0815/AnimData.xml",
+      "sha256": "7d78700f65bb6e333a7b8b5101b569243fa151805c16122c00c123e4965318fe",
+      "localWasExact": true,
+      "crlf": 240
+    },
+    {
+      "file": "pmd/gen8/0815/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0815/0000/0001/AnimData.xml",
+      "sha256": "7d78700f65bb6e333a7b8b5101b569243fa151805c16122c00c123e4965318fe",
+      "localWasExact": true,
+      "crlf": 240
+    },
+    {
+      "file": "pmd/gen8/0816/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0816/AnimData.xml",
+      "sha256": "226dc2f3ce4dd6e3959f57b42297fe5dba0f0252880b451b199563b1b547ff37",
+      "localWasExact": true,
+      "crlf": 510
+    },
+    {
+      "file": "pmd/gen8/0816/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0816/0000/0001/AnimData.xml",
+      "sha256": "226dc2f3ce4dd6e3959f57b42297fe5dba0f0252880b451b199563b1b547ff37",
+      "localWasExact": true,
+      "crlf": 510
+    },
+    {
+      "file": "pmd/gen8/0817/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0817/AnimData.xml",
+      "sha256": "b89552a3c6357dce8c89b63a03929060c16bdb78c3cc16a3aeb897bd93457ae1",
+      "localWasExact": true,
+      "crlf": 202
+    },
+    {
+      "file": "pmd/gen8/0817/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0817/0000/0001/AnimData.xml",
+      "sha256": "b89552a3c6357dce8c89b63a03929060c16bdb78c3cc16a3aeb897bd93457ae1",
+      "localWasExact": true,
+      "crlf": 202
+    },
+    {
+      "file": "pmd/gen8/0818/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0818/AnimData.xml",
+      "sha256": "ca40878e565d8256c54e3f20582d0ca931c2c2fd1927fa40a17bd90f3926da43",
+      "localWasExact": true,
+      "crlf": 227
+    },
+    {
+      "file": "pmd/gen8/0818/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0818/0000/0001/AnimData.xml",
+      "sha256": "ca40878e565d8256c54e3f20582d0ca931c2c2fd1927fa40a17bd90f3926da43",
+      "localWasExact": true,
+      "crlf": 227
+    },
+    {
+      "file": "pmd/gen8/0819/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0819/AnimData.xml",
+      "sha256": "7eaf5213ee2433172500abc43375fb4bbd5d9f4de1f9c426b0bd5fbbfb435956",
+      "localWasExact": true,
+      "crlf": 203
+    },
+    {
+      "file": "pmd/gen8/0819/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0819/0000/0001/AnimData.xml",
+      "sha256": "7eaf5213ee2433172500abc43375fb4bbd5d9f4de1f9c426b0bd5fbbfb435956",
+      "localWasExact": true,
+      "crlf": 203
+    },
+    {
+      "file": "pmd/gen8/0820/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0820/AnimData.xml",
+      "sha256": "23867c0048a52338f9b2933a0e936c78a6b6e3936d0fd12f6c1319448470cde4",
+      "localWasExact": true,
+      "crlf": 221
+    },
+    {
+      "file": "pmd/gen8/0821/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0821/AnimData.xml",
+      "sha256": "71598144fd9ad7786e4f75c0b18b7031fcd12c806e79b5cc8fa688a6a1c7add6",
+      "localWasExact": true,
+      "crlf": 269
+    },
+    {
+      "file": "pmd/gen8/0821/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0821/0000/0001/AnimData.xml",
+      "sha256": "71598144fd9ad7786e4f75c0b18b7031fcd12c806e79b5cc8fa688a6a1c7add6",
+      "localWasExact": true,
+      "crlf": 269
+    },
+    {
+      "file": "pmd/gen8/0822/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0822/AnimData.xml",
+      "sha256": "4f8addc2c72fb4b98b2c82efc1862e8d006fcd145bd53e92fcca1afcf8c0986b",
+      "localWasExact": true,
+      "crlf": 535
+    },
+    {
+      "file": "pmd/gen8/0822/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0822/0000/0001/AnimData.xml",
+      "sha256": "4f8addc2c72fb4b98b2c82efc1862e8d006fcd145bd53e92fcca1afcf8c0986b",
+      "localWasExact": true,
+      "crlf": 535
+    },
+    {
+      "file": "pmd/gen8/0823/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0823/AnimData.xml",
+      "sha256": "a58b030081ec8809dbe92e5236b2e3bdbf3cebe88956ad78c551b5f22829db90",
+      "localWasExact": true,
+      "crlf": 226
+    },
+    {
+      "file": "pmd/gen8/0823/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0823/0000/0001/AnimData.xml",
+      "sha256": "a58b030081ec8809dbe92e5236b2e3bdbf3cebe88956ad78c551b5f22829db90",
+      "localWasExact": true,
+      "crlf": 226
+    },
+    {
+      "file": "pmd/gen8/0824/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0824/AnimData.xml",
+      "sha256": "6ec6818dadc1f452afbe13fbd4e0914a5e31d68355491b7896537af313b9ca7c",
+      "localWasExact": true,
+      "crlf": 204
+    },
+    {
+      "file": "pmd/gen8/0824/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0824/0000/0001/AnimData.xml",
+      "sha256": "6ec6818dadc1f452afbe13fbd4e0914a5e31d68355491b7896537af313b9ca7c",
+      "localWasExact": true,
+      "crlf": 204
+    },
+    {
+      "file": "pmd/gen8/0825/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0825/AnimData.xml",
+      "sha256": "9fbe0e8dbeaffcc89cb4fb9f0bc2b4feb296c790d1ffa48628c6afc740a4ed9b",
+      "localWasExact": true,
+      "crlf": 228
+    },
+    {
+      "file": "pmd/gen8/0825/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0825/0000/0001/AnimData.xml",
+      "sha256": "9fbe0e8dbeaffcc89cb4fb9f0bc2b4feb296c790d1ffa48628c6afc740a4ed9b",
+      "localWasExact": true,
+      "crlf": 228
+    },
+    {
+      "file": "pmd/gen8/0826/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0826/AnimData.xml",
+      "sha256": "f311c9ec847cb86f9fd557fa638b9204781f4838e7541adde1ce399191017f2d",
+      "localWasExact": true,
+      "crlf": 245
+    },
+    {
+      "file": "pmd/gen8/0826/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0826/0000/0001/AnimData.xml",
+      "sha256": "f311c9ec847cb86f9fd557fa638b9204781f4838e7541adde1ce399191017f2d",
+      "localWasExact": true,
+      "crlf": 245
+    },
+    {
+      "file": "pmd/gen8/0827/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0827/AnimData.xml",
+      "sha256": "969c2a8f31bf5268463f55c2134e18309c02adb3abe30f5f4b99bb035490986d",
+      "localWasExact": true,
+      "crlf": 540
+    },
+    {
+      "file": "pmd/gen8/0827/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0827/0000/0001/AnimData.xml",
+      "sha256": "969c2a8f31bf5268463f55c2134e18309c02adb3abe30f5f4b99bb035490986d",
+      "localWasExact": true,
+      "crlf": 540
+    },
+    {
+      "file": "pmd/gen8/0828/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0828/AnimData.xml",
+      "sha256": "a280f7f401877e4e2215a3ff1b04313a88cb6f6d42c2ca108fba2540fb740c0d",
+      "localWasExact": true,
+      "crlf": 200
+    },
+    {
+      "file": "pmd/gen8/0828/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0828/0000/0001/AnimData.xml",
+      "sha256": "a280f7f401877e4e2215a3ff1b04313a88cb6f6d42c2ca108fba2540fb740c0d",
+      "localWasExact": true,
+      "crlf": 200
+    },
+    {
+      "file": "pmd/gen8/0829/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0829/AnimData.xml",
+      "sha256": "4bae429d34504602e748d783996fae74cde244c87f6d9bbb25362356a422b27c",
+      "localWasExact": true,
+      "crlf": 239
+    },
+    {
+      "file": "pmd/gen8/0829/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0829/0000/0001/AnimData.xml",
+      "sha256": "4bae429d34504602e748d783996fae74cde244c87f6d9bbb25362356a422b27c",
+      "localWasExact": true,
+      "crlf": 239
+    },
+    {
+      "file": "pmd/gen8/0830/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0830/AnimData.xml",
+      "sha256": "dc82ecdaffb996d4d4817facba40eb6617ae345a6a56a61ffa57b134121254a8",
+      "localWasExact": true,
+      "crlf": 226
+    },
+    {
+      "file": "pmd/gen8/0830/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0830/0000/0001/AnimData.xml",
+      "sha256": "dc82ecdaffb996d4d4817facba40eb6617ae345a6a56a61ffa57b134121254a8",
+      "localWasExact": true,
+      "crlf": 226
+    },
+    {
+      "file": "pmd/gen8/0831/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0831/AnimData.xml",
+      "sha256": "51277064d150dba3bc3294f45e1d981f8b29db323bc6e31aef87e6280d1920f4",
+      "localWasExact": true,
+      "crlf": 515
+    },
+    {
+      "file": "pmd/gen8/0831/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0831/0000/0001/AnimData.xml",
+      "sha256": "51277064d150dba3bc3294f45e1d981f8b29db323bc6e31aef87e6280d1920f4",
+      "localWasExact": true,
+      "crlf": 515
+    },
+    {
+      "file": "pmd/gen8/0832/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0832/AnimData.xml",
+      "sha256": "5866b95315986d9d119336b45d260738489c80255891f0dc7fe3745cb234b9fd",
+      "localWasExact": true,
+      "crlf": 227
+    },
+    {
+      "file": "pmd/gen8/0832/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0832/0000/0001/AnimData.xml",
+      "sha256": "5866b95315986d9d119336b45d260738489c80255891f0dc7fe3745cb234b9fd",
+      "localWasExact": true,
+      "crlf": 227
+    },
+    {
+      "file": "pmd/gen8/0833/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0833/AnimData.xml",
+      "sha256": "ed5f89075f8e6b97a416505e45fa479cd72a0d1de23c272c058b1fee51870ac7",
+      "localWasExact": true,
+      "crlf": 229
+    },
+    {
+      "file": "pmd/gen8/0833/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0833/0000/0001/AnimData.xml",
+      "sha256": "ed5f89075f8e6b97a416505e45fa479cd72a0d1de23c272c058b1fee51870ac7",
+      "localWasExact": true,
+      "crlf": 229
+    },
+    {
+      "file": "pmd/gen8/0834/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0834/AnimData.xml",
+      "sha256": "364e9801abf4cbe52fcb796b27272aa6c418896c0d50243a00e9fc9cfbe5b7f7",
+      "localWasExact": true,
+      "crlf": 256
+    },
+    {
+      "file": "pmd/gen8/0834/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0834/0000/0001/AnimData.xml",
+      "sha256": "364e9801abf4cbe52fcb796b27272aa6c418896c0d50243a00e9fc9cfbe5b7f7",
+      "localWasExact": true,
+      "crlf": 256
+    },
+    {
+      "file": "pmd/gen8/0835/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0835/AnimData.xml",
+      "sha256": "c8eda578cf756232ac7204bcaf51023f0469e51852b475d3077661ada0bcfd8b",
+      "localWasExact": true,
+      "crlf": 518
+    },
+    {
+      "file": "pmd/gen8/0835/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0835/0000/0001/AnimData.xml",
+      "sha256": "c8eda578cf756232ac7204bcaf51023f0469e51852b475d3077661ada0bcfd8b",
+      "localWasExact": true,
+      "crlf": 518
+    },
+    {
+      "file": "pmd/gen8/0836/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0836/AnimData.xml",
+      "sha256": "d45f520199a5b3a2a9d12993895028c65272169536ec0062d494b1bb209e520f",
+      "localWasExact": true,
+      "crlf": 263
+    },
+    {
+      "file": "pmd/gen8/0836/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0836/0000/0001/AnimData.xml",
+      "sha256": "d45f520199a5b3a2a9d12993895028c65272169536ec0062d494b1bb209e520f",
+      "localWasExact": true,
+      "crlf": 263
+    },
+    {
+      "file": "pmd/gen8/0840/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0840/AnimData.xml",
+      "sha256": "7373f8f8f451f93476a53f2d316a63b6b2dbf0593a0aa6753a8775a1d99a6f60",
+      "localWasExact": true,
+      "crlf": 527
+    },
+    {
+      "file": "pmd/gen8/0840/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0840/0000/0001/AnimData.xml",
+      "sha256": "7373f8f8f451f93476a53f2d316a63b6b2dbf0593a0aa6753a8775a1d99a6f60",
+      "localWasExact": true,
+      "crlf": 527
+    },
+    {
+      "file": "pmd/gen8/0841/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0841/AnimData.xml",
+      "sha256": "d279640d9baf11750072e865656820ec0da3fa1cd663a7c5704899c6d9f2df7a",
+      "localWasExact": true,
+      "crlf": 190
+    },
+    {
+      "file": "pmd/gen8/0841/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0841/0000/0001/AnimData.xml",
+      "sha256": "d279640d9baf11750072e865656820ec0da3fa1cd663a7c5704899c6d9f2df7a",
+      "localWasExact": true,
+      "crlf": 190
+    },
+    {
+      "file": "pmd/gen8/0842/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0842/AnimData.xml",
+      "sha256": "b8a7af6180c757ec9832311a56ea5b4538a942875c3b4581b0e8ca464348384f",
+      "localWasExact": true,
+      "crlf": 202
+    },
+    {
+      "file": "pmd/gen8/0842/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0842/0000/0001/AnimData.xml",
+      "sha256": "b8a7af6180c757ec9832311a56ea5b4538a942875c3b4581b0e8ca464348384f",
+      "localWasExact": true,
+      "crlf": 202
+    },
+    {
+      "file": "pmd/gen8/0843/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0843/AnimData.xml",
+      "sha256": "20d3438c4130a528c2a94e08af3853f528be2d5059d1b6e531f632bec607b50b",
+      "localWasExact": true,
+      "crlf": 204
+    },
+    {
+      "file": "pmd/gen8/0843/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0843/0000/0001/AnimData.xml",
+      "sha256": "20d3438c4130a528c2a94e08af3853f528be2d5059d1b6e531f632bec607b50b",
+      "localWasExact": true,
+      "crlf": 204
+    },
+    {
+      "file": "pmd/gen8/0844/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0844/AnimData.xml",
+      "sha256": "1e84a958f7bfed2c0c8fcf107aac7a11e85ca11f536d1382bd2805baae6c182d",
+      "localWasExact": true,
+      "crlf": 203
+    },
+    {
+      "file": "pmd/gen8/0844/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0844/0000/0001/AnimData.xml",
+      "sha256": "1e84a958f7bfed2c0c8fcf107aac7a11e85ca11f536d1382bd2805baae6c182d",
+      "localWasExact": true,
+      "crlf": 203
+    },
+    {
+      "file": "pmd/gen8/0845/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0845/AnimData.xml",
+      "sha256": "60ca70630829b7084055d62487ceffbaf439e8780156144989cfcae540395bee",
+      "localWasExact": true,
+      "crlf": 227
+    },
+    {
+      "file": "pmd/gen8/0845/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0845/0000/0001/AnimData.xml",
+      "sha256": "60ca70630829b7084055d62487ceffbaf439e8780156144989cfcae540395bee",
+      "localWasExact": true,
+      "crlf": 227
+    },
+    {
+      "file": "pmd/gen8/0846/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0846/AnimData.xml",
+      "sha256": "368d312f02aa82b6135b0e2820120f91a0dd6f65f5bbf2d16ff81581b361c063",
+      "localWasExact": true,
+      "crlf": 210
+    },
+    {
+      "file": "pmd/gen8/0846/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0846/0000/0001/AnimData.xml",
+      "sha256": "368d312f02aa82b6135b0e2820120f91a0dd6f65f5bbf2d16ff81581b361c063",
+      "localWasExact": true,
+      "crlf": 210
+    },
+    {
+      "file": "pmd/gen8/0847/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0847/AnimData.xml",
+      "sha256": "f10db1f741cbedaac4eefb1358ff9c745d9380e2f1379ee37f1d73d8115cfd68",
+      "localWasExact": true,
+      "crlf": 262
+    },
+    {
+      "file": "pmd/gen8/0848/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0848/AnimData.xml",
+      "sha256": "85fbb4566a8d8d3a0551cacca20aa7996ea24ab10832a5d46ddf8f6f8b0fac64",
+      "localWasExact": true,
+      "crlf": 205
+    },
+    {
+      "file": "pmd/gen8/0848/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0848/0000/0001/AnimData.xml",
+      "sha256": "85fbb4566a8d8d3a0551cacca20aa7996ea24ab10832a5d46ddf8f6f8b0fac64",
+      "localWasExact": true,
+      "crlf": 205
+    },
+    {
+      "file": "pmd/gen8/0849/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0849/AnimData.xml",
+      "sha256": "da2fa48336cd2e25184a74339a530d1f629a21b0050df155d323e52102464d8d",
+      "localWasExact": true,
+      "crlf": 225
+    },
+    {
+      "file": "pmd/gen8/0849/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0849/0000/0001/AnimData.xml",
+      "sha256": "da2fa48336cd2e25184a74339a530d1f629a21b0050df155d323e52102464d8d",
+      "localWasExact": true,
+      "crlf": 225
+    },
+    {
+      "file": "pmd/gen8/0850/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0850/AnimData.xml",
+      "sha256": "9aeae6db3078e9d39933e597bf568b61ceff0bec02a73f91fc0d68b862c0ac3b",
+      "localWasExact": true,
+      "crlf": 229
+    },
+    {
+      "file": "pmd/gen8/0850/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0850/0000/0001/AnimData.xml",
+      "sha256": "9aeae6db3078e9d39933e597bf568b61ceff0bec02a73f91fc0d68b862c0ac3b",
+      "localWasExact": true,
+      "crlf": 229
+    },
+    {
+      "file": "pmd/gen8/0851/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0851/AnimData.xml",
+      "sha256": "bb0d06c27737d97b838b7def2f45db4eded40780f9a32259d26f762f4f206aae",
+      "localWasExact": true,
+      "crlf": 221
+    },
+    {
+      "file": "pmd/gen8/0851/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0851/0000/0001/AnimData.xml",
+      "sha256": "bb0d06c27737d97b838b7def2f45db4eded40780f9a32259d26f762f4f206aae",
+      "localWasExact": true,
+      "crlf": 221
+    },
+    {
+      "file": "pmd/gen8/0852/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0852/AnimData.xml",
+      "sha256": "461fc3ad4be7352835caf80c47524dfaa25b4c3db5d711cfdf51e5d06d7940bf",
+      "localWasExact": true,
+      "crlf": 515
+    },
+    {
+      "file": "pmd/gen8/0852/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0852/0000/0001/AnimData.xml",
+      "sha256": "461fc3ad4be7352835caf80c47524dfaa25b4c3db5d711cfdf51e5d06d7940bf",
+      "localWasExact": true,
+      "crlf": 515
+    },
+    {
+      "file": "pmd/gen8/0853/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0853/AnimData.xml",
+      "sha256": "a04beb573d322b53a490702b7d9f78823ea2acaf4c3b0210a113be2402a3dd69",
+      "localWasExact": true,
+      "crlf": 238
+    },
+    {
+      "file": "pmd/gen8/0853/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0853/0000/0001/AnimData.xml",
+      "sha256": "a04beb573d322b53a490702b7d9f78823ea2acaf4c3b0210a113be2402a3dd69",
+      "localWasExact": true,
+      "crlf": 238
+    },
+    {
+      "file": "pmd/gen8/0854/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0854/AnimData.xml",
+      "sha256": "e5b94d8ffceb5388d4002bed5f7f05fa6a24e7be6dabdbb5a2a3ef68c53db8fd",
+      "localWasExact": true,
+      "crlf": 209
+    },
+    {
+      "file": "pmd/gen8/0854/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0854/0000/0001/AnimData.xml",
+      "sha256": "e5b94d8ffceb5388d4002bed5f7f05fa6a24e7be6dabdbb5a2a3ef68c53db8fd",
+      "localWasExact": true,
+      "crlf": 209
+    },
+    {
+      "file": "pmd/gen8/0855/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0855/AnimData.xml",
+      "sha256": "324bed20d789da83eaff85c0d73836fa48544ca508e28d927cad60ee347ddad8",
+      "localWasExact": true,
+      "crlf": 219
+    },
+    {
+      "file": "pmd/gen8/0855/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0855/0000/0001/AnimData.xml",
+      "sha256": "324bed20d789da83eaff85c0d73836fa48544ca508e28d927cad60ee347ddad8",
+      "localWasExact": true,
+      "crlf": 219
+    },
+    {
+      "file": "pmd/gen8/0856/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0856/AnimData.xml",
+      "sha256": "8e2eef4052b23a1bc667bae49b5d80166393885584398b3adc2928d75072a4fa",
+      "localWasExact": true,
+      "crlf": 230
+    },
+    {
+      "file": "pmd/gen8/0856/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0856/0000/0001/AnimData.xml",
+      "sha256": "8e2eef4052b23a1bc667bae49b5d80166393885584398b3adc2928d75072a4fa",
+      "localWasExact": true,
+      "crlf": 230
+    },
+    {
+      "file": "pmd/gen8/0857/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0857/AnimData.xml",
+      "sha256": "d32e2c7a1f6736d86f02c8ba466853bf6eb4c352f80d587b227eedab53b43a11",
+      "localWasExact": true,
+      "crlf": 199
+    },
+    {
+      "file": "pmd/gen8/0857/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0857/0000/0001/AnimData.xml",
+      "sha256": "d32e2c7a1f6736d86f02c8ba466853bf6eb4c352f80d587b227eedab53b43a11",
+      "localWasExact": true,
+      "crlf": 199
+    },
+    {
+      "file": "pmd/gen8/0858/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0858/AnimData.xml",
+      "sha256": "4eb20046e0f3f3258b69c3ad878aee37f64d568726cf6310eaa6a27205ca8939",
+      "localWasExact": true,
+      "crlf": 229
+    },
+    {
+      "file": "pmd/gen8/0858/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0858/0000/0001/AnimData.xml",
+      "sha256": "4eb20046e0f3f3258b69c3ad878aee37f64d568726cf6310eaa6a27205ca8939",
+      "localWasExact": true,
+      "crlf": 229
+    },
+    {
+      "file": "pmd/gen8/0859/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0859/AnimData.xml",
+      "sha256": "08d5d623cb812c45e477dccb6a66316fb64f0ae5dd266521c0d5f42836124c57",
+      "localWasExact": true,
+      "crlf": 202
+    },
+    {
+      "file": "pmd/gen8/0859/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0859/0000/0001/AnimData.xml",
+      "sha256": "08d5d623cb812c45e477dccb6a66316fb64f0ae5dd266521c0d5f42836124c57",
+      "localWasExact": true,
+      "crlf": 202
+    },
+    {
+      "file": "pmd/gen8/0860/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0860/AnimData.xml",
+      "sha256": "5ef1f0b6c5380dd3af8806b7eb36bc2eef8205c093f5e9e98f6a4a61b11d2204",
+      "localWasExact": true,
+      "crlf": 204
+    },
+    {
+      "file": "pmd/gen8/0860/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0860/0000/0001/AnimData.xml",
+      "sha256": "5ef1f0b6c5380dd3af8806b7eb36bc2eef8205c093f5e9e98f6a4a61b11d2204",
+      "localWasExact": true,
+      "crlf": 204
+    },
+    {
+      "file": "pmd/gen8/0861/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0861/AnimData.xml",
+      "sha256": "7e3b3b6fe9c96f98e0e7aa80300f49e55b54fd55a0a661c463e0296156a97267",
+      "localWasExact": true,
+      "crlf": 211
+    },
+    {
+      "file": "pmd/gen8/0861/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0861/0000/0001/AnimData.xml",
+      "sha256": "7e3b3b6fe9c96f98e0e7aa80300f49e55b54fd55a0a661c463e0296156a97267",
+      "localWasExact": true,
+      "crlf": 211
+    },
+    {
+      "file": "pmd/gen8/0862/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0862/AnimData.xml",
+      "sha256": "5c479bace1c389453457a3f9ce1da61f14b66b31c373db96ca2841351f8f5309",
+      "localWasExact": true,
+      "crlf": 206
+    },
+    {
+      "file": "pmd/gen8/0862/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0862/0000/0001/AnimData.xml",
+      "sha256": "5c479bace1c389453457a3f9ce1da61f14b66b31c373db96ca2841351f8f5309",
+      "localWasExact": true,
+      "crlf": 206
+    },
+    {
+      "file": "pmd/gen8/0863/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0863/AnimData.xml",
+      "sha256": "4119c1fce617e890e4ebf383b000e5c6d074c7d82fe0b5bb3d87b908464b7e65",
+      "localWasExact": true,
+      "crlf": 192
+    },
+    {
+      "file": "pmd/gen8/0863/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0863/0000/0001/AnimData.xml",
+      "sha256": "4119c1fce617e890e4ebf383b000e5c6d074c7d82fe0b5bb3d87b908464b7e65",
+      "localWasExact": true,
+      "crlf": 192
+    },
+    {
+      "file": "pmd/gen8/0864/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0864/AnimData.xml",
+      "sha256": "1833748e89e5faa85a7762fc219399b3171c5fbd6f5d4674c50673b36bf3c3bd",
+      "localWasExact": true,
+      "crlf": 221
+    },
+    {
+      "file": "pmd/gen8/0864/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0864/0000/0001/AnimData.xml",
+      "sha256": "1833748e89e5faa85a7762fc219399b3171c5fbd6f5d4674c50673b36bf3c3bd",
+      "localWasExact": true,
+      "crlf": 221
+    },
+    {
+      "file": "pmd/gen8/0865/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0865/AnimData.xml",
+      "sha256": "e29108cc954cb6cae5851e203d199307436fc759c856214beea287a618e85387",
+      "localWasExact": true,
+      "crlf": 90
+    },
+    {
+      "file": "pmd/gen8/0865/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0865/0000/0001/AnimData.xml",
+      "sha256": "e29108cc954cb6cae5851e203d199307436fc759c856214beea287a618e85387",
+      "localWasExact": true,
+      "crlf": 90
+    },
+    {
+      "file": "pmd/gen8/0867/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0867/AnimData.xml",
+      "sha256": "74f9a5c7f1ebdd00ba3f648dc1ca7472c786270e9485fb5c2affaf9b591b69a8",
+      "localWasExact": true,
+      "crlf": 205
+    },
+    {
+      "file": "pmd/gen8/0867/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0867/0000/0001/AnimData.xml",
+      "sha256": "74f9a5c7f1ebdd00ba3f648dc1ca7472c786270e9485fb5c2affaf9b591b69a8",
+      "localWasExact": true,
+      "crlf": 205
+    },
+    {
+      "file": "pmd/gen8/0868/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0868/AnimData.xml",
+      "sha256": "f9f8bb11b50cf7bed158d0ec905705a8f473a9124ef14c9f2a63e983243a0c70",
+      "localWasExact": true,
+      "crlf": 170
+    },
+    {
+      "file": "pmd/gen8/0869/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0869/AnimData.xml",
+      "sha256": "5ec563a2d61cdf1755769e547d19ee5827b821e19f3c1a0026416a28a523069d",
+      "localWasExact": true,
+      "crlf": 486
+    },
+    {
+      "file": "pmd/gen8/0869/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0869/0000/0001/AnimData.xml",
+      "sha256": "5ec563a2d61cdf1755769e547d19ee5827b821e19f3c1a0026416a28a523069d",
+      "localWasExact": true,
+      "crlf": 486
+    },
+    {
+      "file": "pmd/gen8/0871/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0871/AnimData.xml",
+      "sha256": "2811d738b7da600f8363d160118d01190f32a038e997553b4f30b5370d334a1e",
+      "localWasExact": true,
+      "crlf": 223
+    },
+    {
+      "file": "pmd/gen8/0871/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0871/0000/0001/AnimData.xml",
+      "sha256": "2811d738b7da600f8363d160118d01190f32a038e997553b4f30b5370d334a1e",
+      "localWasExact": true,
+      "crlf": 223
+    },
+    {
+      "file": "pmd/gen8/0872/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0872/AnimData.xml",
+      "sha256": "42ff306efc40ce11604fbfdea624b554ffa7f23ea2f01bdee2c8aa5399498cdc",
+      "localWasExact": true,
+      "crlf": 199
+    },
+    {
+      "file": "pmd/gen8/0872/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0872/0000/0001/AnimData.xml",
+      "sha256": "42ff306efc40ce11604fbfdea624b554ffa7f23ea2f01bdee2c8aa5399498cdc",
+      "localWasExact": true,
+      "crlf": 199
+    },
+    {
+      "file": "pmd/gen8/0873/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0873/AnimData.xml",
+      "sha256": "913ed727812a63a6d52c31be2c1eff53d9bc4c7dad9a19fecd33d3131ccbc148",
+      "localWasExact": true,
+      "crlf": 206
+    },
+    {
+      "file": "pmd/gen8/0873/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0873/0000/0001/AnimData.xml",
+      "sha256": "913ed727812a63a6d52c31be2c1eff53d9bc4c7dad9a19fecd33d3131ccbc148",
+      "localWasExact": true,
+      "crlf": 206
+    },
+    {
+      "file": "pmd/gen8/0874/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0874/AnimData.xml",
+      "sha256": "7502db2dc8efcb0220e2d5d33cc64bc95bd288e56c37c0c8ae321111825c0eb0",
+      "localWasExact": true,
+      "crlf": 116
+    },
+    {
+      "file": "pmd/gen8/0874/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0874/0000/0001/AnimData.xml",
+      "sha256": "7502db2dc8efcb0220e2d5d33cc64bc95bd288e56c37c0c8ae321111825c0eb0",
+      "localWasExact": true,
+      "crlf": 116
+    },
+    {
+      "file": "pmd/gen8/0875/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0875/AnimData.xml",
+      "sha256": "d971d3a543f4fd065c377bcd63b528535670e7adaecc25be620c6a422483a48f",
+      "localWasExact": true,
+      "crlf": 229
+    },
+    {
+      "file": "pmd/gen8/0875/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0875/0000/0001/AnimData.xml",
+      "sha256": "d971d3a543f4fd065c377bcd63b528535670e7adaecc25be620c6a422483a48f",
+      "localWasExact": true,
+      "crlf": 229
+    },
+    {
+      "file": "pmd/gen8/0876/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0876/AnimData.xml",
+      "sha256": "7fae8803bd5389a4280ead328abde9ee4bb688f93439b5a330c07fadf5ff52f7",
+      "localWasExact": true,
+      "crlf": 198
+    },
+    {
+      "file": "pmd/gen8/0876/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0876/0000/0001/AnimData.xml",
+      "sha256": "7fae8803bd5389a4280ead328abde9ee4bb688f93439b5a330c07fadf5ff52f7",
+      "localWasExact": true,
+      "crlf": 198
+    },
+    {
+      "file": "pmd/gen8/0877/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0877/AnimData.xml",
+      "sha256": "20e90e544df417d01eff4328cba40eb3483f2b653b775273039c06fceee423af",
+      "localWasExact": true,
+      "crlf": 234
+    },
+    {
+      "file": "pmd/gen8/0877/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0877/0000/0001/AnimData.xml",
+      "sha256": "20e90e544df417d01eff4328cba40eb3483f2b653b775273039c06fceee423af",
+      "localWasExact": true,
+      "crlf": 234
+    },
+    {
+      "file": "pmd/gen8/0879/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0879/AnimData.xml",
+      "sha256": "476a31903051d697015b38fd02990961828757d9ef5f6cf77a8fc8a6de06fb37",
+      "localWasExact": true,
+      "crlf": 44
+    },
+    {
+      "file": "pmd/gen8/0879/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0879/0000/0001/AnimData.xml",
+      "sha256": "476a31903051d697015b38fd02990961828757d9ef5f6cf77a8fc8a6de06fb37",
+      "localWasExact": true,
+      "crlf": 44
+    },
+    {
+      "file": "pmd/gen8/0880/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0880/AnimData.xml",
+      "sha256": "26502e5e4ae5b0e800b2ab67e071ee9cbcb8a0f19164a83a42fa1ec49e0c381c",
+      "localWasExact": true,
+      "crlf": 235
+    },
+    {
+      "file": "pmd/gen8/0880/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0880/0000/0001/AnimData.xml",
+      "sha256": "26502e5e4ae5b0e800b2ab67e071ee9cbcb8a0f19164a83a42fa1ec49e0c381c",
+      "localWasExact": true,
+      "crlf": 235
+    },
+    {
+      "file": "pmd/gen8/0881/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0881/AnimData.xml",
+      "sha256": "b847618726934b4612204898ad5a7c15201791b11b474ed4bfe7a6f085778d71",
+      "localWasExact": true,
+      "crlf": 239
+    },
+    {
+      "file": "pmd/gen8/0881/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0881/0000/0001/AnimData.xml",
+      "sha256": "b847618726934b4612204898ad5a7c15201791b11b474ed4bfe7a6f085778d71",
+      "localWasExact": true,
+      "crlf": 239
+    },
+    {
+      "file": "pmd/gen8/0882/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0882/AnimData.xml",
+      "sha256": "853667c67f03f4fe7455c69817bc8fc5332c7a5b8a784da9a24f1b768fa272d2",
+      "localWasExact": true,
+      "crlf": 191
+    },
+    {
+      "file": "pmd/gen8/0882/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0882/0000/0001/AnimData.xml",
+      "sha256": "853667c67f03f4fe7455c69817bc8fc5332c7a5b8a784da9a24f1b768fa272d2",
+      "localWasExact": true,
+      "crlf": 191
+    },
+    {
+      "file": "pmd/gen8/0883/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0883/AnimData.xml",
+      "sha256": "8b4314bfce63c0a50ea215c92e4d06227f920a2e6c7f47f313c633d25327e65c",
+      "localWasExact": true,
+      "crlf": 109
+    },
+    {
+      "file": "pmd/gen8/0883/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0883/0000/0001/AnimData.xml",
+      "sha256": "8b4314bfce63c0a50ea215c92e4d06227f920a2e6c7f47f313c633d25327e65c",
+      "localWasExact": true,
+      "crlf": 109
+    },
+    {
+      "file": "pmd/gen8/0884/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0884/AnimData.xml",
+      "sha256": "d4e52f6133b3f8982e41f2118e6c1ed3abea41cc010a6e67e73ff891888be1f3",
+      "localWasExact": true,
+      "crlf": 483
+    },
+    {
+      "file": "pmd/gen8/0884/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0884/0000/0001/AnimData.xml",
+      "sha256": "d4e52f6133b3f8982e41f2118e6c1ed3abea41cc010a6e67e73ff891888be1f3",
+      "localWasExact": true,
+      "crlf": 483
+    },
+    {
+      "file": "pmd/gen8/0885/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0885/AnimData.xml",
+      "sha256": "d4fd0f2dfcc34998c1304d69f8affc9e38de3bb1b5966cb5d8bbc815a3e05e8d",
+      "localWasExact": true,
+      "crlf": 215
+    },
+    {
+      "file": "pmd/gen8/0885/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0885/0000/0001/AnimData.xml",
+      "sha256": "d4fd0f2dfcc34998c1304d69f8affc9e38de3bb1b5966cb5d8bbc815a3e05e8d",
+      "localWasExact": true,
+      "crlf": 215
+    },
+    {
+      "file": "pmd/gen8/0886/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0886/AnimData.xml",
+      "sha256": "efe6edbb02ab01cc74c9f9cd4e42af70aafefad964bf58f7e2d81590361843ca",
+      "localWasExact": true,
+      "crlf": 220
+    },
+    {
+      "file": "pmd/gen8/0886/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0886/0000/0001/AnimData.xml",
+      "sha256": "efe6edbb02ab01cc74c9f9cd4e42af70aafefad964bf58f7e2d81590361843ca",
+      "localWasExact": true,
+      "crlf": 220
+    },
+    {
+      "file": "pmd/gen8/0887/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0887/AnimData.xml",
+      "sha256": "118a2895bf24cc71679e8265b50d2cf8a2c84fc79a9e7f7ea3cb39ac66fff181",
+      "localWasExact": true,
+      "crlf": 209
+    },
+    {
+      "file": "pmd/gen8/0887/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0887/0000/0001/AnimData.xml",
+      "sha256": "118a2895bf24cc71679e8265b50d2cf8a2c84fc79a9e7f7ea3cb39ac66fff181",
+      "localWasExact": true,
+      "crlf": 209
+    },
+    {
+      "file": "pmd/gen8/0888/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0888/AnimData.xml",
+      "sha256": "9fb77def8f7ab0040b33b2b315e9c6f130050b01ef5b06d6370ce389e8fae40e",
+      "localWasExact": true,
+      "crlf": 220
+    },
+    {
+      "file": "pmd/gen8/0888/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0888/0000/0001/AnimData.xml",
+      "sha256": "9fb77def8f7ab0040b33b2b315e9c6f130050b01ef5b06d6370ce389e8fae40e",
+      "localWasExact": true,
+      "crlf": 220
+    },
+    {
+      "file": "pmd/gen8/0889/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0889/AnimData.xml",
+      "sha256": "9056b102190d4ae20fba692efe1ce626a3769e70bf0615130bb0573943f1436a",
+      "localWasExact": true,
+      "crlf": 226
+    },
+    {
+      "file": "pmd/gen8/0889/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0889/0000/0001/AnimData.xml",
+      "sha256": "9056b102190d4ae20fba692efe1ce626a3769e70bf0615130bb0573943f1436a",
+      "localWasExact": true,
+      "crlf": 226
+    },
+    {
+      "file": "pmd/gen8/0890/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0890/AnimData.xml",
+      "sha256": "08453185da2971f1264b3bb31b22d2ec5f6ad0143daa4e00a6d4bebbb95a72d6",
+      "localWasExact": true,
+      "crlf": 231
+    },
+    {
+      "file": "pmd/gen8/0890/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0890/0000/0001/AnimData.xml",
+      "sha256": "08453185da2971f1264b3bb31b22d2ec5f6ad0143daa4e00a6d4bebbb95a72d6",
+      "localWasExact": true,
+      "crlf": 231
+    },
+    {
+      "file": "pmd/gen8/0891/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0891/AnimData.xml",
+      "sha256": "1682bd1085521149a5f3cadfceeaded7b51dc7b1e10cbe3f9ae6641153ccc3dd",
+      "localWasExact": true,
+      "crlf": 297
+    },
+    {
+      "file": "pmd/gen8/0891/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0891/0000/0001/AnimData.xml",
+      "sha256": "1682bd1085521149a5f3cadfceeaded7b51dc7b1e10cbe3f9ae6641153ccc3dd",
+      "localWasExact": true,
+      "crlf": 297
+    },
+    {
+      "file": "pmd/gen8/0892/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0892/AnimData.xml",
+      "sha256": "dd48b8fb5ee728482ec65e98a99629f71feafcae9575caead27d2f6023e59134",
+      "localWasExact": true,
+      "crlf": 204
+    },
+    {
+      "file": "pmd/gen8/0892/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0892/0000/0001/AnimData.xml",
+      "sha256": "dd48b8fb5ee728482ec65e98a99629f71feafcae9575caead27d2f6023e59134",
+      "localWasExact": true,
+      "crlf": 204
+    },
+    {
+      "file": "pmd/gen8/0894/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0894/AnimData.xml",
+      "sha256": "7c67b56841dfddcc53fe12893d47b9be3e167a19ea0ed43a5ef40db638b19bbb",
+      "localWasExact": true,
+      "crlf": 181
+    },
+    {
+      "file": "pmd/gen8/0894/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0894/0000/0001/AnimData.xml",
+      "sha256": "7c67b56841dfddcc53fe12893d47b9be3e167a19ea0ed43a5ef40db638b19bbb",
+      "localWasExact": true,
+      "crlf": 181
+    },
+    {
+      "file": "pmd/gen8/0895/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0895/AnimData.xml",
+      "sha256": "2cc12bc63eb1bf38dbc61035b70cbd26cbed780485772355629e764d9d945739",
+      "localWasExact": true,
+      "crlf": 209
+    },
+    {
+      "file": "pmd/gen8/0895/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0895/0000/0001/AnimData.xml",
+      "sha256": "2cc12bc63eb1bf38dbc61035b70cbd26cbed780485772355629e764d9d945739",
+      "localWasExact": true,
+      "crlf": 209
+    },
+    {
+      "file": "pmd/gen8/0896/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0896/AnimData.xml",
+      "sha256": "e1bb35ab9d554851a8fed3fb13b32facd8f7448e89b4b5ede3b3420dad324aad",
+      "localWasExact": true,
+      "crlf": 226
+    },
+    {
+      "file": "pmd/gen8/0897/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0897/AnimData.xml",
+      "sha256": "45cc401616b77df31540ace07d540157c0b8a6421120378049411ed27b2c4414",
+      "localWasExact": true,
+      "crlf": 228
+    },
+    {
+      "file": "pmd/gen8/0897/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0897/0000/0001/AnimData.xml",
+      "sha256": "45cc401616b77df31540ace07d540157c0b8a6421120378049411ed27b2c4414",
+      "localWasExact": true,
+      "crlf": 228
+    },
+    {
+      "file": "pmd/gen8/0898/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0898/AnimData.xml",
+      "sha256": "d3cb5196c37a809c461204388e3b2fb7b2ad5db4fcf17f250f574c79b2d9b792",
+      "localWasExact": true,
+      "crlf": 236
+    },
+    {
+      "file": "pmd/gen8/0898/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0898/0000/0001/AnimData.xml",
+      "sha256": "d3cb5196c37a809c461204388e3b2fb7b2ad5db4fcf17f250f574c79b2d9b792",
+      "localWasExact": true,
+      "crlf": 236
+    },
+    {
+      "file": "pmd/gen8/0899/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0899/AnimData.xml",
+      "sha256": "4c9d3337eb45cc78ac1625ae21ef3de36c33c65c7adae8bd5aacd61dc9665a97",
+      "localWasExact": true,
+      "crlf": 227
+    },
+    {
+      "file": "pmd/gen8/0899/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0899/0000/0001/AnimData.xml",
+      "sha256": "4c9d3337eb45cc78ac1625ae21ef3de36c33c65c7adae8bd5aacd61dc9665a97",
+      "localWasExact": true,
+      "crlf": 227
+    },
+    {
+      "file": "pmd/gen8/0900/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0900/AnimData.xml",
+      "sha256": "f2442cb4d990006c3e7f90451a683354abaca1e55ce70e27c90a26989a8c0055",
+      "localWasExact": true,
+      "crlf": 219
+    },
+    {
+      "file": "pmd/gen8/0900/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0900/0000/0001/AnimData.xml",
+      "sha256": "f2442cb4d990006c3e7f90451a683354abaca1e55ce70e27c90a26989a8c0055",
+      "localWasExact": true,
+      "crlf": 219
+    },
+    {
+      "file": "pmd/gen8/0901/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0901/AnimData.xml",
+      "sha256": "4408933f0c62ae9e1aece87b582d4c97601e578d2c219510768d4a8f9ab346f3",
+      "localWasExact": true,
+      "crlf": 248
+    },
+    {
+      "file": "pmd/gen8/0901/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0901/0000/0001/AnimData.xml",
+      "sha256": "4408933f0c62ae9e1aece87b582d4c97601e578d2c219510768d4a8f9ab346f3",
+      "localWasExact": true,
+      "crlf": 248
+    },
+    {
+      "file": "pmd/gen8/0902/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0902/AnimData.xml",
+      "sha256": "353b22bada8a8efcb8bd958fdca586b9d54cfaf7cfe2eccf942cb70490b0c34a",
+      "localWasExact": true,
+      "crlf": 230
+    },
+    {
+      "file": "pmd/gen8/0902/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0902/0000/0001/AnimData.xml",
+      "sha256": "353b22bada8a8efcb8bd958fdca586b9d54cfaf7cfe2eccf942cb70490b0c34a",
+      "localWasExact": true,
+      "crlf": 230
+    },
+    {
+      "file": "pmd/gen8/0903/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0903/AnimData.xml",
+      "sha256": "9c05f90d462c91298d62bf70cd39e09450aa9e0b3c0c3cad3fa85c7113a31fd3",
+      "localWasExact": true,
+      "crlf": 212
+    },
+    {
+      "file": "pmd/gen8/0903/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0903/0000/0001/AnimData.xml",
+      "sha256": "9c05f90d462c91298d62bf70cd39e09450aa9e0b3c0c3cad3fa85c7113a31fd3",
+      "localWasExact": true,
+      "crlf": 212
+    },
+    {
+      "file": "pmd/gen8/0904/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0904/AnimData.xml",
+      "sha256": "9775c4f0c8be2a968b0acc59094f237c55fbb99b224f3376b5ecaba92cc4200e",
+      "localWasExact": true,
+      "crlf": 208
+    },
+    {
+      "file": "pmd/gen8/0904/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0904/0000/0001/AnimData.xml",
+      "sha256": "9775c4f0c8be2a968b0acc59094f237c55fbb99b224f3376b5ecaba92cc4200e",
+      "localWasExact": true,
+      "crlf": 208
+    },
+    {
+      "file": "pmd/gen8/0905/normal/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0905/AnimData.xml",
+      "sha256": "beea87466fbd5b68fccc524341717931f326b9ddc553f2664865bd8b52687936",
+      "localWasExact": true,
+      "crlf": 212
+    },
+    {
+      "file": "pmd/gen8/0905/shiny/AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/sprite/0905/0000/0001/AnimData.xml",
+      "sha256": "beea87466fbd5b68fccc524341717931f326b9ddc553f2664865bd8b52687936",
+      "localWasExact": true,
+      "crlf": 212
+    }
+  ],
+  "note": "Verified exact remote bytes; source XMLs include CRLF. Git -text preserves original line endings across platforms."
+}
