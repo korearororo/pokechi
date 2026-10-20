@@ -18,14 +18,14 @@ namespace PokechiDesktop
                 string data = Path.Combine(root, "save");
                 string config = Path.Combine(root, PokemonCatalog.ModeFile);
                 var normal = new PokemonCatalog(root);
-                Check(!normal.Gen5Only && normal.AvailableSpecies.Count() == 1006, "Default catalog changed");
+                Check(!normal.Gen5Only && normal.AvailableSpecies.Count() == 1353, "Default catalog changed");
                 string normalSave = PokemonCatalog.SavePath(root, data);
                 var original = new PetState { ActiveKey = "pikachu", HatchKey = "pikachu", Stage = 1, ActivePath = normal.PickPath("pikachu", null).Id };
                 original.DiscoveredKeys.Add("pikachu"); original.ShinyKeys.Add("pikachu"); original.Save(normalSave);
                 byte[] before = File.ReadAllBytes(normalSave);
                 File.WriteAllText(config, "gen5-only");
                 var catalog = new PokemonCatalog(root);
-                Check(catalog.Gen5Only && catalog.Species.Count == 1006 && catalog.AvailableSpecies.Count() == 176, "Gen5 filter/data preservation failed");
+                Check(catalog.Gen5Only && catalog.Species.Count == 1353 && catalog.AvailableSpecies.Count() == 176, "Gen5 filter/data preservation failed");
                 string testSave = PokemonCatalog.SavePath(root, data);
                 Check(testSave != normalSave, "Test save must be separate");
                 for (int i = 0; i < 20; i++)

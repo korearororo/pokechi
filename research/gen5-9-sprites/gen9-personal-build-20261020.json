@@ -116,12 +116,14 @@
     "tests/shutdown-cancellation.ps1",
     "tests/installer-paths.ps1",
     "tests/gen9-package.ps1",
-    "tests/gen9-package-smoke.ps1"
+    "tests/gen9-package-smoke.ps1",
+    "tests/gen5-mode.ps1"
   ],
   "limits": [
     "No real installed-app update or release publication",
     "No real cloud login/sync or other physical PC",
     "No physical input or long-term human use",
     "Windows125/150% checks remain canceled by user"
-  ]
+  ],
+  "correctedPriorTestExpectations": "Gen5ModeTests retained the old 1006 total; updated only total to1353 while preserving Gen5 available176, isolation and OFF restoration checks; rerun passed."
 }

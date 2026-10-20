@@ -171,7 +171,7 @@ namespace PokechiDesktop
                 {
                     var regions = dex.Controls.OfType<PokedexRegionButton>().OrderBy(button => button.GenerationIndex).ToArray();
                     Check(regions.Select(button => button.GenerationIndex).SequenceEqual(Enumerable.Range(0, 10)),
-                          "Expected All and each Gen1-Gen8 region filter exactly once");
+                          "Expected All and each Gen1-Gen9 region filter exactly once");
                     Check(dex.Controls.OfType<PokedexRegionButton>().Max(button => button.Bottom) <
                           dex.Controls.OfType<CheckBox>().Single().Top, "Gen5 sidebar controls overlap");
                     var grid = dex.Controls.OfType<PokedexGrid>().Single();
