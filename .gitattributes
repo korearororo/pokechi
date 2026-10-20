@@ -50,3 +50,8 @@ tools/ResolveGen6ReviewFindings.py -text
 tools/SupplementGen6Gaps.py -text
 tools/VerifyGen6Integration.py -text
 tools/VerifyGen6Supplement.py -text
+
+research/gen5-9-sprites/gen9-*.csv -text
+research/gen5-9-sprites/gen9-*.json -text
+research/gen5-9-sprites/pmd/gen9/** -text -whitespace
+research/gen5-9-sprites/forms/gen9/** -text -whitespace

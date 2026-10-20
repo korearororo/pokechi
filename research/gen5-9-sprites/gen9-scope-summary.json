@@ -1,0 +1,30 @@
+{
+  "pokeapiCommit": "89289e314ae20a34e8159a34a5fe646e656d6149",
+  "candidateRows": 199,
+  "includedForms": 147,
+  "includedNationalSpecies": 123,
+  "newSpecies": 120,
+  "excludedForms": 52,
+  "sixCombinationRows": 882,
+  "evolutionEdges": 53,
+  "formLabels": {
+    "app-description-of-source-form": 31,
+    "pinned-pokeapi-ko": 9,
+    "none": 107
+  },
+  "officialReferences": {
+    "ride-forms": "https://www.pokemon.co.jp/ex/sv/ja/story/220803_04/",
+    "ogerpon-masks": "https://www.pokemon.co.jp/ex/sv_dlc/ja/pokemon/230808_01/",
+    "terapagos": "https://www.pokemon.co.jp/ex/sv_dlc/ja/pokemon/230808_02/",
+    "bloodmoon": "https://www.pokemon.co.jp/ex/sv_dlc/ja/pokemon/231207_02/",
+    "gimmighoul-roaming-evolution": "https://www.pokemonkorea.co.kr/sv/menu189?mode=view&number=2817"
+  },
+  "scopeSha256": "4f347c32574305703d166a1532e0c41efefe75aec96d8b276d6cf5d7b0576672",
+  "policy": "Persistent appearance/gender/regional and field ride forms included; temporary battle changes excluded.",
+  "limitations": [
+    "Art readiness and visual acceptance are separate stages.",
+    "Korean descriptive labels are distinguished from pinned localized form labels.",
+    "Bloodmoon Ursaluna is an independent special individual, not an Ursaring evolution.",
+    "Both Gimmighoul forms evolve to Gholdengo; tea authenticity lineages stay separate."
+  ]
+}
