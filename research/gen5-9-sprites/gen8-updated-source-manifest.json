@@ -1,0 +1,2556 @@
+{
+  "source": {
+    "commit": "209eb143d6f354f40c32f592440d5ba92b2cc36d",
+    "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/209eb143d6f354f40c32f592440d5ba92b2cc36d/tracker.json",
+    "sha256": "4064b726c851352c070e373668dce0415807592d82e3e669d96f1853071872cb"
+  },
+  "originalAuditSha256": "ea50a18a77ddfc34e9a3f6d8b67862355096144cd4a0d4ab2362caa6fcda18f3",
+  "entries": [
+    {
+      "appKey": "pikachu_world_cap",
+      "number": 25,
+      "color": "normal",
+      "region": "galar",
+      "sourceIdentifier": "pikachu-world-cap",
+      "sourcePath": "0025/0015",
+      "sourceFolder": "forms-updated/gen8/pikachu_world_cap/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "pikachu_world_cap",
+      "number": 25,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "pikachu-world-cap",
+      "sourcePath": "0025/0015/0001",
+      "sourceFolder": "forms-updated/gen8/pikachu_world_cap/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "meowth_galar",
+      "number": 52,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "meowth-galar",
+      "sourcePath": "0052/0002/0001",
+      "sourceFolder": "forms-updated/gen8/meowth_galar/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "darumaka_galar",
+      "number": 554,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "darumaka-galar",
+      "sourcePath": "0554/0001/0001",
+      "sourceFolder": "forms-updated/gen8/darumaka_galar/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "stunfisk_galar",
+      "number": 618,
+      "color": "normal",
+      "region": "galar",
+      "sourceIdentifier": "stunfisk-galar",
+      "sourcePath": "0618/0001",
+      "sourceFolder": "forms-updated/gen8/stunfisk_galar/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "stunfisk_galar",
+      "number": 618,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "stunfisk-galar",
+      "sourcePath": "0618/0001/0001",
+      "sourceFolder": "forms-updated/gen8/stunfisk_galar/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "greedent",
+      "number": 820,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "greedent",
+      "sourcePath": "0820/0000/0001",
+      "sourceFolder": "forms-updated/gen8/greedent/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "rolycoly",
+      "number": 837,
+      "color": "normal",
+      "region": "galar",
+      "sourceIdentifier": "rolycoly",
+      "sourcePath": "0837",
+      "sourceFolder": "forms-updated/gen8/rolycoly/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "rolycoly",
+      "number": 837,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "rolycoly",
+      "sourcePath": "0837/0000/0001",
+      "sourceFolder": "forms-updated/gen8/rolycoly/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "carkol",
+      "number": 838,
+      "color": "normal",
+      "region": "galar",
+      "sourceIdentifier": "carkol",
+      "sourcePath": "0838",
+      "sourceFolder": "forms-updated/gen8/carkol/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "carkol",
+      "number": 838,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "carkol",
+      "sourcePath": "0838/0000/0001",
+      "sourceFolder": "forms-updated/gen8/carkol/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "coalossal",
+      "number": 839,
+      "color": "normal",
+      "region": "galar",
+      "sourceIdentifier": "coalossal",
+      "sourcePath": "0839",
+      "sourceFolder": "forms-updated/gen8/coalossal/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "coalossal",
+      "number": 839,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "coalossal",
+      "sourcePath": "0839/0000/0001",
+      "sourceFolder": "forms-updated/gen8/coalossal/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "barraskewda",
+      "number": 847,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "barraskewda",
+      "sourcePath": "0847/0000/0001",
+      "sourceFolder": "forms-updated/gen8/barraskewda/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "sinistea_antique",
+      "number": 854,
+      "color": "normal",
+      "region": "galar",
+      "sourceIdentifier": "sinistea-antique",
+      "sourcePath": "",
+      "sourceFolder": "forms-updated/gen8/sinistea_antique/normal",
+      "formListed": false,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {},
+      "reason": "Exact form subgroup is not cataloged in pinned tracker",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "sinistea_antique",
+      "number": 854,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "sinistea-antique",
+      "sourcePath": "",
+      "sourceFolder": "forms-updated/gen8/sinistea_antique/shiny",
+      "formListed": false,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {},
+      "reason": "Exact form subgroup is not cataloged in pinned tracker",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "polteageist_antique",
+      "number": 855,
+      "color": "normal",
+      "region": "galar",
+      "sourceIdentifier": "polteageist-antique",
+      "sourcePath": "",
+      "sourceFolder": "forms-updated/gen8/polteageist_antique/normal",
+      "formListed": false,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {},
+      "reason": "Exact form subgroup is not cataloged in pinned tracker",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "polteageist_antique",
+      "number": 855,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "polteageist-antique",
+      "sourcePath": "",
+      "sourceFolder": "forms-updated/gen8/polteageist_antique/shiny",
+      "formListed": false,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {},
+      "reason": "Exact form subgroup is not cataloged in pinned tracker",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "polteageist_phony",
+      "number": 855,
+      "color": "normal",
+      "region": "galar",
+      "sourceIdentifier": "polteageist-phony",
+      "sourcePath": "0855",
+      "sourceFolder": "forms-updated/gen8/polteageist_phony/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!702275233125630042>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "polteageist_phony",
+      "number": 855,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "polteageist-phony",
+      "sourcePath": "0855/0000/0001",
+      "sourceFolder": "forms-updated/gen8/polteageist_phony/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "mr_rime",
+      "number": 866,
+      "color": "normal",
+      "region": "galar",
+      "sourceIdentifier": "mr-rime",
+      "sourcePath": "0866",
+      "sourceFolder": "forms-updated/gen8/mr_rime/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "mr_rime",
+      "number": 866,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "mr-rime",
+      "sourcePath": "0866/0000/0001",
+      "sourceFolder": "forms-updated/gen8/mr_rime/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "runerigus",
+      "number": 867,
+      "color": "normal",
+      "region": "galar",
+      "sourceIdentifier": "runerigus",
+      "sourcePath": "0867",
+      "sourceFolder": "forms-updated/gen8/runerigus/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "runerigus",
+      "number": 867,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "runerigus",
+      "sourcePath": "0867/0000/0001",
+      "sourceFolder": "forms-updated/gen8/runerigus/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "milcery",
+      "number": 868,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "milcery",
+      "sourcePath": "0868/0000/0001",
+      "sourceFolder": "forms-updated/gen8/milcery/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "alcremie_caramel_swirl_berry_sweet",
+      "number": 869,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "alcremie-caramel-swirl-berry-sweet",
+      "sourcePath": "0869/0050/0001",
+      "sourceFolder": "forms-updated/gen8/alcremie_caramel_swirl_berry_sweet/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "alcremie_caramel_swirl_clover_sweet",
+      "number": 869,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "alcremie-caramel-swirl-clover-sweet",
+      "sourcePath": "0869/0053/0001",
+      "sourceFolder": "forms-updated/gen8/alcremie_caramel_swirl_clover_sweet/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "alcremie_caramel_swirl_flower_sweet",
+      "number": 869,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "alcremie-caramel-swirl-flower-sweet",
+      "sourcePath": "0869/0054/0001",
+      "sourceFolder": "forms-updated/gen8/alcremie_caramel_swirl_flower_sweet/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "alcremie_caramel_swirl_love_sweet",
+      "number": 869,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "alcremie-caramel-swirl-love-sweet",
+      "sourcePath": "0869/0051/0001",
+      "sourceFolder": "forms-updated/gen8/alcremie_caramel_swirl_love_sweet/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "alcremie_caramel_swirl_ribbon_sweet",
+      "number": 869,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "alcremie-caramel-swirl-ribbon-sweet",
+      "sourcePath": "0869/0055/0001",
+      "sourceFolder": "forms-updated/gen8/alcremie_caramel_swirl_ribbon_sweet/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "alcremie_caramel_swirl_star_sweet",
+      "number": 869,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "alcremie-caramel-swirl-star-sweet",
+      "sourcePath": "0869/0052/0001",
+      "sourceFolder": "forms-updated/gen8/alcremie_caramel_swirl_star_sweet/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "alcremie_caramel_swirl_strawberry_sweet",
+      "number": 869,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "alcremie-caramel-swirl-strawberry-sweet",
+      "sourcePath": "0869/0049/0001",
+      "sourceFolder": "forms-updated/gen8/alcremie_caramel_swirl_strawberry_sweet/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "alcremie_lemon_cream_berry_sweet",
+      "number": 869,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "alcremie-lemon-cream-berry-sweet",
+      "sourcePath": "0869/0029/0001",
+      "sourceFolder": "forms-updated/gen8/alcremie_lemon_cream_berry_sweet/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "alcremie_lemon_cream_clover_sweet",
+      "number": 869,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "alcremie-lemon-cream-clover-sweet",
+      "sourcePath": "0869/0032/0001",
+      "sourceFolder": "forms-updated/gen8/alcremie_lemon_cream_clover_sweet/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "alcremie_lemon_cream_flower_sweet",
+      "number": 869,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "alcremie-lemon-cream-flower-sweet",
+      "sourcePath": "0869/0033/0001",
+      "sourceFolder": "forms-updated/gen8/alcremie_lemon_cream_flower_sweet/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "alcremie_lemon_cream_love_sweet",
+      "number": 869,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "alcremie-lemon-cream-love-sweet",
+      "sourcePath": "0869/0030/0001",
+      "sourceFolder": "forms-updated/gen8/alcremie_lemon_cream_love_sweet/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "alcremie_lemon_cream_ribbon_sweet",
+      "number": 869,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "alcremie-lemon-cream-ribbon-sweet",
+      "sourcePath": "0869/0034/0001",
+      "sourceFolder": "forms-updated/gen8/alcremie_lemon_cream_ribbon_sweet/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "alcremie_lemon_cream_star_sweet",
+      "number": 869,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "alcremie-lemon-cream-star-sweet",
+      "sourcePath": "0869/0031/0001",
+      "sourceFolder": "forms-updated/gen8/alcremie_lemon_cream_star_sweet/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "alcremie_lemon_cream_strawberry_sweet",
+      "number": 869,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "alcremie-lemon-cream-strawberry-sweet",
+      "sourcePath": "0869/0028/0001",
+      "sourceFolder": "forms-updated/gen8/alcremie_lemon_cream_strawberry_sweet/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "alcremie_matcha_cream_berry_sweet",
+      "number": 869,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "alcremie-matcha-cream-berry-sweet",
+      "sourcePath": "0869/0015/0001",
+      "sourceFolder": "forms-updated/gen8/alcremie_matcha_cream_berry_sweet/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "alcremie_matcha_cream_clover_sweet",
+      "number": 869,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "alcremie-matcha-cream-clover-sweet",
+      "sourcePath": "0869/0018/0001",
+      "sourceFolder": "forms-updated/gen8/alcremie_matcha_cream_clover_sweet/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "alcremie_matcha_cream_flower_sweet",
+      "number": 869,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "alcremie-matcha-cream-flower-sweet",
+      "sourcePath": "0869/0019/0001",
+      "sourceFolder": "forms-updated/gen8/alcremie_matcha_cream_flower_sweet/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "alcremie_matcha_cream_love_sweet",
+      "number": 869,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "alcremie-matcha-cream-love-sweet",
+      "sourcePath": "0869/0016/0001",
+      "sourceFolder": "forms-updated/gen8/alcremie_matcha_cream_love_sweet/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "alcremie_matcha_cream_ribbon_sweet",
+      "number": 869,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "alcremie-matcha-cream-ribbon-sweet",
+      "sourcePath": "0869/0020/0001",
+      "sourceFolder": "forms-updated/gen8/alcremie_matcha_cream_ribbon_sweet/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "alcremie_matcha_cream_star_sweet",
+      "number": 869,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "alcremie-matcha-cream-star-sweet",
+      "sourcePath": "0869/0017/0001",
+      "sourceFolder": "forms-updated/gen8/alcremie_matcha_cream_star_sweet/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "alcremie_matcha_cream_strawberry_sweet",
+      "number": 869,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "alcremie-matcha-cream-strawberry-sweet",
+      "sourcePath": "0869/0014/0001",
+      "sourceFolder": "forms-updated/gen8/alcremie_matcha_cream_strawberry_sweet/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "alcremie_mint_cream_berry_sweet",
+      "number": 869,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "alcremie-mint-cream-berry-sweet",
+      "sourcePath": "0869/0022/0001",
+      "sourceFolder": "forms-updated/gen8/alcremie_mint_cream_berry_sweet/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "alcremie_mint_cream_clover_sweet",
+      "number": 869,
+      "color": "normal",
+      "region": "galar",
+      "sourceIdentifier": "alcremie-mint-cream-clover-sweet",
+      "sourcePath": "0869/0025",
+      "sourceFolder": "forms-updated/gen8/alcremie_mint_cream_clover_sweet/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "alcremie_mint_cream_clover_sweet",
+      "number": 869,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "alcremie-mint-cream-clover-sweet",
+      "sourcePath": "0869/0025/0001",
+      "sourceFolder": "forms-updated/gen8/alcremie_mint_cream_clover_sweet/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "alcremie_mint_cream_flower_sweet",
+      "number": 869,
+      "color": "normal",
+      "region": "galar",
+      "sourceIdentifier": "alcremie-mint-cream-flower-sweet",
+      "sourcePath": "0869/0026",
+      "sourceFolder": "forms-updated/gen8/alcremie_mint_cream_flower_sweet/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "alcremie_mint_cream_flower_sweet",
+      "number": 869,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "alcremie-mint-cream-flower-sweet",
+      "sourcePath": "0869/0026/0001",
+      "sourceFolder": "forms-updated/gen8/alcremie_mint_cream_flower_sweet/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "alcremie_mint_cream_love_sweet",
+      "number": 869,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "alcremie-mint-cream-love-sweet",
+      "sourcePath": "0869/0023/0001",
+      "sourceFolder": "forms-updated/gen8/alcremie_mint_cream_love_sweet/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "alcremie_mint_cream_ribbon_sweet",
+      "number": 869,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "alcremie-mint-cream-ribbon-sweet",
+      "sourcePath": "0869/0027/0001",
+      "sourceFolder": "forms-updated/gen8/alcremie_mint_cream_ribbon_sweet/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "alcremie_mint_cream_star_sweet",
+      "number": 869,
+      "color": "normal",
+      "region": "galar",
+      "sourceIdentifier": "alcremie-mint-cream-star-sweet",
+      "sourcePath": "0869/0024",
+      "sourceFolder": "forms-updated/gen8/alcremie_mint_cream_star_sweet/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "alcremie_mint_cream_star_sweet",
+      "number": 869,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "alcremie-mint-cream-star-sweet",
+      "sourcePath": "0869/0024/0001",
+      "sourceFolder": "forms-updated/gen8/alcremie_mint_cream_star_sweet/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "alcremie_mint_cream_strawberry_sweet",
+      "number": 869,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "alcremie-mint-cream-strawberry-sweet",
+      "sourcePath": "0869/0021/0001",
+      "sourceFolder": "forms-updated/gen8/alcremie_mint_cream_strawberry_sweet/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "alcremie_rainbow_swirl_berry_sweet",
+      "number": 869,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "alcremie-rainbow-swirl-berry-sweet",
+      "sourcePath": "0869/0057/0001",
+      "sourceFolder": "forms-updated/gen8/alcremie_rainbow_swirl_berry_sweet/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "alcremie_rainbow_swirl_clover_sweet",
+      "number": 869,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "alcremie-rainbow-swirl-clover-sweet",
+      "sourcePath": "0869/0060/0001",
+      "sourceFolder": "forms-updated/gen8/alcremie_rainbow_swirl_clover_sweet/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "alcremie_rainbow_swirl_flower_sweet",
+      "number": 869,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "alcremie-rainbow-swirl-flower-sweet",
+      "sourcePath": "0869/0061/0001",
+      "sourceFolder": "forms-updated/gen8/alcremie_rainbow_swirl_flower_sweet/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "alcremie_rainbow_swirl_love_sweet",
+      "number": 869,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "alcremie-rainbow-swirl-love-sweet",
+      "sourcePath": "0869/0058/0001",
+      "sourceFolder": "forms-updated/gen8/alcremie_rainbow_swirl_love_sweet/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "alcremie_rainbow_swirl_ribbon_sweet",
+      "number": 869,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "alcremie-rainbow-swirl-ribbon-sweet",
+      "sourcePath": "0869/0062/0001",
+      "sourceFolder": "forms-updated/gen8/alcremie_rainbow_swirl_ribbon_sweet/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "alcremie_rainbow_swirl_star_sweet",
+      "number": 869,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "alcremie-rainbow-swirl-star-sweet",
+      "sourcePath": "0869/0059/0001",
+      "sourceFolder": "forms-updated/gen8/alcremie_rainbow_swirl_star_sweet/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "alcremie_rainbow_swirl_strawberry_sweet",
+      "number": 869,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "alcremie-rainbow-swirl-strawberry-sweet",
+      "sourcePath": "0869/0056/0001",
+      "sourceFolder": "forms-updated/gen8/alcremie_rainbow_swirl_strawberry_sweet/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "alcremie_ruby_cream_berry_sweet",
+      "number": 869,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "alcremie-ruby-cream-berry-sweet",
+      "sourcePath": "0869/0008/0001",
+      "sourceFolder": "forms-updated/gen8/alcremie_ruby_cream_berry_sweet/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "alcremie_ruby_cream_clover_sweet",
+      "number": 869,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "alcremie-ruby-cream-clover-sweet",
+      "sourcePath": "0869/0011/0001",
+      "sourceFolder": "forms-updated/gen8/alcremie_ruby_cream_clover_sweet/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "alcremie_ruby_cream_flower_sweet",
+      "number": 869,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "alcremie-ruby-cream-flower-sweet",
+      "sourcePath": "0869/0012/0001",
+      "sourceFolder": "forms-updated/gen8/alcremie_ruby_cream_flower_sweet/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "alcremie_ruby_cream_love_sweet",
+      "number": 869,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "alcremie-ruby-cream-love-sweet",
+      "sourcePath": "0869/0009/0001",
+      "sourceFolder": "forms-updated/gen8/alcremie_ruby_cream_love_sweet/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "alcremie_ruby_cream_ribbon_sweet",
+      "number": 869,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "alcremie-ruby-cream-ribbon-sweet",
+      "sourcePath": "0869/0013/0001",
+      "sourceFolder": "forms-updated/gen8/alcremie_ruby_cream_ribbon_sweet/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "alcremie_ruby_cream_star_sweet",
+      "number": 869,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "alcremie-ruby-cream-star-sweet",
+      "sourcePath": "0869/0010/0001",
+      "sourceFolder": "forms-updated/gen8/alcremie_ruby_cream_star_sweet/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "alcremie_ruby_cream_strawberry_sweet",
+      "number": 869,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "alcremie-ruby-cream-strawberry-sweet",
+      "sourcePath": "0869/0007/0001",
+      "sourceFolder": "forms-updated/gen8/alcremie_ruby_cream_strawberry_sweet/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "alcremie_ruby_swirl_berry_sweet",
+      "number": 869,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "alcremie-ruby-swirl-berry-sweet",
+      "sourcePath": "0869/0043/0001",
+      "sourceFolder": "forms-updated/gen8/alcremie_ruby_swirl_berry_sweet/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "alcremie_ruby_swirl_clover_sweet",
+      "number": 869,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "alcremie-ruby-swirl-clover-sweet",
+      "sourcePath": "0869/0046/0001",
+      "sourceFolder": "forms-updated/gen8/alcremie_ruby_swirl_clover_sweet/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "alcremie_ruby_swirl_flower_sweet",
+      "number": 869,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "alcremie-ruby-swirl-flower-sweet",
+      "sourcePath": "0869/0047/0001",
+      "sourceFolder": "forms-updated/gen8/alcremie_ruby_swirl_flower_sweet/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "alcremie_ruby_swirl_love_sweet",
+      "number": 869,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "alcremie-ruby-swirl-love-sweet",
+      "sourcePath": "0869/0044/0001",
+      "sourceFolder": "forms-updated/gen8/alcremie_ruby_swirl_love_sweet/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "alcremie_ruby_swirl_ribbon_sweet",
+      "number": 869,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "alcremie-ruby-swirl-ribbon-sweet",
+      "sourcePath": "0869/0048/0001",
+      "sourceFolder": "forms-updated/gen8/alcremie_ruby_swirl_ribbon_sweet/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "alcremie_ruby_swirl_star_sweet",
+      "number": 869,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "alcremie-ruby-swirl-star-sweet",
+      "sourcePath": "0869/0045/0001",
+      "sourceFolder": "forms-updated/gen8/alcremie_ruby_swirl_star_sweet/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "alcremie_ruby_swirl_strawberry_sweet",
+      "number": 869,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "alcremie-ruby-swirl-strawberry-sweet",
+      "sourcePath": "0869/0042/0001",
+      "sourceFolder": "forms-updated/gen8/alcremie_ruby_swirl_strawberry_sweet/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "alcremie_salted_cream_berry_sweet",
+      "number": 869,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "alcremie-salted-cream-berry-sweet",
+      "sourcePath": "0869/0036/0001",
+      "sourceFolder": "forms-updated/gen8/alcremie_salted_cream_berry_sweet/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "alcremie_salted_cream_clover_sweet",
+      "number": 869,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "alcremie-salted-cream-clover-sweet",
+      "sourcePath": "0869/0039/0001",
+      "sourceFolder": "forms-updated/gen8/alcremie_salted_cream_clover_sweet/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "alcremie_salted_cream_flower_sweet",
+      "number": 869,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "alcremie-salted-cream-flower-sweet",
+      "sourcePath": "0869/0040/0001",
+      "sourceFolder": "forms-updated/gen8/alcremie_salted_cream_flower_sweet/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "alcremie_salted_cream_love_sweet",
+      "number": 869,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "alcremie-salted-cream-love-sweet",
+      "sourcePath": "0869/0037/0001",
+      "sourceFolder": "forms-updated/gen8/alcremie_salted_cream_love_sweet/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "alcremie_salted_cream_ribbon_sweet",
+      "number": 869,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "alcremie-salted-cream-ribbon-sweet",
+      "sourcePath": "0869/0041/0001",
+      "sourceFolder": "forms-updated/gen8/alcremie_salted_cream_ribbon_sweet/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "alcremie_salted_cream_star_sweet",
+      "number": 869,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "alcremie-salted-cream-star-sweet",
+      "sourcePath": "0869/0038/0001",
+      "sourceFolder": "forms-updated/gen8/alcremie_salted_cream_star_sweet/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "alcremie_salted_cream_strawberry_sweet",
+      "number": 869,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "alcremie-salted-cream-strawberry-sweet",
+      "sourcePath": "0869/0035/0001",
+      "sourceFolder": "forms-updated/gen8/alcremie_salted_cream_strawberry_sweet/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "falinks",
+      "number": 870,
+      "color": "normal",
+      "region": "galar",
+      "sourceIdentifier": "falinks",
+      "sourcePath": "0870",
+      "sourceFolder": "forms-updated/gen8/falinks/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "falinks",
+      "number": 870,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "falinks",
+      "sourcePath": "0870/0000/0001",
+      "sourceFolder": "forms-updated/gen8/falinks/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "cufant",
+      "number": 878,
+      "color": "normal",
+      "region": "galar",
+      "sourceIdentifier": "cufant",
+      "sourcePath": "0878",
+      "sourceFolder": "forms-updated/gen8/cufant/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "cufant",
+      "number": 878,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "cufant",
+      "sourcePath": "0878/0000/0001",
+      "sourceFolder": "forms-updated/gen8/cufant/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "zarude",
+      "number": 893,
+      "color": "normal",
+      "region": "galar",
+      "sourceIdentifier": "zarude",
+      "sourcePath": "0893",
+      "sourceFolder": "forms-updated/gen8/zarude/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "zarude",
+      "number": 893,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "zarude",
+      "sourcePath": "0893/0000/0001",
+      "sourceFolder": "forms-updated/gen8/zarude/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "zarude_dada",
+      "number": 893,
+      "color": "normal",
+      "region": "galar",
+      "sourceIdentifier": "zarude-dada",
+      "sourcePath": "0893/0001",
+      "sourceFolder": "forms-updated/gen8/zarude_dada/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "zarude_dada",
+      "number": 893,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "zarude-dada",
+      "sourcePath": "0893/0001/0001",
+      "sourceFolder": "forms-updated/gen8/zarude_dada/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "glastrier",
+      "number": 896,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "glastrier",
+      "sourcePath": "0896/0000/0001",
+      "sourceFolder": "forms-updated/gen8/glastrier/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "calyrex_ice",
+      "number": 898,
+      "color": "normal",
+      "region": "galar",
+      "sourceIdentifier": "calyrex-ice",
+      "sourcePath": "0898/0001",
+      "sourceFolder": "forms-updated/gen8/calyrex_ice/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "calyrex_ice",
+      "number": 898,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "calyrex-ice",
+      "sourcePath": "0898/0001/0001",
+      "sourceFolder": "forms-updated/gen8/calyrex_ice/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "calyrex_shadow",
+      "number": 898,
+      "color": "normal",
+      "region": "galar",
+      "sourceIdentifier": "calyrex-shadow",
+      "sourcePath": "0898/0002",
+      "sourceFolder": "forms-updated/gen8/calyrex_shadow/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "calyrex_shadow",
+      "number": 898,
+      "color": "shiny",
+      "region": "galar",
+      "sourceIdentifier": "calyrex-shadow",
+      "sourcePath": "0898/0002/0001",
+      "sourceFolder": "forms-updated/gen8/calyrex_shadow/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "sneasel_hisui_female",
+      "number": 215,
+      "color": "normal",
+      "region": "hisui",
+      "sourceIdentifier": "sneasel-hisui-female",
+      "sourcePath": "0215/0001/0000/0002",
+      "sourceFolder": "forms-updated/gen8/sneasel_hisui_female/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "sneasel_hisui_female",
+      "number": 215,
+      "color": "shiny",
+      "region": "hisui",
+      "sourceIdentifier": "sneasel-hisui-female",
+      "sourcePath": "0215/0001/0001/0002",
+      "sourceFolder": "forms-updated/gen8/sneasel_hisui_female/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    }
+  ],
+  "files": [
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/209eb143d6f354f40c32f592440d5ba92b2cc36d/sprite/0847/0000/0001/AnimData.xml",
+      "file": "forms-updated/gen8/barraskewda/shiny/AnimData.xml",
+      "status": "present",
+      "sha256": "f10db1f741cbedaac4eefb1358ff9c745d9380e2f1379ee37f1d73d8115cfd68"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/209eb143d6f354f40c32f592440d5ba92b2cc36d/sprite/0847/0000/0001/Idle-Anim.png",
+      "file": "forms-updated/gen8/barraskewda/shiny/Idle-Anim.png",
+      "status": "present",
+      "sha256": "fdcedee0aeda5e093a4ecd73b301c5633b10b2d705ff042ec7dd411b61a1ebf9"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/209eb143d6f354f40c32f592440d5ba92b2cc36d/sprite/0847/0000/0001/Walk-Anim.png",
+      "file": "forms-updated/gen8/barraskewda/shiny/Walk-Anim.png",
+      "status": "present",
+      "sha256": "a163e6313f5b79adee14843a0aa2013717d519706a4ebf9cb5446dfd9c599aec"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/209eb143d6f354f40c32f592440d5ba92b2cc36d/sprite/0847/0000/0001/credits.txt",
+      "file": "forms-updated/gen8/barraskewda/shiny/credits.txt",
+      "status": "present",
+      "sha256": "5d5771e88fa61f25cc47f27931cc2705a398a022a73e50b6668edaa5ba2f2b25"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/209eb143d6f354f40c32f592440d5ba92b2cc36d/sprite/0855/AnimData.xml",
+      "file": "forms-updated/gen8/polteageist_phony/normal/AnimData.xml",
+      "status": "present",
+      "sha256": "324bed20d789da83eaff85c0d73836fa48544ca508e28d927cad60ee347ddad8"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/209eb143d6f354f40c32f592440d5ba92b2cc36d/sprite/0855/Walk-Anim.png",
+      "file": "forms-updated/gen8/polteageist_phony/normal/Walk-Anim.png",
+      "status": "present",
+      "sha256": "b85ff8f44d5d3ed0b14b16adc74261f7c573e646bd1519d0922f898ddfa4840f"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/209eb143d6f354f40c32f592440d5ba92b2cc36d/sprite/0855/credits.txt",
+      "file": "forms-updated/gen8/polteageist_phony/normal/credits.txt",
+      "status": "present",
+      "sha256": "7da6f7cb034668ada87ce09c9bd09152ffb3117bbf3a1a4e330b80d7592b21bd"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/209eb143d6f354f40c32f592440d5ba92b2cc36d/sprite/0855/0000/0001/AnimData.xml",
+      "file": "forms-updated/gen8/polteageist_phony/shiny/AnimData.xml",
+      "status": "present",
+      "sha256": "324bed20d789da83eaff85c0d73836fa48544ca508e28d927cad60ee347ddad8"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/209eb143d6f354f40c32f592440d5ba92b2cc36d/sprite/0855/0000/0001/Walk-Anim.png",
+      "file": "forms-updated/gen8/polteageist_phony/shiny/Walk-Anim.png",
+      "status": "present",
+      "sha256": "a63074ca9520c40c214bfe1621de8fbd12a958dc1827160d52ecee92392e64a6"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/209eb143d6f354f40c32f592440d5ba92b2cc36d/sprite/0855/0000/0001/credits.txt",
+      "file": "forms-updated/gen8/polteageist_phony/shiny/credits.txt",
+      "status": "present",
+      "sha256": "92f430737b819e4db872f2c14e35836d000124797e947b1c80599c4eb283a3b2"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/209eb143d6f354f40c32f592440d5ba92b2cc36d/sprite/0867/AnimData.xml",
+      "file": "forms-updated/gen8/runerigus/normal/AnimData.xml",
+      "status": "present",
+      "sha256": "74f9a5c7f1ebdd00ba3f648dc1ca7472c786270e9485fb5c2affaf9b591b69a8"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/209eb143d6f354f40c32f592440d5ba92b2cc36d/sprite/0867/Walk-Anim.png",
+      "file": "forms-updated/gen8/runerigus/normal/Walk-Anim.png",
+      "status": "present",
+      "sha256": "fffb8e53e0f332fd1b1aaaecf0219222058731a1b48e67c782a7314622968a38"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/209eb143d6f354f40c32f592440d5ba92b2cc36d/sprite/0867/credits.txt",
+      "file": "forms-updated/gen8/runerigus/normal/credits.txt",
+      "status": "present",
+      "sha256": "49fcd0be16e2b0faefd60072ace9837d63344139777a8058014a91910b3cfd70"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/209eb143d6f354f40c32f592440d5ba92b2cc36d/sprite/0867/0000/0001/AnimData.xml",
+      "file": "forms-updated/gen8/runerigus/shiny/AnimData.xml",
+      "status": "present",
+      "sha256": "74f9a5c7f1ebdd00ba3f648dc1ca7472c786270e9485fb5c2affaf9b591b69a8"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/209eb143d6f354f40c32f592440d5ba92b2cc36d/sprite/0867/0000/0001/Walk-Anim.png",
+      "file": "forms-updated/gen8/runerigus/shiny/Walk-Anim.png",
+      "status": "present",
+      "sha256": "2d1c4b8de09cee8adec31a8a67c3c639949b1b3322fceddb43993e8617e584f2"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/209eb143d6f354f40c32f592440d5ba92b2cc36d/sprite/0867/0000/0001/credits.txt",
+      "file": "forms-updated/gen8/runerigus/shiny/credits.txt",
+      "status": "present",
+      "sha256": "2ef50011fde65418a8bc3a52b52be5b6896204ccd49b86b8b7f2bd1845e0754b"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/209eb143d6f354f40c32f592440d5ba92b2cc36d/sprite/0869/0025/AnimData.xml",
+      "file": "forms-updated/gen8/alcremie_mint_cream_clover_sweet/normal/AnimData.xml",
+      "status": "present",
+      "sha256": "5ec563a2d61cdf1755769e547d19ee5827b821e19f3c1a0026416a28a523069d"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/209eb143d6f354f40c32f592440d5ba92b2cc36d/sprite/0869/0025/Idle-Anim.png",
+      "file": "forms-updated/gen8/alcremie_mint_cream_clover_sweet/normal/Idle-Anim.png",
+      "status": "present",
+      "sha256": "f014d6622935998ac38ac4c71c9442cba7eed449363b3dcb7f999c5158c60b90"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/209eb143d6f354f40c32f592440d5ba92b2cc36d/sprite/0869/0025/Walk-Anim.png",
+      "file": "forms-updated/gen8/alcremie_mint_cream_clover_sweet/normal/Walk-Anim.png",
+      "status": "present",
+      "sha256": "e694d171eafa5451ad38a2a0fdb40e4fea8622fd5f90a7794df392dd08aedd14"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/209eb143d6f354f40c32f592440d5ba92b2cc36d/sprite/0869/0025/credits.txt",
+      "file": "forms-updated/gen8/alcremie_mint_cream_clover_sweet/normal/credits.txt",
+      "status": "present",
+      "sha256": "eaeb3534f575901cbd31cc2cfcb0fbe54d015b319091011cc67b86f3c0b83ac9"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/209eb143d6f354f40c32f592440d5ba92b2cc36d/sprite/0869/0026/AnimData.xml",
+      "file": "forms-updated/gen8/alcremie_mint_cream_flower_sweet/normal/AnimData.xml",
+      "status": "present",
+      "sha256": "0499fa4e6648f0352c5a0959d50cd40a8e46dc87c81e5db5aa4591b81904c75b"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/209eb143d6f354f40c32f592440d5ba92b2cc36d/sprite/0869/0026/Idle-Anim.png",
+      "file": "forms-updated/gen8/alcremie_mint_cream_flower_sweet/normal/Idle-Anim.png",
+      "status": "present",
+      "sha256": "52439002dfa69ac36104def4aa0a4328267348856af7b7db99879e6cc4aedabf"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/209eb143d6f354f40c32f592440d5ba92b2cc36d/sprite/0869/0026/Walk-Anim.png",
+      "file": "forms-updated/gen8/alcremie_mint_cream_flower_sweet/normal/Walk-Anim.png",
+      "status": "present",
+      "sha256": "3c725960900c84d372efea536683521582e8bb0fb5d08809944b824994b787f7"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/209eb143d6f354f40c32f592440d5ba92b2cc36d/sprite/0869/0026/credits.txt",
+      "file": "forms-updated/gen8/alcremie_mint_cream_flower_sweet/normal/credits.txt",
+      "status": "present",
+      "sha256": "f4aa082109d49fcbc97d50a4b4ce20b6b8960290cb8b9419bca94474d2633731"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/209eb143d6f354f40c32f592440d5ba92b2cc36d/sprite/0869/0024/AnimData.xml",
+      "file": "forms-updated/gen8/alcremie_mint_cream_star_sweet/normal/AnimData.xml",
+      "status": "present",
+      "sha256": "5ec563a2d61cdf1755769e547d19ee5827b821e19f3c1a0026416a28a523069d"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/209eb143d6f354f40c32f592440d5ba92b2cc36d/sprite/0869/0024/Idle-Anim.png",
+      "file": "forms-updated/gen8/alcremie_mint_cream_star_sweet/normal/Idle-Anim.png",
+      "status": "present",
+      "sha256": "0c047f596a57bf4b269c8a689b295dcb4a8e9a28cf0274f4166cd6a04f65db75"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/209eb143d6f354f40c32f592440d5ba92b2cc36d/sprite/0869/0024/Walk-Anim.png",
+      "file": "forms-updated/gen8/alcremie_mint_cream_star_sweet/normal/Walk-Anim.png",
+      "status": "present",
+      "sha256": "9f37530b9a3dbe20f1c4ed13f4a5f57614c5c9093af87e0304dfd3dcfe200cf4"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/209eb143d6f354f40c32f592440d5ba92b2cc36d/sprite/0869/0024/credits.txt",
+      "file": "forms-updated/gen8/alcremie_mint_cream_star_sweet/normal/credits.txt",
+      "status": "present",
+      "sha256": "25eba4211a12fe2d3cc12639ca1d8e9718a67bd9d085e468484c707d0c2340ce"
+    }
+  ],
+  "summary": {
+    "cases": 293,
+    "variants": 99,
+    "statuses": {
+      "source-unlisted": 261,
+      "structurally-valid": 20,
+      "form-source-unlisted": 12
+    },
+    "availability": {
+      "missing-source": 273,
+      "available-source": 3,
+      "needs-review": 17
+    },
+    "newlyAvailableStructure": 3,
+    "changedPngCases": 3,
+    "collection": {
+      "present": 28
+    }
+  },
+  "note": "Later exact artist sources for old open cases only; structure is not art approval or app integration."
+}

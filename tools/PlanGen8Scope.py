@@ -222,7 +222,7 @@ def main():
                          '63 Alcremie cream/sweet identities remain distinct even when shiny body palettes coincide.',
                          'Sneasel Hisui female added explicitly from species gender flag and separately cataloged SpriteCollab female subgroup.',
                          'No art readiness, visual acceptance, runtime registration or new shiny availability claim.'])
-    (RESEARCH / 'gen8-scope-summary.json').write_text(json.dumps(report, ensure_ascii=False, indent=2)+'\n', encoding='utf-8')
+    (RESEARCH / 'gen8-scope-summary.json').write_text(json.dumps(report, ensure_ascii=False, indent=2)+'\n', encoding='utf-8',newline='\n')
     print(json.dumps({key: report[key] for key in ('candidateRows', 'includedForms', 'includedNationalSpecies', 'excludedForms', 'regionCounts', 'evolutionEdges')}, ensure_ascii=False))
 
 

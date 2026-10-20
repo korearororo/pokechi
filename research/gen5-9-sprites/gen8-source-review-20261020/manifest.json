@@ -1,0 +1,36 @@
+{
+  "images": [
+    {
+      "file": "research/gen5-9-sprites/gen8-source-review-20261020/followers-1.png",
+      "sha256": "acdbaed1018114e390333050f7a499b827ca32fab17dd9583c45f08e2bc6fa89",
+      "scope": "First-frame source candidate contact sheet or World Cap source conflict comparison; no runtime acceptance"
+    },
+    {
+      "file": "research/gen5-9-sprites/gen8-source-review-20261020/followers-2.png",
+      "sha256": "94a777fb8ec68e9b576c3b6897a5df572c709deb63e13df3877fdb53667f0b0d",
+      "scope": "First-frame source candidate contact sheet or World Cap source conflict comparison; no runtime acceptance"
+    },
+    {
+      "file": "research/gen5-9-sprites/gen8-source-review-20261020/followers-3.png",
+      "sha256": "74cf506f68be47dc476074856c9281a9b39d4039d1bff285e3596c4fe72c00c0",
+      "scope": "First-frame source candidate contact sheet or World Cap source conflict comparison; no runtime acceptance"
+    },
+    {
+      "file": "research/gen5-9-sprites/gen8-source-review-20261020/world-cap-reference-conflict.png",
+      "sha256": "14b0da4e589089f0f9cfe8372c7cfef85f1333c0d7ea8fdd563d565e85745f88",
+      "scope": "First-frame source candidate contact sheet or World Cap source conflict comparison; no runtime acceptance"
+    }
+  ],
+  "viewedImages": [
+    "followers-1.png",
+    "followers-2.png",
+    "followers-3.png",
+    "world-cap-reference-conflict.png"
+  ],
+  "reviewScope": "First frames only, observed during source preparation; not full animation or app approval",
+  "selectedWorldCapReview": {
+    "file": "research/gen5-9-sprites/gen8-source-review-20261020/world-cap-selected-static.png",
+    "sha256": "dff925a97b9ac5fbaddcde7a1009d3c40d6f2ac102fec9bba8f5c0c3fcc02591",
+    "scope": "User-selected static source and exact published palettes; idle and both movement states use the same front pose. App review pending."
+  }
+}

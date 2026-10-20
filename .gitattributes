@@ -2,8 +2,12 @@
 research/gen5-9-sprites/metadata/*.csv -text
 research/gen5-9-sprites/gen8-*.csv -text
 research/gen5-9-sprites/gen8-*.json -text
+research/gen5-9-sprites/gen8-updated-tracker.json -text -whitespace
 research/gen5-9-sprites/pmd/gen8/**/credits.txt -text
-research/gen5-9-sprites/pmd/gen8/** -text
+research/gen5-9-sprites/pmd/gen8/** -text -whitespace
+research/gen5-9-sprites/forms/gen8/** -text -whitespace
+research/gen5-9-sprites/forms-updated/gen8/** -text -whitespace
+research/gen5-9-sprites/supplement-gen8-20261020/** -text -whitespace
 research/gen5-9-sprites/metadata/sprite-tracker.json -text
 research/gen5-9-sprites/forms/** -text
 research/gen5-9-sprites/pmd/gen5/**/credits.txt -text

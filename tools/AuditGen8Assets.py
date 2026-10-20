@@ -209,11 +209,11 @@ def main():
     write_csv(ROOT/'gen8-asset-audit.csv', matrix)
     write_csv(ROOT/'gen8-asset-gaps.csv', gaps)
     payload = dict(source=source, scopeSha256=sha(ROOT/'gen8-scope.csv'), entries=plan)
-    (ROOT/'gen8-source-plan.json').write_text(json.dumps(payload,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
-    (ROOT/'gen8-reference-inventory.json').write_text(json.dumps(reference_inventory(),ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+    (ROOT/'gen8-source-plan.json').write_text(json.dumps(payload,ensure_ascii=False,indent=2)+'\n',encoding='utf-8',newline='\n')
+    (ROOT/'gen8-reference-inventory.json').write_text(json.dumps(reference_inventory(),ensure_ascii=False,indent=2)+'\n',encoding='utf-8',newline='\n')
     old = ROOT/'gen8-source-files.json'
     if args.fetch:
-        old.write_text(json.dumps(dict(source=source,files=files),ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+        old.write_text(json.dumps(dict(source=source,files=files),ensure_ascii=False,indent=2)+'\n',encoding='utf-8',newline='\n')
     legacy = ROOT/'completed-17/gen8'
     extra = dict(legacyDescription='Existing approximate recolors, not accepted production art',
                  legacyFiles=[dict(file=p.relative_to(ROOT).as_posix(),sha256=sha(p)) for p in sorted(legacy.rglob('*')) if p.is_file()],
@@ -224,7 +224,7 @@ def main():
                    motionReview=dict(Counter(row['motion_review'] for row in matrix)),
                    visualReview='pending for all cases', downloads=dict(Counter(row['status'] for row in files)),
                    additionalCandidates=extra, matrixSha256=sha(ROOT/'gen8-asset-audit.csv'))
-    (ROOT/'gen8-asset-summary.json').write_text(json.dumps(summary,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+    (ROOT/'gen8-asset-summary.json').write_text(json.dumps(summary,ensure_ascii=False,indent=2)+'\n',encoding='utf-8',newline='\n')
     print(json.dumps({k:summary[k] for k in ('forms','variants','cases','statuses','availability','gapCases','downloads')},ensure_ascii=False))
     if summary['downloads'].get('error'):
         raise SystemExit('Source request errors; preserve successes and retry only failed requests')

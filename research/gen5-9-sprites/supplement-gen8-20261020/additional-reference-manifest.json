@@ -1,0 +1,11 @@
+{
+  "sourceCommit": "fb3512817b9c3f46952b3f89e82645e77bdcaf49",
+  "references": [
+    {
+      "file": "research/gen5-9-sprites/supplement-gen8-20261020/sources/pokeapi-world-cap/normal-home.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/fb3512817b9c3f46952b3f89e82645e77bdcaf49/sprites/pokemon/other/home/10160.png",
+      "sha256": "f0129c80deb1676640d13db5bb9d2abe877795938be2f3c0e21982874c71d93b",
+      "role": "Normal-only reference; matching shiny HOME request returned404, no shiny proof"
+    }
+  ]
+}
