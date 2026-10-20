@@ -384,14 +384,157 @@ namespace PokechiDesktop
         }
     }
 
+    internal sealed class RewardRevealCard : Control
+    {
+        private static readonly Color Gold = Color.FromArgb(220, 188, 112);
+        private static readonly Color Muted = Color.FromArgb(116, 139, 160);
+        private readonly int number;
+        private Image sprite;
+        private string pokemonName;
+        private float opening;
+        private Rectangle spriteBounds;
+        private EventHandler frameChanged;
+
+        internal RewardRevealCard(int number)
+        {
+            this.number = number;
+            DoubleBuffered = true;
+            SetStyle(ControlStyles.UserPaint | ControlStyles.AllPaintingInWmPaint | ControlStyles.OptimizedDoubleBuffer, true);
+        }
+
+        internal void SetReward(Image image, string name)
+        {
+            if (sprite != null && frameChanged != null) ImageAnimator.StopAnimate(sprite, frameChanged);
+            sprite = image;
+            pokemonName = name;
+            spriteBounds = VisiblePixels(image);
+            frameChanged = delegate {
+                if (IsHandleCreated && !IsDisposed)
+                    try { BeginInvoke((MethodInvoker)delegate { if (!IsDisposed) Invalidate(); }); }
+                    catch (InvalidOperationException) { }
+            };
+            ImageAnimator.Animate(sprite, frameChanged);
+            opening = 0f;
+            Invalidate();
+        }
+
+        private static Rectangle VisiblePixels(Image image)
+        {
+            using (var bitmap = new Bitmap(image))
+            {
+                int left = bitmap.Width, top = bitmap.Height, right = -1, bottom = -1;
+                for (int y = 0; y < bitmap.Height; y++)
+                    for (int x = 0; x < bitmap.Width; x++)
+                        if (bitmap.GetPixel(x, y).A > 8)
+                        {
+                            left = Math.Min(left, x); top = Math.Min(top, y);
+                            right = Math.Max(right, x); bottom = Math.Max(bottom, y);
+                        }
+                return right < left ? new Rectangle(0, 0, bitmap.Width, bitmap.Height) :
+                    Rectangle.FromLTRB(left, top, right + 1, bottom + 1);
+            }
+        }
+
+        internal bool Advance()
+        {
+            opening = Math.Min(1f, opening + 0.09f);
+            Invalidate();
+            return opening >= 1f;
+        }
+
+        internal void Finish() { opening = 1f; Invalidate(); }
+
+        protected override void OnPaint(PaintEventArgs e)
+        {
+            var g = e.Graphics;
+            g.SmoothingMode = SmoothingMode.AntiAlias;
+            g.Clear(Color.FromArgb(26, 42, 62));
+            bool opened = sprite != null;
+            using (var border = new Pen(opened ? Gold : Color.FromArgb(96, 125, 150), 1f))
+            using (var line = new Pen(opened ? Color.FromArgb(147, 119, 64) : Color.FromArgb(54, 77, 101)))
+            {
+                g.DrawRectangle(border, 1, 1, Width - 3, Height - 3);
+                g.DrawLine(line, 9, 30, Width - 10, 30);
+                g.DrawLine(line, 9, Height - 37, Width - 10, Height - 37);
+            }
+            using (var font = new Font("Malgun Gothic", 8f, FontStyle.Bold))
+                TextRenderer.DrawText(g, "NO. " + number.ToString("00"), font,
+                    new Rectangle(13, 7, 80, 21), opened ? Gold : Muted,
+                    TextFormatFlags.VerticalCenter | TextFormatFlags.NoPadding);
+            using (var light = new SolidBrush(opened ? Color.FromArgb(225, 203, 137) : Color.FromArgb(68, 96, 123)))
+                g.FillEllipse(light, Width - 24, 13, 7, 7);
+
+            var stage = new Rectangle(10, 38, Width - 20, Height - 84);
+            using (var glow = new SolidBrush(Color.FromArgb(opened ? 44 : 22, 58, 147, 174)))
+                g.FillEllipse(glow, stage.X + 12, stage.Y + 3, stage.Width - 24, stage.Height - 6);
+            if (opened)
+            {
+                if (sprite != null)
+                {
+                    ImageAnimator.UpdateFrames(sprite);
+                    float scale = Math.Min((float)(stage.Width - 16) / spriteBounds.Width,
+                        (float)(stage.Height - 5) / spriteBounds.Height);
+                    int w = Math.Max(1, (int)(spriteBounds.Width * scale));
+                    int h = Math.Max(1, (int)(spriteBounds.Height * scale));
+                    g.InterpolationMode = InterpolationMode.NearestNeighbor;
+                    g.PixelOffsetMode = PixelOffsetMode.Half;
+                    g.DrawImage(sprite, new Rectangle(stage.X + (stage.Width - w) / 2,
+                        stage.Y + (stage.Height - h) / 2, w, h), spriteBounds, GraphicsUnit.Pixel);
+                }
+                // Two shutters slide away from the original sprite; no new Pokemon art is drawn.
+                if (opening < 1f)
+                {
+                    int shutter = (int)(stage.Height * (1f - opening) / 2f);
+                    using (var cover = new SolidBrush(Color.FromArgb(34, 54, 76)))
+                    using (var seam = new Pen(Gold))
+                    {
+                        g.FillRectangle(cover, stage.X, stage.Y, stage.Width, shutter);
+                        g.FillRectangle(cover, stage.X, stage.Bottom - shutter, stage.Width, shutter);
+                        g.DrawLine(seam, stage.X + 12, stage.Y + shutter, stage.Right - 12, stage.Y + shutter);
+                        g.DrawLine(seam, stage.X + 12, stage.Bottom - shutter, stage.Right - 12, stage.Bottom - shutter);
+                    }
+                }
+            }
+            else
+            {
+                int cx = stage.X + stage.Width / 2, cy = stage.Y + stage.Height / 2;
+                using (var rim = new Pen(Color.FromArgb(148, 175, 194), 2f))
+                using (var seam = new Pen(Color.FromArgb(113, 142, 162), 2f))
+                using (var hub = new SolidBrush(Color.FromArgb(26, 42, 62)))
+                {
+                    g.DrawEllipse(rim, cx - 28, cy - 28, 56, 56);
+                    g.DrawLine(seam, cx - 28, cy, cx + 28, cy);
+                    g.FillEllipse(hub, cx - 9, cy - 9, 18, 18);
+                    g.DrawEllipse(rim, cx - 9, cy - 9, 18, 18);
+                }
+            }
+
+            var caption = new Rectangle(8, Height - 33, Width - 16, 26);
+            using (var font = new Font("Malgun Gothic", 9f, FontStyle.Bold))
+                TextRenderer.DrawText(g, opened && opening >= .6f ? "✦ " + pokemonName : "미공개",
+                    font, caption, opened ? Color.FromArgb(246, 230, 176) : Muted,
+                    TextFormatFlags.HorizontalCenter | TextFormatFlags.VerticalCenter |
+                    TextFormatFlags.EndEllipsis | TextFormatFlags.NoPadding);
+        }
+
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && sprite != null && frameChanged != null)
+                ImageAnimator.StopAnimate(sprite, frameChanged);
+            base.Dispose(disposing);
+        }
+    }
+
     internal sealed class UpdateRewardWindow : Form
     {
         private readonly PokemonCatalog catalog;
         private readonly UpdateRewardReceipt receipt;
-        private readonly PictureBox[] pictures = new PictureBox[3];
-        private readonly Label[] names = new Label[3];
+        private readonly RewardRevealCard[] cards = new RewardRevealCard[3];
         private readonly List<Image> images = new List<Image>();
         private readonly Button reveal;
+        private readonly Label progress;
+        private readonly System.Windows.Forms.Timer animation;
+        private RewardRevealCard animating;
         private int revealed;
         internal bool AllRevealed { get { return revealed == receipt.Keys.Length; } }
 
@@ -400,68 +543,79 @@ namespace PokechiDesktop
             this.catalog = catalog; this.receipt = receipt;
             Text = "첫 계정 연동 선물";
             Icon = Icon.ExtractAssociatedIcon(Application.ExecutablePath);
-            ClientSize = new Size(542, 328); FormBorderStyle = FormBorderStyle.FixedDialog;
+            ClientSize = new Size(560, 357); FormBorderStyle = FormBorderStyle.FixedDialog;
             MaximizeBox = false; MinimizeBox = false; StartPosition = FormStartPosition.CenterParent;
-            BackColor = Color.FromArgb(20, 29, 45); ForeColor = Color.FromArgb(240, 245, 250);
-            Controls.Add(new Label { Text = "반짝이는 선물 상자", Font = new Font("Malgun Gothic", 17f, FontStyle.Bold),
-                ForeColor = Color.FromArgb(249, 220, 125), Bounds = new Rectangle(24, 15, 490, 37) });
-            Controls.Add(new Label { Text = "카드를 하나씩 열어 보세요. 이로치 3마리가 도감에 등록됩니다.",
-                Font = new Font("Malgun Gothic", 9f), Bounds = new Rectangle(26, 56, 490, 28) });
+            BackColor = Color.FromArgb(15, 29, 45); ForeColor = Color.FromArgb(239, 245, 246);
+            DoubleBuffered = true;
+            Controls.Add(new Label { Text = "계정 연동 선물", Font = new Font("Malgun Gothic", 15f, FontStyle.Bold),
+                ForeColor = Color.FromArgb(240, 222, 169), Bounds = new Rectangle(28, 20, 350, 34) });
+            Controls.Add(new Label { Text = "이로치 포켓몬 세 마리를 순서대로 만나보세요.",
+                Font = new Font("Malgun Gothic", 9f), ForeColor = Color.FromArgb(171, 192, 206),
+                Bounds = new Rectangle(29, 59, 500, 25) });
             for (int i = 0; i < 3; i++)
             {
-                int slot = i;
-                var card = new Panel { Bounds = new Rectangle(24 + i * 172, 95, 150, 157),
-                    BackColor = Color.FromArgb(34, 45, 65) };
-                card.Paint += delegate(object sender, PaintEventArgs e) {
-                    var panel = (Panel)sender;
-                    using (var border = new Pen(Color.FromArgb(195, 166, 91), 2))
-                        e.Graphics.DrawRectangle(border, 1, 1, panel.Width - 3, panel.Height - 3);
-                    if (slot < revealed) return;
-                    using (var box = new SolidBrush(Color.FromArgb(86, 65, 132)))
-                    using (var trim = new Pen(Color.FromArgb(211, 181, 104), 3))
-                    {
-                        e.Graphics.FillRectangle(box, 28, 44, 94, 61);
-                        e.Graphics.DrawRectangle(trim, 28, 44, 94, 61);
-                        e.Graphics.DrawLine(trim, 28, 59, 122, 59);
-                        e.Graphics.DrawLine(trim, 75, 44, 75, 105);
-                    }
-                };
-                var picture = new PictureBox { Bounds = new Rectangle(33, 15, 84, 91), SizeMode = PictureBoxSizeMode.Zoom,
-                    BackColor = Color.Transparent, Visible = false };
-                var question = new Label { Text = "?", Font = new Font("Malgun Gothic", 22f, FontStyle.Bold),
-                    TextAlign = ContentAlignment.MiddleCenter, ForeColor = Color.FromArgb(249, 220, 125),
-                    BackColor = Color.Transparent, Bounds = new Rectangle(50, 51, 50, 45) };
-                var name = new Label { Text = "미공개", Font = new Font("Malgun Gothic", 9f, FontStyle.Bold),
-                    TextAlign = ContentAlignment.MiddleCenter, Bounds = new Rectangle(7, 112, 136, 31) };
-                pictures[i] = picture; names[i] = name;
-                card.Controls.AddRange(new Control[] { picture, question, name });
-                Controls.Add(card);
+                cards[i] = new RewardRevealCard(i + 1) { Bounds = new Rectangle(28 + i * 174, 100, 156, 176) };
+                Controls.Add(cards[i]);
             }
-            reveal = new Button { Text = "첫 번째 상자 열기", Bounds = new Rectangle(168, 269, 205, 38),
-                BackColor = Color.FromArgb(95, 70, 143), ForeColor = Color.White, FlatStyle = FlatStyle.Flat };
-            reveal.FlatAppearance.BorderColor = Color.FromArgb(202, 174, 239);
+            progress = new Label { Text = "0 / 3 공개", Font = new Font("Malgun Gothic", 9f),
+                ForeColor = Color.FromArgb(171, 192, 206), Bounds = new Rectangle(30, 307, 126, 26),
+                TextAlign = ContentAlignment.MiddleLeft };
+            Controls.Add(progress);
+            reveal = new Button { Text = "첫 카드 열기", Bounds = new Rectangle(328, 298, 203, 39),
+                BackColor = Color.FromArgb(56, 92, 112), ForeColor = Color.FromArgb(247, 241, 216),
+                FlatStyle = FlatStyle.Flat, Font = new Font("Malgun Gothic", 9f, FontStyle.Bold) };
+            reveal.FlatAppearance.BorderColor = Color.FromArgb(182, 165, 114);
+            reveal.FlatAppearance.BorderSize = 1;
             reveal.Click += delegate { if (AllRevealed) Close(); else RevealNext(); };
             Controls.Add(reveal); AcceptButton = reveal;
+            animation = new System.Windows.Forms.Timer { Interval = 18 };
+            animation.Tick += delegate {
+                if (animating == null || animating.Advance())
+                {
+                    animation.Stop();
+                    animating = null;
+                    reveal.Enabled = true;
+                    reveal.Focus();
+                }
+            };
         }
 
         internal void RevealNext()
         {
             if (AllRevealed) return;
+            if (animating != null) { animation.Stop(); animating.Finish(); animating = null; }
             int index = revealed++;
             var species = catalog.Get(receipt.Keys[index]);
             Image picture = Image.FromFile(catalog.Sprite(species.Key, false, true));
             images.Add(picture);
-            pictures[index].Image = picture; pictures[index].Visible = true;
-            names[index].Text = "★ " + species.Name;
-            pictures[index].Parent.Controls.OfType<Label>().First(label => label.Text == "?").Visible = false;
-            pictures[index].Parent.Invalidate();
-            reveal.Text = AllRevealed ? "도감에서 확인하기" : revealed == 1 ? "두 번째 상자 열기" : "세 번째 상자 열기";
+            animating = cards[index];
+            animating.SetReward(picture, species.Name);
+            progress.Text = revealed + " / 3 공개";
+            reveal.Text = AllRevealed ? "도감에서 확인" : "다음 카드 열기";
+            reveal.Enabled = false;
+            animation.Start();
+        }
+
+        protected override void OnPaint(PaintEventArgs e)
+        {
+            base.OnPaint(e);
+            using (var line = new Pen(Color.FromArgb(62, 87, 105)))
+            using (var gold = new Pen(Color.FromArgb(129, 111, 69)))
+            {
+                e.Graphics.DrawLine(gold, 28, 88, 532, 88);
+                e.Graphics.DrawLine(line, 28, 287, 532, 287);
+            }
         }
 
         protected override void Dispose(bool disposing)
         {
-            if (disposing) foreach (var item in images) item.Dispose();
+            if (disposing)
+            {
+                animation.Stop();
+                animation.Dispose();
+            }
             base.Dispose(disposing);
+            if (disposing) foreach (var item in images) item.Dispose();
         }
     }
 
