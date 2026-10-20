@@ -1,0 +1,193 @@
+{
+  "date": "2026-10-20",
+  "forms": 139,
+  "combinations": 834,
+  "frames": 4330,
+  "movingPass": 758,
+  "staticSource": 76,
+  "stalls": 0,
+  "minimumTimeSamples": 36,
+  "dpi": "96x96",
+  "screen": "1920x1080",
+  "userFilesUnchanged": 9,
+  "method": "Shown native WinForms timers and programmatic controls; DrawToBitmap captures; no physical mouse/keyboard input",
+  "uiResult": "Shown native windows; programmatic control events/scroll properties; no physical mouse/keyboard or real user state.\nscroll=0;position=0;extent=8095\nscroll=50;position=4047;extent=8095\nscroll=100;position=8095;extent=8095\nlast-card shiny -> actual pet -> isolated saved state=pecharunt\n",
+  "priorHarnessFailures": [
+    "Incorrect FlowLayoutPanel cast; replaced with actual PokedexGrid",
+    "Virtualized Controls count is not filtered total; replaced with FilteredCount"
+  ],
+  "evidence": [
+    {
+      "path": "diagnostics/gen9-render-audit/all-frames-00.png",
+      "sha256": "b938ee1d6d7fad246414685eeb740fe5fd88bea2f2c9b10617362c941dbbe72f"
+    },
+    {
+      "path": "diagnostics/gen9-render-audit/all-frames-01.png",
+      "sha256": "53df92b457f46fcb41dd6f9434b8d67e02bc73b0b6da6170cb6aac52c7cb80ff"
+    },
+    {
+      "path": "diagnostics/gen9-render-audit/all-frames-02.png",
+      "sha256": "458ffb9db97a50942e6f6df1de712d99f54d33eccb033825e65d3f790376dfc5"
+    },
+    {
+      "path": "diagnostics/gen9-render-audit/all-frames-03.png",
+      "sha256": "bdb7d5648aec100d0c49e80b0176c8369a674b392b6bf3246d2e166e45f88603"
+    },
+    {
+      "path": "diagnostics/gen9-render-audit/all-frames-04.png",
+      "sha256": "1b5d302c038b57437826210eeeec65faeaa83e01703b1e716e9f5b13cfb68568"
+    },
+    {
+      "path": "diagnostics/gen9-render-audit/all-frames-05.png",
+      "sha256": "f8931b57bf7a6dbebe5b8643aee60ffbd641801512167cc9878427bcab6ddb13"
+    },
+    {
+      "path": "diagnostics/gen9-render-audit/all-frames-06.png",
+      "sha256": "5af64e60baf17fbfc788a5a11e1f59540f9167d66d3272bc68dc351b61acc3fc"
+    },
+    {
+      "path": "diagnostics/gen9-render-audit/all-frames-07.png",
+      "sha256": "72b94b9621e086c33d2cbaf3407dbe9762a94486578fc92a3b0160625063b816"
+    },
+    {
+      "path": "diagnostics/gen9-render-audit/all-frames-08.png",
+      "sha256": "c3368aa1dab46abc2279119d5f37065f01c2c7ebde43921a189bbbacf4cb768a"
+    },
+    {
+      "path": "diagnostics/gen9-render-audit/all-frames-09.png",
+      "sha256": "7ea44115af8ef08791711a17d854295f1b82cc5c68e702601a955d24e03aac41"
+    },
+    {
+      "path": "diagnostics/gen9-render-audit/all-frames-10.png",
+      "sha256": "0658129119540a4387466bda330a39c931f0c5583889e6ab1c37e3fe018104ac"
+    },
+    {
+      "path": "diagnostics/gen9-render-audit/all-frames-11.png",
+      "sha256": "ba355c8a50a162662d96946efae9f5b868d67617a0042b21baa1cea109696a14"
+    },
+    {
+      "path": "diagnostics/gen9-render-audit/all-frames-12.png",
+      "sha256": "63e5e33e36ba2ccbb7afdbdbf1f07bfd116c29b07e3e7ab7de01e857a8a5ab6a"
+    },
+    {
+      "path": "diagnostics/gen9-render-audit/all-frames-13.png",
+      "sha256": "c14639c899bdf1531d1afd51bd504cc0db15fe15f38d1f42ccb04738e2c0f00a"
+    },
+    {
+      "path": "diagnostics/gen9-render-audit/all-frames-14.png",
+      "sha256": "7cab7f71b64d641a8f035c2c6aa060aa40767080c4d0a8f35bdea75234f2d4f4"
+    },
+    {
+      "path": "diagnostics/gen9-render-audit/all-frames-15.png",
+      "sha256": "d8a0942e72f53d75e85ca1f9a0a62cf6a2f73c9d91f82ce73bec06bbe420eee8"
+    },
+    {
+      "path": "diagnostics/gen9-render-audit/all-frames-16.png",
+      "sha256": "eefa251873dd66c38bce2c2c0fd3372742f0a69fd93d677b524215539c7ed946"
+    },
+    {
+      "path": "diagnostics/gen9-render-audit/all-frames-17.png",
+      "sha256": "11ffe30fc97e9c2b4abc1b6c81a812c9e2420364fbc8cbb2fbb995b78c17b725"
+    },
+    {
+      "path": "diagnostics/gen9-render-audit/all-frames-18.png",
+      "sha256": "08757ce5e8acb65c2e2cb6479dfa193f69947df585f32f3a55b56984abef7452"
+    },
+    {
+      "path": "diagnostics/gen9-render-audit/all-frames-19.png",
+      "sha256": "66a8a3f6e199999df4bce252e0a9d681cb9132f1384e5b0642e64b98ddabd01e"
+    },
+    {
+      "path": "diagnostics/gen9-render-audit/all-frames-20.png",
+      "sha256": "7ffdea9a2464d4b3b4f4329b13cf3e1969193e58d94c3a197bfb535b24426f79"
+    },
+    {
+      "path": "diagnostics/gen9-render-audit/all-frames-21.png",
+      "sha256": "d4f90099e663c554010d7c3d74be4814e86e0a7afea5641b777de8a7da8c8f82"
+    },
+    {
+      "path": "diagnostics/gen9-render-audit/all-frames-22.png",
+      "sha256": "9c595913ce7c54db1fd0b019dde4965e8fe47e05569994a1e62f0ae9cc1bacfd"
+    },
+    {
+      "path": "diagnostics/gen9-render-audit/all-frames-23.png",
+      "sha256": "8dbbc96e0cfa282607fc5445007349f79cca8743ac4f0cae248816fa009b9d5f"
+    },
+    {
+      "path": "diagnostics/gen9-render-audit/all-frames-24.png",
+      "sha256": "6a8ea17cda35c8a50ebc926766825a72ce12b4b5f74ef69935d0c191bad08d1e"
+    },
+    {
+      "path": "diagnostics/gen9-render-audit/all-frames-25.png",
+      "sha256": "3207d29346f6d2bd062c9d33f1278029856315d5ad8255f37f11970105086d8e"
+    },
+    {
+      "path": "diagnostics/gen9-render-audit/all-frames-26.png",
+      "sha256": "6e43545e25351de20d25557bde58e17b9f85b12fa97e1a99553f15cff3e49aaf"
+    },
+    {
+      "path": "diagnostics/gen9-native-qa/dex-scroll-0.png",
+      "sha256": "5fa470587b72f33ba85da22a0d828afa590849efdca8fa2dea62b1b405aa49a1"
+    },
+    {
+      "path": "diagnostics/gen9-native-qa/dex-scroll-100.png",
+      "sha256": "198df366e76b2c8f93dcc9592e5fe089aa9280c471ef78e43fb28d8562a56117"
+    },
+    {
+      "path": "diagnostics/gen9-native-qa/dex-scroll-50.png",
+      "sha256": "9071ffd776c1d278f90423f6db0eb90f4e3c7c53ba1bab49d483f82213bd9f30"
+    },
+    {
+      "path": "diagnostics/gen9-native-qa/live-page-00.png",
+      "sha256": "61409f03a325a09ced2f21087c0e1f97ac06a7345061ffe30faef02d6253ae42"
+    },
+    {
+      "path": "diagnostics/gen9-native-qa/live-page-01.png",
+      "sha256": "0619f10e9283efc9cba75e179784b9bf8f1bd7e93d61ef861db1b1c55569b833"
+    },
+    {
+      "path": "diagnostics/gen9-native-qa/live-page-02.png",
+      "sha256": "d6310424dcd88406921d8c2d766d35abef02c348549be95b900fdde1053899a8"
+    },
+    {
+      "path": "diagnostics/gen9-native-qa/live-page-03.png",
+      "sha256": "8232938bd4087452c2c7a934051cf64352853f929f198906c4e382dc092d2310"
+    },
+    {
+      "path": "diagnostics/gen9-native-qa/live-page-04.png",
+      "sha256": "1df5701f6ddabfc941df662e86df9d0805ad5a2f7f6fadb0737662ca6c4f25ed"
+    },
+    {
+      "path": "diagnostics/gen9-native-qa/live-page-05.png",
+      "sha256": "cba29e52e02edbb727afe293315f2cd5b545d39e1e24b65e2c99445abdc12caf"
+    },
+    {
+      "path": "diagnostics/gen9-native-qa/live-page-06.png",
+      "sha256": "49333df4e73b2bc40825d70c80f900e2f36b1d6da6e18d70c47ad38f01731f24"
+    },
+    {
+      "path": "diagnostics/gen9-native-qa/live-page-07.png",
+      "sha256": "c5e120be6a61e05528bb0c67809c66845e74420c46c0108b676eb9cd6e1dd19b"
+    },
+    {
+      "path": "diagnostics/gen9-native-qa/live-page-08.png",
+      "sha256": "252d5ef623fe7d3b6949c095055a50f026f8b5d1c58b13cc4a6e33a14376c0df"
+    },
+    {
+      "path": "diagnostics/gen9-native-qa/live-page-09.png",
+      "sha256": "e97f7e05d5b533b3e966020b5ccb11daa93fafbbf070fce1424834e79129d561"
+    },
+    {
+      "path": "diagnostics/gen9-native-qa/live-page-10.png",
+      "sha256": "4103a825c171b6bf517f5ebd95ee4bafe4d3071946f2c67cc254b71c8f51cc90"
+    },
+    {
+      "path": "diagnostics/gen9-native-qa/live-page-11.png",
+      "sha256": "92f2d4c288d8fc6dd85c5986539b819ba6e0a66144dcace1018e783196d63032"
+    },
+    {
+      "path": "diagnostics/gen9-native-qa/selected-shiny-pet.png",
+      "sha256": "366a0ce4795aeb54d786b13c181fc4bdbf18fc923878d80b742ab6605cff6579"
+    }
+  ]
+}
