@@ -1,0 +1,5928 @@
+{
+  "source": {
+    "commit": "53e446556fbe5b63b503da41b38db1ae7a795a5a",
+    "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/53e446556fbe5b63b503da41b38db1ae7a795a5a/tracker.json",
+    "sha256": "60a317fa0fd5bd00d83affa27c2681bb912a05501b46a7411bf65f4b49070e04"
+  },
+  "scopeSha256": "4f347c32574305703d166a1532e0c41efefe75aec96d8b276d6cf5d7b0576672",
+  "entries": [
+    {
+      "appKey": "tauros_paldea_combat_breed",
+      "number": 128,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "tauros-paldea-combat-breed",
+      "sourcePath": "0128/0001",
+      "sourceFolder": "forms/gen9/tauros_paldea_combat_breed/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!360948625901223950>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "tauros_paldea_combat_breed",
+      "number": 128,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "tauros-paldea-combat-breed",
+      "sourcePath": "0128/0001/0001",
+      "sourceFolder": "forms/gen9/tauros_paldea_combat_breed/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "tauros_paldea_blaze_breed",
+      "number": 128,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "tauros-paldea-blaze-breed",
+      "sourcePath": "0128/0002",
+      "sourceFolder": "forms/gen9/tauros_paldea_blaze_breed/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!360948625901223950>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "tauros_paldea_blaze_breed",
+      "number": 128,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "tauros-paldea-blaze-breed",
+      "sourcePath": "0128/0002/0001",
+      "sourceFolder": "forms/gen9/tauros_paldea_blaze_breed/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "tauros_paldea_aqua_breed",
+      "number": 128,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "tauros-paldea-aqua-breed",
+      "sourcePath": "0128/0003",
+      "sourceFolder": "forms/gen9/tauros_paldea_aqua_breed/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!702275233125630042>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "tauros_paldea_aqua_breed",
+      "number": 128,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "tauros-paldea-aqua-breed",
+      "sourcePath": "0128/0003/0001",
+      "sourceFolder": "forms/gen9/tauros_paldea_aqua_breed/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "wooper_paldea",
+      "number": 194,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "wooper-paldea",
+      "sourcePath": "0194/0002",
+      "sourceFolder": "forms/gen9/wooper_paldea/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!402958234371227648>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "wooper_paldea",
+      "number": 194,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "wooper-paldea",
+      "sourcePath": "0194/0002/0001",
+      "sourceFolder": "forms/gen9/wooper_paldea/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!402958234371227648>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "ursaluna_bloodmoon",
+      "number": 901,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "ursaluna-bloodmoon",
+      "sourcePath": "0901/0001",
+      "sourceFolder": "forms/gen9/ursaluna_bloodmoon/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!229131140903075840>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "ursaluna_bloodmoon",
+      "number": 901,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "ursaluna-bloodmoon",
+      "sourcePath": "0901/0001/0001",
+      "sourceFolder": "forms/gen9/ursaluna_bloodmoon/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "sprigatito",
+      "number": 906,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "sprigatito",
+      "sourcePath": "0906",
+      "sourceFolder": "pmd/gen9/0906/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [
+          "<@!544245909639397378>"
+        ],
+        "total": 2
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "sprigatito",
+      "number": 906,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "sprigatito",
+      "sourcePath": "0906/0000/0001",
+      "sourceFolder": "pmd/gen9/0906/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [
+          "<@!544245909639397378>"
+        ],
+        "total": 2
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "floragato",
+      "number": 907,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "floragato",
+      "sourcePath": "0907",
+      "sourceFolder": "pmd/gen9/0907/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!215638650434617345>",
+        "secondary": [
+          "<@!229131140903075840>"
+        ],
+        "total": 2
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "floragato",
+      "number": 907,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "floragato",
+      "sourcePath": "0907/0000/0001",
+      "sourceFolder": "pmd/gen9/0907/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "meowscarada",
+      "number": 908,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "meowscarada",
+      "sourcePath": "0908",
+      "sourceFolder": "pmd/gen9/0908/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!585276060136898591>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "meowscarada",
+      "number": 908,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "meowscarada",
+      "sourcePath": "0908/0000/0001",
+      "sourceFolder": "pmd/gen9/0908/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!585276060136898591>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "fuecoco",
+      "number": 909,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "fuecoco",
+      "sourcePath": "0909",
+      "sourceFolder": "pmd/gen9/0909/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!702275233125630042>",
+        "secondary": [
+          "<@!350050109741858829>",
+          "<@!330751862590406656>"
+        ],
+        "total": 3
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "fuecoco",
+      "number": 909,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "fuecoco",
+      "sourcePath": "0909/0000/0001",
+      "sourceFolder": "pmd/gen9/0909/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!350050109741858829>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "crocalor",
+      "number": 910,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "crocalor",
+      "sourcePath": "0910",
+      "sourceFolder": "pmd/gen9/0910/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!229131140903075840>",
+        "secondary": [
+          "<@!608107243329814529>"
+        ],
+        "total": 2
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "crocalor",
+      "number": 910,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "crocalor",
+      "sourcePath": "0910/0000/0001",
+      "sourceFolder": "pmd/gen9/0910/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "skeledirge",
+      "number": 911,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "skeledirge",
+      "sourcePath": "0911",
+      "sourceFolder": "pmd/gen9/0911/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!229131140903075840>",
+        "secondary": [
+          "<@!608107243329814529>"
+        ],
+        "total": 2
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "skeledirge",
+      "number": 911,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "skeledirge",
+      "sourcePath": "0911/0000/0001",
+      "sourceFolder": "pmd/gen9/0911/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "quaxly",
+      "number": 912,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "quaxly",
+      "sourcePath": "0912",
+      "sourceFolder": "pmd/gen9/0912/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!702275233125630042>",
+        "secondary": [
+          "<@!151462460316975104>"
+        ],
+        "total": 2
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "quaxly",
+      "number": 912,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "quaxly",
+      "sourcePath": "0912/0000/0001",
+      "sourceFolder": "pmd/gen9/0912/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!576876006636519434>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "quaxwell",
+      "number": 913,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "quaxwell",
+      "sourcePath": "0913",
+      "sourceFolder": "pmd/gen9/0913/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "quaxwell",
+      "number": 913,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "quaxwell",
+      "sourcePath": "0913/0000/0001",
+      "sourceFolder": "pmd/gen9/0913/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "quaquaval",
+      "number": 914,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "quaquaval",
+      "sourcePath": "0914",
+      "sourceFolder": "pmd/gen9/0914/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "quaquaval",
+      "number": 914,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "quaquaval",
+      "sourcePath": "0914/0000/0001",
+      "sourceFolder": "pmd/gen9/0914/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "lechonk",
+      "number": 915,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "lechonk",
+      "sourcePath": "0915",
+      "sourceFolder": "pmd/gen9/0915/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!237286997645983744>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "lechonk",
+      "number": 915,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "lechonk",
+      "sourcePath": "0915/0000/0001",
+      "sourceFolder": "pmd/gen9/0915/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!576876006636519434>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "oinkologne_male",
+      "number": 916,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "oinkologne-male",
+      "sourcePath": "0916",
+      "sourceFolder": "pmd/gen9/0916/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!642311628557385738>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "oinkologne_male",
+      "number": 916,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "oinkologne-male",
+      "sourcePath": "0916/0000/0001",
+      "sourceFolder": "pmd/gen9/0916/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "oinkologne_female",
+      "number": 916,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "oinkologne-female",
+      "sourcePath": "0916/0000/0000/0002",
+      "sourceFolder": "forms/gen9/oinkologne_female/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "oinkologne_female",
+      "number": 916,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "oinkologne-female",
+      "sourcePath": "0916/0000/0001/0002",
+      "sourceFolder": "forms/gen9/oinkologne_female/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "tarountula",
+      "number": 917,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "tarountula",
+      "sourcePath": "0917",
+      "sourceFolder": "pmd/gen9/0917/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!350050109741858829>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "tarountula",
+      "number": 917,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "tarountula",
+      "sourcePath": "0917/0000/0001",
+      "sourceFolder": "pmd/gen9/0917/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!350050109741858829>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "spidops",
+      "number": 918,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "spidops",
+      "sourcePath": "0918",
+      "sourceFolder": "pmd/gen9/0918/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "spidops",
+      "number": 918,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "spidops",
+      "sourcePath": "0918/0000/0001",
+      "sourceFolder": "pmd/gen9/0918/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "nymble",
+      "number": 919,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "nymble",
+      "sourcePath": "0919",
+      "sourceFolder": "pmd/gen9/0919/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!702275233125630042>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "nymble",
+      "number": 919,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "nymble",
+      "sourcePath": "0919/0000/0001",
+      "sourceFolder": "pmd/gen9/0919/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!576876006636519434>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "lokix",
+      "number": 920,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "lokix",
+      "sourcePath": "0920",
+      "sourceFolder": "pmd/gen9/0920/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!229131140903075840>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "lokix",
+      "number": 920,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "lokix",
+      "sourcePath": "0920/0000/0001",
+      "sourceFolder": "pmd/gen9/0920/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!232091727094218752>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "pawmi",
+      "number": 921,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "pawmi",
+      "sourcePath": "0921",
+      "sourceFolder": "pmd/gen9/0921/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!576876006636519434>",
+        "secondary": [
+          "<@!702275233125630042>"
+        ],
+        "total": 2
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "pawmi",
+      "number": 921,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "pawmi",
+      "sourcePath": "0921/0000/0001",
+      "sourceFolder": "pmd/gen9/0921/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!576876006636519434>",
+        "secondary": [
+          "<@!702275233125630042>"
+        ],
+        "total": 2
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "pawmo",
+      "number": 922,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "pawmo",
+      "sourcePath": "0922",
+      "sourceFolder": "pmd/gen9/0922/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!576876006636519434>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "pawmo",
+      "number": 922,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "pawmo",
+      "sourcePath": "0922/0000/0001",
+      "sourceFolder": "pmd/gen9/0922/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!576876006636519434>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "pawmot",
+      "number": 923,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "pawmot",
+      "sourcePath": "0923",
+      "sourceFolder": "pmd/gen9/0923/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "pawmot",
+      "number": 923,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "pawmot",
+      "sourcePath": "0923/0000/0001",
+      "sourceFolder": "pmd/gen9/0923/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!576876006636519434>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "tandemaus",
+      "number": 924,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "tandemaus",
+      "sourcePath": "0924",
+      "sourceFolder": "pmd/gen9/0924/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "tandemaus",
+      "number": 924,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "tandemaus",
+      "sourcePath": "0924/0000/0001",
+      "sourceFolder": "pmd/gen9/0924/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!350050109741858829>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "maushold_family_of_four",
+      "number": 925,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "maushold-family-of-four",
+      "sourcePath": "0925",
+      "sourceFolder": "pmd/gen9/0925/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "maushold_family_of_four",
+      "number": 925,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "maushold-family-of-four",
+      "sourcePath": "0925/0000/0001",
+      "sourceFolder": "pmd/gen9/0925/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!576876006636519434>",
+        "secondary": [
+          "<@!356635814668664832>"
+        ],
+        "total": 2
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "maushold_family_of_three",
+      "number": 925,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "maushold-family-of-three",
+      "sourcePath": "0925/0001",
+      "sourceFolder": "forms/gen9/maushold_family_of_three/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "maushold_family_of_three",
+      "number": 925,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "maushold-family-of-three",
+      "sourcePath": "0925/0001/0001",
+      "sourceFolder": "forms/gen9/maushold_family_of_three/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!576876006636519434>",
+        "secondary": [
+          "<@!356635814668664832>"
+        ],
+        "total": 2
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "fidough",
+      "number": 926,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "fidough",
+      "sourcePath": "0926",
+      "sourceFolder": "pmd/gen9/0926/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "fidough",
+      "number": 926,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "fidough",
+      "sourcePath": "0926/0000/0001",
+      "sourceFolder": "pmd/gen9/0926/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "dachsbun",
+      "number": 927,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "dachsbun",
+      "sourcePath": "0927",
+      "sourceFolder": "pmd/gen9/0927/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "dachsbun",
+      "number": 927,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "dachsbun",
+      "sourcePath": "0927/0000/0001",
+      "sourceFolder": "pmd/gen9/0927/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "smoliv",
+      "number": 928,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "smoliv",
+      "sourcePath": "0928",
+      "sourceFolder": "pmd/gen9/0928/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "smoliv",
+      "number": 928,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "smoliv",
+      "sourcePath": "0928/0000/0001",
+      "sourceFolder": "pmd/gen9/0928/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "dolliv",
+      "number": 929,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "dolliv",
+      "sourcePath": "0929",
+      "sourceFolder": "pmd/gen9/0929/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "<@!350050109741858829>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "dolliv",
+      "number": 929,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "dolliv",
+      "sourcePath": "0929/0000/0001",
+      "sourceFolder": "pmd/gen9/0929/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "<@!350050109741858829>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "arboliva",
+      "number": 930,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "arboliva",
+      "sourcePath": "0930",
+      "sourceFolder": "pmd/gen9/0930/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!608107243329814529>",
+        "secondary": [
+          "<@!702275233125630042>"
+        ],
+        "total": 2
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "arboliva",
+      "number": 930,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "arboliva",
+      "sourcePath": "0930/0000/0001",
+      "sourceFolder": "pmd/gen9/0930/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "squawkabilly_green_plumage",
+      "number": 931,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "squawkabilly-green-plumage",
+      "sourcePath": "0931",
+      "sourceFolder": "pmd/gen9/0931/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "squawkabilly_green_plumage",
+      "number": 931,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "squawkabilly-green-plumage",
+      "sourcePath": "0931/0000/0001",
+      "sourceFolder": "pmd/gen9/0931/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "squawkabilly_blue_plumage",
+      "number": 931,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "squawkabilly-blue-plumage",
+      "sourcePath": "0931/0001",
+      "sourceFolder": "forms/gen9/squawkabilly_blue_plumage/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "squawkabilly_blue_plumage",
+      "number": 931,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "squawkabilly-blue-plumage",
+      "sourcePath": "0931/0001/0001",
+      "sourceFolder": "forms/gen9/squawkabilly_blue_plumage/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "squawkabilly_yellow_plumage",
+      "number": 931,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "squawkabilly-yellow-plumage",
+      "sourcePath": "0931/0002",
+      "sourceFolder": "forms/gen9/squawkabilly_yellow_plumage/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "squawkabilly_yellow_plumage",
+      "number": 931,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "squawkabilly-yellow-plumage",
+      "sourcePath": "0931/0002/0001",
+      "sourceFolder": "forms/gen9/squawkabilly_yellow_plumage/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "squawkabilly_white_plumage",
+      "number": 931,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "squawkabilly-white-plumage",
+      "sourcePath": "0931/0003",
+      "sourceFolder": "forms/gen9/squawkabilly_white_plumage/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "squawkabilly_white_plumage",
+      "number": 931,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "squawkabilly-white-plumage",
+      "sourcePath": "0931/0003/0001",
+      "sourceFolder": "forms/gen9/squawkabilly_white_plumage/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "nacli",
+      "number": 932,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "nacli",
+      "sourcePath": "0932",
+      "sourceFolder": "pmd/gen9/0932/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!642311628557385738>",
+        "secondary": [
+          "<@!544245909639397378>"
+        ],
+        "total": 2
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "nacli",
+      "number": 932,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "nacli",
+      "sourcePath": "0932/0000/0001",
+      "sourceFolder": "pmd/gen9/0932/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "naclstack",
+      "number": 933,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "naclstack",
+      "sourcePath": "0933",
+      "sourceFolder": "pmd/gen9/0933/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!229131140903075840>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "naclstack",
+      "number": 933,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "naclstack",
+      "sourcePath": "0933/0000/0001",
+      "sourceFolder": "pmd/gen9/0933/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "garganacl",
+      "number": 934,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "garganacl",
+      "sourcePath": "0934",
+      "sourceFolder": "pmd/gen9/0934/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "garganacl",
+      "number": 934,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "garganacl",
+      "sourcePath": "0934/0000/0001",
+      "sourceFolder": "pmd/gen9/0934/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "charcadet",
+      "number": 935,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "charcadet",
+      "sourcePath": "0935",
+      "sourceFolder": "pmd/gen9/0935/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "charcadet",
+      "number": 935,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "charcadet",
+      "sourcePath": "0935/0000/0001",
+      "sourceFolder": "pmd/gen9/0935/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "armarouge",
+      "number": 936,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "armarouge",
+      "sourcePath": "0936",
+      "sourceFolder": "pmd/gen9/0936/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!229131140903075840>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "armarouge",
+      "number": 936,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "armarouge",
+      "sourcePath": "0936/0000/0001",
+      "sourceFolder": "pmd/gen9/0936/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "ceruledge",
+      "number": 937,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "ceruledge",
+      "sourcePath": "0937",
+      "sourceFolder": "pmd/gen9/0937/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "ceruledge",
+      "number": 937,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "ceruledge",
+      "sourcePath": "0937/0000/0001",
+      "sourceFolder": "pmd/gen9/0937/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "tadbulb",
+      "number": 938,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "tadbulb",
+      "sourcePath": "0938",
+      "sourceFolder": "pmd/gen9/0938/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!656696412087648257>",
+        "secondary": [
+          "<@!229131140903075840>"
+        ],
+        "total": 2
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "tadbulb",
+      "number": 938,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "tadbulb",
+      "sourcePath": "0938/0000/0001",
+      "sourceFolder": "pmd/gen9/0938/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "bellibolt",
+      "number": 939,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "bellibolt",
+      "sourcePath": "0939",
+      "sourceFolder": "pmd/gen9/0939/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!350050109741858829>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "bellibolt",
+      "number": 939,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "bellibolt",
+      "sourcePath": "0939/0000/0001",
+      "sourceFolder": "pmd/gen9/0939/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!350050109741858829>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "wattrel",
+      "number": 940,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "wattrel",
+      "sourcePath": "0940",
+      "sourceFolder": "pmd/gen9/0940/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!229131140903075840>",
+        "secondary": [
+          "<@!642311628557385738>"
+        ],
+        "total": 2
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "wattrel",
+      "number": 940,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "wattrel",
+      "sourcePath": "0940/0000/0001",
+      "sourceFolder": "pmd/gen9/0940/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!350050109741858829>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "kilowattrel",
+      "number": 941,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "kilowattrel",
+      "sourcePath": "0941",
+      "sourceFolder": "pmd/gen9/0941/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!229131140903075840>",
+        "secondary": [
+          "<@!642311628557385738>"
+        ],
+        "total": 2
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "kilowattrel",
+      "number": 941,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "kilowattrel",
+      "sourcePath": "0941/0000/0001",
+      "sourceFolder": "pmd/gen9/0941/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!350050109741858829>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "maschiff",
+      "number": 942,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "maschiff",
+      "sourcePath": "0942",
+      "sourceFolder": "pmd/gen9/0942/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "maschiff",
+      "number": 942,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "maschiff",
+      "sourcePath": "0942/0000/0001",
+      "sourceFolder": "pmd/gen9/0942/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "mabosstiff",
+      "number": 943,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "mabosstiff",
+      "sourcePath": "0943",
+      "sourceFolder": "pmd/gen9/0943/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "mabosstiff",
+      "number": 943,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "mabosstiff",
+      "sourcePath": "0943/0000/0001",
+      "sourceFolder": "pmd/gen9/0943/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "shroodle",
+      "number": 944,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "shroodle",
+      "sourcePath": "0944",
+      "sourceFolder": "pmd/gen9/0944/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "shroodle",
+      "number": 944,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "shroodle",
+      "sourcePath": "0944/0000/0001",
+      "sourceFolder": "pmd/gen9/0944/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "grafaiai",
+      "number": 945,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "grafaiai",
+      "sourcePath": "0945",
+      "sourceFolder": "pmd/gen9/0945/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "<@!350050109741858829>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "grafaiai",
+      "number": 945,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "grafaiai",
+      "sourcePath": "0945/0000/0001",
+      "sourceFolder": "pmd/gen9/0945/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "<@!350050109741858829>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "bramblin",
+      "number": 946,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "bramblin",
+      "sourcePath": "0946",
+      "sourceFolder": "pmd/gen9/0946/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!225949425292410880>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "bramblin",
+      "number": 946,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "bramblin",
+      "sourcePath": "0946/0000/0001",
+      "sourceFolder": "pmd/gen9/0946/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "brambleghast",
+      "number": 947,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "brambleghast",
+      "sourcePath": "0947",
+      "sourceFolder": "pmd/gen9/0947/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "brambleghast",
+      "number": 947,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "brambleghast",
+      "sourcePath": "0947/0000/0001",
+      "sourceFolder": "pmd/gen9/0947/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "toedscool",
+      "number": 948,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "toedscool",
+      "sourcePath": "0948",
+      "sourceFolder": "pmd/gen9/0948/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!608107243329814529>",
+        "secondary": [
+          "<@!276428982683959296>"
+        ],
+        "total": 2
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "toedscool",
+      "number": 948,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "toedscool",
+      "sourcePath": "0948/0000/0001",
+      "sourceFolder": "pmd/gen9/0948/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!350778126919401485>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "toedscruel",
+      "number": 949,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "toedscruel",
+      "sourcePath": "0949",
+      "sourceFolder": "pmd/gen9/0949/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "toedscruel",
+      "number": 949,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "toedscruel",
+      "sourcePath": "0949/0000/0001",
+      "sourceFolder": "pmd/gen9/0949/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "klawf",
+      "number": 950,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "klawf",
+      "sourcePath": "0950",
+      "sourceFolder": "pmd/gen9/0950/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "klawf",
+      "number": 950,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "klawf",
+      "sourcePath": "0950/0000/0001",
+      "sourceFolder": "pmd/gen9/0950/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "capsakid",
+      "number": 951,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "capsakid",
+      "sourcePath": "0951",
+      "sourceFolder": "pmd/gen9/0951/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!608107243329814529>",
+        "secondary": [
+          "<@!229131140903075840>"
+        ],
+        "total": 2
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "capsakid",
+      "number": 951,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "capsakid",
+      "sourcePath": "0951/0000/0001",
+      "sourceFolder": "pmd/gen9/0951/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "scovillain",
+      "number": 952,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "scovillain",
+      "sourcePath": "0952",
+      "sourceFolder": "pmd/gen9/0952/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!608107243329814529>",
+        "secondary": [
+          "<@!229131140903075840>",
+          "<@!544245909639397378>"
+        ],
+        "total": 3
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "scovillain",
+      "number": 952,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "scovillain",
+      "sourcePath": "0952/0000/0001",
+      "sourceFolder": "pmd/gen9/0952/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "rellor",
+      "number": 953,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "rellor",
+      "sourcePath": "0953",
+      "sourceFolder": "pmd/gen9/0953/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!225949425292410880>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "rellor",
+      "number": 953,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "rellor",
+      "sourcePath": "0953/0000/0001",
+      "sourceFolder": "pmd/gen9/0953/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "rabsca",
+      "number": 954,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "rabsca",
+      "sourcePath": "0954",
+      "sourceFolder": "pmd/gen9/0954/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "rabsca",
+      "number": 954,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "rabsca",
+      "sourcePath": "0954/0000/0001",
+      "sourceFolder": "pmd/gen9/0954/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "flittle",
+      "number": 955,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "flittle",
+      "sourcePath": "0955",
+      "sourceFolder": "pmd/gen9/0955/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "flittle",
+      "number": 955,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "flittle",
+      "sourcePath": "0955/0000/0001",
+      "sourceFolder": "pmd/gen9/0955/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "espathra",
+      "number": 956,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "espathra",
+      "sourcePath": "0956",
+      "sourceFolder": "pmd/gen9/0956/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "espathra",
+      "number": 956,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "espathra",
+      "sourcePath": "0956/0000/0001",
+      "sourceFolder": "pmd/gen9/0956/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "tinkatink",
+      "number": 957,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "tinkatink",
+      "sourcePath": "0957",
+      "sourceFolder": "pmd/gen9/0957/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!702275233125630042>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "tinkatink",
+      "number": 957,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "tinkatink",
+      "sourcePath": "0957/0000/0001",
+      "sourceFolder": "pmd/gen9/0957/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!576876006636519434>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "tinkatuff",
+      "number": 958,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "tinkatuff",
+      "sourcePath": "0958",
+      "sourceFolder": "pmd/gen9/0958/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!702275233125630042>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "tinkatuff",
+      "number": 958,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "tinkatuff",
+      "sourcePath": "0958/0000/0001",
+      "sourceFolder": "pmd/gen9/0958/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!576876006636519434>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "tinkaton",
+      "number": 959,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "tinkaton",
+      "sourcePath": "0959",
+      "sourceFolder": "pmd/gen9/0959/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "tinkaton",
+      "number": 959,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "tinkaton",
+      "sourcePath": "0959/0000/0001",
+      "sourceFolder": "pmd/gen9/0959/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "wiglett",
+      "number": 960,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "wiglett",
+      "sourcePath": "0960",
+      "sourceFolder": "pmd/gen9/0960/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!360948625901223950>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "wiglett",
+      "number": 960,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "wiglett",
+      "sourcePath": "0960/0000/0001",
+      "sourceFolder": "pmd/gen9/0960/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "wugtrio",
+      "number": 961,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "wugtrio",
+      "sourcePath": "0961",
+      "sourceFolder": "pmd/gen9/0961/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "wugtrio",
+      "number": 961,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "wugtrio",
+      "sourcePath": "0961/0000/0001",
+      "sourceFolder": "pmd/gen9/0961/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "bombirdier",
+      "number": 962,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "bombirdier",
+      "sourcePath": "0962",
+      "sourceFolder": "pmd/gen9/0962/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "bombirdier",
+      "number": 962,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "bombirdier",
+      "sourcePath": "0962/0000/0001",
+      "sourceFolder": "pmd/gen9/0962/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "finizen",
+      "number": 963,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "finizen",
+      "sourcePath": "0963",
+      "sourceFolder": "pmd/gen9/0963/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "finizen",
+      "number": 963,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "finizen",
+      "sourcePath": "0963/0000/0001",
+      "sourceFolder": "pmd/gen9/0963/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!576876006636519434>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "palafin_zero",
+      "number": 964,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "palafin-zero",
+      "sourcePath": "0964",
+      "sourceFolder": "pmd/gen9/0964/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "palafin_zero",
+      "number": 964,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "palafin-zero",
+      "sourcePath": "0964/0000/0001",
+      "sourceFolder": "pmd/gen9/0964/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!576876006636519434>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "varoom",
+      "number": 965,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "varoom",
+      "sourcePath": "0965",
+      "sourceFolder": "pmd/gen9/0965/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!229131140903075840>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "varoom",
+      "number": 965,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "varoom",
+      "sourcePath": "0965/0000/0001",
+      "sourceFolder": "pmd/gen9/0965/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "revavroom",
+      "number": 966,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "revavroom",
+      "sourcePath": "0966",
+      "sourceFolder": "pmd/gen9/0966/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!229131140903075840>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "revavroom",
+      "number": 966,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "revavroom",
+      "sourcePath": "0966/0000/0001",
+      "sourceFolder": "pmd/gen9/0966/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "cyclizar",
+      "number": 967,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "cyclizar",
+      "sourcePath": "0967",
+      "sourceFolder": "pmd/gen9/0967/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "cyclizar",
+      "number": 967,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "cyclizar",
+      "sourcePath": "0967/0000/0001",
+      "sourceFolder": "pmd/gen9/0967/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!232091727094218752>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "orthworm",
+      "number": 968,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "orthworm",
+      "sourcePath": "0968",
+      "sourceFolder": "pmd/gen9/0968/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!229131140903075840>",
+        "secondary": [
+          "<@!642311628557385738>",
+          "<@!544245909639397378>"
+        ],
+        "total": 3
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "orthworm",
+      "number": 968,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "orthworm",
+      "sourcePath": "0968/0000/0001",
+      "sourceFolder": "pmd/gen9/0968/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "glimmet",
+      "number": 969,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "glimmet",
+      "sourcePath": "0969",
+      "sourceFolder": "pmd/gen9/0969/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!350050109741858829>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "glimmet",
+      "number": 969,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "glimmet",
+      "sourcePath": "0969/0000/0001",
+      "sourceFolder": "pmd/gen9/0969/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!350050109741858829>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "glimmora",
+      "number": 970,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "glimmora",
+      "sourcePath": "0970",
+      "sourceFolder": "pmd/gen9/0970/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!350050109741858829>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "glimmora",
+      "number": 970,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "glimmora",
+      "sourcePath": "0970/0000/0001",
+      "sourceFolder": "pmd/gen9/0970/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!350050109741858829>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "greavard",
+      "number": 971,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "greavard",
+      "sourcePath": "0971",
+      "sourceFolder": "pmd/gen9/0971/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!608107243329814529>",
+        "secondary": [
+          "<@!544245909639397378>"
+        ],
+        "total": 2
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "greavard",
+      "number": 971,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "greavard",
+      "sourcePath": "0971/0000/0001",
+      "sourceFolder": "pmd/gen9/0971/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "houndstone",
+      "number": 972,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "houndstone",
+      "sourcePath": "0972",
+      "sourceFolder": "pmd/gen9/0972/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "houndstone",
+      "number": 972,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "houndstone",
+      "sourcePath": "0972/0000/0001",
+      "sourceFolder": "pmd/gen9/0972/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "flamigo",
+      "number": 973,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "flamigo",
+      "sourcePath": "0973",
+      "sourceFolder": "pmd/gen9/0973/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "flamigo",
+      "number": 973,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "flamigo",
+      "sourcePath": "0973/0000/0001",
+      "sourceFolder": "pmd/gen9/0973/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "cetoddle",
+      "number": 974,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "cetoddle",
+      "sourcePath": "0974",
+      "sourceFolder": "pmd/gen9/0974/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!608107243329814529>",
+        "secondary": [
+          "<@!272761782269902848>"
+        ],
+        "total": 2
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "cetoddle",
+      "number": 974,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "cetoddle",
+      "sourcePath": "0974/0000/0001",
+      "sourceFolder": "pmd/gen9/0974/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!272761782269902848>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "cetitan",
+      "number": 975,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "cetitan",
+      "sourcePath": "0975",
+      "sourceFolder": "pmd/gen9/0975/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!608107243329814529>",
+        "secondary": [
+          "<@!272761782269902848>",
+          "<@!229131140903075840>"
+        ],
+        "total": 3
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "cetitan",
+      "number": 975,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "cetitan",
+      "sourcePath": "0975/0000/0001",
+      "sourceFolder": "pmd/gen9/0975/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!823932975916777512>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "veluza",
+      "number": 976,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "veluza",
+      "sourcePath": "0976",
+      "sourceFolder": "pmd/gen9/0976/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!228595807132057600>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "veluza",
+      "number": 976,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "veluza",
+      "sourcePath": "0976/0000/0001",
+      "sourceFolder": "pmd/gen9/0976/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!228595807132057600>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "dondozo",
+      "number": 977,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "dondozo",
+      "sourcePath": "0977",
+      "sourceFolder": "pmd/gen9/0977/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!229131140903075840>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "dondozo",
+      "number": 977,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "dondozo",
+      "sourcePath": "0977/0000/0001",
+      "sourceFolder": "pmd/gen9/0977/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "tatsugiri_curly",
+      "number": 978,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "tatsugiri-curly",
+      "sourcePath": "0978",
+      "sourceFolder": "pmd/gen9/0978/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "tatsugiri_curly",
+      "number": 978,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "tatsugiri-curly",
+      "sourcePath": "0978/0000/0001",
+      "sourceFolder": "pmd/gen9/0978/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "tatsugiri_droopy",
+      "number": 978,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "tatsugiri-droopy",
+      "sourcePath": "0978/0002",
+      "sourceFolder": "forms/gen9/tatsugiri_droopy/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!217899432652308480>",
+        "secondary": [
+          "<@!356635814668664832>"
+        ],
+        "total": 2
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "tatsugiri_droopy",
+      "number": 978,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "tatsugiri-droopy",
+      "sourcePath": "0978/0002/0001",
+      "sourceFolder": "forms/gen9/tatsugiri_droopy/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!217899432652308480>",
+        "secondary": [
+          "<@!356635814668664832>"
+        ],
+        "total": 2
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "tatsugiri_stretchy",
+      "number": 978,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "tatsugiri-stretchy",
+      "sourcePath": "0978/0001",
+      "sourceFolder": "forms/gen9/tatsugiri_stretchy/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!217899432652308480>",
+        "secondary": [
+          "<@!544245909639397378>"
+        ],
+        "total": 2
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "tatsugiri_stretchy",
+      "number": 978,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "tatsugiri-stretchy",
+      "sourcePath": "0978/0001/0001",
+      "sourceFolder": "forms/gen9/tatsugiri_stretchy/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "annihilape",
+      "number": 979,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "annihilape",
+      "sourcePath": "0979",
+      "sourceFolder": "pmd/gen9/0979/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "annihilape",
+      "number": 979,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "annihilape",
+      "sourcePath": "0979/0000/0001",
+      "sourceFolder": "pmd/gen9/0979/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "clodsire",
+      "number": 980,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "clodsire",
+      "sourcePath": "0980",
+      "sourceFolder": "pmd/gen9/0980/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!503377084656254986>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "clodsire",
+      "number": 980,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "clodsire",
+      "sourcePath": "0980/0000/0001",
+      "sourceFolder": "pmd/gen9/0980/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!292039958829727744>",
+        "secondary": [
+          "<@!503377084656254986>"
+        ],
+        "total": 2
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "farigiraf",
+      "number": 981,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "farigiraf",
+      "sourcePath": "0981",
+      "sourceFolder": "pmd/gen9/0981/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "farigiraf",
+      "number": 981,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "farigiraf",
+      "sourcePath": "0981/0000/0001",
+      "sourceFolder": "pmd/gen9/0981/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "dudunsparce_two_segment",
+      "number": 982,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "dudunsparce-two-segment",
+      "sourcePath": "0982",
+      "sourceFolder": "pmd/gen9/0982/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!608107243329814529>",
+        "secondary": [
+          "<@!544245909639397378>"
+        ],
+        "total": 2
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "dudunsparce_two_segment",
+      "number": 982,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "dudunsparce-two-segment",
+      "sourcePath": "0982/0000/0001",
+      "sourceFolder": "pmd/gen9/0982/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "dudunsparce_three_segment",
+      "number": 982,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "dudunsparce-three-segment",
+      "sourcePath": "0982/0001",
+      "sourceFolder": "forms/gen9/dudunsparce_three_segment/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "dudunsparce_three_segment",
+      "number": 982,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "dudunsparce-three-segment",
+      "sourcePath": "0982/0001/0001",
+      "sourceFolder": "forms/gen9/dudunsparce_three_segment/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "kingambit",
+      "number": 983,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "kingambit",
+      "sourcePath": "0983",
+      "sourceFolder": "pmd/gen9/0983/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "kingambit",
+      "number": 983,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "kingambit",
+      "sourcePath": "0983/0000/0001",
+      "sourceFolder": "pmd/gen9/0983/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "great_tusk",
+      "number": 984,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "great-tusk",
+      "sourcePath": "0984",
+      "sourceFolder": "pmd/gen9/0984/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!350050109741858829>",
+        "secondary": [
+          "<@!229131140903075840>"
+        ],
+        "total": 2
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "great_tusk",
+      "number": 984,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "great-tusk",
+      "sourcePath": "0984/0000/0001",
+      "sourceFolder": "pmd/gen9/0984/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!350050109741858829>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "scream_tail",
+      "number": 985,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "scream-tail",
+      "sourcePath": "0985",
+      "sourceFolder": "pmd/gen9/0985/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "scream_tail",
+      "number": 985,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "scream-tail",
+      "sourcePath": "0985/0000/0001",
+      "sourceFolder": "pmd/gen9/0985/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "brute_bonnet",
+      "number": 986,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "brute-bonnet",
+      "sourcePath": "0986",
+      "sourceFolder": "pmd/gen9/0986/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "brute_bonnet",
+      "number": 986,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "brute-bonnet",
+      "sourcePath": "0986/0000/0001",
+      "sourceFolder": "pmd/gen9/0986/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "flutter_mane",
+      "number": 987,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "flutter-mane",
+      "sourcePath": "0987",
+      "sourceFolder": "pmd/gen9/0987/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "flutter_mane",
+      "number": 987,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "flutter-mane",
+      "sourcePath": "0987/0000/0001",
+      "sourceFolder": "pmd/gen9/0987/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!479305531522154507>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "slither_wing",
+      "number": 988,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "slither-wing",
+      "sourcePath": "0988",
+      "sourceFolder": "pmd/gen9/0988/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!229131140903075840>",
+        "secondary": [
+          "<@!544245909639397378>"
+        ],
+        "total": 2
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "slither_wing",
+      "number": 988,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "slither-wing",
+      "sourcePath": "0988/0000/0001",
+      "sourceFolder": "pmd/gen9/0988/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [
+          "<@!544245909639397378>"
+        ],
+        "total": 2
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "sandy_shocks",
+      "number": 989,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "sandy-shocks",
+      "sourcePath": "0989",
+      "sourceFolder": "pmd/gen9/0989/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!229131140903075840>",
+        "secondary": [
+          "<@!350050109741858829>"
+        ],
+        "total": 2
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "sandy_shocks",
+      "number": 989,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "sandy-shocks",
+      "sourcePath": "0989/0000/0001",
+      "sourceFolder": "pmd/gen9/0989/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "iron_treads",
+      "number": 990,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "iron-treads",
+      "sourcePath": "0990",
+      "sourceFolder": "pmd/gen9/0990/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "<@!350050109741858829>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "iron_treads",
+      "number": 990,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "iron-treads",
+      "sourcePath": "0990/0000/0001",
+      "sourceFolder": "pmd/gen9/0990/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "<@!350050109741858829>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "iron_bundle",
+      "number": 991,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "iron-bundle",
+      "sourcePath": "0991",
+      "sourceFolder": "pmd/gen9/0991/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!702275233125630042>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "iron_bundle",
+      "number": 991,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "iron-bundle",
+      "sourcePath": "0991/0000/0001",
+      "sourceFolder": "pmd/gen9/0991/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!215638650434617345>",
+        "secondary": [
+          "<@!576876006636519434>"
+        ],
+        "total": 2
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "iron_hands",
+      "number": 992,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "iron-hands",
+      "sourcePath": "0992",
+      "sourceFolder": "pmd/gen9/0992/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!608107243329814529>",
+        "secondary": [
+          "<@!229131140903075840>"
+        ],
+        "total": 2
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "iron_hands",
+      "number": 992,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "iron-hands",
+      "sourcePath": "0992/0000/0001",
+      "sourceFolder": "pmd/gen9/0992/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!350050109741858829>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "iron_jugulis",
+      "number": 993,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "iron-jugulis",
+      "sourcePath": "0993",
+      "sourceFolder": "pmd/gen9/0993/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "iron_jugulis",
+      "number": 993,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "iron-jugulis",
+      "sourcePath": "0993/0000/0001",
+      "sourceFolder": "pmd/gen9/0993/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "iron_moth",
+      "number": 994,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "iron-moth",
+      "sourcePath": "0994",
+      "sourceFolder": "pmd/gen9/0994/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!608107243329814529>",
+        "secondary": [
+          "<@!229131140903075840>"
+        ],
+        "total": 2
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "iron_moth",
+      "number": 994,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "iron-moth",
+      "sourcePath": "0994/0000/0001",
+      "sourceFolder": "pmd/gen9/0994/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "iron_thorns",
+      "number": 995,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "iron-thorns",
+      "sourcePath": "0995",
+      "sourceFolder": "pmd/gen9/0995/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!229131140903075840>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "iron_thorns",
+      "number": 995,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "iron-thorns",
+      "sourcePath": "0995/0000/0001",
+      "sourceFolder": "pmd/gen9/0995/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!350050109741858829>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "frigibax",
+      "number": 996,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "frigibax",
+      "sourcePath": "0996",
+      "sourceFolder": "pmd/gen9/0996/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!229131140903075840>",
+        "secondary": [
+          "<@!608107243329814529>",
+          "<@!656696412087648257>"
+        ],
+        "total": 3
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "frigibax",
+      "number": 996,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "frigibax",
+      "sourcePath": "0996/0000/0001",
+      "sourceFolder": "pmd/gen9/0996/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "arctibax",
+      "number": 997,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "arctibax",
+      "sourcePath": "0997",
+      "sourceFolder": "pmd/gen9/0997/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!229131140903075840>",
+        "secondary": [
+          "<@!608107243329814529>"
+        ],
+        "total": 2
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "arctibax",
+      "number": 997,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "arctibax",
+      "sourcePath": "0997/0000/0001",
+      "sourceFolder": "pmd/gen9/0997/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "baxcalibur",
+      "number": 998,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "baxcalibur",
+      "sourcePath": "0998",
+      "sourceFolder": "pmd/gen9/0998/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!229131140903075840>",
+        "secondary": [
+          "<@!608107243329814529>"
+        ],
+        "total": 2
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "baxcalibur",
+      "number": 998,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "baxcalibur",
+      "sourcePath": "0998/0000/0001",
+      "sourceFolder": "pmd/gen9/0998/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!350050109741858829>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "gimmighoul_chest",
+      "number": 999,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "gimmighoul-chest",
+      "sourcePath": "0999",
+      "sourceFolder": "pmd/gen9/0999/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "gimmighoul_chest",
+      "number": 999,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "gimmighoul-chest",
+      "sourcePath": "0999/0000/0001",
+      "sourceFolder": "pmd/gen9/0999/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "gimmighoul_roaming",
+      "number": 999,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "gimmighoul-roaming",
+      "sourcePath": "0999/0001",
+      "sourceFolder": "forms/gen9/gimmighoul_roaming/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!350050109741858829>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "gimmighoul_roaming",
+      "number": 999,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "gimmighoul-roaming",
+      "sourcePath": "0999/0001/0001",
+      "sourceFolder": "forms/gen9/gimmighoul_roaming/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!350050109741858829>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "gholdengo",
+      "number": 1000,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "gholdengo",
+      "sourcePath": "1000",
+      "sourceFolder": "pmd/gen9/1000/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [
+          "<@!350050109741858829>"
+        ],
+        "total": 2
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "gholdengo",
+      "number": 1000,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "gholdengo",
+      "sourcePath": "1000/0000/0001",
+      "sourceFolder": "pmd/gen9/1000/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!157796074457661440>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "wo_chien",
+      "number": 1001,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "wo-chien",
+      "sourcePath": "1001",
+      "sourceFolder": "pmd/gen9/1001/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "wo_chien",
+      "number": 1001,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "wo-chien",
+      "sourcePath": "1001/0000/0001",
+      "sourceFolder": "pmd/gen9/1001/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "chien_pao",
+      "number": 1002,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "chien-pao",
+      "sourcePath": "1002",
+      "sourceFolder": "pmd/gen9/1002/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "chien_pao",
+      "number": 1002,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "chien-pao",
+      "sourcePath": "1002/0000/0001",
+      "sourceFolder": "pmd/gen9/1002/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "ting_lu",
+      "number": 1003,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "ting-lu",
+      "sourcePath": "1003",
+      "sourceFolder": "pmd/gen9/1003/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "<@!350050109741858829>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "ting_lu",
+      "number": 1003,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "ting-lu",
+      "sourcePath": "1003/0000/0001",
+      "sourceFolder": "pmd/gen9/1003/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "<@!350050109741858829>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "chi_yu",
+      "number": 1004,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "chi-yu",
+      "sourcePath": "1004",
+      "sourceFolder": "pmd/gen9/1004/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!608107243329814529>",
+        "secondary": [
+          "<@!272761782269902848>"
+        ],
+        "total": 2
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "chi_yu",
+      "number": 1004,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "chi-yu",
+      "sourcePath": "1004/0000/0001",
+      "sourceFolder": "pmd/gen9/1004/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "roaring_moon",
+      "number": 1005,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "roaring-moon",
+      "sourcePath": "1005",
+      "sourceFolder": "pmd/gen9/1005/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "FERMRACK",
+        "secondary": [
+          "<@!229131140903075840>",
+          "<@!608107243329814529>"
+        ],
+        "total": 3
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "roaring_moon",
+      "number": 1005,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "roaring-moon",
+      "sourcePath": "1005/0000/0001",
+      "sourceFolder": "pmd/gen9/1005/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "iron_valiant",
+      "number": 1006,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "iron-valiant",
+      "sourcePath": "1006",
+      "sourceFolder": "pmd/gen9/1006/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "iron_valiant",
+      "number": 1006,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "iron-valiant",
+      "sourcePath": "1006/0000/0001",
+      "sourceFolder": "pmd/gen9/1006/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "koraidon_apex_build",
+      "number": 1007,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "koraidon-apex-build",
+      "sourcePath": "1007",
+      "sourceFolder": "pmd/gen9/1007/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "koraidon_apex_build",
+      "number": 1007,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "koraidon-apex-build",
+      "sourcePath": "1007/0000/0001",
+      "sourceFolder": "pmd/gen9/1007/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "koraidon_limited_build",
+      "number": 1007,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "koraidon-limited-build",
+      "sourcePath": "1007/0001",
+      "sourceFolder": "forms/gen9/koraidon_limited_build/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "koraidon_limited_build",
+      "number": 1007,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "koraidon-limited-build",
+      "sourcePath": "1007/0001/0001",
+      "sourceFolder": "forms/gen9/koraidon_limited_build/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "koraidon_sprinting_build",
+      "number": 1007,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "koraidon-sprinting-build",
+      "sourcePath": "",
+      "sourceFolder": "forms/gen9/koraidon_sprinting_build/normal",
+      "formListed": false,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {},
+      "reason": "Exact form subgroup is not cataloged in pinned tracker"
+    },
+    {
+      "appKey": "koraidon_sprinting_build",
+      "number": 1007,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "koraidon-sprinting-build",
+      "sourcePath": "",
+      "sourceFolder": "forms/gen9/koraidon_sprinting_build/shiny",
+      "formListed": false,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {},
+      "reason": "Exact form subgroup is not cataloged in pinned tracker"
+    },
+    {
+      "appKey": "koraidon_swimming_build",
+      "number": 1007,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "koraidon-swimming-build",
+      "sourcePath": "",
+      "sourceFolder": "forms/gen9/koraidon_swimming_build/normal",
+      "formListed": false,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {},
+      "reason": "Exact form subgroup is not cataloged in pinned tracker"
+    },
+    {
+      "appKey": "koraidon_swimming_build",
+      "number": 1007,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "koraidon-swimming-build",
+      "sourcePath": "",
+      "sourceFolder": "forms/gen9/koraidon_swimming_build/shiny",
+      "formListed": false,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {},
+      "reason": "Exact form subgroup is not cataloged in pinned tracker"
+    },
+    {
+      "appKey": "koraidon_gliding_build",
+      "number": 1007,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "koraidon-gliding-build",
+      "sourcePath": "",
+      "sourceFolder": "forms/gen9/koraidon_gliding_build/normal",
+      "formListed": false,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {},
+      "reason": "Exact form subgroup is not cataloged in pinned tracker"
+    },
+    {
+      "appKey": "koraidon_gliding_build",
+      "number": 1007,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "koraidon-gliding-build",
+      "sourcePath": "",
+      "sourceFolder": "forms/gen9/koraidon_gliding_build/shiny",
+      "formListed": false,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {},
+      "reason": "Exact form subgroup is not cataloged in pinned tracker"
+    },
+    {
+      "appKey": "miraidon_ultimate_mode",
+      "number": 1008,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "miraidon-ultimate-mode",
+      "sourcePath": "1008",
+      "sourceFolder": "pmd/gen9/1008/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "miraidon_ultimate_mode",
+      "number": 1008,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "miraidon-ultimate-mode",
+      "sourcePath": "1008/0000/0001",
+      "sourceFolder": "pmd/gen9/1008/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "miraidon_low_power_mode",
+      "number": 1008,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "miraidon-low-power-mode",
+      "sourcePath": "1008/0001",
+      "sourceFolder": "forms/gen9/miraidon_low_power_mode/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "miraidon_low_power_mode",
+      "number": 1008,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "miraidon-low-power-mode",
+      "sourcePath": "1008/0001/0001",
+      "sourceFolder": "forms/gen9/miraidon_low_power_mode/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "miraidon_drive_mode",
+      "number": 1008,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "miraidon-drive-mode",
+      "sourcePath": "",
+      "sourceFolder": "forms/gen9/miraidon_drive_mode/normal",
+      "formListed": false,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {},
+      "reason": "Exact form subgroup is not cataloged in pinned tracker"
+    },
+    {
+      "appKey": "miraidon_drive_mode",
+      "number": 1008,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "miraidon-drive-mode",
+      "sourcePath": "",
+      "sourceFolder": "forms/gen9/miraidon_drive_mode/shiny",
+      "formListed": false,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {},
+      "reason": "Exact form subgroup is not cataloged in pinned tracker"
+    },
+    {
+      "appKey": "miraidon_aquatic_mode",
+      "number": 1008,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "miraidon-aquatic-mode",
+      "sourcePath": "",
+      "sourceFolder": "forms/gen9/miraidon_aquatic_mode/normal",
+      "formListed": false,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {},
+      "reason": "Exact form subgroup is not cataloged in pinned tracker"
+    },
+    {
+      "appKey": "miraidon_aquatic_mode",
+      "number": 1008,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "miraidon-aquatic-mode",
+      "sourcePath": "",
+      "sourceFolder": "forms/gen9/miraidon_aquatic_mode/shiny",
+      "formListed": false,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {},
+      "reason": "Exact form subgroup is not cataloged in pinned tracker"
+    },
+    {
+      "appKey": "miraidon_glide_mode",
+      "number": 1008,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "miraidon-glide-mode",
+      "sourcePath": "",
+      "sourceFolder": "forms/gen9/miraidon_glide_mode/normal",
+      "formListed": false,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {},
+      "reason": "Exact form subgroup is not cataloged in pinned tracker"
+    },
+    {
+      "appKey": "miraidon_glide_mode",
+      "number": 1008,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "miraidon-glide-mode",
+      "sourcePath": "",
+      "sourceFolder": "forms/gen9/miraidon_glide_mode/shiny",
+      "formListed": false,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {},
+      "reason": "Exact form subgroup is not cataloged in pinned tracker"
+    },
+    {
+      "appKey": "walking_wake",
+      "number": 1009,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "walking-wake",
+      "sourcePath": "1009",
+      "sourceFolder": "pmd/gen9/1009/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!350050109741858829>",
+        "secondary": [
+          "<@!544245909639397378>",
+          "<@!229131140903075840>"
+        ],
+        "total": 3
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "walking_wake",
+      "number": 1009,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "walking-wake",
+      "sourcePath": "1009/0000/0001",
+      "sourceFolder": "pmd/gen9/1009/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!350050109741858829>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "iron_leaves",
+      "number": 1010,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "iron-leaves",
+      "sourcePath": "1010",
+      "sourceFolder": "pmd/gen9/1010/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!608107243329814529>",
+        "secondary": [
+          "<@!356635814668664832>"
+        ],
+        "total": 2
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "iron_leaves",
+      "number": 1010,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "iron-leaves",
+      "sourcePath": "1010/0000/0001",
+      "sourceFolder": "pmd/gen9/1010/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "dipplin",
+      "number": 1011,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "dipplin",
+      "sourcePath": "1011",
+      "sourceFolder": "pmd/gen9/1011/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!229131140903075840>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "dipplin",
+      "number": 1011,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "dipplin",
+      "sourcePath": "1011/0000/0001",
+      "sourceFolder": "pmd/gen9/1011/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!861005464682889266>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "poltchageist_counterfeit",
+      "number": 1012,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "poltchageist-counterfeit",
+      "sourcePath": "1012",
+      "sourceFolder": "pmd/gen9/1012/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!1116961261331152986>",
+        "secondary": [
+          "<@!356635814668664832>"
+        ],
+        "total": 2
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "poltchageist_counterfeit",
+      "number": 1012,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "poltchageist-counterfeit",
+      "sourcePath": "1012/0000/0001",
+      "sourceFolder": "pmd/gen9/1012/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "poltchageist_artisan",
+      "number": 1012,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "poltchageist-artisan",
+      "sourcePath": "",
+      "sourceFolder": "forms/gen9/poltchageist_artisan/normal",
+      "formListed": false,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {},
+      "reason": "Exact form subgroup is not cataloged in pinned tracker"
+    },
+    {
+      "appKey": "poltchageist_artisan",
+      "number": 1012,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "poltchageist-artisan",
+      "sourcePath": "",
+      "sourceFolder": "forms/gen9/poltchageist_artisan/shiny",
+      "formListed": false,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {},
+      "reason": "Exact form subgroup is not cataloged in pinned tracker"
+    },
+    {
+      "appKey": "sinistcha_unremarkable",
+      "number": 1013,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "sinistcha-unremarkable",
+      "sourcePath": "1013",
+      "sourceFolder": "pmd/gen9/1013/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!1116961261331152986>",
+        "secondary": [
+          "<@!356635814668664832>"
+        ],
+        "total": 2
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "sinistcha_unremarkable",
+      "number": 1013,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "sinistcha-unremarkable",
+      "sourcePath": "1013/0000/0001",
+      "sourceFolder": "pmd/gen9/1013/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "sinistcha_masterpiece",
+      "number": 1013,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "sinistcha-masterpiece",
+      "sourcePath": "",
+      "sourceFolder": "forms/gen9/sinistcha_masterpiece/normal",
+      "formListed": false,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {},
+      "reason": "Exact form subgroup is not cataloged in pinned tracker"
+    },
+    {
+      "appKey": "sinistcha_masterpiece",
+      "number": 1013,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "sinistcha-masterpiece",
+      "sourcePath": "",
+      "sourceFolder": "forms/gen9/sinistcha_masterpiece/shiny",
+      "formListed": false,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {},
+      "reason": "Exact form subgroup is not cataloged in pinned tracker"
+    },
+    {
+      "appKey": "okidogi",
+      "number": 1014,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "okidogi",
+      "sourcePath": "1014",
+      "sourceFolder": "pmd/gen9/1014/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "okidogi",
+      "number": 1014,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "okidogi",
+      "sourcePath": "1014/0000/0001",
+      "sourceFolder": "pmd/gen9/1014/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "munkidori",
+      "number": 1015,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "munkidori",
+      "sourcePath": "1015",
+      "sourceFolder": "pmd/gen9/1015/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!702275233125630042>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "munkidori",
+      "number": 1015,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "munkidori",
+      "sourcePath": "1015/0000/0001",
+      "sourceFolder": "pmd/gen9/1015/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!823932975916777512>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "fezandipiti",
+      "number": 1016,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "fezandipiti",
+      "sourcePath": "1016",
+      "sourceFolder": "pmd/gen9/1016/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "fezandipiti",
+      "number": 1016,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "fezandipiti",
+      "sourcePath": "1016/0000/0001",
+      "sourceFolder": "pmd/gen9/1016/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "ogerpon",
+      "number": 1017,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "ogerpon",
+      "sourcePath": "1017",
+      "sourceFolder": "pmd/gen9/1017/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "ogerpon",
+      "number": 1017,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "ogerpon",
+      "sourcePath": "1017/0000/0001",
+      "sourceFolder": "pmd/gen9/1017/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!576876006636519434>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "ogerpon_wellspring_mask",
+      "number": 1017,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "ogerpon-wellspring-mask",
+      "sourcePath": "1017/0001",
+      "sourceFolder": "forms/gen9/ogerpon_wellspring_mask/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "ogerpon_wellspring_mask",
+      "number": 1017,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "ogerpon-wellspring-mask",
+      "sourcePath": "1017/0001/0001",
+      "sourceFolder": "forms/gen9/ogerpon_wellspring_mask/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!576876006636519434>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "ogerpon_hearthflame_mask",
+      "number": 1017,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "ogerpon-hearthflame-mask",
+      "sourcePath": "1017/0002",
+      "sourceFolder": "forms/gen9/ogerpon_hearthflame_mask/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "ogerpon_hearthflame_mask",
+      "number": 1017,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "ogerpon-hearthflame-mask",
+      "sourcePath": "1017/0002/0001",
+      "sourceFolder": "forms/gen9/ogerpon_hearthflame_mask/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!576876006636519434>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "ogerpon_cornerstone_mask",
+      "number": 1017,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "ogerpon-cornerstone-mask",
+      "sourcePath": "1017/0003",
+      "sourceFolder": "forms/gen9/ogerpon_cornerstone_mask/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "ogerpon_cornerstone_mask",
+      "number": 1017,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "ogerpon-cornerstone-mask",
+      "sourcePath": "1017/0003/0001",
+      "sourceFolder": "forms/gen9/ogerpon_cornerstone_mask/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!576876006636519434>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "archaludon",
+      "number": 1018,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "archaludon",
+      "sourcePath": "1018",
+      "sourceFolder": "pmd/gen9/1018/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!229131140903075840>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "archaludon",
+      "number": 1018,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "archaludon",
+      "sourcePath": "1018/0000/0001",
+      "sourceFolder": "pmd/gen9/1018/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "hydrapple",
+      "number": 1019,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "hydrapple",
+      "sourcePath": "1019",
+      "sourceFolder": "pmd/gen9/1019/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!229131140903075840>",
+        "secondary": [
+          "<@!356635814668664832>"
+        ],
+        "total": 2
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "hydrapple",
+      "number": 1019,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "hydrapple",
+      "sourcePath": "1019/0000/0001",
+      "sourceFolder": "pmd/gen9/1019/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "gouging_fire",
+      "number": 1020,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "gouging-fire",
+      "sourcePath": "1020",
+      "sourceFolder": "pmd/gen9/1020/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "<@!350050109741858829>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "gouging_fire",
+      "number": 1020,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "gouging-fire",
+      "sourcePath": "1020/0000/0001",
+      "sourceFolder": "pmd/gen9/1020/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "<@!350050109741858829>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "raging_bolt",
+      "number": 1021,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "raging-bolt",
+      "sourcePath": "1021",
+      "sourceFolder": "pmd/gen9/1021/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "<@!653416391201783856>",
+        "secondary": [
+          "<@!608107243329814529>",
+          "<@!330751862590406656>"
+        ],
+        "total": 3
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "raging_bolt",
+      "number": 1021,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "raging-bolt",
+      "sourcePath": "1021/0000/0001",
+      "sourceFolder": "pmd/gen9/1021/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "iron_boulder",
+      "number": 1022,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "iron-boulder",
+      "sourcePath": "1022",
+      "sourceFolder": "pmd/gen9/1022/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "iron_boulder",
+      "number": 1022,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "iron-boulder",
+      "sourcePath": "1022/0000/0001",
+      "sourceFolder": "pmd/gen9/1022/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "iron_crown",
+      "number": 1023,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "iron-crown",
+      "sourcePath": "1023",
+      "sourceFolder": "pmd/gen9/1023/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "iron_crown",
+      "number": 1023,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "iron-crown",
+      "sourcePath": "1023/0000/0001",
+      "sourceFolder": "pmd/gen9/1023/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "terapagos",
+      "number": 1024,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "terapagos",
+      "sourcePath": "1024",
+      "sourceFolder": "pmd/gen9/1024/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!350050109741858829>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "terapagos",
+      "number": 1024,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "terapagos",
+      "sourcePath": "1024/0000/0001",
+      "sourceFolder": "pmd/gen9/1024/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!350050109741858829>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "pecharunt",
+      "number": 1025,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "pecharunt",
+      "sourcePath": "1025",
+      "sourceFolder": "pmd/gen9/1025/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!350050109741858829>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    },
+    {
+      "appKey": "pecharunt",
+      "number": 1025,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "pecharunt",
+      "sourcePath": "1025/0000/0001",
+      "sourceFolder": "pmd/gen9/1025/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!350050109741858829>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": ""
+    }
+  ]
+}

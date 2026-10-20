@@ -1,0 +1,2114 @@
+{
+  "source": {
+    "commit": "209eb143d6f354f40c32f592440d5ba92b2cc36d",
+    "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/209eb143d6f354f40c32f592440d5ba92b2cc36d/tracker.json",
+    "sha256": "4064b726c851352c070e373668dce0415807592d82e3e669d96f1853071872cb"
+  },
+  "originalAuditSha256": "dbdc47af1be90107a848687e77ff7c3dbd85d9888ea2984c871ed20e695bf460",
+  "entries": [
+    {
+      "appKey": "oinkologne_male",
+      "number": 916,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "oinkologne-male",
+      "sourcePath": "0916/0000/0001",
+      "sourceFolder": "forms-updated/gen9/oinkologne_male/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "oinkologne_female",
+      "number": 916,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "oinkologne-female",
+      "sourcePath": "0916/0000/0000/0002",
+      "sourceFolder": "forms-updated/gen9/oinkologne_female/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "oinkologne_female",
+      "number": 916,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "oinkologne-female",
+      "sourcePath": "0916/0000/0001/0002",
+      "sourceFolder": "forms-updated/gen9/oinkologne_female/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "dolliv",
+      "number": 929,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "dolliv",
+      "sourcePath": "0929",
+      "sourceFolder": "forms-updated/gen9/dolliv/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "<@!350050109741858829>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "dolliv",
+      "number": 929,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "dolliv",
+      "sourcePath": "0929/0000/0001",
+      "sourceFolder": "forms-updated/gen9/dolliv/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "<@!350050109741858829>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "squawkabilly_green_plumage",
+      "number": 931,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "squawkabilly-green-plumage",
+      "sourcePath": "0931",
+      "sourceFolder": "forms-updated/gen9/squawkabilly_green_plumage/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "squawkabilly_green_plumage",
+      "number": 931,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "squawkabilly-green-plumage",
+      "sourcePath": "0931/0000/0001",
+      "sourceFolder": "forms-updated/gen9/squawkabilly_green_plumage/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "squawkabilly_blue_plumage",
+      "number": 931,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "squawkabilly-blue-plumage",
+      "sourcePath": "0931/0001",
+      "sourceFolder": "forms-updated/gen9/squawkabilly_blue_plumage/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "squawkabilly_blue_plumage",
+      "number": 931,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "squawkabilly-blue-plumage",
+      "sourcePath": "0931/0001/0001",
+      "sourceFolder": "forms-updated/gen9/squawkabilly_blue_plumage/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "squawkabilly_yellow_plumage",
+      "number": 931,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "squawkabilly-yellow-plumage",
+      "sourcePath": "0931/0002",
+      "sourceFolder": "forms-updated/gen9/squawkabilly_yellow_plumage/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "squawkabilly_yellow_plumage",
+      "number": 931,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "squawkabilly-yellow-plumage",
+      "sourcePath": "0931/0002/0001",
+      "sourceFolder": "forms-updated/gen9/squawkabilly_yellow_plumage/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "squawkabilly_white_plumage",
+      "number": 931,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "squawkabilly-white-plumage",
+      "sourcePath": "0931/0003",
+      "sourceFolder": "forms-updated/gen9/squawkabilly_white_plumage/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "squawkabilly_white_plumage",
+      "number": 931,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "squawkabilly-white-plumage",
+      "sourcePath": "0931/0003/0001",
+      "sourceFolder": "forms-updated/gen9/squawkabilly_white_plumage/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "naclstack",
+      "number": 933,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "naclstack",
+      "sourcePath": "0933/0000/0001",
+      "sourceFolder": "forms-updated/gen9/naclstack/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "maschiff",
+      "number": 942,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "maschiff",
+      "sourcePath": "0942",
+      "sourceFolder": "forms-updated/gen9/maschiff/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "maschiff",
+      "number": 942,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "maschiff",
+      "sourcePath": "0942/0000/0001",
+      "sourceFolder": "forms-updated/gen9/maschiff/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "mabosstiff",
+      "number": 943,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "mabosstiff",
+      "sourcePath": "0943",
+      "sourceFolder": "forms-updated/gen9/mabosstiff/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "mabosstiff",
+      "number": 943,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "mabosstiff",
+      "sourcePath": "0943/0000/0001",
+      "sourceFolder": "forms-updated/gen9/mabosstiff/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "shroodle",
+      "number": 944,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "shroodle",
+      "sourcePath": "0944",
+      "sourceFolder": "forms-updated/gen9/shroodle/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "shroodle",
+      "number": 944,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "shroodle",
+      "sourcePath": "0944/0000/0001",
+      "sourceFolder": "forms-updated/gen9/shroodle/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "grafaiai",
+      "number": 945,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "grafaiai",
+      "sourcePath": "0945",
+      "sourceFolder": "forms-updated/gen9/grafaiai/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "<@!350050109741858829>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "grafaiai",
+      "number": 945,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "grafaiai",
+      "sourcePath": "0945/0000/0001",
+      "sourceFolder": "forms-updated/gen9/grafaiai/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "<@!350050109741858829>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "brambleghast",
+      "number": 947,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "brambleghast",
+      "sourcePath": "0947",
+      "sourceFolder": "forms-updated/gen9/brambleghast/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "brambleghast",
+      "number": 947,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "brambleghast",
+      "sourcePath": "0947/0000/0001",
+      "sourceFolder": "forms-updated/gen9/brambleghast/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "toedscruel",
+      "number": 949,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "toedscruel",
+      "sourcePath": "0949",
+      "sourceFolder": "forms-updated/gen9/toedscruel/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "toedscruel",
+      "number": 949,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "toedscruel",
+      "sourcePath": "0949/0000/0001",
+      "sourceFolder": "forms-updated/gen9/toedscruel/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "klawf",
+      "number": 950,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "klawf",
+      "sourcePath": "0950",
+      "sourceFolder": "forms-updated/gen9/klawf/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "klawf",
+      "number": 950,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "klawf",
+      "sourcePath": "0950/0000/0001",
+      "sourceFolder": "forms-updated/gen9/klawf/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "rabsca",
+      "number": 954,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "rabsca",
+      "sourcePath": "0954",
+      "sourceFolder": "forms-updated/gen9/rabsca/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "rabsca",
+      "number": 954,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "rabsca",
+      "sourcePath": "0954/0000/0001",
+      "sourceFolder": "forms-updated/gen9/rabsca/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "espathra",
+      "number": 956,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "espathra",
+      "sourcePath": "0956",
+      "sourceFolder": "forms-updated/gen9/espathra/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "espathra",
+      "number": 956,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "espathra",
+      "sourcePath": "0956/0000/0001",
+      "sourceFolder": "forms-updated/gen9/espathra/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "bombirdier",
+      "number": 962,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "bombirdier",
+      "sourcePath": "0962",
+      "sourceFolder": "forms-updated/gen9/bombirdier/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "bombirdier",
+      "number": 962,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "bombirdier",
+      "sourcePath": "0962/0000/0001",
+      "sourceFolder": "forms-updated/gen9/bombirdier/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "flamigo",
+      "number": 973,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "flamigo",
+      "sourcePath": "0973",
+      "sourceFolder": "forms-updated/gen9/flamigo/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "flamigo",
+      "number": 973,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "flamigo",
+      "sourcePath": "0973/0000/0001",
+      "sourceFolder": "forms-updated/gen9/flamigo/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "dudunsparce_three_segment",
+      "number": 982,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "dudunsparce-three-segment",
+      "sourcePath": "0982/0001",
+      "sourceFolder": "forms-updated/gen9/dudunsparce_three_segment/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "dudunsparce_three_segment",
+      "number": 982,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "dudunsparce-three-segment",
+      "sourcePath": "0982/0001/0001",
+      "sourceFolder": "forms-updated/gen9/dudunsparce_three_segment/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "kingambit",
+      "number": 983,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "kingambit",
+      "sourcePath": "0983",
+      "sourceFolder": "forms-updated/gen9/kingambit/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "kingambit",
+      "number": 983,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "kingambit",
+      "sourcePath": "0983/0000/0001",
+      "sourceFolder": "forms-updated/gen9/kingambit/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "brute_bonnet",
+      "number": 986,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "brute-bonnet",
+      "sourcePath": "0986",
+      "sourceFolder": "forms-updated/gen9/brute_bonnet/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "brute_bonnet",
+      "number": 986,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "brute-bonnet",
+      "sourcePath": "0986/0000/0001",
+      "sourceFolder": "forms-updated/gen9/brute_bonnet/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "iron_treads",
+      "number": 990,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "iron-treads",
+      "sourcePath": "0990",
+      "sourceFolder": "forms-updated/gen9/iron_treads/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "<@!350050109741858829>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "iron_treads",
+      "number": 990,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "iron-treads",
+      "sourcePath": "0990/0000/0001",
+      "sourceFolder": "forms-updated/gen9/iron_treads/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "<@!350050109741858829>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "iron_jugulis",
+      "number": 993,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "iron-jugulis",
+      "sourcePath": "0993",
+      "sourceFolder": "forms-updated/gen9/iron_jugulis/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "iron_jugulis",
+      "number": 993,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "iron-jugulis",
+      "sourcePath": "0993/0000/0001",
+      "sourceFolder": "forms-updated/gen9/iron_jugulis/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "gimmighoul_chest",
+      "number": 999,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "gimmighoul-chest",
+      "sourcePath": "0999",
+      "sourceFolder": "forms-updated/gen9/gimmighoul_chest/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "gimmighoul_chest",
+      "number": 999,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "gimmighoul-chest",
+      "sourcePath": "0999/0000/0001",
+      "sourceFolder": "forms-updated/gen9/gimmighoul_chest/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "wo_chien",
+      "number": 1001,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "wo-chien",
+      "sourcePath": "1001",
+      "sourceFolder": "forms-updated/gen9/wo_chien/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "wo_chien",
+      "number": 1001,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "wo-chien",
+      "sourcePath": "1001/0000/0001",
+      "sourceFolder": "forms-updated/gen9/wo_chien/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "chien_pao",
+      "number": 1002,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "chien-pao",
+      "sourcePath": "1002",
+      "sourceFolder": "forms-updated/gen9/chien_pao/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "chien_pao",
+      "number": 1002,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "chien-pao",
+      "sourcePath": "1002/0000/0001",
+      "sourceFolder": "forms-updated/gen9/chien_pao/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "ting_lu",
+      "number": 1003,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "ting-lu",
+      "sourcePath": "1003",
+      "sourceFolder": "forms-updated/gen9/ting_lu/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "<@!350050109741858829>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "ting_lu",
+      "number": 1003,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "ting-lu",
+      "sourcePath": "1003/0000/0001",
+      "sourceFolder": "forms-updated/gen9/ting_lu/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "<@!350050109741858829>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "koraidon_apex_build",
+      "number": 1007,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "koraidon-apex-build",
+      "sourcePath": "1007/0000/0001",
+      "sourceFolder": "forms-updated/gen9/koraidon_apex_build/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "koraidon_limited_build",
+      "number": 1007,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "koraidon-limited-build",
+      "sourcePath": "1007/0001",
+      "sourceFolder": "forms-updated/gen9/koraidon_limited_build/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "koraidon_limited_build",
+      "number": 1007,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "koraidon-limited-build",
+      "sourcePath": "1007/0001/0001",
+      "sourceFolder": "forms-updated/gen9/koraidon_limited_build/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "koraidon_sprinting_build",
+      "number": 1007,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "koraidon-sprinting-build",
+      "sourcePath": "",
+      "sourceFolder": "forms-updated/gen9/koraidon_sprinting_build/normal",
+      "formListed": false,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {},
+      "reason": "Exact form subgroup is not cataloged in pinned tracker",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "koraidon_sprinting_build",
+      "number": 1007,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "koraidon-sprinting-build",
+      "sourcePath": "",
+      "sourceFolder": "forms-updated/gen9/koraidon_sprinting_build/shiny",
+      "formListed": false,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {},
+      "reason": "Exact form subgroup is not cataloged in pinned tracker",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "koraidon_swimming_build",
+      "number": 1007,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "koraidon-swimming-build",
+      "sourcePath": "",
+      "sourceFolder": "forms-updated/gen9/koraidon_swimming_build/normal",
+      "formListed": false,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {},
+      "reason": "Exact form subgroup is not cataloged in pinned tracker",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "koraidon_swimming_build",
+      "number": 1007,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "koraidon-swimming-build",
+      "sourcePath": "",
+      "sourceFolder": "forms-updated/gen9/koraidon_swimming_build/shiny",
+      "formListed": false,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {},
+      "reason": "Exact form subgroup is not cataloged in pinned tracker",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "koraidon_gliding_build",
+      "number": 1007,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "koraidon-gliding-build",
+      "sourcePath": "",
+      "sourceFolder": "forms-updated/gen9/koraidon_gliding_build/normal",
+      "formListed": false,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {},
+      "reason": "Exact form subgroup is not cataloged in pinned tracker",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "koraidon_gliding_build",
+      "number": 1007,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "koraidon-gliding-build",
+      "sourcePath": "",
+      "sourceFolder": "forms-updated/gen9/koraidon_gliding_build/shiny",
+      "formListed": false,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {},
+      "reason": "Exact form subgroup is not cataloged in pinned tracker",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "miraidon_ultimate_mode",
+      "number": 1008,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "miraidon-ultimate-mode",
+      "sourcePath": "1008",
+      "sourceFolder": "forms-updated/gen9/miraidon_ultimate_mode/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "miraidon_ultimate_mode",
+      "number": 1008,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "miraidon-ultimate-mode",
+      "sourcePath": "1008/0000/0001",
+      "sourceFolder": "forms-updated/gen9/miraidon_ultimate_mode/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "miraidon_drive_mode",
+      "number": 1008,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "miraidon-drive-mode",
+      "sourcePath": "",
+      "sourceFolder": "forms-updated/gen9/miraidon_drive_mode/normal",
+      "formListed": false,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {},
+      "reason": "Exact form subgroup is not cataloged in pinned tracker",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "miraidon_drive_mode",
+      "number": 1008,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "miraidon-drive-mode",
+      "sourcePath": "",
+      "sourceFolder": "forms-updated/gen9/miraidon_drive_mode/shiny",
+      "formListed": false,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {},
+      "reason": "Exact form subgroup is not cataloged in pinned tracker",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "miraidon_aquatic_mode",
+      "number": 1008,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "miraidon-aquatic-mode",
+      "sourcePath": "",
+      "sourceFolder": "forms-updated/gen9/miraidon_aquatic_mode/normal",
+      "formListed": false,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {},
+      "reason": "Exact form subgroup is not cataloged in pinned tracker",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "miraidon_aquatic_mode",
+      "number": 1008,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "miraidon-aquatic-mode",
+      "sourcePath": "",
+      "sourceFolder": "forms-updated/gen9/miraidon_aquatic_mode/shiny",
+      "formListed": false,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {},
+      "reason": "Exact form subgroup is not cataloged in pinned tracker",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "miraidon_glide_mode",
+      "number": 1008,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "miraidon-glide-mode",
+      "sourcePath": "",
+      "sourceFolder": "forms-updated/gen9/miraidon_glide_mode/normal",
+      "formListed": false,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {},
+      "reason": "Exact form subgroup is not cataloged in pinned tracker",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "miraidon_glide_mode",
+      "number": 1008,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "miraidon-glide-mode",
+      "sourcePath": "",
+      "sourceFolder": "forms-updated/gen9/miraidon_glide_mode/shiny",
+      "formListed": false,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {},
+      "reason": "Exact form subgroup is not cataloged in pinned tracker",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "poltchageist_artisan",
+      "number": 1012,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "poltchageist-artisan",
+      "sourcePath": "",
+      "sourceFolder": "forms-updated/gen9/poltchageist_artisan/normal",
+      "formListed": false,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {},
+      "reason": "Exact form subgroup is not cataloged in pinned tracker",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "poltchageist_artisan",
+      "number": 1012,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "poltchageist-artisan",
+      "sourcePath": "",
+      "sourceFolder": "forms-updated/gen9/poltchageist_artisan/shiny",
+      "formListed": false,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {},
+      "reason": "Exact form subgroup is not cataloged in pinned tracker",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "sinistcha_masterpiece",
+      "number": 1013,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "sinistcha-masterpiece",
+      "sourcePath": "",
+      "sourceFolder": "forms-updated/gen9/sinistcha_masterpiece/normal",
+      "formListed": false,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {},
+      "reason": "Exact form subgroup is not cataloged in pinned tracker",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "sinistcha_masterpiece",
+      "number": 1013,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "sinistcha-masterpiece",
+      "sourcePath": "",
+      "sourceFolder": "forms-updated/gen9/sinistcha_masterpiece/shiny",
+      "formListed": false,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {},
+      "reason": "Exact form subgroup is not cataloged in pinned tracker",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "okidogi",
+      "number": 1014,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "okidogi",
+      "sourcePath": "1014",
+      "sourceFolder": "forms-updated/gen9/okidogi/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "okidogi",
+      "number": 1014,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "okidogi",
+      "sourcePath": "1014/0000/0001",
+      "sourceFolder": "forms-updated/gen9/okidogi/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "gouging_fire",
+      "number": 1020,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "gouging-fire",
+      "sourcePath": "1020",
+      "sourceFolder": "forms-updated/gen9/gouging_fire/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "<@!350050109741858829>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "gouging_fire",
+      "number": 1020,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "gouging-fire",
+      "sourcePath": "1020/0000/0001",
+      "sourceFolder": "forms-updated/gen9/gouging_fire/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "<@!350050109741858829>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "raging_bolt",
+      "number": 1021,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "raging-bolt",
+      "sourcePath": "1021",
+      "sourceFolder": "forms-updated/gen9/raging_bolt/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "<@!653416391201783856>",
+        "secondary": [
+          "<@!608107243329814529>",
+          "<@!330751862590406656>"
+        ],
+        "total": 3
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "raging_bolt",
+      "number": 1021,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "raging-bolt",
+      "sourcePath": "1021/0000/0001",
+      "sourceFolder": "forms-updated/gen9/raging_bolt/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "iron_boulder",
+      "number": 1022,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "iron-boulder",
+      "sourcePath": "1022",
+      "sourceFolder": "forms-updated/gen9/iron_boulder/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "iron_boulder",
+      "number": 1022,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "iron-boulder",
+      "sourcePath": "1022/0000/0001",
+      "sourceFolder": "forms-updated/gen9/iron_boulder/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "iron_crown",
+      "number": 1023,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "iron-crown",
+      "sourcePath": "1023",
+      "sourceFolder": "forms-updated/gen9/iron_crown/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "iron_crown",
+      "number": 1023,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "iron-crown",
+      "sourcePath": "1023/0000/0001",
+      "sourceFolder": "forms-updated/gen9/iron_crown/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credits": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Idle",
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "pecharunt",
+      "number": 1025,
+      "color": "normal",
+      "region": "paldea",
+      "sourceIdentifier": "pecharunt",
+      "sourcePath": "1025",
+      "sourceFolder": "forms-updated/gen9/pecharunt/normal",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!350050109741858829>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Walk"
+      ]
+    },
+    {
+      "appKey": "pecharunt",
+      "number": 1025,
+      "color": "shiny",
+      "region": "paldea",
+      "sourceIdentifier": "pecharunt",
+      "sourcePath": "1025/0000/0001",
+      "sourceFolder": "forms-updated/gen9/pecharunt/shiny",
+      "formListed": true,
+      "sourceListed": {
+        "Idle": false,
+        "Walk": true
+      },
+      "credits": {
+        "primary": "<@!350050109741858829>",
+        "secondary": [],
+        "total": 1
+      },
+      "reason": "",
+      "requestedAnimations": [
+        "Walk"
+      ]
+    }
+  ],
+  "files": [
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/209eb143d6f354f40c32f592440d5ba92b2cc36d/sprite/0983/AnimData.xml",
+      "file": "forms-updated/gen9/kingambit/normal/AnimData.xml",
+      "status": "present",
+      "sha256": "6ab0a79937a0de08dae107aa14e0124b9a8ef21863a4d8017639320991fbaa06"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/209eb143d6f354f40c32f592440d5ba92b2cc36d/sprite/0983/Walk-Anim.png",
+      "file": "forms-updated/gen9/kingambit/normal/Walk-Anim.png",
+      "status": "present",
+      "sha256": "acba403f046f8ba226f9295b3d47f3aa0603903de46821a4fa9bc4e606229fc5"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/209eb143d6f354f40c32f592440d5ba92b2cc36d/sprite/0983/credits.txt",
+      "file": "forms-updated/gen9/kingambit/normal/credits.txt",
+      "status": "present",
+      "sha256": "4421fe86fa255904bf65489b32c45d601aa988de1ae90d3372deb86cac4dae28"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/209eb143d6f354f40c32f592440d5ba92b2cc36d/sprite/0983/0000/0001/AnimData.xml",
+      "file": "forms-updated/gen9/kingambit/shiny/AnimData.xml",
+      "status": "present",
+      "sha256": "6ab0a79937a0de08dae107aa14e0124b9a8ef21863a4d8017639320991fbaa06"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/209eb143d6f354f40c32f592440d5ba92b2cc36d/sprite/0983/0000/0001/Walk-Anim.png",
+      "file": "forms-updated/gen9/kingambit/shiny/Walk-Anim.png",
+      "status": "present",
+      "sha256": "3cb1258bae97e97cb633faddb199e2ffd0217d16e4bd1b3a7e4fbbc5a1539060"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/209eb143d6f354f40c32f592440d5ba92b2cc36d/sprite/0983/0000/0001/credits.txt",
+      "file": "forms-updated/gen9/kingambit/shiny/credits.txt",
+      "status": "present",
+      "sha256": "b6d920a499d271501e8106ef92b572b2859bfe815fcc87e2e3d70ef5a695b1b9"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/209eb143d6f354f40c32f592440d5ba92b2cc36d/sprite/1025/AnimData.xml",
+      "file": "forms-updated/gen9/pecharunt/normal/AnimData.xml",
+      "status": "present",
+      "sha256": "ab9eaeb6776fd3543a6fea8f57d1da983efa563523f38ad06206dcb3361b0a86"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/209eb143d6f354f40c32f592440d5ba92b2cc36d/sprite/1025/Walk-Anim.png",
+      "file": "forms-updated/gen9/pecharunt/normal/Walk-Anim.png",
+      "status": "present",
+      "sha256": "de161b2159f0e738c545d8364dabbee81a03f4860edacc34972e9f7839e5fbfe"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/209eb143d6f354f40c32f592440d5ba92b2cc36d/sprite/1025/credits.txt",
+      "file": "forms-updated/gen9/pecharunt/normal/credits.txt",
+      "status": "present",
+      "sha256": "27539551c26f84e7cd25097e42f6d41ed413963698d4c2db0116952a1a452197"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/209eb143d6f354f40c32f592440d5ba92b2cc36d/sprite/1025/0000/0001/AnimData.xml",
+      "file": "forms-updated/gen9/pecharunt/shiny/AnimData.xml",
+      "status": "present",
+      "sha256": "ab9eaeb6776fd3543a6fea8f57d1da983efa563523f38ad06206dcb3361b0a86"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/209eb143d6f354f40c32f592440d5ba92b2cc36d/sprite/1025/0000/0001/Walk-Anim.png",
+      "file": "forms-updated/gen9/pecharunt/shiny/Walk-Anim.png",
+      "status": "present",
+      "sha256": "de161b2159f0e738c545d8364dabbee81a03f4860edacc34972e9f7839e5fbfe"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/209eb143d6f354f40c32f592440d5ba92b2cc36d/sprite/1025/0000/0001/credits.txt",
+      "file": "forms-updated/gen9/pecharunt/shiny/credits.txt",
+      "status": "present",
+      "sha256": "9c48655cc9426c27fe2650ad9d6eb0cfa17cca288a319fec4eb80ed5c6bbedc0"
+    }
+  ],
+  "summary": {
+    "cases": 245,
+    "variants": 87,
+    "statuses": {
+      "source-unlisted": 189,
+      "structurally-valid": 8,
+      "form-source-unlisted": 48
+    },
+    "availability": {
+      "missing-source": 237,
+      "needs-review": 8
+    },
+    "newlyAvailableStructure": 0,
+    "changedPngCases": 0,
+    "collection": {
+      "present": 12
+    }
+  },
+  "note": "Later exact artist sources for old open cases only; structure is not art approval or app integration."
+}
