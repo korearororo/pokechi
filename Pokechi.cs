@@ -2206,6 +2206,9 @@ namespace PokechiDesktop
         private readonly List<PokedexRegionButton> regionButtons = new List<PokedexRegionButton>();
         private readonly PokedexGrid grid = new PokedexGrid();
         private readonly CheckBox discoveredOnly = new CheckBox();
+        private readonly TextBox nameSearch = new TextBox();
+        private readonly Button clearSearch = new Button();
+        private readonly Dictionary<string, string> searchNames = new Dictionary<string, string>(StringComparer.Ordinal);
         private readonly Image[] themes = new Image[11];
         private readonly Rectangle minimizeBounds = new Rectangle(716, 22, 27, 27);
         private readonly Rectangle closeBounds = new Rectangle(749, 22, 27, 27);
@@ -2264,6 +2267,31 @@ namespace PokechiDesktop
             discoveredOnly.CheckedChanged += delegate { ApplyFilters(); };
             Controls.Add(discoveredOnly);
 
+            var searchLabel = new Label { Text = "이름 검색", Location = new Point(350, 87),
+                Size = new Size(180, 19), ForeColor = Color.FromArgb(170, 193, 208),
+                Font = new Font("Malgun Gothic", 8.5f, FontStyle.Bold) };
+            Controls.Add(searchLabel);
+            nameSearch.Name = "PokemonNameSearch";
+            nameSearch.AccessibleName = "포켓몬 이름 검색";
+            nameSearch.SetBounds(350, 108, 200, 25);
+            nameSearch.Font = new Font("Malgun Gothic", 9f);
+            nameSearch.BackColor = Color.FromArgb(24, 40, 54);
+            nameSearch.ForeColor = Color.White;
+            nameSearch.BorderStyle = BorderStyle.FixedSingle;
+            nameSearch.MaxLength = 64;
+            nameSearch.TextChanged += delegate { clearSearch.Enabled = nameSearch.TextLength > 0; ApplyFilters(); };
+            Controls.Add(nameSearch);
+            clearSearch.Name = "ClearPokemonSearch";
+            clearSearch.AccessibleName = "이름 검색 지우기";
+            clearSearch.Text = "×";
+            clearSearch.SetBounds(554, 108, 26, 25);
+            clearSearch.FlatStyle = FlatStyle.Flat;
+            clearSearch.Font = new Font("Malgun Gothic", 9f, FontStyle.Bold);
+            clearSearch.ForeColor = Color.FromArgb(234, 210, 201);
+            clearSearch.Enabled = false;
+            clearSearch.Click += delegate { nameSearch.Clear(); nameSearch.Focus(); };
+            Controls.Add(clearSearch);
+
             grid.Location = new Point(190, 145);
             grid.Size = new Size(ClientSize.Width - 190, ClientSize.Height - 145);
             grid.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
@@ -2309,6 +2337,8 @@ namespace PokechiDesktop
                 g.DrawString("POKÉMON RECORDS", sub, muted, 211, 94);
                 g.DrawString("포켓몬 목록", subtitle, white, 210, 111);
                 g.DrawString("발견 " + found.ToString("000") + " / " + cards.Count.ToString("000"), sub, gold, 593, 115);
+                if (NormalizeSearchName(nameSearch.Text).Length > 0)
+                    g.DrawString("검색 " + grid.FilteredCount + "건", sub, muted, 593, 94);
             }
             using (var line = new Pen(Color.FromArgb(119, 144, 166), 2)) g.DrawLine(line, 210, 140, ClientSize.Width - 20, 140);
             using (var accent = new SolidBrush(Color.FromArgb(255, 227, 94))) g.FillRectangle(accent, 210, 139, 84, 3);
@@ -2325,6 +2355,7 @@ namespace PokechiDesktop
                     catalog.Sprite(species.Key, false, true), selectPokemon, species.Region)
                 { Size = new Size(260, 109), Margin = new Padding(4, 4, 4, 8), Visible = false };
                 cards.Add(card);
+                searchNames.Add(species.Key, NormalizeSearchName(species.Name));
                 grid.Controls.Add(card);
             }
         }
@@ -2427,10 +2458,27 @@ namespace PokechiDesktop
 
         private void ApplyFilters()
         {
+            string query = NormalizeSearchName(nameSearch.Text);
             var generationKeys = new HashSet<string>(catalog.ForGeneration(selectedGeneration).Select(species => species.Key),
                 StringComparer.OrdinalIgnoreCase);
             grid.SetCards(cards.Where(card => generationKeys.Contains(card.Key)
-                && (!discoveredOnly.Checked || card.IsDiscovered)));
+                && (!discoveredOnly.Checked || card.IsDiscovered)
+                && (query.Length == 0 || searchNames[card.Key].IndexOf(query, StringComparison.OrdinalIgnoreCase) >= 0)));
+            Invalidate(new Rectangle(590, 88, 190, 48));
+        }
+
+        private static string NormalizeSearchName(string name)
+        {
+            return string.Concat(name.Where(character => !char.IsWhiteSpace(character)));
+        }
+
+        protected override bool ProcessCmdKey(ref Message msg, Keys keyData)
+        {
+            if (keyData == (Keys.Control | Keys.F))
+            { nameSearch.Focus(); nameSearch.SelectAll(); return true; }
+            if (keyData == Keys.Escape && nameSearch.Focused && nameSearch.TextLength > 0)
+            { nameSearch.Clear(); return true; }
+            return base.ProcessCmdKey(ref msg, keyData);
         }
 
         protected override void OnMouseClick(MouseEventArgs e)
@@ -2610,6 +2658,16 @@ namespace PokechiDesktop
             filtered = cards.ToArray();
             base.AutoScrollPosition = Point.Empty;
             ArrangeCards();
+            Invalidate();
+        }
+
+        protected override void OnPaint(PaintEventArgs e)
+        {
+            base.OnPaint(e);
+            if (filtered.Length != 0) return;
+            using (var font = new Font("Malgun Gothic", 11f))
+            using (var brush = new SolidBrush(Color.FromArgb(170, 193, 208)))
+                e.Graphics.DrawString("조건에 맞는 포켓몬이 없어요.", font, brush, 24, 28);
         }
 
         protected override void OnLayout(LayoutEventArgs e)
