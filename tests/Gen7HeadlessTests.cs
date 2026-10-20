@@ -32,7 +32,7 @@ namespace PokechiDesktop
                 var gen7 = catalog.Species.Where(species => species.Generation == 7).ToList();
                 Check(catalog.HasGen5 && catalog.HasGen6 && catalog.HasGen7 && !catalog.Gen5Only,
                     "Full generation catalog missing");
-                Check(catalog.Species.Count == 1214 && gen7.Count == 157, "Form count");
+                Check(catalog.Species.Count == 1353 && gen7.Count == 157, "Form count");
                 var reviewPages = Enumerable.Range(0, 27)
                     .SelectMany(page => PetUiPreview.ReviewSpecies(catalog, 7, page)).ToList();
                 Check(reviewPages.Select(species => species.Key).SequenceEqual(gen7
@@ -58,8 +58,8 @@ namespace PokechiDesktop
                 Check(outsideReviewPageRejected, "Out-of-range Gen7 review page accepted");
                 Check(catalog.ForGeneration(7).Select(species => species.Key).SequenceEqual(
                     gen7.Select(species => species.Key)), "Gen7 Pokedex filter roster");
-                Check(catalog.ForGeneration(0).Count() == 1214, "All-generation Pokedex filter roster");
-                Check(catalog.Species.Select(species => species.Name).Distinct().Count() == 1214,
+                Check(catalog.ForGeneration(0).Count() == 1353, "All-generation Pokedex filter roster");
+                Check(catalog.Species.Select(species => species.Name).Distinct().Count() == 1353,
                     "Korean display labels are not unique");
                 Check(gen7.Select(species => species.Number).Distinct().Count() == 108, "Gen7 national number count");
                 Check(gen7.Count(species => species.IsRare) == 37, "Gen7 rare form count");
@@ -215,7 +215,7 @@ namespace PokechiDesktop
                 try
                 {
                     var isolated = new PokemonCatalog(builtRoot);
-                    Check(isolated.Gen5Only && isolated.Species.Count == 1214 &&
+                    Check(isolated.Gen5Only && isolated.Species.Count == 1353 &&
                           isolated.AvailableSpecies.Count() == 176 &&
                           isolated.AvailableSpecies.All(species => species.Generation == 5),
                         "Gen5-only mode escaped its filter");

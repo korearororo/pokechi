@@ -18,7 +18,7 @@ namespace PokechiDesktop
             var catalog = new PokemonCatalog(root);
             var gen6 = catalog.Species.Where(species => species.Generation == 6).ToList();
             Check(catalog.HasGen5 && catalog.HasGen6 && catalog.HasGen7, "Generation loader missing");
-            Check(catalog.Species.Count == 1214 && gen6.Count == 119, "Catalog form count");
+            Check(catalog.Species.Count == 1353 && gen6.Count == 119, "Catalog form count");
             Check(catalog.Species.Count(species => species.Generation <= 6) == 849, "Existing catalog form count");
             Check(gen6.Select(species => species.Number).Distinct().Count() == 72, "Gen6 species count");
             Check(gen6.Select(species => species.Number).Min() == 650 &&

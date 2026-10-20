@@ -1,0 +1,127 @@
+{
+  "sourceCommit": "006022f86b323be50305bcf134cdf84e4737b488",
+  "branch": "codex/gen9-linear-279-289",
+  "builtAtRecordedUtc": "2026-10-20T12:59:57.550725+00:00",
+  "appearances": 1353,
+  "nationalSpecies": 1025,
+  "gen9Appearances": 139,
+  "gen9Gifs": 834,
+  "packageFiles": 6414,
+  "binaries": [
+    {
+      "file": "dist/Pokechi.exe",
+      "bytes": 274432,
+      "sha256": "480a419763760ac21f74752e736cf4f293068005d03f6a8b56a426263db086b9"
+    },
+    {
+      "file": "Pokechi-Windows.zip",
+      "bytes": 48273917,
+      "sha256": "eee208c8a8257a5bee6425270493c5c9c6027d7231ad67f466727d43373d3e4e"
+    },
+    {
+      "file": "Pokechi-Setup.exe",
+      "bytes": 48359424,
+      "sha256": "1731c37b0519aea51703c3f88391c1fa231d8aa2c5eef74c7c92d5bb8cf8c673"
+    }
+  ],
+  "sourceFiles": [
+    {
+      "file": "Pokechi.cs",
+      "sha256": "df1c9043f4405b5187a422c3dcd19f56d72efa8a73ed052c9e82f28cc8225083"
+    },
+    {
+      "file": "PokemonCatalog.cs",
+      "sha256": "a2e80057b439c482cc9cbc35156202f220a87f7ff6af7069514987abd02d9379"
+    },
+    {
+      "file": "Installer.cs",
+      "sha256": "fe4e43b26aaff7a5a3eeb626d14f0e67bd2b8ab2e28777533fc6f6a567625ea4"
+    },
+    {
+      "file": "build.ps1",
+      "sha256": "21478c69123e69bb2eb1c8f8857ecef5e1072c07bb6225d24b8fe0e1474eb84d"
+    },
+    {
+      "file": "README.md",
+      "sha256": "b560b676b46aaff61eba2e52460db16c54b32e3b174fb3b4c93a2f4f5872fa28"
+    },
+    {
+      "file": "assets/pokemon-gen9-data.csv",
+      "sha256": "b80d7bb2b72dc6c0017a17f1de094f36a747ea109c0a7122946f394246b7bf88"
+    },
+    {
+      "file": "assets/pokemon-gen9-paths.csv",
+      "sha256": "f7c115c69d5f34e3ddad7874271e0aa0a5afd03b7c0166934a713ad068b241bb"
+    },
+    {
+      "file": "CloudAccount.cs",
+      "sha256": "711ccc652d15fc824ef5e0be12db3835131a4f384ae09d26b7090e0a7604d86a"
+    },
+    {
+      "file": "CloudApi.cs",
+      "sha256": "0439f3ad955e836dc56fdb24d6785910bca419aebcfc37b05b458a8b6d25bc83"
+    },
+    {
+      "file": "CloudLocalStore.cs",
+      "sha256": "fd6c2ede39dc0593c8675ebd2ba47d5db8d07da50745798ff2792fce9c70997b"
+    },
+    {
+      "file": "CloudOAuth.cs",
+      "sha256": "70cea19a7016dee2bcb0b8bb4cf97b18d4b1a0da78a67a4a9fdb5adb598fd1ce"
+    },
+    {
+      "file": "CloudProgress.cs",
+      "sha256": "9f8d08a162690eee9ab361e87049ed16c121c4dcb5dea37cd9c0d51e32bd6cbd"
+    },
+    {
+      "file": "CloudRealtime.cs",
+      "sha256": "5e4cb182835e6ae600336d078dfc4c3bdad4f93cc1b1e0fabfcfde48d333f324"
+    },
+    {
+      "file": "CloudStateBridge.cs",
+      "sha256": "3f96813cca6cf420040f9d9af30bfbd23bf23574d0fd68d383327804f1326cfa"
+    },
+    {
+      "file": "CloudSyncProtocol.cs",
+      "sha256": "a1c79aabbe68597373470d4d2dffd3265f8035ef78bbc494472ad4b1734a636e"
+    },
+    {
+      "file": "CloudWindow.cs",
+      "sha256": "8bcaa5d8ef76e1ec0bd935f98feb3e0027dd2e253c75752ba6a115312c59cc17"
+    }
+  ],
+  "userFilesUnchanged": 9,
+  "checks": {
+    "gen9Integration": 6462,
+    "gen9Ui": 1173,
+    "gen8Integration": 7974,
+    "gen8Ui": 1753,
+    "autoReroll": 31,
+    "keyboardRecovery": 51,
+    "shutdownCancellation": 180,
+    "nativeMoving": 758,
+    "nativeStatic": 76,
+    "nativeStalls": 0,
+    "packageRestartProcesses": 3
+  },
+  "passedSuites": [
+    "build.ps1",
+    "tests/run.ps1",
+    "tests/gen7-headless.ps1",
+    "tests/gen8-integration.ps1",
+    "tests/gen8-ui.ps1",
+    "tests/gen9-integration.ps1",
+    "tests/cloud.ps1 (mock HTTP)",
+    "tests/keyboard-recovery.ps1",
+    "tests/shutdown-cancellation.ps1",
+    "tests/installer-paths.ps1",
+    "tests/gen9-package.ps1",
+    "tests/gen9-package-smoke.ps1"
+  ],
+  "limits": [
+    "No real installed-app update or release publication",
+    "No real cloud login/sync or other physical PC",
+    "No physical input or long-term human use",
+    "Windows125/150% checks remain canceled by user"
+  ]
+}

@@ -19,11 +19,11 @@ namespace PokechiDesktop
             {
                 var catalog=new PokemonCatalog(root);
                 var gen8=catalog.ForGeneration(8).ToArray();
-                Check(catalog.HasGen8 && catalog.Species.Count==1214 && gen8.Length==208,"Complete catalog");
-                Check(catalog.Species.Select(s=>s.Number).Distinct().Count()==905,"National species");
+                Check(catalog.HasGen8 && catalog.Species.Count==1353 && gen8.Length==208,"Complete catalog");
+                Check(catalog.Species.Select(s=>s.Number).Distinct().Count()==1025,"National species");
                 Check(catalog.Species.Where(s=>s.Generation<8).Count()==1006,"Prior catalog preserved");
                 Check(gen8.Count(s=>s.Region=="galar")==179 && gen8.Count(s=>s.Region=="hisui")==29,"Region split");
-                Check(catalog.Species.Select(s=>s.Name).Distinct().Count()==1214,"Unique Korean labels");
+                Check(catalog.Species.Select(s=>s.Name).Distinct().Count()==1353,"Unique Korean labels");
                 Check(catalog.Get("sneasel_hisui_female").Tier==0 && catalog.Get("sneasler").Tier==1,"Female regional evolution tier");
                 foreach(string key in new[]{"typhlosion_hisui","samurott_hisui","decidueye_hisui","ursaluna"})
                     Check(catalog.Get(key).Tier==2 && catalog.PickPath(key,null).Keys.Length==3,"Earlier generation full ancestry "+key);
@@ -86,7 +86,7 @@ namespace PokechiDesktop
                 {
                     var found=new HashSet<string>(StringComparer.OrdinalIgnoreCase);
                     int last=-1;
-                    for(int i=0;i<1214;i++)
+                    for(int i=0;i<1353;i++)
                     {
                         bool drawnShiny;
                         var next=color?catalog.Draw(all,found,out drawnShiny):catalog.Draw(found);
