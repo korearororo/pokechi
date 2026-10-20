@@ -1,0 +1,251 @@
+{
+  "scope": "39 full-frame sheets inspected directly; 1248 case matrix joins GDI+, Pillow and timed native control replay. 416 card-to-pet/save cases. Current 96 DPI only.",
+  "evidence": [
+    {
+      "file": "diagnostics/gen8-render-audit/all-frames-00.png",
+      "sha256": "fe9f080c38bddc82d389e20c6efe287ab1768139f7c597c0fe5e7d4b1468c29d"
+    },
+    {
+      "file": "diagnostics/gen8-render-audit/all-frames-01.png",
+      "sha256": "45bb6ee482865ce011a5db309f132fb462c5760d330597246ac1560b54e56708"
+    },
+    {
+      "file": "diagnostics/gen8-render-audit/all-frames-02.png",
+      "sha256": "6e766b90dc9cf693f0492fb8ada4104cbb58dd4b6a63efe51bc60ebade7dfd3c"
+    },
+    {
+      "file": "diagnostics/gen8-render-audit/all-frames-03.png",
+      "sha256": "6d434e7038e55c29fc689274a4dfd0252e73f85a36ed44df463aa4648c2da41d"
+    },
+    {
+      "file": "diagnostics/gen8-render-audit/all-frames-04.png",
+      "sha256": "acb84e9fab4c4e496e2edf5b0083327226baed214b58d0a477761ceb6f457e0b"
+    },
+    {
+      "file": "diagnostics/gen8-render-audit/all-frames-05.png",
+      "sha256": "812e4cc4745c8cdea9504cab25d3fc8c4875fcc481b13f35a8679fea09d0fdf6"
+    },
+    {
+      "file": "diagnostics/gen8-render-audit/all-frames-06.png",
+      "sha256": "d7558793269dde6bc08cc67ef045134a797673cf660ec33569705bd7fbad269b"
+    },
+    {
+      "file": "diagnostics/gen8-render-audit/all-frames-07.png",
+      "sha256": "91e9651fc4d59206311b8fcac240dc02e19cbd115361ee228c79bb451bdddb88"
+    },
+    {
+      "file": "diagnostics/gen8-render-audit/all-frames-08.png",
+      "sha256": "3fe3ba2325ffb2fbe772f7fb97f96f7463a9f55e50709173ae3e7261106531c6"
+    },
+    {
+      "file": "diagnostics/gen8-render-audit/all-frames-09.png",
+      "sha256": "8ceea64f600a0a200c32601962f48ae908e27609be56f8aa6b5f40ab51099db3"
+    },
+    {
+      "file": "diagnostics/gen8-render-audit/all-frames-10.png",
+      "sha256": "fe78405bc48b9e1692f95c44f28ed24e472ff43cde201a4257989e6ee257dce9"
+    },
+    {
+      "file": "diagnostics/gen8-render-audit/all-frames-11.png",
+      "sha256": "2005c89dc09cc283e2aad5a073937676275e8253a9f4d9f6e4c0bd06d9aacb0a"
+    },
+    {
+      "file": "diagnostics/gen8-render-audit/all-frames-12.png",
+      "sha256": "df4394ae261aeb4a85bc73767df41fdcae08304771d1b9787b5624363d5b8af2"
+    },
+    {
+      "file": "diagnostics/gen8-render-audit/all-frames-13.png",
+      "sha256": "31224ef303eb4668671454b52a7a0359501e2f58376ebb3a55f5a807183bb8ef"
+    },
+    {
+      "file": "diagnostics/gen8-render-audit/all-frames-14.png",
+      "sha256": "08f6ee480cd506673be4d331b4e74fae44150bba2f1b1f1b6cb7d15d69e3c1fb"
+    },
+    {
+      "file": "diagnostics/gen8-render-audit/all-frames-15.png",
+      "sha256": "b88298172aeff135c0201312c4223c3cb3ad381488b4d3134564091dfb8b3023"
+    },
+    {
+      "file": "diagnostics/gen8-render-audit/all-frames-16.png",
+      "sha256": "24804789fbdd500c4d6ab0c3d28ed7f28af5ed7c45d682e7752eaa6cbffb7196"
+    },
+    {
+      "file": "diagnostics/gen8-render-audit/all-frames-17.png",
+      "sha256": "ecbce89c589da65290a3d8ee837633c08da04fda833e5a886fad96bafca967ed"
+    },
+    {
+      "file": "diagnostics/gen8-render-audit/all-frames-18.png",
+      "sha256": "18b96dc9a1b004c0708a5141bdf137612e0e2bd449c87f9254ef4403f7a6bc08"
+    },
+    {
+      "file": "diagnostics/gen8-render-audit/all-frames-19.png",
+      "sha256": "388c02a73d4273332117352ae17ebbc5553a8f9bf9e7c9cd591191fcc347dd2b"
+    },
+    {
+      "file": "diagnostics/gen8-render-audit/all-frames-20.png",
+      "sha256": "cb5ce4d841cdfa83c1d3b3254a10a35d2d8efa6eacbceec63d8605d215a27430"
+    },
+    {
+      "file": "diagnostics/gen8-render-audit/all-frames-21.png",
+      "sha256": "01c847f3d251e47eaa00f970a73ac9ffb51c662c80aea0da541cc8041b4980fd"
+    },
+    {
+      "file": "diagnostics/gen8-render-audit/all-frames-22.png",
+      "sha256": "ef5343d324b8c01ea92554d6ab45ba2ff0a7dc60ffbe0b0fd71edb055bbd5aea"
+    },
+    {
+      "file": "diagnostics/gen8-render-audit/all-frames-23.png",
+      "sha256": "a6f5d16822b6d04c2af0c938871a38f0985b6e9b445eb430bfd8749d1077c461"
+    },
+    {
+      "file": "diagnostics/gen8-render-audit/all-frames-24.png",
+      "sha256": "be13368a4c9164f557572c47e0207dbef8f6f3de92ac1c694998121b3a3b35f7"
+    },
+    {
+      "file": "diagnostics/gen8-render-audit/all-frames-25.png",
+      "sha256": "e30bfdef5c2c226d9ad78a1a2a0d6c028da5c0c42adf1524ed00d9435ba4d300"
+    },
+    {
+      "file": "diagnostics/gen8-render-audit/all-frames-26.png",
+      "sha256": "b15601027853a111d64fb173f8cf30aeb9a33d53ffe8a58bba9abd827bad27ae"
+    },
+    {
+      "file": "diagnostics/gen8-render-audit/all-frames-27.png",
+      "sha256": "934d79005163300148fbf7b68717518d6c7e92e19aa1ac941026a19fdff76eb9"
+    },
+    {
+      "file": "diagnostics/gen8-render-audit/all-frames-28.png",
+      "sha256": "829609ef2c0243ddb05367e80719bc184383cd5f884abe91f3bab1b2c8825bee"
+    },
+    {
+      "file": "diagnostics/gen8-render-audit/all-frames-29.png",
+      "sha256": "4d28f66d805c7dca2afa6100106f650f949651bc5fe2528d7ee7cc287b4e0c28"
+    },
+    {
+      "file": "diagnostics/gen8-render-audit/all-frames-30.png",
+      "sha256": "06058cc90282a29e34fd5059b30b9727b5b29eca782c7e34a0d1fa06f1c4c3f9"
+    },
+    {
+      "file": "diagnostics/gen8-render-audit/all-frames-31.png",
+      "sha256": "e56286ee3318f0b63b738ad7881aa4e8de49ba43a3eaccd2e220c9af4a2142b4"
+    },
+    {
+      "file": "diagnostics/gen8-render-audit/all-frames-32.png",
+      "sha256": "999b9e985faeb0d6abcf3ed807e328693a5e9d0d5225d422140cfd1bc36e0bd8"
+    },
+    {
+      "file": "diagnostics/gen8-render-audit/all-frames-33.png",
+      "sha256": "aaf65ab1cb27cf55d2ea282a3c8f4cd49a8cfc2565d50b243790ed4f50fe5244"
+    },
+    {
+      "file": "diagnostics/gen8-render-audit/all-frames-34.png",
+      "sha256": "fc3dfc1ba9502db7eee5f2894b60bb7daf555071ff3583bf39d94cd4e6167bd9"
+    },
+    {
+      "file": "diagnostics/gen8-render-audit/all-frames-35.png",
+      "sha256": "cb8723d1610795e7f82fa01066657c2145fd183b7aedb123adcff2e31bfeeb66"
+    },
+    {
+      "file": "diagnostics/gen8-render-audit/all-frames-36.png",
+      "sha256": "85c5bc2db5c5f693181056d695533b0033cfdea5c993ab082c5eed1bad89e45a"
+    },
+    {
+      "file": "diagnostics/gen8-render-audit/all-frames-37.png",
+      "sha256": "3afe3fbd07fdc0e6b6f468861851cd52b0b91777ed8305cb61bf2fb4d2a0ec54"
+    },
+    {
+      "file": "diagnostics/gen8-render-audit/all-frames-38.png",
+      "sha256": "5cffa54eda34aeb16faeeb7729d84cd08218e2143d7a5de4dbc42deaca6c8873"
+    },
+    {
+      "file": "diagnostics/gen8-native-qa/live-page-00.png",
+      "sha256": "b7e7448b792e197f4f8d0019f79d946e3e22b5652b9900011418b51ce9b07947"
+    },
+    {
+      "file": "diagnostics/gen8-native-qa/live-page-01.png",
+      "sha256": "fed4a0b30dcf299deaee30a0d9fe95dabed9619cb211d13d7783f9f0c782a9dd"
+    },
+    {
+      "file": "diagnostics/gen8-native-qa/live-page-02.png",
+      "sha256": "35b6c415902e3e52418015e9a1d54a800be5a18f9065681ebb3836f7e3b23df9"
+    },
+    {
+      "file": "diagnostics/gen8-native-qa/live-page-03.png",
+      "sha256": "c8e14d0e86b2c2d2c17dca6e730fe3b52a73b730d7c4bd667578204c9518dac1"
+    },
+    {
+      "file": "diagnostics/gen8-native-qa/live-page-04.png",
+      "sha256": "47d47a0a62957c590e58f096e673454d509ae13c47c79213f4afbc872b1b0024"
+    },
+    {
+      "file": "diagnostics/gen8-native-qa/live-page-05.png",
+      "sha256": "b854e6b1bf24a2d3ff74708dc12877da55007688a437b3b3416524f980672db5"
+    },
+    {
+      "file": "diagnostics/gen8-native-qa/live-page-06.png",
+      "sha256": "6e09199a12dcee1574faac82f9ccded370a7285daa8e603e0a67995f4839ff2e"
+    },
+    {
+      "file": "diagnostics/gen8-native-qa/live-page-07.png",
+      "sha256": "b2368a0dbcb7ce42e8ebc1d84b827c89ebad5c5af9f3eb1141b7f3ca14ff6e95"
+    },
+    {
+      "file": "diagnostics/gen8-native-qa/live-page-08.png",
+      "sha256": "211b43f169e6d841991fd3129a4c5d9f4edf82cb381e40f3240f3289fbec652b"
+    },
+    {
+      "file": "diagnostics/gen8-native-qa/live-page-09.png",
+      "sha256": "4f3fa68f37c9d964b23ccdd378d0dcb01c361b3e11a4637e4adda2f5a6dae0cb"
+    },
+    {
+      "file": "diagnostics/gen8-native-qa/live-page-10.png",
+      "sha256": "5dfc398403c09f0234eb7225ba1fdf50ff300e3eb92062c9ff0198f99a5ce553"
+    },
+    {
+      "file": "diagnostics/gen8-native-qa/live-page-11.png",
+      "sha256": "375b653bd7c8184895e6f0bcef27fc33d10e70c970cb60a78fc9d04f633f47cb"
+    },
+    {
+      "file": "diagnostics/gen8-native-qa/live-page-12.png",
+      "sha256": "d885e2a438b62a0251ea576d2253337f21805702fefe10193322c57643426196"
+    },
+    {
+      "file": "diagnostics/gen8-native-qa/live-page-13.png",
+      "sha256": "c069d46ad0564350bc12fa18bcbb9f49df3d16d1cbd339a93f50912cb933a31c"
+    },
+    {
+      "file": "diagnostics/gen8-native-qa/live-page-14.png",
+      "sha256": "ca970dd8ffeacd2bfd4f8d38f224bf3bfef28bf21f73ad453d9d2c050430572d"
+    },
+    {
+      "file": "diagnostics/gen8-native-qa/live-page-15.png",
+      "sha256": "033b824f6f980e9308cb1f4c739bd5bbaea911a78334d31de9e1e8b2d88e0183"
+    },
+    {
+      "file": "diagnostics/gen8-native-qa/live-page-16.png",
+      "sha256": "f53817758365f30e4a14e11a69cfbcb9b7d092bfd6a693e5905fdde0c8bde306"
+    },
+    {
+      "file": "diagnostics/gen8-native-qa/live-page-17.png",
+      "sha256": "4d51d70b30f4c62e56cf7943bdefe89fb97fa8eb3a715cad8c68225865b90425"
+    },
+    {
+      "file": "diagnostics/gen8-native-qa/display.txt",
+      "sha256": "51c3e487d3c138801eb5c3838db6bbdc3f79dcdef2019fa8bd53d1b26a172424"
+    }
+  ],
+  "visibleUiChecks": [
+    "8th generation filter",
+    "World Cap normal/shiny static source toggle",
+    "wheel scroll 0/42/100 percent",
+    "Hisui final page labels/types",
+    "shiny Enamorus Therian card click to PetWindow",
+    "dex re-entry and discovered-only checkbox"
+  ],
+  "notTested": [
+    "125/150 percent DPI (cancelled by user)",
+    "live account server",
+    "all cards with physical input",
+    "long duration human use"
+  ]
+}

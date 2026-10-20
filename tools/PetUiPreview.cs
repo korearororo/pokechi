@@ -50,6 +50,11 @@ namespace PokechiDesktop
                 reviewGeneration = 7;
                 pagePrefix = "--gen7-review-page=";
             }
+            else if (args.Length > 0 && args[0].StartsWith("--gen8-review-page="))
+            {
+                reviewGeneration = 8;
+                pagePrefix = "--gen8-review-page=";
+            }
             bool reviewRequested = args.Length > 0 && args[0].StartsWith(pagePrefix);
             int reviewPage = reviewRequested
                 ? int.Parse(args[0].Substring(pagePrefix.Length)) : -1;
