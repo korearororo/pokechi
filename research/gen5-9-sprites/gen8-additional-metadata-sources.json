@@ -1,0 +1,15 @@
+{
+  "pokeapiCommit": "89289e314ae20a34e8159a34a5fe646e656d6149",
+  "files": [
+    {
+      "file": "metadata\\items.csv",
+      "url": "https://raw.githubusercontent.com/PokeAPI/pokeapi/89289e314ae20a34e8159a34a5fe646e656d6149/data/v2/csv/items.csv",
+      "sha256": "f08cd6dc30b447cb91cbe9232c79052e8521f32f6105bb1489b5bfabf4ca3241"
+    },
+    {
+      "file": "metadata\\item_names.csv",
+      "url": "https://raw.githubusercontent.com/PokeAPI/pokeapi/89289e314ae20a34e8159a34a5fe646e656d6149/data/v2/csv/item_names.csv",
+      "sha256": "e286953dda52ceddb72c85079641f965bde6eab6fed2a576e292dce053a1af67"
+    }
+  ]
+}

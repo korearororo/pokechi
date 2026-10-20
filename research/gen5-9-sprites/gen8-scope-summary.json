@@ -1,0 +1,42 @@
+{
+  "pokeapiCommit": "89289e314ae20a34e8159a34a5fe646e656d6149",
+  "candidateRows": 250,
+  "includedForms": 208,
+  "includedNationalSpecies": 135,
+  "newSpecies": 96,
+  "excludedForms": 42,
+  "sixCombinationRows": 1248,
+  "regionCounts": {
+    "galar": {
+      "forms": 179,
+      "species": 109
+    },
+    "hisui": {
+      "forms": 29,
+      "species": 26
+    }
+  },
+  "evolutionEdges": 133,
+  "formLabels": {
+    "pinned-pokeapi-ko": 14,
+    "regional-label-with-explicit-gender": 36,
+    "none": 84,
+    "app-description-of-source-form": 11,
+    "pinned-pokeapi-ko-cream-and-item": 63
+  },
+  "officialReferences": {
+    "hisui": "https://legends.arceus.pokemon.com/en-us/pokemon/",
+    "hisui-sneasel": "https://zukan.pokemon.co.jp/detail/0215-1",
+    "sweets": "https://pokemonkorea.co.kr/sword_shield/menu16?mode=view&number=329",
+    "darmanitan": "https://www.pokemon.co.jp/ex/sword_shield/pokemon/191211_07.html",
+    "eternamax": "https://www.pokemon.com/us/news/eternamax-eternatus-debuts-in-pokemon-go-fest-2025-max-finale-event"
+  },
+  "scopeSha256": "959ac9314a3e0f02b6fc1dbafa730fac1bfb6dc5f7a2ca107208dae312cad379",
+  "scopePolicy": "Persistent visible forms and gender differences; no temporary battle transformations; Galar then Hisui.",
+  "notes": [
+    "Form labels marked app-description are Korean display descriptions, not a claim of official localized form terminology.",
+    "63 Alcremie cream/sweet identities remain distinct even when shiny body palettes coincide.",
+    "Sneasel Hisui female added explicitly from species gender flag and separately cataloged SpriteCollab female subgroup.",
+    "No art readiness, visual acceptance, runtime registration or new shiny availability claim."
+  ]
+}

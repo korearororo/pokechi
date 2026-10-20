@@ -4,6 +4,10 @@
 
 후속 작업의 우선순위와 완료 기준은 `ROADMAP.md`에 있다. 다음 기능을 구현할 때 먼저 해당 단계를 확인하고 순서대로 진행한다.
 
+## 2026-10-20 8세대·히스이 진행
+
+현재 작업 브랜치 `codex/gen8-hisui-linear-272-278`,기준a60c6a9. HAN-272 범위208모습/135종(신규96종),제외42,가라르179·히스이29,진화133간선. `research/gen5-9-sprites/GEN8_SCOPE.md`와 `tests/Gen8ScopeTests.py`를 따른다. 다음 HAN-273 자산1,248조합 점검이며 앱 등록/그림 준비 완료로 설명하지 않는다. 기존 앱1006모습 유지.
+
 ## 현재 제품 범위
 
 - Pokechi Desktop 3.0.0 소스는 Windows용 독립 WinForms 앱이다. VS Code 확장이나 Electron 프로젝트가 아니다. 기존 설치본은 별도로 확인한다.
