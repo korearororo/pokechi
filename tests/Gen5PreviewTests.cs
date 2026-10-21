@@ -170,18 +170,20 @@ namespace PokechiDesktop
                 using (var dex = new PokedexWindow(catalog, restored, null))
                 {
                     var regions = dex.Controls.OfType<PokedexRegionButton>().OrderBy(button => button.GenerationIndex).ToArray();
-                    Check(regions.Select(button => button.GenerationIndex).SequenceEqual(Enumerable.Range(0, 10)),
-                          "Expected All and each Gen1-Gen9 region filter exactly once");
+                    Check(regions.Select(button => button.GenerationIndex).SequenceEqual(new[] { 0, 1, 2, 3, 4, 5, 6, 7, 8, 8, 9 }) &&
+                          regions.Count(button => button.RegionKey == "hisui") == 1 && regions.Count(button => button.RegionKey == "galar") == 1,
+                          "Expected All, Gen1-Gen9, and distinct Galar/Hisui filters");
                     Check(dex.Controls.OfType<PokedexRegionButton>().Max(button => button.Bottom) <
                           dex.Controls.OfType<CheckBox>().Single().Top, "Gen5 sidebar controls overlap");
                     var grid = dex.Controls.OfType<PokedexGrid>().Single();
                     Check(grid.Controls.Count == 1353, "Dex cards missing");
                     foreach (var region in regions)
                     {
-                        typeof(PokedexWindow).GetMethod("SelectGeneration", BindingFlags.NonPublic | BindingFlags.Instance)
-                            .Invoke(dex, new object[] { region.GenerationIndex });
+                        typeof(PokedexWindow).GetMethod("SelectRegion", BindingFlags.NonPublic | BindingFlags.Instance)
+                            .Invoke(dex, new object[] { region.GenerationIndex, region.RegionKey });
                         Check(region.Selected && regions.Count(button => button.Selected) == 1 &&
-                              grid.FilteredCount == catalog.ForGeneration(region.GenerationIndex).Count(),
+                              grid.FilteredCount == catalog.ForGeneration(region.GenerationIndex)
+                                  .Count(species => region.RegionKey == null || species.Region == region.RegionKey),
                               "Region selection/card count mismatch: " + region.GenerationIndex);
                     }
                     typeof(PokedexWindow).GetMethod("SelectGeneration", BindingFlags.NonPublic | BindingFlags.Instance)

@@ -2213,6 +2213,7 @@ namespace PokechiDesktop
         private readonly Rectangle minimizeBounds = new Rectangle(716, 22, 27, 27);
         private readonly Rectangle closeBounds = new Rectangle(749, 22, 27, 27);
         private int selectedGeneration;
+        private string selectedRegion;
         private bool dragging;
         private Point dragStart;
 
@@ -2232,33 +2233,19 @@ namespace PokechiDesktop
             DoubleBuffered = true;
 
             LoadThemes();
-            string[] labels = catalog.HasGen9
-                ? new[] { "전체 도감", "1세대 · 관동", "2세대 · 성도", "3세대 · 호연", "4세대 · 신오", "5세대 · 하나", "6세대 · 칼로스", "7세대 · 알로라", "8세대 · 가라르/히스이", "9세대 · 팔데아" }
-                : catalog.HasGen8
-                ? new[] { "전체 도감", "1세대 · 관동", "2세대 · 성도", "3세대 · 호연", "4세대 · 신오", "5세대 · 하나", "6세대 · 칼로스", "7세대 · 알로라", "8세대 · 가라르/히스이" }
-                : catalog.HasGen7
-                ? new[] { "전체 도감", "1세대 · 관동", "2세대 · 성도", "3세대 · 호연", "4세대 · 신오", "5세대 · 하나", "6세대 · 칼로스", "7세대 · 알로라" }
-                : catalog.HasGen6
-                ? new[] { "전체 도감", "1세대 · 관동", "2세대 · 성도", "3세대 · 호연", "4세대 · 신오", "5세대 · 하나", "6세대 · 칼로스" }
-                : catalog.HasGen5
-                    ? new[] { "전체 도감", "1세대 · 관동", "2세대 · 성도", "3세대 · 호연", "4세대 · 신오", "5세대 · 하나" }
-                    : new[] { "전체 도감", "1세대 · 관동", "2세대 · 성도", "3세대 · 호연", "4세대 · 신오" };
-            for (int i = 0; i < labels.Length; i++)
+            string[] labels = { "전체\n도감", "1세대\n관동", "2세대\n성도", "3세대\n호연", "4세대\n신오", "5세대\n하나", "6세대\n칼로스", "7세대\n알로라", "8세대\n가라르", "9세대\n팔데아" };
+            int lastGeneration = catalog.HasGen9 ? 9 : catalog.HasGen8 ? 8 : catalog.HasGen7 ? 7 : catalog.HasGen6 ? 6 : catalog.HasGen5 ? 5 : 4;
+            for (int i = 0; i <= lastGeneration; i++)
             {
                 if (catalog.Gen5Only && i != 5) continue;
                 if (catalog.Gen5Only) selectedGeneration = 5;
-                int generation = i;
-                var button = new PokedexRegionButton(i, labels[i])
-                { Location = new Point(19, 186 + (catalog.Gen5Only ? 0 : i * (catalog.HasGen9 ? 22 : catalog.HasGen8 ? 24 : catalog.HasGen7 ? 27 : catalog.HasGen6 ? 30 : catalog.HasGen5 ? 34 : 38))),
-                  Size = new Size(151, catalog.HasGen9 ? 20 : catalog.HasGen8 ? 22 : catalog.HasGen7 ? 25 : catalog.HasGen6 ? 28 : 32), Selected = catalog.Gen5Only || i == 0 };
-                button.Click += delegate { SelectGeneration(generation); };
-                regionButtons.Add(button);
-                Controls.Add(button);
+                AddRegionButton(i, labels[i], i == 8 ? "galar" : null);
+                if (i == 8) AddRegionButton(8, "8세대\n히스이", "hisui");
             }
 
             discoveredOnly.Name = "DiscoveredOnly";
             discoveredOnly.Text = "발견한 포켓몬만 보기";
-            discoveredOnly.Location = new Point(19, catalog.HasGen7 || catalog.HasGen6 ? 411 : catalog.HasGen5 ? 408 : 390);
+            discoveredOnly.Location = new Point(19, 441);
             discoveredOnly.Size = new Size(160, 30);
             discoveredOnly.Font = new Font("Malgun Gothic", 8.5f, FontStyle.Bold);
             discoveredOnly.ForeColor = Color.FromArgb(248, 237, 225);
@@ -2306,6 +2293,19 @@ namespace PokechiDesktop
             MouseMove += MoveDexDrag;
             MouseUp += EndDexDrag;
             RefreshDiscoveries();
+        }
+
+        private void AddRegionButton(int generation, string label, string region)
+        {
+            int index = regionButtons.Count;
+            var button = new PokedexRegionButton(generation, label, region)
+            {
+                Location = new Point(19 + (index % 2) * 78, 183 + (index / 2) * 41),
+                Size = new Size(74, 37), Selected = catalog.Gen5Only || generation == 0
+            };
+            button.Click += delegate { SelectRegion(generation, region); };
+            regionButtons.Add(button);
+            Controls.Add(button);
         }
 
         protected override void OnPaint(PaintEventArgs e)
@@ -2406,22 +2406,29 @@ namespace PokechiDesktop
             }
             using (var scan = new SolidBrush(Color.FromArgb(78, 142, 131))) g.FillRectangle(scan, 29, 156, 82, 3);
             using (var scan = new SolidBrush(Color.FromArgb(146, 197, 165))) g.FillRectangle(scan, 111, 156, 17, 3);
-            int dividerY = catalog.HasGen7 || catalog.HasGen6 ? 403 : catalog.HasGen5 ? 400 : 384;
+            int dividerY = 433;
             using (var line = new Pen(Color.FromArgb(178, 105, 105), 2)) g.DrawLine(line, 19, dividerY, 169, dividerY);
             using (var pad = new SolidBrush(Color.FromArgb(38, 30, 42)))
             {
-                g.FillRectangle(pad, 29, 453, 14, 44);
-                g.FillRectangle(pad, 14, 468, 44, 14);
+                g.FillRectangle(pad, 29, 477, 14, 30);
+                g.FillRectangle(pad, 20, 486, 32, 12);
             }
             using (var hint = new Font("Malgun Gothic", 7.5f))
             using (var brush = new SolidBrush(Color.FromArgb(234, 210, 201)))
-                g.DrawString("등록한 포켓몬을 누르면\n다시 불러올 수 있어요", hint, brush, 69, 459);
+                g.DrawString("등록한 포켓몬을 누르면\n다시 불러올 수 있어요", hint, brush, 63, 479);
         }
 
         private void SelectGeneration(int generation)
         {
+            SelectRegion(generation, generation == 8 ? "galar" : null);
+        }
+
+        private void SelectRegion(int generation, string region)
+        {
             selectedGeneration = generation;
-            foreach (var button in regionButtons) button.Selected = button.GenerationIndex == generation;
+            selectedRegion = region;
+            foreach (var button in regionButtons)
+                button.Selected = button.GenerationIndex == generation && button.RegionKey == region;
             ApplyFilters();
         }
 
@@ -2461,8 +2468,11 @@ namespace PokechiDesktop
             string query = NormalizeSearchName(nameSearch.Text);
             var generationKeys = new HashSet<string>(catalog.ForGeneration(selectedGeneration).Select(species => species.Key),
                 StringComparer.OrdinalIgnoreCase);
+            if (selectedRegion != null)
+                generationKeys.IntersectWith(catalog.ForGeneration(selectedGeneration)
+                    .Where(species => species.Region == selectedRegion).Select(species => species.Key));
             grid.SetCards(cards.Where(card => generationKeys.Contains(card.Key)
-                && (!discoveredOnly.Checked || card.IsDiscovered)
+                && (!(discoveredOnly.Checked || query.Length > 0) || card.IsDiscovered)
                 && (query.Length == 0 || searchNames[card.Key].IndexOf(query, StringComparison.OrdinalIgnoreCase) >= 0)));
             Invalidate(new Rectangle(590, 88, 190, 48));
         }
@@ -2503,20 +2513,22 @@ namespace PokechiDesktop
     internal sealed class PokedexRegionButton : Button
     {
         public readonly int GenerationIndex;
+        public readonly string RegionKey;
         private readonly string label;
         private bool selected;
 
         public bool Selected { get { return selected; } set { selected = value; Invalidate(); } }
 
-        public PokedexRegionButton(int generationIndex, string label)
+        public PokedexRegionButton(int generationIndex, string label, string regionKey = null)
         {
             GenerationIndex = generationIndex;
+            RegionKey = regionKey;
             this.label = label;
             FlatStyle = FlatStyle.Flat;
             FlatAppearance.BorderSize = 0;
             TabStop = true;
             Cursor = Cursors.Hand;
-            AccessibleName = label;
+            AccessibleName = label.Replace('\n', ' ');
         }
 
         protected override void OnPaint(PaintEventArgs e)
@@ -2525,9 +2537,10 @@ namespace PokechiDesktop
             using (var background = new SolidBrush(selected ? Color.FromArgb(23, 49, 58) : Color.FromArgb(52, 43, 54))) g.FillRectangle(background, ClientRectangle);
             using (var border = new Pen(selected ? Color.FromArgb(240, 217, 147) : Color.FromArgb(198, 128, 117), 2)) g.DrawRectangle(border, 1, 1, Width - 3, Height - 3);
             if (selected) using (var gold = new SolidBrush(Color.FromArgb(255, 227, 94))) g.FillRectangle(gold, 3, 3, 4, Height - 6);
-            using (var font = new Font("Malgun Gothic", 8.5f, FontStyle.Bold))
+            using (var font = new Font("Malgun Gothic", 8f, FontStyle.Bold))
             using (var brush = new SolidBrush(Color.FromArgb(240, 232, 223)))
-                g.DrawString(label, font, brush, 12, Height <= 25 ? 4 : 7);
+            using (var format = new StringFormat { Alignment = StringAlignment.Center, LineAlignment = StringAlignment.Center })
+                g.DrawString(label, font, brush, new RectangleF(8, 2, Width - 12, Height - 4), format);
             if (Focused) ControlPaint.DrawFocusRectangle(g, new Rectangle(7, 5, Width - 14, Height - 10));
         }
     }
@@ -2645,6 +2658,37 @@ namespace PokechiDesktop
         private PokedexCard[] filtered = new PokedexCard[0];
         private PokedexCard[] visibleCards = new PokedexCard[0];
         private bool arranging;
+        private int scrolling;
+
+        public PokedexGrid()
+        {
+            DoubleBuffered = true;
+            SetStyle(ControlStyles.AllPaintingInWmPaint | ControlStyles.OptimizedDoubleBuffer, true);
+        }
+
+        protected override CreateParams CreateParams
+        {
+            get
+            {
+                var parameters = base.CreateParams;
+                // Buffer the card and its star together while the native scrollbar moves children.
+                parameters.ExStyle |= 0x02000000; // WS_EX_COMPOSITED
+                return parameters;
+            }
+        }
+
+        protected override void WndProc(ref Message message)
+        {
+            bool scrollMessage = message.Msg == 0x115 || message.Msg == 0x114 || message.Msg == 0x20A;
+            if (!scrollMessage) { base.WndProc(ref message); return; }
+            scrolling++;
+            try { base.WndProc(ref message); }
+            finally
+            {
+                scrolling--;
+                if (scrolling == 0) { ArrangeCards(); Invalidate(true); }
+            }
+        }
         public int FilteredCount { get { return filtered.Length; } }
         internal int VisibleCardCount { get { return visibleCards.Length; } }
         public new Point AutoScrollPosition
@@ -2657,7 +2701,7 @@ namespace PokechiDesktop
         {
             filtered = cards.ToArray();
             base.AutoScrollPosition = Point.Empty;
-            ArrangeCards();
+            if (scrolling == 0) ArrangeCards();
             Invalidate();
         }
 
@@ -2673,13 +2717,14 @@ namespace PokechiDesktop
         protected override void OnLayout(LayoutEventArgs e)
         {
             base.OnLayout(e);
-            ArrangeCards();
+            if (scrolling == 0) ArrangeCards();
         }
 
         protected override void OnScroll(ScrollEventArgs e)
         {
             base.OnScroll(e);
-            ArrangeCards();
+            // OnScroll runs before WinForms has committed its new display rectangle.
+            if (scrolling == 0) ArrangeCards();
         }
 
         protected override void OnMouseWheel(MouseEventArgs e)
@@ -2687,7 +2732,7 @@ namespace PokechiDesktop
             base.OnMouseWheel(e);
             // WinForms moves child controls after raising Scroll. Reposition the
             // virtualized cards once the wheel operation has finished.
-            ArrangeCards();
+            if (scrolling == 0) ArrangeCards();
         }
 
         private void ArrangeCards()
@@ -2747,6 +2792,35 @@ namespace PokechiDesktop
         }
     }
 
+    internal sealed class PokedexShinyButton : Button
+    {
+        public PokedexShinyButton()
+        {
+            SetStyle(ControlStyles.UserPaint | ControlStyles.AllPaintingInWmPaint | ControlStyles.OptimizedDoubleBuffer, true);
+        }
+
+        protected override void OnPaint(PaintEventArgs e)
+        {
+            var g = e.Graphics;
+            g.Clear(BackColor);
+            using (var border = new Pen(FlatAppearance.BorderColor))
+                g.DrawRectangle(border, 0, 0, Width - 1, Height - 1);
+            g.SmoothingMode = SmoothingMode.AntiAlias;
+            float cx = (Width - 1) / 2f, cy = (Height - 1) / 2f;
+            float radius = Math.Min(Width, Height) * .31f;
+            var points = new PointF[10];
+            for (int i = 0; i < points.Length; i++)
+            {
+                double angle = -Math.PI / 2 + i * Math.PI / 5;
+                float r = i % 2 == 0 ? radius : radius * .44f;
+                points[i] = new PointF(cx + (float)Math.Cos(angle) * r, cy + (float)Math.Sin(angle) * r);
+            }
+            using (var fill = new SolidBrush(ForeColor)) g.FillPolygon(fill, points);
+            if (Focused && ShowFocusCues)
+                ControlPaint.DrawFocusRectangle(g, new Rectangle(3, 3, Width - 6, Height - 6));
+        }
+    }
+
     internal sealed class PokedexCard : Control
     {
         private static readonly string[] regionNames = { "", "관동", "성도", "호연", "신오", "하나", "칼로스", "알로라", "가라르/히스이", "팔데아" };
@@ -2760,7 +2834,7 @@ namespace PokechiDesktop
         private readonly string imagePath;
         private readonly string shinyImagePath;
         private readonly Action<string, bool> selectPokemon;
-        private readonly Button shinyToggle = new Button();
+        private readonly Button shinyToggle = new PokedexShinyButton();
         private readonly EventHandler spriteFrameChanged;
         private Image sprite;
         private bool animating;
@@ -2791,7 +2865,6 @@ namespace PokechiDesktop
             spriteFrameChanged = OnSpriteFrameChanged;
             DoubleBuffered = true;
             AccessibleName = "도감 번호 " + number + " 미발견";
-            shinyToggle.Text = "★";
             shinyToggle.AccessibleName = pokemonName + " 이로치 모습 전환";
             shinyToggle.Location = new Point(229, 6);
             shinyToggle.Size = new Size(24, 24);
