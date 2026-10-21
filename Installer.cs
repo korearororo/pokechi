@@ -14,8 +14,8 @@ using Microsoft.Win32;
 [assembly: AssemblyDescription("Installer for Pokechi Desktop")]
 [assembly: AssemblyCompany("Pokechi Desktop")]
 [assembly: AssemblyProduct("Pokechi Desktop")]
-[assembly: AssemblyVersion("3.0.0.0")]
-[assembly: AssemblyFileVersion("3.0.0.0")]
+[assembly: AssemblyVersion("1.0.0.0")]
+[assembly: AssemblyFileVersion("1.0.0.0")]
 
 namespace PokechiInstaller
 {
@@ -112,13 +112,32 @@ namespace PokechiInstaller
             File.WriteAllText(Path.Combine(directory, "pokechi-mode.txt"), enabled ? "gen5-only" : "all");
         }
 
+        internal static string BackupBeforeUpdate(string dataRoot = null)
+        {
+            dataRoot = Path.GetFullPath(dataRoot ?? Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData), "Pokechi"));
+            if (!Directory.Exists(dataRoot)) return null;
+            var files = new System.Collections.Generic.List<string>(Directory.GetFiles(dataRoot, "*.txt", SearchOption.TopDirectoryOnly));
+            string cloud = Path.Combine(dataRoot, "cloud");
+            if (Directory.Exists(cloud)) files.AddRange(Directory.GetFiles(cloud, "*.state.txt", SearchOption.AllDirectories));
+            if (files.Count == 0) return null;
+            string target = Path.Combine(dataRoot, "backups", "updates", DateTime.UtcNow.ToString("yyyyMMdd-HHmmss") + "-" + Guid.NewGuid().ToString("N"));
+            foreach (string file in files)
+            {
+                string destination = Path.Combine(target, file.Substring(dataRoot.TrimEnd(Path.DirectorySeparatorChar).Length + 1));
+                Directory.CreateDirectory(Path.GetDirectoryName(destination));
+                File.Copy(file, destination, false);
+            }
+            return target;
+        }
+
         internal static void Install(bool desktopShortcut, bool? gen5Only = null)
         {
             InstallDir = ValidateInstallDir(InstallDir);
-            bool mode = gen5Only ?? ReadGen5Mode(InstallDir);
+            bool mode = gen5Only ?? false;
             string previousApp = Path.Combine(GetDefaultInstallDir(), "Pokechi.exe");
             if (!string.Equals(previousApp, AppPath, StringComparison.OrdinalIgnoreCase)) StopApp(previousApp);
             StopApp();
+            BackupBeforeUpdate();
             Directory.CreateDirectory(InstallDir);
             using (var payload = Assembly.GetExecutingAssembly().GetManifestResourceStream("PokechiPayload.zip"))
             using (var archive = new ZipArchive(payload, ZipArchiveMode.Read))
@@ -144,7 +163,7 @@ namespace PokechiInstaller
             using (var key = Registry.CurrentUser.CreateSubKey(@"Software\Microsoft\Windows\CurrentVersion\Uninstall\PokechiDesktop"))
             {
                 key.SetValue("DisplayName", "Pokechi Desktop");
-                key.SetValue("DisplayVersion", "3.0.0");
+                key.SetValue("DisplayVersion", "1.0.0");
                 key.SetValue("Publisher", "Pokechi Desktop");
                 key.SetValue("DisplayIcon", AppPath);
                 key.SetValue("InstallLocation", InstallDir);
@@ -309,7 +328,6 @@ namespace PokechiInstaller
         private readonly Button install = new Button();
         private readonly Label status = new Label();
         private readonly TextBox installPath = new TextBox();
-        private readonly CheckBox gen5Only = new CheckBox();
 
         public InstallerWindow()
         {
@@ -322,7 +340,7 @@ namespace PokechiInstaller
             BackColor = Color.FromArgb(18, 23, 36);
             ForeColor = Color.White;
 
-            var title = new Label { Text = "POKECHI DESKTOP", Font = new Font("Malgun Gothic", 20, FontStyle.Bold), ForeColor = Color.FromArgb(255, 220, 63), Location = new Point(32, 30), AutoSize = true };
+            var title = new Label { Text = "POKECHI 1.0.0", Font = new Font("Malgun Gothic", 20, FontStyle.Bold), ForeColor = Color.FromArgb(255, 220, 63), Location = new Point(32, 30), AutoSize = true };
             var intro = new Label { Text = "모든 앱의 타이핑과 함께 성장하는 데스크톱 포켓몬", Font = new Font("Malgun Gothic", 10), ForeColor = Color.FromArgb(185, 198, 220), Location = new Point(35, 82), AutoSize = true };
             var path = new Label { Text = "설치 폴더", Location = new Point(35, 120), AutoSize = true };
             installPath.Text = Program.InstallDir;
@@ -334,16 +352,11 @@ namespace PokechiInstaller
                     if (dialog.ShowDialog(this) == DialogResult.OK) installPath.Text = dialog.SelectedPath;
             };
             var hint = new Label { Text = @"예: C:\Pokechi 또는 D:\Games\Pokechi", Location = new Point(35, 176), AutoSize = true, ForeColor = Color.FromArgb(145, 161, 188) };
-            desktop.Text = "바탕화면 바로가기 만들기"; desktop.Checked = true; desktop.Location = new Point(35, 185); desktop.AutoSize = true; desktop.ForeColor = Color.White;
-            launch.Text = "설치 후 Pokechi 실행"; launch.Checked = true; launch.Location = new Point(35, 216); launch.AutoSize = true; launch.ForeColor = Color.White;
-            install.Text = "설치"; install.Location = new Point(350, 267); install.Size = new Size(115, 38); install.BackColor = Color.FromArgb(255, 211, 54); install.FlatStyle = FlatStyle.Flat; install.Font = new Font("Malgun Gothic", 10, FontStyle.Bold); install.Click += InstallClick;
-            status.Location = new Point(35, 275); status.Size = new Size(295, 25); status.ForeColor = Color.FromArgb(170, 187, 213);
-            desktop.Top += 24; launch.Top += 24; install.Top += 24; status.Top += 24;
-            gen5Only.Text = "5세대만 나오게 하기 (임시 테스트 / 별도 저장)";
-            gen5Only.Checked = Program.ReadGen5Mode(Program.InstallDir);
-            gen5Only.SetBounds(35, 270, 430, 26);
-            install.Top += 45; status.Top += 45;
-            Controls.AddRange(new Control[] { title, intro, path, installPath, browse, hint, desktop, launch, gen5Only, install, status });
+            desktop.Text = "바탕화면 바로가기 만들기"; desktop.Checked = true; desktop.Location = new Point(35, 205); desktop.AutoSize = true; desktop.ForeColor = Color.White;
+            launch.Text = "설치 후 Pokechi 실행"; launch.Checked = true; launch.Location = new Point(35, 236); launch.AutoSize = true; launch.ForeColor = Color.White;
+            install.Text = "설치"; install.Location = new Point(350, 291); install.Size = new Size(115, 38); install.BackColor = Color.FromArgb(255, 211, 54); install.FlatStyle = FlatStyle.Flat; install.Font = new Font("Malgun Gothic", 10, FontStyle.Bold); install.Click += InstallClick;
+            status.Location = new Point(35, 299); status.Size = new Size(295, 25); status.ForeColor = Color.FromArgb(170, 187, 213);
+            Controls.AddRange(new Control[] { title, intro, path, installPath, browse, hint, desktop, launch, install, status });
         }
 
         private void InstallClick(object sender, EventArgs e)
@@ -354,7 +367,7 @@ namespace PokechiInstaller
             try
             {
                 Program.InstallDir = Program.ValidateInstallDir(installPath.Text.Trim());
-                Program.Install(desktop.Checked, gen5Only.Checked);
+                Program.Install(desktop.Checked);
                 status.Text = "설치가 완료되었습니다.";
                 install.Text = "완료";
                 if (launch.Checked) Process.Start(Program.AppPath);

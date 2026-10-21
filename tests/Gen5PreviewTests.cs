@@ -58,33 +58,10 @@ namespace PokechiDesktop
             Color victiniBody, victiniSignature;
             LegendaryFrameRenderer.TryGetColors(catalog.Get("victini"), out victiniBody, out victiniSignature);
             Check(victiniBody.ToArgb() == Color.FromArgb(0xEC, 0xA7, 0x65).ToArgb(), "Gen5 palette board not applied");
-            Check(UpdateNoticeWindow.SummaryText.Contains("1~7세대") &&
-                  UpdateNoticeWindow.SummaryText.Contains("자동 리롤") &&
-                  UpdateNoticeWindow.SummaryText.Contains("전설·환상") &&
-                  UpdateNoticeWindow.SummaryText.Contains("Google 계정") &&
-                  UpdateNoticeWindow.SummaryText.Contains("90%") &&
-                  UpdateNoticeWindow.SummaryText.Contains("4.5%") &&
-                  UpdateNoticeWindow.SummaryText.Contains("계정 연동 선물") &&
-                  UpdateNoticeWindow.SummaryText.Contains("이로치 3마리") &&
-                  UpdateNoticeWindow.SummaryText.Contains("이 PC에서"),
-                  "Update notice must match the current release and local account reward");
             string noticeFolder = Path.Combine(Path.GetTempPath(), "pokechi-notice-" + Guid.NewGuid().ToString("N"));
             string noticeStatePath = Path.Combine(noticeFolder, "state.txt");
             try
             {
-                Check(UpdateNoticePreferences.ShouldShow(noticeStatePath), "Current notice should appear before dismissal");
-                using (var notice = new UpdateNoticeWindow(noticeStatePath))
-                {
-                    var optOut = notice.Controls.OfType<CheckBox>().Single();
-                    Check(optOut.Text == "다시 열지 않기", "Notice opt-out missing");
-                    Check(!notice.Controls.OfType<Label>().Any(label => label.Text.Contains("외부 공유 권리")),
-                        "The clipped Gen5 footer must not appear in the notice");
-                    optOut.Checked = true;
-                    typeof(UpdateNoticeWindow).GetMethod("OnFormClosing", BindingFlags.NonPublic | BindingFlags.Instance)
-                        .Invoke(notice, new object[] { new FormClosingEventArgs(CloseReason.UserClosing, false) });
-                }
-                Check(!UpdateNoticePreferences.ShouldShow(noticeStatePath) && File.Exists(UpdateNoticePreferences.MarkerPath(noticeStatePath)),
-                    "3.0 notice dismissal must persist");
                 var rewardState = PetState.Load(noticeStatePath, catalog);
                 var rewardKeys = UpdateRewardManager.PickThree(catalog, rewardState);
                 Check(rewardKeys.Length == 3 && rewardKeys.Select(key => catalog.Get(key).Number).Distinct().Count() == 3,

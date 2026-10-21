@@ -233,5 +233,23 @@ namespace PokechiDesktop
             try { lock (stateLock) { store.ClearSession(); session = null; pending = null; } }
             finally { network.Release(); }
         }
+
+        internal async Task<bool> DeleteAccount(string expectedUser, CancellationToken cancellation)
+        {
+            await network.WaitAsync(cancellation).ConfigureAwait(false);
+            try
+            {
+                lock (stateLock) RequireUser(expectedUser);
+                if (string.IsNullOrEmpty(session.AccessToken) || session.ExpiresAt <= DateTime.UtcNow.AddMinutes(1))
+                    await RefreshSession(cancellation).ConfigureAwait(false);
+                await api.DeleteAccount(session, cancellation).ConfigureAwait(false);
+                // A failed/unsupported server request must never erase the local account.
+                lock (stateLock) { session = null; pending = null; }
+                try { store.ClearSession(); store.ForgetAccount(expectedUser); return true; }
+                catch (IOException) { return false; }
+                catch (UnauthorizedAccessException) { return false; }
+            }
+            finally { network.Release(); }
+        }
     }
 }

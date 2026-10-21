@@ -22,7 +22,6 @@ namespace PokechiDesktop
         private CancellationTokenSource realtimeStop;
         private Task realtimeTask;
         private bool cloudBusy, cloudRequested, cloudDialogOpen;
-        private bool rewardReady, rewardBusy, rewardChecked;
         private DateTime cloudNextPoll, cloudRetryAfter;
 
         partial void InitializeCloud(bool enabled)
@@ -30,6 +29,7 @@ namespace PokechiDesktop
             if (!enabled) return; // Isolated sprite/model QA must never use a real account.
             guestStatePath = statePath;
             cloudMode = catalog.Gen5Only ? "gen5-test" : "normal";
+            InitializeReleaseMenus();
             cloudMenu = new ToolStripMenuItem("계정 · 동기화");
             cloudMenu.Click += delegate { ShowCloudAccount(); };
             ContextMenuStrip.Items.Insert(ContextMenuStrip.Items.Count - 1, cloudMenu);
@@ -65,11 +65,12 @@ namespace PokechiDesktop
             if (pokedex != null && !pokedex.IsDisposed) pokedex.Close();
             pokedex = null;
             state = next; statePath = path; displayedAccount = user;
-            rewardReady = true; rewardChecked = false;
+            MakeAutomaticBackup();
             autoRerollAt = null;
             if (state.AutoRerollPending) ScheduleAutoReroll(DateTime.UtcNow);
             UpdateAutoRerollButton(); UpdateSprite();
             dirty = true; cloudRequested = true;
+            cloudNeedsLogin = false; lastCloudSuccess = null;
             cloudRetryAfter = DateTime.MinValue;
             cloudMenu.Text = "계정 · 동기화 (연결 중)";
         }
@@ -107,64 +108,20 @@ namespace PokechiDesktop
                 state.Save(statePath);
                 Invalidate();
                 cloudMenu.Text = "계정 · 동기화 (연결됨)";
+                lastCloudSuccess = DateTime.UtcNow; cloudNeedsLogin = false;
                 EnsureRealtime();
                 cloudNextPoll = DateTime.UtcNow.AddSeconds(30);
-                rewardReady = true;
             }
             catch (OperationCanceledException) { }
-            catch (Exception)
+            catch (Exception ex)
             {
-                if (!IsDisposed) cloudMenu.Text = "계정 · 동기화 (로컬 보관 · 재시도 중)";
+                var request = ex as CloudRequestException;
+                cloudNeedsLogin = request != null && (request.StatusCode == 401 || request.Code == "invalid_grant" || request.Code == "refresh_token_not_found");
+                if (!IsDisposed) cloudMenu.Text = cloudNeedsLogin ? "계정 · 동기화 (로그인 만료 · 다시 로그인)" : "계정 · 동기화 (오프라인 · 로컬 보관 · 재시도 중)";
                 cloudRetryAfter = DateTime.UtcNow.AddSeconds(10);
                 cloudNextPoll = cloudRetryAfter;
             }
             finally { cloudBusy = false; }
-            if (rewardReady && startupNoticeHandled) TryAccountReward();
-        }
-
-        partial void ContinueAccountReward() { if (rewardReady) TryAccountReward(); }
-
-        private void TryAccountReward()
-        {
-            if (rewardBusy || rewardChecked || !rewardReady || !startupNoticeHandled ||
-                displayedAccount == null || catalog.Gen5Only || cloudLifetime.IsCancellationRequested) return;
-            rewardBusy = true;
-            string user = displayedAccount;
-            try
-            {
-                var claim = cloudStore.LoadReward(user, catalog);
-                if (claim == null)
-                {
-                    if (state.UpdateRewardClaimed) { rewardChecked = true; return; }
-                    var legacy = UpdateRewardManager.LegacyReceipt(rewardDirectory, catalog);
-                    claim = cloudStore.ClaimReward(user, UpdateRewardManager.PickThree(catalog, state), legacy, catalog);
-                }
-                if (IsDisposed || displayedAccount != user) return;
-                bool changed = UpdateRewardManager.ApplyReceipt(state, claim, statePath, catalog);
-                if (changed)
-                {
-                    SaveCloudProgress();
-                    if (pokedex != null && !pokedex.IsDisposed) pokedex.RefreshDiscoveries();
-                }
-                rewardChecked = true;
-                if (!claim.Revealed)
-                {
-                    using (var reward = new UpdateRewardWindow(catalog, new UpdateRewardReceipt { Keys = claim.Keys }))
-                    {
-                        reward.ShowDialog(this);
-                        if (reward.AllRevealed && !IsDisposed && displayedAccount == user)
-                            cloudStore.FinishReward(user, catalog);
-                    }
-                }
-                cloudRequested = true;
-            }
-            catch (OperationCanceledException) { }
-            catch (Exception)
-            {
-                if (!IsDisposed && displayedAccount == user)
-                    cloudMenu.Text = "계정 · 동기화 (선물 확인 재시도 중)";
-            }
-            finally { rewardBusy = false; }
         }
 
         private void EnsureRealtime()
@@ -190,9 +147,10 @@ namespace PokechiDesktop
             catch (Exception) { /* Periodic authenticated sync restores missed changes and reconnects. */ }
         }
 
-        private async void ShowCloudAccount()
+        private async void ShowCloudAccount(bool forceLogin = false)
         {
             if (cloudDialogOpen) return;
+            if (displayedAccount != null && !forceLogin) { await ShowAccountManagement(); return; }
             if (cloudAccount == null)
             {
                 MessageBox.Show(this, "동기화 서버 설정이 아직 준비되지 않았습니다. 현재 진행은 이 PC에 저장됩니다.", "Pokechi 동기화"); return;
@@ -235,7 +193,6 @@ namespace PokechiDesktop
             }
             catch (Exception ex) { if (!IsDisposed) MessageBox.Show(this, ex is CloudRequestException ? ex.Message : "계정 연결 또는 저장에 실패했습니다. 이메일 인증·로그인 정보·네트워크를 확인해 주세요. 기존 저장은 보관됩니다.", "Pokechi 동기화"); }
             finally { cloudDialogOpen = false; }
-            if (rewardReady && startupNoticeHandled) TryAccountReward();
             await SyncCloud();
         }
 

@@ -5,6 +5,8 @@ using System.Reflection;
 using System.Runtime.InteropServices;
 using System.Runtime.InteropServices.ComTypes;
 using System.Text;
+using System.Linq;
+using System.Windows.Forms;
 
 namespace PokechiInstaller
 {
@@ -18,6 +20,15 @@ namespace PokechiInstaller
             try
             {
                 string custom = Path.Combine(root, "사용자 지정", "Pokechi");
+                using (var ui = new InstallerWindow())
+                {
+                    ui.CreateControl(); ui.PerformLayout();
+                    if (ui.Controls.OfType<CheckBox>().Count() != 2 || ui.Controls.OfType<CheckBox>().Any(item => item.Text.Contains("5세대")))
+                        throw new Exception("Release installer retained test mode checkbox");
+                    if (!ui.Controls.OfType<Label>().Any(item => item.Text == "POKECHI 1.0.0")) throw new Exception("Installer release title incorrect");
+                    foreach (Control control in ui.Controls)
+                        if (!ui.ClientRectangle.Contains(control.Bounds)) throw new Exception("Installer control clipped: " + control.Text);
+                }
                 if (Program.ValidateInstallDir(custom + "\\") != custom) throw new Exception("Custom path normalization failed");
                 foreach (string invalid in new[] { "", "relative", "C:", @"C:\", @"\Pokechi" })
                 {
@@ -26,6 +37,18 @@ namespace PokechiInstaller
                     if (!rejected) throw new Exception("Unsafe install path accepted: " + invalid);
                 }
                 Directory.CreateDirectory(custom);
+                string dataRoot = Path.Combine(root, "user-data");
+                Directory.CreateDirectory(Path.Combine(dataRoot, "cloud", "account"));
+                File.WriteAllText(Path.Combine(dataRoot, "state.txt"), "original progress");
+                File.WriteAllText(Path.Combine(dataRoot, "cloud", "account", "normal.state.txt"), "account progress");
+                File.WriteAllText(Path.Combine(dataRoot, "cloud", "session.bin"), "secret-token");
+                string backup = Program.BackupBeforeUpdate(dataRoot);
+                if (Directory.GetFiles(backup, "*", SearchOption.AllDirectories).Length != 2 ||
+                    File.ReadAllText(Path.Combine(backup, "state.txt")) != "original progress" ||
+                    File.ReadAllText(Path.Combine(dataRoot, "state.txt")) != "original progress") throw new Exception("Pre-update backup incorrect");
+                string nextBackup = Program.BackupBeforeUpdate(dataRoot);
+                if (nextBackup == backup || Directory.GetFiles(nextBackup, "*", SearchOption.AllDirectories).Length != 2)
+                    throw new Exception("Backup recursively copied previous backups or tokens");
                 Program.WriteGen5Mode(custom, true);
                 if (!Program.ReadGen5Mode(custom)) throw new Exception("Installer mode ON failed");
                 Program.WriteGen5Mode(custom, false);

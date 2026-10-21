@@ -15,8 +15,8 @@ using Microsoft.Win32;
 [assembly: System.Reflection.AssemblyDescription("A desktop Pokemon companion that grows while you type")]
 [assembly: System.Reflection.AssemblyCompany("Pokechi Desktop")]
 [assembly: System.Reflection.AssemblyProduct("Pokechi Desktop")]
-[assembly: System.Reflection.AssemblyVersion("3.0.0.0")]
-[assembly: System.Reflection.AssemblyFileVersion("3.0.0.0")]
+[assembly: System.Reflection.AssemblyVersion("1.0.0.0")]
+[assembly: System.Reflection.AssemblyFileVersion("1.0.0.0")]
 
 namespace PokechiDesktop
 {
@@ -192,6 +192,14 @@ namespace PokechiDesktop
             Directory.CreateDirectory(Path.GetDirectoryName(path));
             if (legacySave && File.Exists(path) && !File.Exists(path + ".legacy.bak")) File.Copy(path, path + ".legacy.bak");
             var temp = path + ".tmp";
+            File.WriteAllLines(temp, BackupLines());
+            if (File.Exists(path)) File.Replace(temp, path, null);
+            else File.Move(temp, path);
+            legacySave = false;
+        }
+
+        internal string[] BackupLines()
+        {
             var lines = new List<string> {
                 "stage=" + Stage, "xp=" + Xp, "total=" + Total,
                 "activeKey=" + ActiveKey, "hatchKey=" + HatchKey, "activePath=" + ActivePath,
@@ -209,10 +217,7 @@ namespace PokechiDesktop
                 if (separator > 0)
                     lines.Add("colorProgress=" + item.Key.Substring(0, separator) + ";" + item.Value.Key + ";" + item.Value.Xp + ";" + (item.Value.IsShiny ? 1 : 0));
             }
-            File.WriteAllLines(temp, lines);
-            if (File.Exists(path)) File.Replace(temp, path, null);
-            else File.Move(temp, path);
-            legacySave = false;
+            return lines.ToArray();
         }
     }
 
@@ -223,93 +228,7 @@ namespace PokechiDesktop
         public bool IsShiny;
     }
 
-    internal static class UpdateNoticePreferences
-    {
-        private const string MarkerName = "update-notice-2026-10-local-reward.dismissed";
-
-        internal static string MarkerPath(string statePath)
-        {
-            return Path.Combine(Path.GetDirectoryName(Path.GetFullPath(statePath)), MarkerName);
-        }
-
-        internal static bool ShouldShow(string statePath) { return !File.Exists(MarkerPath(statePath)); }
-
-        internal static void Dismiss(string statePath)
-        {
-            string marker = MarkerPath(statePath);
-            Directory.CreateDirectory(Path.GetDirectoryName(marker));
-            File.WriteAllText(marker, "2026-10-local-reward");
-        }
-    }
-
-    internal sealed class UpdateNoticeWindow : Form
-    {
-        internal const string SummaryText =
-            "• 도감 확장: 1~7세대 포켓몬과 폼, 한국어 이름, 세대별·발견 포켓몬 필터를 지원합니다.\n\n" +
-            "• 5~7세대 스프라이트 추가: 일반·이로치 대기와 걷기 애니메이션, 좌우 방향 표시를 연결했습니다.\n\n" +
-            "• 전설·환상 연출: 지원되는 포켓몬의 전용 액자와 파티클을 적용했습니다. 아르세우스는 18타입을 모으면 보상 액자가 열립니다.\n\n" +
-            "• 자동 리롤: 최종 진화하거나 더 진화하지 않는 포켓몬을 잠시 보여준 뒤 새 알로 전환합니다.\n\n" +
-            "• 수집·확률 개선: 일반색과 이로치를 별개로 모읍니다. 새 알 확률은 일반색 일반 90% · 일반색 희귀 5% · 이로치 일반 4.5% · 이로치 희귀 0.5%이며, 후보가 없는 그룹의 확률은 남은 그룹에 재분배됩니다.\n\n" +
-            "• 계정 동기화: Google 계정에 발견·이로치·성장 기록을 연결해 다른 PC에서 이어갈 수 있습니다.\n\n" +
-            "• 첫 계정 연동 선물: 로그인한 계정별로 이 PC에서 이로치 3마리를 한 번 받을 수 있습니다. 다른 PC의 수령 기록과는 공유되지 않습니다.\n\n" +
-            "• 표시·조작 개선: 도감 스크롤과 GIF 재생을 다듬고, 세대 전체 외형·움직임 검수에서 발견한 메테노와 마샤도 표시 문제를 수정했습니다.";
-
-        private readonly string statePath;
-        private readonly CheckBox dismissCheck;
-
-        internal UpdateNoticeWindow(string statePath)
-        {
-            this.statePath = statePath;
-            Text = "Pokechi 업데이트";
-            Icon = Icon.ExtractAssociatedIcon(Application.ExecutablePath);
-            ClientSize = new Size(500, 400);
-            MinimumSize = Size;
-            MaximumSize = Size;
-            FormBorderStyle = FormBorderStyle.FixedDialog;
-            MaximizeBox = false;
-            MinimizeBox = false;
-            StartPosition = FormStartPosition.CenterScreen;
-            AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(22, 29, 43);
-            ForeColor = Color.FromArgb(235, 242, 249);
-
-            var title = new Label { Text = "Pokechi 업데이트", Font = new Font("Malgun Gothic", 18f, FontStyle.Bold),
-                ForeColor = Color.FromArgb(246, 226, 142), Location = new Point(24, 20), Size = new Size(450, 42) };
-            var subtitle = new Label { Text = "새로운 수집 규칙과 첫 계정 연동 선물", Font = new Font("Malgun Gothic", 9.5f),
-                ForeColor = Color.FromArgb(176, 198, 219), Location = new Point(26, 66), Size = new Size(440, 25) };
-            var divider = new Panel { BackColor = Color.FromArgb(84, 105, 134), Location = new Point(24, 98), Size = new Size(452, 1) };
-            var summary = new RichTextBox { Text = SummaryText, ReadOnly = true, BorderStyle = BorderStyle.None,
-                TabStop = false, BackColor = BackColor, ForeColor = ForeColor, Font = new Font("Malgun Gothic", 9.3f),
-                Location = new Point(28, 115), Size = new Size(444, 225), ScrollBars = RichTextBoxScrollBars.Vertical };
-            dismissCheck = new CheckBox { Text = "다시 열지 않기", AutoSize = true, Font = new Font("Malgun Gothic", 9f),
-                Location = new Point(28, 355), ForeColor = ForeColor };
-            var close = new Button { Text = "확인", Location = new Point(381, 350), Size = new Size(94, 32),
-                BackColor = Color.FromArgb(61, 94, 134), ForeColor = Color.White, FlatStyle = FlatStyle.Flat };
-            close.FlatAppearance.BorderColor = Color.FromArgb(137, 167, 198);
-            close.Click += delegate { Close(); };
-            AcceptButton = close;
-            Controls.AddRange(new Control[] { title, subtitle, divider, summary, dismissCheck, close });
-        }
-
-        protected override void OnFormClosing(FormClosingEventArgs e)
-        {
-            if (dismissCheck.Checked)
-            {
-                try { UpdateNoticePreferences.Dismiss(statePath); }
-                catch (IOException ex)
-                {
-                    MessageBox.Show(this, "선택을 저장하지 못했습니다. 다음 실행 때 안내문이 다시 표시됩니다.\n" + ex.Message,
-                        "Pokechi", MessageBoxButtons.OK, MessageBoxIcon.Warning);
-                }
-                catch (UnauthorizedAccessException ex)
-                {
-                    MessageBox.Show(this, "선택을 저장하지 못했습니다. 다음 실행 때 안내문이 다시 표시됩니다.\n" + ex.Message,
-                        "Pokechi", MessageBoxButtons.OK, MessageBoxIcon.Warning);
-                }
-            }
-            base.OnFormClosing(e);
-        }
-    }
+    // Legacy gift logic is retained for isolated template previews and save compatibility only.
 
     internal sealed class UpdateRewardReceipt
     {
@@ -543,15 +462,15 @@ namespace PokechiDesktop
         internal UpdateRewardWindow(PokemonCatalog catalog, UpdateRewardReceipt receipt)
         {
             this.catalog = catalog; this.receipt = receipt;
-            Text = "첫 계정 연동 선물";
+            Text = "선물 템플릿 미리보기";
             Icon = Icon.ExtractAssociatedIcon(Application.ExecutablePath);
             ClientSize = new Size(560, 357); FormBorderStyle = FormBorderStyle.FixedDialog;
             MaximizeBox = false; MinimizeBox = false; StartPosition = FormStartPosition.CenterParent;
             BackColor = Color.FromArgb(15, 29, 45); ForeColor = Color.FromArgb(239, 245, 246);
             DoubleBuffered = true;
-            Controls.Add(new Label { Text = "계정 연동 선물", Font = new Font("Malgun Gothic", 15f, FontStyle.Bold),
+            Controls.Add(new Label { Text = "선물 미리보기", Font = new Font("Malgun Gothic", 15f, FontStyle.Bold),
                 ForeColor = Color.FromArgb(240, 222, 169), Bounds = new Rectangle(28, 20, 350, 34) });
-            Controls.Add(new Label { Text = "이로치 포켓몬 세 마리를 순서대로 만나보세요.",
+            Controls.Add(new Label { Text = "예시 데이터입니다. 실제 도감에는 등록되지 않습니다.",
                 Font = new Font("Malgun Gothic", 9f), ForeColor = Color.FromArgb(171, 192, 206),
                 Bounds = new Rectangle(29, 59, 500, 25) });
             for (int i = 0; i < 3; i++)
@@ -1520,13 +1439,10 @@ namespace PokechiDesktop
     {
         private readonly string basePath = AppDomain.CurrentDomain.BaseDirectory;
         private string statePath = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData), "Pokechi", "state.txt");
-        private readonly string rewardDirectory;
-        private bool startupNoticeHandled;
         partial void InitializeCloud(bool enabled);
         partial void SaveCloudProgress();
         partial void RestoreCloudSelection();
         partial void StopCloud();
-        partial void ContinueAccountReward();
         private readonly PokemonCatalog catalog;
         private readonly int[] required = { 500, 1000, 2000, 0 };
         private readonly PixelPictureBox sprite = new PixelPictureBox();
@@ -1566,7 +1482,6 @@ namespace PokechiDesktop
         {
             basePath = assetRoot;
             statePath = savePath;
-            rewardDirectory = Path.GetDirectoryName(Path.GetFullPath(savePath));
             catalog = new PokemonCatalog(basePath);
             if (catalog.HasGen5 && enableKeyboard && File.Exists(statePath) &&
                 string.Equals(Path.GetFullPath(statePath), Path.GetFullPath(Path.Combine(
@@ -1654,28 +1569,7 @@ namespace PokechiDesktop
                     foreach (string diagnostic in keyboard.TakeDiagnostics()) WriteInputDiagnostic(diagnostic);
                 };
                 inputTimer.Start();
-                Shown += delegate {
-                    BeginInvoke((MethodInvoker)delegate {
-                        if (IsDisposed || !Visible) return;
-                        ShowInitialUpdateFlow();
-                    });
-                };
             }
-        }
-
-        private void ShowInitialUpdateFlow()
-        {
-            try
-            {
-                if (UpdateNoticePreferences.ShouldShow(Path.Combine(rewardDirectory, "state.txt")))
-                    using (var notice = new UpdateNoticeWindow(Path.Combine(rewardDirectory, "state.txt"))) notice.ShowDialog(this);
-            }
-            catch (Exception ex)
-            {
-                MessageBox.Show(this, "업데이트 안내를 표시하지 못했습니다. 다음 실행 때 다시 확인합니다.\n" + ex.Message,
-                    "Pokechi 업데이트", MessageBoxButtons.OK, MessageBoxIcon.Warning);
-            }
-            finally { startupNoticeHandled = true; ContinueAccountReward(); }
         }
 
         protected override void OnPaint(PaintEventArgs e)

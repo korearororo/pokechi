@@ -173,6 +173,15 @@ namespace PokechiDesktop
             File.Delete(path); File.Delete(path + ".bak");
         }
 
+        internal void ForgetAccount(string userId)
+        {
+            string directory = Path.Combine(root, User(userId));
+            if (!Directory.Exists(directory)) return;
+            // Called only after verified server-side deletion. Other accounts/backups are untouched.
+            foreach (string file in Directory.GetFiles(directory, "*", SearchOption.TopDirectoryOnly)) File.Delete(file);
+            Directory.Delete(directory, false);
+        }
+
         private T ReadWithBackup<T>(string path, Func<string, T> decode) where T : class
         {
             Exception failure = null;

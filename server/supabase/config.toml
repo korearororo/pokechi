@@ -1,0 +1,4 @@
+[functions.pokechi-delete-account]
+# The handler validates the actual user with Auth /user, including recent sign-in.
+# Do not rely on client-supplied user IDs or unverified JWT payloads.
+verify_jwt = false

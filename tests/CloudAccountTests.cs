@@ -17,6 +17,8 @@ namespace PokechiDesktop
         sealed class Backend : HttpMessageHandler
         {
             internal bool Offline;
+            internal int DeleteStatus = 200;
+            internal bool WrongDeleteIdentity;
             internal TaskCompletionSource<bool> Entered, Release;
             internal int Refreshes;
             readonly JavaScriptSerializer json = new JavaScriptSerializer();
@@ -35,6 +37,13 @@ namespace PokechiDesktop
                     string id = refresh ? (string)body["refresh_token"] : ((string)body["email"] == "b@example.invalid" ? B : A);
                     if (refresh) Refreshes++;
                     result = new { user = new { id = id }, access_token = id, refresh_token = id, expires_in = 3600 };
+                }
+                else if (request.RequestUri.AbsolutePath == "/functions/v1/pokechi-delete-account")
+                {
+                    Check((string)body["confirmation"] == "delete-my-account", "Missing delete confirmation");
+                    return new HttpResponseMessage((HttpStatusCode)DeleteStatus) { Content = new StringContent(
+                        json.Serialize(DeleteStatus == 200 ? (object)new { deleted = true, userId = WrongDeleteIdentity ? B : request.Headers.Authorization.Parameter } :
+                        new { code = "deletion_unavailable", message = "unavailable" })) };
                 }
                 else if (request.RequestUri.AbsolutePath == "/rest/v1/rpc/pokechi_claim_reward")
                 {
@@ -125,6 +134,19 @@ namespace PokechiDesktop
                 try { await restart.AcceptOAuthSession(new CloudSession(), CancellationToken.None); throw new Exception("Invalid OAuth session accepted"); }
                 catch (ArgumentException) { }
                 Check(restart.UserId == A, "Invalid OAuth changed active account");
+                store1.SaveProgress(B, "normal", Progress("oshawott"));
+                server.DeleteStatus = 503;
+                try { await restart.DeleteAccount(A, CancellationToken.None); throw new Exception("Failed deletion accepted"); }
+                catch (CloudRequestException) { }
+                Check(restart.UserId == A && store1.LoadSession() != null && restart.Snapshot(A).Discovered.Contains("servine"), "Failed deletion lost local data");
+                server.DeleteStatus = 200; server.WrongDeleteIdentity = true;
+                bool rejected = false;
+                try { await restart.DeleteAccount(A, CancellationToken.None); } catch (Exception) { rejected = true; }
+                Check(rejected && restart.UserId == A && store1.LoadSession() != null, "Unverified deletion cleared account");
+                server.WrongDeleteIdentity = false;
+                Check(await restart.DeleteAccount(A, CancellationToken.None), "Verified deletion cleanup failed");
+                Check(restart.UserId == null && store1.LoadSession() == null && store1.LoadProgress(A, "normal", catalog) == null, "Deleted account cache retained");
+                Check(store1.LoadProgress(B, "normal", catalog).Discovered.Contains("oshawott"), "Deletion removed another account");
             }
         }
         static int Main(string[] args)

@@ -174,6 +174,18 @@ namespace PokechiDesktop
             return Send("rest/v1/rpc/pokechi_finish_reward", HttpMethod.Post, new Dictionary<string, object>(), session, cancellation);
         }
 
+        internal async Task DeleteAccount(CloudSession session, CancellationToken cancellation)
+        {
+            ValidateSession(session);
+            string response = await Send("functions/v1/pokechi-delete-account", HttpMethod.Post,
+                new { confirmation = "delete-my-account" }, session, cancellation).ConfigureAwait(false);
+            var data = json.Deserialize<Dictionary<string, object>>(response);
+            object deleted, user;
+            if (data == null || !data.TryGetValue("deleted", out deleted) || !(deleted is bool) || !(bool)deleted ||
+                !data.TryGetValue("userId", out user) || !Equals(user, session.UserId))
+                throw new InvalidOperationException("서버의 계정 삭제 완료를 확인하지 못했습니다.");
+        }
+
         private static void ValidateMode(string mode)
         {
             if (mode != "normal" && mode != "gen5-test") throw new ArgumentException("Unknown sync mode");
@@ -235,11 +247,14 @@ namespace PokechiDesktop
     internal sealed class CloudRequestException : Exception
     {
         internal readonly int StatusCode;
-        internal CloudRequestException(int status, string code = null) : base(MessageFor(status, code)) { StatusCode = status; }
+        internal readonly string Code;
+        internal CloudRequestException(int status, string code = null) : base(MessageFor(status, code)) { StatusCode = status; Code = code; }
         private static string MessageFor(int status, string code)
         {
             switch (code)
             {
+                case "recent_login_required": return "계정 보호를 위해 다시 로그인한 뒤 탈퇴해 주세요.";
+                case "deletion_unavailable": return "계정 삭제 서버가 아직 준비되지 않았습니다. 계정은 삭제되지 않았습니다.";
                 case "invalid_credentials": return "이메일 또는 비밀번호가 올바르지 않습니다.";
                 case "email_not_confirmed": return "메일함의 인증 링크를 먼저 확인해 주세요.";
                 case "over_email_send_rate_limit": return "인증 메일 요청이 너무 많습니다. 잠시 후 다시 시도해 주세요.";
