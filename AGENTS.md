@@ -1,5 +1,9 @@
 # Pokechi 작업 가이드
 
+## 2026-10-21 최신 통합 기준: main
+
+현재 최신 통합 브랜치는 `main`이다. `codex/pokedex-name-search`의 `94b8f175`까지 54개 커밋을 이력 그대로 fast-forward로 통합했다. 1~9세대·히스이, 이름 검색, 계정별 로컬 선물과 도감 검색/지역 필터/벡터 별/스크롤 개선을 포함한다. 도감 후속 검증과 설치 결과는 `docs/DEX_UI_20261021.md` 및 ROADMAP.md 최상단을 따른다. HAN-292의 실제 스크롤 체감 확인은 In Review로 유지한다. 아래 단계별 작업 브랜치명은 당시 이력이며, 최신 작업을 받는 기본 경로는 main이다.
+
 ## 2026-10-20 도감 이름 검색 완료 · HAN-291
 
 도감 상단에 이름/폼명 부분 검색을 추가했다. 공백 무시·입력 즉시 적용, 세대/발견 필터와 교집합, 지우기 버튼·Ctrl+F/Esc·결과 수/0건 안내를 제공한다. 실제 도감19검사·렌더4장 검토와 기존 도감/5세대 전용 모드 회귀, EXE/ZIP/설치기6414파일 검증을 통과했다. 제품 커밋 f7e706fe, 브랜치 codex/pokedex-name-search. 최신 빌드 해시와 범위는 docs/DEX_SEARCH.md 및 docs/dex-search-build-20261020.json. 기존9세대 빌드 해시는 검색 추가 전 이력이다. 실제 설치본·사용자 기록·계정·DPI는 변경하지 않았다.
@@ -63,7 +67,7 @@ HAN-279: 후보199개를 대조해 포함147모습/123종(신규906~1025의120�
 
 ## 다른 Windows PC에서 이어서 작업하기
 
-1. 현재 7세대 작업을 이어가려면 `git clone --branch codex/gen7-linear-63-69 https://github.com/korearororo/pokechi.git`으로 저장소와 작업 브랜치를 받는다. 기존 클론에서는 미커밋 작업을 먼저 확인한 뒤 `git fetch origin` 후 해당 작업 브랜치를 체크아웃한다. 6세대 전용 기준 브랜치는 `codex/gen6-windows-final-review`다.
+1. 최신 통합 버전은 `git clone --branch main https://github.com/korearororo/pokechi.git`으로 받는다. 기존 클론에서는 미커밋 작업을 먼저 보존한 뒤 `git fetch origin`, `git switch main`, `git pull --ff-only origin main` 순서로 갱신한다. 로컬 main이 원격과 갈라졌으면 강제로 덮어쓰지 말고 차이를 확인한다. 이전 `codex/gen7-linear-63-69`, `codex/gen8-hisui-linear-272-278`, `codex/gen9-linear-279-289`, `codex/pokedex-name-search`는 단계별 이력이다.
 2. PowerShell에서 저장소 폴더로 이동해 `powershell -ExecutionPolicy Bypass -File .\build.ps1`을 실행한다. `build.ps1`은 `C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe`를 사용하므로 이 컴파일러가 있는 Windows 환경이 필요하다. 현재 빌드에는 Node.js 또는 .NET SDK가 필요 없다.
 3. 앱을 실행하려면 `run.cmd`를 열거나 `powershell -ExecutionPolicy Bypass -File .\run.ps1`을 실행한다. 코드·자산 변경 후에는 `run.ps1`만 호출하지 말고 먼저 `build.ps1`을 다시 실행한다.
 4. 빌드 결과는 `dist/Pokechi.exe`, `Pokechi-Windows.zip`, `Pokechi-Setup.exe`다. 이 파일들은 Git에 포함되지 않으며 새 PC에서 다시 생성한다.
