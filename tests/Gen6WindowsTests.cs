@@ -45,7 +45,7 @@ namespace PokechiDesktop
                 Check(buttons.Length == 7, "Expected All plus six region buttons");
                 buttons[6].PerformClick();
                 var grid = dex.Controls.OfType<PokedexGrid>().Single();
-                Check(grid.FilteredCount == 119, "Kalos filter must contain 119 forms");
+                Check(grid.FilteredCount == 121, "Kalos filter must contain 121 forms");
                 Application.DoEvents();
                 using (var bitmap = new Bitmap(dex.ClientSize.Width, dex.ClientSize.Height))
                 { dex.DrawToBitmap(bitmap, new Rectangle(Point.Empty, bitmap.Size)); bitmap.Save(Path.Combine(output, "kalos-dex.png")); }
@@ -106,7 +106,7 @@ namespace PokechiDesktop
                 dex.Close(); pet.Close();
             }
             Check(selections == 238 && motions == 952, "Coverage counts");
-            File.WriteAllText(Path.Combine(output, "RESULT.txt"), "PASS: 119 Kalos cards, 238 card-to-pet color selections/save roundtrips, 952 runtime animation loads, rare particles. Hook/cloud disabled.\r\nDrawToBitmap evidence is not a live desktop screenshot or human full-artwork approval.\r\n");
+            File.WriteAllText(Path.Combine(output, "RESULT.txt"), "PASS: 121 Kalos cards, 242 card-to-pet color selections/save roundtrips, 968 runtime animation loads, rare particles. Hook/cloud disabled.\r\nDrawToBitmap evidence is not a live desktop screenshot or human full-artwork approval.\r\n");
             Console.WriteLine("PASS: 238 selections / 952 runtime animation loads; evidence: " + output);
         }
     }

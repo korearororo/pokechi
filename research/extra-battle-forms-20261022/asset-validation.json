@@ -1,0 +1,1361 @@
+{
+  "checks": 12166,
+  "forms": 25,
+  "gifFiles": 150,
+  "decodedFrames": 4700,
+  "moving": 134,
+  "static": 16,
+  "cases": [
+    {
+      "key": "xerneas_active",
+      "motion": "normal_idle",
+      "decodedFrames": 6,
+      "pixelFrames": 5,
+      "distinctPoses": 5,
+      "moving": true,
+      "durationMs": 2200
+    },
+    {
+      "key": "xerneas_active",
+      "motion": "normal_walk",
+      "decodedFrames": 4,
+      "pixelFrames": 3,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 730
+    },
+    {
+      "key": "xerneas_active",
+      "motion": "normal_walk_left",
+      "decodedFrames": 4,
+      "pixelFrames": 3,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 730
+    },
+    {
+      "key": "xerneas_active",
+      "motion": "shiny_idle",
+      "decodedFrames": 6,
+      "pixelFrames": 5,
+      "distinctPoses": 5,
+      "moving": true,
+      "durationMs": 2200
+    },
+    {
+      "key": "xerneas_active",
+      "motion": "shiny_walk",
+      "decodedFrames": 4,
+      "pixelFrames": 3,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 730
+    },
+    {
+      "key": "xerneas_active",
+      "motion": "shiny_walk_left",
+      "decodedFrames": 4,
+      "pixelFrames": 3,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 730
+    },
+    {
+      "key": "castform_sunny",
+      "motion": "normal_idle",
+      "decodedFrames": 9,
+      "pixelFrames": 8,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 1200
+    },
+    {
+      "key": "castform_sunny",
+      "motion": "normal_walk",
+      "decodedFrames": 9,
+      "pixelFrames": 9,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 730
+    },
+    {
+      "key": "castform_sunny",
+      "motion": "normal_walk_left",
+      "decodedFrames": 9,
+      "pixelFrames": 9,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 730
+    },
+    {
+      "key": "castform_sunny",
+      "motion": "shiny_idle",
+      "decodedFrames": 9,
+      "pixelFrames": 8,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 1200
+    },
+    {
+      "key": "castform_sunny",
+      "motion": "shiny_walk",
+      "decodedFrames": 9,
+      "pixelFrames": 9,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 730
+    },
+    {
+      "key": "castform_sunny",
+      "motion": "shiny_walk_left",
+      "decodedFrames": 9,
+      "pixelFrames": 9,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 730
+    },
+    {
+      "key": "castform_rainy",
+      "motion": "normal_idle",
+      "decodedFrames": 8,
+      "pixelFrames": 8,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 800
+    },
+    {
+      "key": "castform_rainy",
+      "motion": "normal_walk",
+      "decodedFrames": 8,
+      "pixelFrames": 8,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 800
+    },
+    {
+      "key": "castform_rainy",
+      "motion": "normal_walk_left",
+      "decodedFrames": 8,
+      "pixelFrames": 8,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 800
+    },
+    {
+      "key": "castform_rainy",
+      "motion": "shiny_idle",
+      "decodedFrames": 8,
+      "pixelFrames": 8,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 800
+    },
+    {
+      "key": "castform_rainy",
+      "motion": "shiny_walk",
+      "decodedFrames": 8,
+      "pixelFrames": 8,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 800
+    },
+    {
+      "key": "castform_rainy",
+      "motion": "shiny_walk_left",
+      "decodedFrames": 8,
+      "pixelFrames": 8,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 800
+    },
+    {
+      "key": "castform_snowy",
+      "motion": "normal_idle",
+      "decodedFrames": 4,
+      "pixelFrames": 4,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 670
+    },
+    {
+      "key": "castform_snowy",
+      "motion": "normal_walk",
+      "decodedFrames": 8,
+      "pixelFrames": 7,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 800
+    },
+    {
+      "key": "castform_snowy",
+      "motion": "normal_walk_left",
+      "decodedFrames": 8,
+      "pixelFrames": 7,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 800
+    },
+    {
+      "key": "castform_snowy",
+      "motion": "shiny_idle",
+      "decodedFrames": 4,
+      "pixelFrames": 4,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 670
+    },
+    {
+      "key": "castform_snowy",
+      "motion": "shiny_walk",
+      "decodedFrames": 8,
+      "pixelFrames": 7,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 800
+    },
+    {
+      "key": "castform_snowy",
+      "motion": "shiny_walk_left",
+      "decodedFrames": 8,
+      "pixelFrames": 7,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 800
+    },
+    {
+      "key": "cherrim_sunshine",
+      "motion": "normal_idle",
+      "decodedFrames": 4,
+      "pixelFrames": 3,
+      "distinctPoses": 2,
+      "moving": true,
+      "durationMs": 700
+    },
+    {
+      "key": "cherrim_sunshine",
+      "motion": "normal_walk",
+      "decodedFrames": 12,
+      "pixelFrames": 7,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 670
+    },
+    {
+      "key": "cherrim_sunshine",
+      "motion": "normal_walk_left",
+      "decodedFrames": 12,
+      "pixelFrames": 7,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 670
+    },
+    {
+      "key": "cherrim_sunshine",
+      "motion": "shiny_idle",
+      "decodedFrames": 4,
+      "pixelFrames": 3,
+      "distinctPoses": 2,
+      "moving": true,
+      "durationMs": 700
+    },
+    {
+      "key": "cherrim_sunshine",
+      "motion": "shiny_walk",
+      "decodedFrames": 12,
+      "pixelFrames": 7,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 670
+    },
+    {
+      "key": "cherrim_sunshine",
+      "motion": "shiny_walk_left",
+      "decodedFrames": 12,
+      "pixelFrames": 7,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 670
+    },
+    {
+      "key": "darmanitan_zen",
+      "motion": "normal_idle",
+      "decodedFrames": 1,
+      "pixelFrames": 1,
+      "distinctPoses": 1,
+      "moving": false,
+      "durationMs": 1000
+    },
+    {
+      "key": "darmanitan_zen",
+      "motion": "normal_walk",
+      "decodedFrames": 1,
+      "pixelFrames": 1,
+      "distinctPoses": 1,
+      "moving": false,
+      "durationMs": 400
+    },
+    {
+      "key": "darmanitan_zen",
+      "motion": "normal_walk_left",
+      "decodedFrames": 1,
+      "pixelFrames": 1,
+      "distinctPoses": 1,
+      "moving": false,
+      "durationMs": 400
+    },
+    {
+      "key": "darmanitan_zen",
+      "motion": "shiny_idle",
+      "decodedFrames": 1,
+      "pixelFrames": 1,
+      "distinctPoses": 1,
+      "moving": false,
+      "durationMs": 1000
+    },
+    {
+      "key": "darmanitan_zen",
+      "motion": "shiny_walk",
+      "decodedFrames": 1,
+      "pixelFrames": 1,
+      "distinctPoses": 1,
+      "moving": false,
+      "durationMs": 400
+    },
+    {
+      "key": "darmanitan_zen",
+      "motion": "shiny_walk_left",
+      "decodedFrames": 1,
+      "pixelFrames": 1,
+      "distinctPoses": 1,
+      "moving": false,
+      "durationMs": 400
+    },
+    {
+      "key": "meloetta_pirouette",
+      "motion": "normal_idle",
+      "decodedFrames": 9,
+      "pixelFrames": 9,
+      "distinctPoses": 9,
+      "moving": true,
+      "durationMs": 1900
+    },
+    {
+      "key": "meloetta_pirouette",
+      "motion": "normal_walk",
+      "decodedFrames": 13,
+      "pixelFrames": 13,
+      "distinctPoses": 9,
+      "moving": true,
+      "durationMs": 470
+    },
+    {
+      "key": "meloetta_pirouette",
+      "motion": "normal_walk_left",
+      "decodedFrames": 13,
+      "pixelFrames": 13,
+      "distinctPoses": 9,
+      "moving": true,
+      "durationMs": 470
+    },
+    {
+      "key": "meloetta_pirouette",
+      "motion": "shiny_idle",
+      "decodedFrames": 9,
+      "pixelFrames": 9,
+      "distinctPoses": 9,
+      "moving": true,
+      "durationMs": 1900
+    },
+    {
+      "key": "meloetta_pirouette",
+      "motion": "shiny_walk",
+      "decodedFrames": 13,
+      "pixelFrames": 13,
+      "distinctPoses": 9,
+      "moving": true,
+      "durationMs": 470
+    },
+    {
+      "key": "meloetta_pirouette",
+      "motion": "shiny_walk_left",
+      "decodedFrames": 13,
+      "pixelFrames": 13,
+      "distinctPoses": 9,
+      "moving": true,
+      "durationMs": 470
+    },
+    {
+      "key": "aegislash_blade",
+      "motion": "normal_idle",
+      "decodedFrames": 1,
+      "pixelFrames": 1,
+      "distinctPoses": 1,
+      "moving": false,
+      "durationMs": 1000
+    },
+    {
+      "key": "aegislash_blade",
+      "motion": "normal_walk",
+      "decodedFrames": 3,
+      "pixelFrames": 2,
+      "distinctPoses": 2,
+      "moving": true,
+      "durationMs": 400
+    },
+    {
+      "key": "aegislash_blade",
+      "motion": "normal_walk_left",
+      "decodedFrames": 3,
+      "pixelFrames": 2,
+      "distinctPoses": 2,
+      "moving": true,
+      "durationMs": 400
+    },
+    {
+      "key": "aegislash_blade",
+      "motion": "shiny_idle",
+      "decodedFrames": 1,
+      "pixelFrames": 1,
+      "distinctPoses": 1,
+      "moving": false,
+      "durationMs": 1000
+    },
+    {
+      "key": "aegislash_blade",
+      "motion": "shiny_walk",
+      "decodedFrames": 3,
+      "pixelFrames": 2,
+      "distinctPoses": 2,
+      "moving": true,
+      "durationMs": 400
+    },
+    {
+      "key": "aegislash_blade",
+      "motion": "shiny_walk_left",
+      "decodedFrames": 3,
+      "pixelFrames": 2,
+      "distinctPoses": 2,
+      "moving": true,
+      "durationMs": 400
+    },
+    {
+      "key": "greninja_ash",
+      "motion": "normal_idle",
+      "decodedFrames": 1,
+      "pixelFrames": 1,
+      "distinctPoses": 1,
+      "moving": false,
+      "durationMs": 1000
+    },
+    {
+      "key": "greninja_ash",
+      "motion": "normal_walk",
+      "decodedFrames": 3,
+      "pixelFrames": 2,
+      "distinctPoses": 2,
+      "moving": true,
+      "durationMs": 400
+    },
+    {
+      "key": "greninja_ash",
+      "motion": "normal_walk_left",
+      "decodedFrames": 3,
+      "pixelFrames": 2,
+      "distinctPoses": 2,
+      "moving": true,
+      "durationMs": 400
+    },
+    {
+      "key": "greninja_ash",
+      "motion": "shiny_idle",
+      "decodedFrames": 1,
+      "pixelFrames": 1,
+      "distinctPoses": 1,
+      "moving": false,
+      "durationMs": 1000
+    },
+    {
+      "key": "greninja_ash",
+      "motion": "shiny_walk",
+      "decodedFrames": 3,
+      "pixelFrames": 2,
+      "distinctPoses": 2,
+      "moving": true,
+      "durationMs": 400
+    },
+    {
+      "key": "greninja_ash",
+      "motion": "shiny_walk_left",
+      "decodedFrames": 3,
+      "pixelFrames": 2,
+      "distinctPoses": 2,
+      "moving": true,
+      "durationMs": 400
+    },
+    {
+      "key": "zygarde_complete",
+      "motion": "normal_idle",
+      "decodedFrames": 8,
+      "pixelFrames": 3,
+      "distinctPoses": 2,
+      "moving": true,
+      "durationMs": 1870
+    },
+    {
+      "key": "zygarde_complete",
+      "motion": "normal_walk",
+      "decodedFrames": 4,
+      "pixelFrames": 3,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 670
+    },
+    {
+      "key": "zygarde_complete",
+      "motion": "normal_walk_left",
+      "decodedFrames": 4,
+      "pixelFrames": 3,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 670
+    },
+    {
+      "key": "zygarde_complete",
+      "motion": "shiny_idle",
+      "decodedFrames": 8,
+      "pixelFrames": 3,
+      "distinctPoses": 2,
+      "moving": true,
+      "durationMs": 1870
+    },
+    {
+      "key": "zygarde_complete",
+      "motion": "shiny_walk",
+      "decodedFrames": 4,
+      "pixelFrames": 3,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 670
+    },
+    {
+      "key": "zygarde_complete",
+      "motion": "shiny_walk_left",
+      "decodedFrames": 4,
+      "pixelFrames": 3,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 670
+    },
+    {
+      "key": "wishiwashi_school",
+      "motion": "normal_idle",
+      "decodedFrames": 10,
+      "pixelFrames": 10,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 2200
+    },
+    {
+      "key": "wishiwashi_school",
+      "motion": "normal_walk",
+      "decodedFrames": 12,
+      "pixelFrames": 12,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 1500
+    },
+    {
+      "key": "wishiwashi_school",
+      "motion": "normal_walk_left",
+      "decodedFrames": 12,
+      "pixelFrames": 12,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 1500
+    },
+    {
+      "key": "wishiwashi_school",
+      "motion": "shiny_idle",
+      "decodedFrames": 10,
+      "pixelFrames": 10,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 2200
+    },
+    {
+      "key": "wishiwashi_school",
+      "motion": "shiny_walk",
+      "decodedFrames": 12,
+      "pixelFrames": 12,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 1500
+    },
+    {
+      "key": "wishiwashi_school",
+      "motion": "shiny_walk_left",
+      "decodedFrames": 12,
+      "pixelFrames": 12,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 1500
+    },
+    {
+      "key": "mimikyu_busted",
+      "motion": "normal_idle",
+      "decodedFrames": 4,
+      "pixelFrames": 4,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 970
+    },
+    {
+      "key": "mimikyu_busted",
+      "motion": "normal_walk",
+      "decodedFrames": 4,
+      "pixelFrames": 3,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 600
+    },
+    {
+      "key": "mimikyu_busted",
+      "motion": "normal_walk_left",
+      "decodedFrames": 4,
+      "pixelFrames": 3,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 600
+    },
+    {
+      "key": "mimikyu_busted",
+      "motion": "shiny_idle",
+      "decodedFrames": 4,
+      "pixelFrames": 4,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 970
+    },
+    {
+      "key": "mimikyu_busted",
+      "motion": "shiny_walk",
+      "decodedFrames": 4,
+      "pixelFrames": 3,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 600
+    },
+    {
+      "key": "mimikyu_busted",
+      "motion": "shiny_walk_left",
+      "decodedFrames": 4,
+      "pixelFrames": 3,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 600
+    },
+    {
+      "key": "mimikyu_totem_busted",
+      "motion": "normal_idle",
+      "decodedFrames": 4,
+      "pixelFrames": 4,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 970
+    },
+    {
+      "key": "mimikyu_totem_busted",
+      "motion": "normal_walk",
+      "decodedFrames": 4,
+      "pixelFrames": 3,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 600
+    },
+    {
+      "key": "mimikyu_totem_busted",
+      "motion": "normal_walk_left",
+      "decodedFrames": 4,
+      "pixelFrames": 3,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 600
+    },
+    {
+      "key": "mimikyu_totem_busted",
+      "motion": "shiny_idle",
+      "decodedFrames": 4,
+      "pixelFrames": 4,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 970
+    },
+    {
+      "key": "mimikyu_totem_busted",
+      "motion": "shiny_walk",
+      "decodedFrames": 4,
+      "pixelFrames": 3,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 600
+    },
+    {
+      "key": "mimikyu_totem_busted",
+      "motion": "shiny_walk_left",
+      "decodedFrames": 4,
+      "pixelFrames": 3,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 600
+    },
+    {
+      "key": "necrozma_ultra",
+      "motion": "normal_idle",
+      "decodedFrames": 2,
+      "pixelFrames": 2,
+      "distinctPoses": 2,
+      "moving": true,
+      "durationMs": 1170
+    },
+    {
+      "key": "necrozma_ultra",
+      "motion": "normal_walk",
+      "decodedFrames": 4,
+      "pixelFrames": 3,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 670
+    },
+    {
+      "key": "necrozma_ultra",
+      "motion": "normal_walk_left",
+      "decodedFrames": 4,
+      "pixelFrames": 3,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 670
+    },
+    {
+      "key": "necrozma_ultra",
+      "motion": "shiny_idle",
+      "decodedFrames": 2,
+      "pixelFrames": 2,
+      "distinctPoses": 2,
+      "moving": true,
+      "durationMs": 1170
+    },
+    {
+      "key": "necrozma_ultra",
+      "motion": "shiny_walk",
+      "decodedFrames": 4,
+      "pixelFrames": 3,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 670
+    },
+    {
+      "key": "necrozma_ultra",
+      "motion": "shiny_walk_left",
+      "decodedFrames": 4,
+      "pixelFrames": 3,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 670
+    },
+    {
+      "key": "darmanitan_galar_zen",
+      "motion": "normal_idle",
+      "decodedFrames": 1,
+      "pixelFrames": 1,
+      "distinctPoses": 1,
+      "moving": false,
+      "durationMs": 1000
+    },
+    {
+      "key": "darmanitan_galar_zen",
+      "motion": "normal_walk",
+      "decodedFrames": 3,
+      "pixelFrames": 2,
+      "distinctPoses": 2,
+      "moving": true,
+      "durationMs": 400
+    },
+    {
+      "key": "darmanitan_galar_zen",
+      "motion": "normal_walk_left",
+      "decodedFrames": 3,
+      "pixelFrames": 2,
+      "distinctPoses": 2,
+      "moving": true,
+      "durationMs": 400
+    },
+    {
+      "key": "darmanitan_galar_zen",
+      "motion": "shiny_idle",
+      "decodedFrames": 1,
+      "pixelFrames": 1,
+      "distinctPoses": 1,
+      "moving": false,
+      "durationMs": 1000
+    },
+    {
+      "key": "darmanitan_galar_zen",
+      "motion": "shiny_walk",
+      "decodedFrames": 3,
+      "pixelFrames": 2,
+      "distinctPoses": 2,
+      "moving": true,
+      "durationMs": 400
+    },
+    {
+      "key": "darmanitan_galar_zen",
+      "motion": "shiny_walk_left",
+      "decodedFrames": 3,
+      "pixelFrames": 2,
+      "distinctPoses": 2,
+      "moving": true,
+      "durationMs": 400
+    },
+    {
+      "key": "cramorant_gulping",
+      "motion": "normal_idle",
+      "decodedFrames": 30,
+      "pixelFrames": 30,
+      "distinctPoses": 30,
+      "moving": true,
+      "durationMs": 1200
+    },
+    {
+      "key": "cramorant_gulping",
+      "motion": "normal_walk",
+      "decodedFrames": 30,
+      "pixelFrames": 30,
+      "distinctPoses": 30,
+      "moving": true,
+      "durationMs": 1200
+    },
+    {
+      "key": "cramorant_gulping",
+      "motion": "normal_walk_left",
+      "decodedFrames": 30,
+      "pixelFrames": 30,
+      "distinctPoses": 30,
+      "moving": true,
+      "durationMs": 1200
+    },
+    {
+      "key": "cramorant_gulping",
+      "motion": "shiny_idle",
+      "decodedFrames": 30,
+      "pixelFrames": 30,
+      "distinctPoses": 30,
+      "moving": true,
+      "durationMs": 1200
+    },
+    {
+      "key": "cramorant_gulping",
+      "motion": "shiny_walk",
+      "decodedFrames": 30,
+      "pixelFrames": 30,
+      "distinctPoses": 30,
+      "moving": true,
+      "durationMs": 1200
+    },
+    {
+      "key": "cramorant_gulping",
+      "motion": "shiny_walk_left",
+      "decodedFrames": 30,
+      "pixelFrames": 30,
+      "distinctPoses": 30,
+      "moving": true,
+      "durationMs": 1200
+    },
+    {
+      "key": "cramorant_gorging",
+      "motion": "normal_idle",
+      "decodedFrames": 30,
+      "pixelFrames": 30,
+      "distinctPoses": 30,
+      "moving": true,
+      "durationMs": 1200
+    },
+    {
+      "key": "cramorant_gorging",
+      "motion": "normal_walk",
+      "decodedFrames": 30,
+      "pixelFrames": 30,
+      "distinctPoses": 30,
+      "moving": true,
+      "durationMs": 1200
+    },
+    {
+      "key": "cramorant_gorging",
+      "motion": "normal_walk_left",
+      "decodedFrames": 30,
+      "pixelFrames": 30,
+      "distinctPoses": 30,
+      "moving": true,
+      "durationMs": 1200
+    },
+    {
+      "key": "cramorant_gorging",
+      "motion": "shiny_idle",
+      "decodedFrames": 30,
+      "pixelFrames": 30,
+      "distinctPoses": 30,
+      "moving": true,
+      "durationMs": 1200
+    },
+    {
+      "key": "cramorant_gorging",
+      "motion": "shiny_walk",
+      "decodedFrames": 30,
+      "pixelFrames": 30,
+      "distinctPoses": 30,
+      "moving": true,
+      "durationMs": 1200
+    },
+    {
+      "key": "cramorant_gorging",
+      "motion": "shiny_walk_left",
+      "decodedFrames": 30,
+      "pixelFrames": 30,
+      "distinctPoses": 30,
+      "moving": true,
+      "durationMs": 1200
+    },
+    {
+      "key": "eiscue_noice",
+      "motion": "normal_idle",
+      "decodedFrames": 8,
+      "pixelFrames": 6,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 820
+    },
+    {
+      "key": "eiscue_noice",
+      "motion": "normal_walk",
+      "decodedFrames": 4,
+      "pixelFrames": 3,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 530
+    },
+    {
+      "key": "eiscue_noice",
+      "motion": "normal_walk_left",
+      "decodedFrames": 4,
+      "pixelFrames": 3,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 530
+    },
+    {
+      "key": "eiscue_noice",
+      "motion": "shiny_idle",
+      "decodedFrames": 8,
+      "pixelFrames": 6,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 820
+    },
+    {
+      "key": "eiscue_noice",
+      "motion": "shiny_walk",
+      "decodedFrames": 4,
+      "pixelFrames": 3,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 530
+    },
+    {
+      "key": "eiscue_noice",
+      "motion": "shiny_walk_left",
+      "decodedFrames": 4,
+      "pixelFrames": 3,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 530
+    },
+    {
+      "key": "morpeko_hangry",
+      "motion": "normal_idle",
+      "decodedFrames": 2,
+      "pixelFrames": 2,
+      "distinctPoses": 2,
+      "moving": true,
+      "durationMs": 900
+    },
+    {
+      "key": "morpeko_hangry",
+      "motion": "normal_walk",
+      "decodedFrames": 7,
+      "pixelFrames": 7,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 500
+    },
+    {
+      "key": "morpeko_hangry",
+      "motion": "normal_walk_left",
+      "decodedFrames": 7,
+      "pixelFrames": 7,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 500
+    },
+    {
+      "key": "morpeko_hangry",
+      "motion": "shiny_idle",
+      "decodedFrames": 2,
+      "pixelFrames": 2,
+      "distinctPoses": 2,
+      "moving": true,
+      "durationMs": 900
+    },
+    {
+      "key": "morpeko_hangry",
+      "motion": "shiny_walk",
+      "decodedFrames": 7,
+      "pixelFrames": 7,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 500
+    },
+    {
+      "key": "morpeko_hangry",
+      "motion": "shiny_walk_left",
+      "decodedFrames": 7,
+      "pixelFrames": 7,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 500
+    },
+    {
+      "key": "zacian_crowned",
+      "motion": "normal_idle",
+      "decodedFrames": 8,
+      "pixelFrames": 3,
+      "distinctPoses": 2,
+      "moving": true,
+      "durationMs": 1070
+    },
+    {
+      "key": "zacian_crowned",
+      "motion": "normal_walk",
+      "decodedFrames": 4,
+      "pixelFrames": 3,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 670
+    },
+    {
+      "key": "zacian_crowned",
+      "motion": "normal_walk_left",
+      "decodedFrames": 4,
+      "pixelFrames": 3,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 670
+    },
+    {
+      "key": "zacian_crowned",
+      "motion": "shiny_idle",
+      "decodedFrames": 8,
+      "pixelFrames": 3,
+      "distinctPoses": 2,
+      "moving": true,
+      "durationMs": 1070
+    },
+    {
+      "key": "zacian_crowned",
+      "motion": "shiny_walk",
+      "decodedFrames": 4,
+      "pixelFrames": 3,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 670
+    },
+    {
+      "key": "zacian_crowned",
+      "motion": "shiny_walk_left",
+      "decodedFrames": 4,
+      "pixelFrames": 3,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 670
+    },
+    {
+      "key": "zamazenta_crowned",
+      "motion": "normal_idle",
+      "decodedFrames": 8,
+      "pixelFrames": 3,
+      "distinctPoses": 2,
+      "moving": true,
+      "durationMs": 1070
+    },
+    {
+      "key": "zamazenta_crowned",
+      "motion": "normal_walk",
+      "decodedFrames": 4,
+      "pixelFrames": 3,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 670
+    },
+    {
+      "key": "zamazenta_crowned",
+      "motion": "normal_walk_left",
+      "decodedFrames": 4,
+      "pixelFrames": 3,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 670
+    },
+    {
+      "key": "zamazenta_crowned",
+      "motion": "shiny_idle",
+      "decodedFrames": 8,
+      "pixelFrames": 3,
+      "distinctPoses": 2,
+      "moving": true,
+      "durationMs": 1070
+    },
+    {
+      "key": "zamazenta_crowned",
+      "motion": "shiny_walk",
+      "decodedFrames": 4,
+      "pixelFrames": 3,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 670
+    },
+    {
+      "key": "zamazenta_crowned",
+      "motion": "shiny_walk_left",
+      "decodedFrames": 4,
+      "pixelFrames": 3,
+      "distinctPoses": 3,
+      "moving": true,
+      "durationMs": 670
+    },
+    {
+      "key": "eternatus_eternamax",
+      "motion": "normal_idle",
+      "decodedFrames": 598,
+      "pixelFrames": 598,
+      "distinctPoses": 598,
+      "moving": true,
+      "durationMs": 17970
+    },
+    {
+      "key": "eternatus_eternamax",
+      "motion": "normal_walk",
+      "decodedFrames": 598,
+      "pixelFrames": 598,
+      "distinctPoses": 598,
+      "moving": true,
+      "durationMs": 17970
+    },
+    {
+      "key": "eternatus_eternamax",
+      "motion": "normal_walk_left",
+      "decodedFrames": 598,
+      "pixelFrames": 598,
+      "distinctPoses": 598,
+      "moving": true,
+      "durationMs": 17970
+    },
+    {
+      "key": "eternatus_eternamax",
+      "motion": "shiny_idle",
+      "decodedFrames": 598,
+      "pixelFrames": 598,
+      "distinctPoses": 598,
+      "moving": true,
+      "durationMs": 18000
+    },
+    {
+      "key": "eternatus_eternamax",
+      "motion": "shiny_walk",
+      "decodedFrames": 598,
+      "pixelFrames": 598,
+      "distinctPoses": 598,
+      "moving": true,
+      "durationMs": 18000
+    },
+    {
+      "key": "eternatus_eternamax",
+      "motion": "shiny_walk_left",
+      "decodedFrames": 598,
+      "pixelFrames": 598,
+      "distinctPoses": 598,
+      "moving": true,
+      "durationMs": 18000
+    },
+    {
+      "key": "palafin_hero",
+      "motion": "normal_idle",
+      "decodedFrames": 8,
+      "pixelFrames": 5,
+      "distinctPoses": 2,
+      "moving": true,
+      "durationMs": 1200
+    },
+    {
+      "key": "palafin_hero",
+      "motion": "normal_walk",
+      "decodedFrames": 17,
+      "pixelFrames": 13,
+      "distinctPoses": 4,
+      "moving": true,
+      "durationMs": 1600
+    },
+    {
+      "key": "palafin_hero",
+      "motion": "normal_walk_left",
+      "decodedFrames": 17,
+      "pixelFrames": 13,
+      "distinctPoses": 4,
+      "moving": true,
+      "durationMs": 1600
+    },
+    {
+      "key": "palafin_hero",
+      "motion": "shiny_idle",
+      "decodedFrames": 8,
+      "pixelFrames": 5,
+      "distinctPoses": 2,
+      "moving": true,
+      "durationMs": 1200
+    },
+    {
+      "key": "palafin_hero",
+      "motion": "shiny_walk",
+      "decodedFrames": 17,
+      "pixelFrames": 13,
+      "distinctPoses": 4,
+      "moving": true,
+      "durationMs": 1600
+    },
+    {
+      "key": "palafin_hero",
+      "motion": "shiny_walk_left",
+      "decodedFrames": 17,
+      "pixelFrames": 13,
+      "distinctPoses": 4,
+      "moving": true,
+      "durationMs": 1600
+    },
+    {
+      "key": "terapagos_terastal",
+      "motion": "normal_idle",
+      "decodedFrames": 1,
+      "pixelFrames": 1,
+      "distinctPoses": 1,
+      "moving": false,
+      "durationMs": 1000
+    },
+    {
+      "key": "terapagos_terastal",
+      "motion": "normal_walk",
+      "decodedFrames": 3,
+      "pixelFrames": 2,
+      "distinctPoses": 2,
+      "moving": true,
+      "durationMs": 400
+    },
+    {
+      "key": "terapagos_terastal",
+      "motion": "normal_walk_left",
+      "decodedFrames": 3,
+      "pixelFrames": 2,
+      "distinctPoses": 2,
+      "moving": true,
+      "durationMs": 400
+    },
+    {
+      "key": "terapagos_terastal",
+      "motion": "shiny_idle",
+      "decodedFrames": 1,
+      "pixelFrames": 1,
+      "distinctPoses": 1,
+      "moving": false,
+      "durationMs": 1000
+    },
+    {
+      "key": "terapagos_terastal",
+      "motion": "shiny_walk",
+      "decodedFrames": 3,
+      "pixelFrames": 2,
+      "distinctPoses": 2,
+      "moving": true,
+      "durationMs": 400
+    },
+    {
+      "key": "terapagos_terastal",
+      "motion": "shiny_walk_left",
+      "decodedFrames": 3,
+      "pixelFrames": 2,
+      "distinctPoses": 2,
+      "moving": true,
+      "durationMs": 400
+    },
+    {
+      "key": "terapagos_stellar",
+      "motion": "normal_idle",
+      "decodedFrames": 1,
+      "pixelFrames": 1,
+      "distinctPoses": 1,
+      "moving": false,
+      "durationMs": 1000
+    },
+    {
+      "key": "terapagos_stellar",
+      "motion": "normal_walk",
+      "decodedFrames": 3,
+      "pixelFrames": 2,
+      "distinctPoses": 2,
+      "moving": true,
+      "durationMs": 400
+    },
+    {
+      "key": "terapagos_stellar",
+      "motion": "normal_walk_left",
+      "decodedFrames": 3,
+      "pixelFrames": 2,
+      "distinctPoses": 2,
+      "moving": true,
+      "durationMs": 400
+    },
+    {
+      "key": "terapagos_stellar",
+      "motion": "shiny_idle",
+      "decodedFrames": 1,
+      "pixelFrames": 1,
+      "distinctPoses": 1,
+      "moving": false,
+      "durationMs": 1000
+    },
+    {
+      "key": "terapagos_stellar",
+      "motion": "shiny_walk",
+      "decodedFrames": 3,
+      "pixelFrames": 2,
+      "distinctPoses": 2,
+      "moving": true,
+      "durationMs": 400
+    },
+    {
+      "key": "terapagos_stellar",
+      "motion": "shiny_walk_left",
+      "decodedFrames": 3,
+      "pixelFrames": 2,
+      "distinctPoses": 2,
+      "moving": true,
+      "durationMs": 400
+    }
+  ],
+  "note": "Static original idle poses and native hovering kept; no invented motion. This is not human visual acceptance."
+}

@@ -1,0 +1,2548 @@
+{
+  "scope": "3 requested forms source availability plus pinned-metadata missing battle forms; product/save unchanged",
+  "source": {
+    "commit": "88d8dce4d2906234178f0018479a6fbc5727e3c7",
+    "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/tracker.json",
+    "sha256": "d79a064b451e430c586423e58dc17f3357e07d6c118a5928ae89e1bcdb4fbd08",
+    "commitLookup": "https://api.github.com/repos/PMDCollab/SpriteCollab/commits?path=tracker.json&per_page=1"
+  },
+  "inputs": {
+    "assets/pokemon-data.js": "caca4a8b5f81b72826af6d9ccd02e994ef9d0d692dd37231e269c68bca55a731",
+    "research/gen5-9-sprites/metadata/pokemon_forms.csv": "99bf8f7ad4dc1f2e291357a090cef6a575623ec3cbf9030d0e33656e6e608ae2",
+    "research/gen5-9-sprites/metadata/pokemon.csv": "16c81c33188b0eac403aa2f759fcbe9e42c611f722d263f5b5a6a5bff9f8ce6b",
+    "research/gen5-9-sprites/metadata/pokemon_form_names.csv": "f496066d02fab12c18d10cce0af2f748d09cb7e296ecc784cc8682f8c4da8625",
+    "research/gen5-9-sprites/metadata/pokemon_species_names.csv": "820cde17074cdb1c2b0595c997fb8f998e773bd5da3bb525dec85703c86c5fd9",
+    "research/gen5-9-sprites/metadata/version_groups.csv": "28da8d89d8eb4966941f81a9e62b3990510ed4d76dd774158246551a8e7707a7",
+    "assets/pokemon-gen5-data.csv": "01c6f51a8a0ad9d9f704447c8cb990f697f0e06b906d137fda668bb850b211e7",
+    "assets/pokemon-gen6-data.csv": "aa73eb0a88941df3303f445c78ee94784c8c6a5851e22ed09566590bc8ec3a3a",
+    "assets/pokemon-gen7-data.csv": "1a19d688e164059c34763d32eb6dc44f81029b30c92e78d7e532b0a98ae71dd4",
+    "assets/pokemon-gen8-data.csv": "1b0bf894752a3826c5d3d94283275b1c7cab2eaa8a8449ee9fcdf7c70bbd0f24",
+    "assets/pokemon-gen9-data.csv": "b80d7bb2b72dc6c0017a17f1de094f36a747ea109c0a7122946f394246b7bf88"
+  },
+  "cases": [
+    {
+      "identifier": "zacian-crowned",
+      "color": "normal",
+      "motion": "idle",
+      "direction": "front",
+      "status": "structurally-valid",
+      "frames": 8,
+      "directions": 8,
+      "distinct_poses": 2,
+      "source_path": "0888/0001",
+      "folder": "research/battle-form-audit-20261022/sources/zacian-crowned/normal",
+      "sha256": "e5ea3f7f70d2b1201c2b4c655aad124afae4709b50f8d0552bbb11a6762cb760",
+      "note": "source structure only; no art or app approval"
+    },
+    {
+      "identifier": "zacian-crowned",
+      "color": "normal",
+      "motion": "walk",
+      "direction": "right",
+      "status": "structurally-valid",
+      "frames": 4,
+      "directions": 8,
+      "distinct_poses": 3,
+      "source_path": "0888/0001",
+      "folder": "research/battle-form-audit-20261022/sources/zacian-crowned/normal",
+      "sha256": "64a8bf270268d9b85b6658d60a6aba946dd36b3adb31c53a859e03e7aad41396",
+      "note": "source structure only; no art or app approval"
+    },
+    {
+      "identifier": "zacian-crowned",
+      "color": "normal",
+      "motion": "walk",
+      "direction": "left",
+      "status": "structurally-valid",
+      "frames": 4,
+      "directions": 8,
+      "distinct_poses": 3,
+      "source_path": "0888/0001",
+      "folder": "research/battle-form-audit-20261022/sources/zacian-crowned/normal",
+      "sha256": "64a8bf270268d9b85b6658d60a6aba946dd36b3adb31c53a859e03e7aad41396",
+      "note": "source structure only; no art or app approval"
+    },
+    {
+      "identifier": "zacian-crowned",
+      "color": "shiny",
+      "motion": "idle",
+      "direction": "front",
+      "status": "structurally-valid",
+      "frames": 8,
+      "directions": 8,
+      "distinct_poses": 2,
+      "source_path": "0888/0001/0001",
+      "folder": "research/battle-form-audit-20261022/sources/zacian-crowned/shiny",
+      "sha256": "3f755cdf7dc0a1f44a4f28aef0d0cf439a448b89eac2d7125bfa61ecc49ba30d",
+      "note": "source structure only; no art or app approval"
+    },
+    {
+      "identifier": "zacian-crowned",
+      "color": "shiny",
+      "motion": "walk",
+      "direction": "right",
+      "status": "structurally-valid",
+      "frames": 4,
+      "directions": 8,
+      "distinct_poses": 3,
+      "source_path": "0888/0001/0001",
+      "folder": "research/battle-form-audit-20261022/sources/zacian-crowned/shiny",
+      "sha256": "ecf2bcc25b38124489a81be5d78bd4c6c3f6758b38e4e19af215e30fe944fafa",
+      "note": "source structure only; no art or app approval"
+    },
+    {
+      "identifier": "zacian-crowned",
+      "color": "shiny",
+      "motion": "walk",
+      "direction": "left",
+      "status": "structurally-valid",
+      "frames": 4,
+      "directions": 8,
+      "distinct_poses": 3,
+      "source_path": "0888/0001/0001",
+      "folder": "research/battle-form-audit-20261022/sources/zacian-crowned/shiny",
+      "sha256": "ecf2bcc25b38124489a81be5d78bd4c6c3f6758b38e4e19af215e30fe944fafa",
+      "note": "source structure only; no art or app approval"
+    },
+    {
+      "identifier": "zamazenta-crowned",
+      "color": "normal",
+      "motion": "idle",
+      "direction": "front",
+      "status": "structurally-valid",
+      "frames": 8,
+      "directions": 8,
+      "distinct_poses": 2,
+      "source_path": "0889/0001",
+      "folder": "research/battle-form-audit-20261022/sources/zamazenta-crowned/normal",
+      "sha256": "431e7549539896a87c614ab28ee0e142eeede27e19420061eedfcf38604a4a36",
+      "note": "source structure only; no art or app approval"
+    },
+    {
+      "identifier": "zamazenta-crowned",
+      "color": "normal",
+      "motion": "walk",
+      "direction": "right",
+      "status": "structurally-valid",
+      "frames": 4,
+      "directions": 8,
+      "distinct_poses": 3,
+      "source_path": "0889/0001",
+      "folder": "research/battle-form-audit-20261022/sources/zamazenta-crowned/normal",
+      "sha256": "2dc7e18a30d341d0f9eacf0cfbdf6693c7645ae6fe909f2fe832a13052771e13",
+      "note": "source structure only; no art or app approval"
+    },
+    {
+      "identifier": "zamazenta-crowned",
+      "color": "normal",
+      "motion": "walk",
+      "direction": "left",
+      "status": "structurally-valid",
+      "frames": 4,
+      "directions": 8,
+      "distinct_poses": 3,
+      "source_path": "0889/0001",
+      "folder": "research/battle-form-audit-20261022/sources/zamazenta-crowned/normal",
+      "sha256": "2dc7e18a30d341d0f9eacf0cfbdf6693c7645ae6fe909f2fe832a13052771e13",
+      "note": "source structure only; no art or app approval"
+    },
+    {
+      "identifier": "zamazenta-crowned",
+      "color": "shiny",
+      "motion": "idle",
+      "direction": "front",
+      "status": "structurally-valid",
+      "frames": 8,
+      "directions": 8,
+      "distinct_poses": 2,
+      "source_path": "0889/0001/0001",
+      "folder": "research/battle-form-audit-20261022/sources/zamazenta-crowned/shiny",
+      "sha256": "846464cc1901e94b93cc23a99a3fe3dcf5e2e23bb6ab8dc231db8a0ea5d7eac2",
+      "note": "source structure only; no art or app approval"
+    },
+    {
+      "identifier": "zamazenta-crowned",
+      "color": "shiny",
+      "motion": "walk",
+      "direction": "right",
+      "status": "structurally-valid",
+      "frames": 4,
+      "directions": 8,
+      "distinct_poses": 3,
+      "source_path": "0889/0001/0001",
+      "folder": "research/battle-form-audit-20261022/sources/zamazenta-crowned/shiny",
+      "sha256": "2ab3b5850bf6ffe5df11473fb635c56157146c82ade8e8851c8202c70a8e5373",
+      "note": "source structure only; no art or app approval"
+    },
+    {
+      "identifier": "zamazenta-crowned",
+      "color": "shiny",
+      "motion": "walk",
+      "direction": "left",
+      "status": "structurally-valid",
+      "frames": 4,
+      "directions": 8,
+      "distinct_poses": 3,
+      "source_path": "0889/0001/0001",
+      "folder": "research/battle-form-audit-20261022/sources/zamazenta-crowned/shiny",
+      "sha256": "2ab3b5850bf6ffe5df11473fb635c56157146c82ade8e8851c8202c70a8e5373",
+      "note": "source structure only; no art or app approval"
+    },
+    {
+      "identifier": "eternatus-eternamax",
+      "color": "normal",
+      "motion": "idle",
+      "direction": "front",
+      "status": "structurally-valid",
+      "frames": 6,
+      "directions": 8,
+      "distinct_poses": 3,
+      "source_path": "0890/0001",
+      "folder": "research/battle-form-audit-20261022/sources/eternatus-eternamax/normal",
+      "sha256": "4294fac89b3d78cde4f96509282ddfedeec78180b03c1310fd2e2744314c0ee4",
+      "note": "source structure only; no art or app approval"
+    },
+    {
+      "identifier": "eternatus-eternamax",
+      "color": "normal",
+      "motion": "walk",
+      "direction": "right",
+      "status": "structurally-valid",
+      "frames": 1,
+      "directions": 8,
+      "distinct_poses": 1,
+      "source_path": "0890/0001",
+      "folder": "research/battle-form-audit-20261022/sources/eternatus-eternamax/normal",
+      "sha256": "e02ee9c2ae58694c054ee67927eb0fc7444d9698f713a99cea519240e87dcad3",
+      "note": "source structure only; no art or app approval"
+    },
+    {
+      "identifier": "eternatus-eternamax",
+      "color": "normal",
+      "motion": "walk",
+      "direction": "left",
+      "status": "structurally-valid",
+      "frames": 1,
+      "directions": 8,
+      "distinct_poses": 1,
+      "source_path": "0890/0001",
+      "folder": "research/battle-form-audit-20261022/sources/eternatus-eternamax/normal",
+      "sha256": "e02ee9c2ae58694c054ee67927eb0fc7444d9698f713a99cea519240e87dcad3",
+      "note": "source structure only; no art or app approval"
+    },
+    {
+      "identifier": "eternatus-eternamax",
+      "color": "shiny",
+      "motion": "idle",
+      "direction": "front",
+      "status": "missing",
+      "frames": "",
+      "directions": 0,
+      "distinct_poses": "",
+      "source_path": "0890/0001/0001",
+      "folder": "research/battle-form-audit-20261022/sources/eternatus-eternamax/shiny",
+      "sha256": "",
+      "note": "source structure only; no art or app approval"
+    },
+    {
+      "identifier": "eternatus-eternamax",
+      "color": "shiny",
+      "motion": "walk",
+      "direction": "right",
+      "status": "missing",
+      "frames": "",
+      "directions": 0,
+      "distinct_poses": "",
+      "source_path": "0890/0001/0001",
+      "folder": "research/battle-form-audit-20261022/sources/eternatus-eternamax/shiny",
+      "sha256": "",
+      "note": "source structure only; no art or app approval"
+    },
+    {
+      "identifier": "eternatus-eternamax",
+      "color": "shiny",
+      "motion": "walk",
+      "direction": "left",
+      "status": "missing",
+      "frames": "",
+      "directions": 0,
+      "distinct_poses": "",
+      "source_path": "0890/0001/0001",
+      "folder": "research/battle-form-audit-20261022/sources/eternatus-eternamax/shiny",
+      "sha256": "",
+      "note": "source structure only; no art or app approval"
+    }
+  ],
+  "variants": [
+    {
+      "identifier": "zacian-crowned",
+      "number": 888,
+      "color": "normal",
+      "sourcePath": "0888/0001",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credit": {
+        "primary": "JHONY_REX",
+        "secondary": [
+          "<@!544245909639397378>"
+        ],
+        "total": 2
+      },
+      "folder": "research/battle-form-audit-20261022/sources/zacian-crowned/normal",
+      "Idle": {
+        "status": "structurally-valid",
+        "frameSize": [
+          88,
+          72
+        ],
+        "frames": 8,
+        "directions": 8,
+        "durations": [
+          30,
+          12,
+          2,
+          2,
+          2,
+          2,
+          2,
+          12
+        ],
+        "emptyFrames": [],
+        "distinctPosesPerDirection": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "sha256": "e5ea3f7f70d2b1201c2b4c655aad124afae4709b50f8d0552bbb11a6762cb760",
+        "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+      },
+      "Walk": {
+        "status": "structurally-valid",
+        "frameSize": [
+          80,
+          72
+        ],
+        "frames": 4,
+        "directions": 8,
+        "durations": [
+          10,
+          10,
+          10,
+          10
+        ],
+        "emptyFrames": [],
+        "distinctPosesPerDirection": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "sha256": "64a8bf270268d9b85b6658d60a6aba946dd36b3adb31c53a859e03e7aad41396",
+        "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+      },
+      "battleReference": {
+        "file": "research/battle-form-audit-20261022/battle-references/zacian-crowned/normal.gif",
+        "sha256": "a2180eb2e276876f7a3fda60dbe83ee6a0a126a97a77702d46a2aa832ca51ebf",
+        "size": [
+          137,
+          111
+        ],
+        "frames": 71,
+        "status": "battle-animation-only-not-directional-walk"
+      }
+    },
+    {
+      "identifier": "zacian-crowned",
+      "number": 888,
+      "color": "shiny",
+      "sourcePath": "0888/0001/0001",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credit": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "folder": "research/battle-form-audit-20261022/sources/zacian-crowned/shiny",
+      "Idle": {
+        "status": "structurally-valid",
+        "frameSize": [
+          88,
+          72
+        ],
+        "frames": 8,
+        "directions": 8,
+        "durations": [
+          30,
+          12,
+          2,
+          2,
+          2,
+          2,
+          2,
+          12
+        ],
+        "emptyFrames": [],
+        "distinctPosesPerDirection": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "sha256": "3f755cdf7dc0a1f44a4f28aef0d0cf439a448b89eac2d7125bfa61ecc49ba30d",
+        "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+      },
+      "Walk": {
+        "status": "structurally-valid",
+        "frameSize": [
+          80,
+          72
+        ],
+        "frames": 4,
+        "directions": 8,
+        "durations": [
+          10,
+          10,
+          10,
+          10
+        ],
+        "emptyFrames": [],
+        "distinctPosesPerDirection": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "sha256": "ecf2bcc25b38124489a81be5d78bd4c6c3f6758b38e4e19af215e30fe944fafa",
+        "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+      },
+      "battleReference": {
+        "file": "research/battle-form-audit-20261022/battle-references/zacian-crowned/shiny.gif",
+        "sha256": "57f72438d7420035fc2668367781483a41fd36b3f2309c6f7e7ad0106aa165fa",
+        "size": [
+          137,
+          111
+        ],
+        "frames": 71,
+        "status": "battle-animation-only-not-directional-walk"
+      }
+    },
+    {
+      "identifier": "zamazenta-crowned",
+      "number": 889,
+      "color": "normal",
+      "sourcePath": "0889/0001",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credit": {
+        "primary": "FERMRACK",
+        "secondary": [
+          "<@!272761782269902848>"
+        ],
+        "total": 2
+      },
+      "folder": "research/battle-form-audit-20261022/sources/zamazenta-crowned/normal",
+      "Idle": {
+        "status": "structurally-valid",
+        "frameSize": [
+          56,
+          72
+        ],
+        "frames": 8,
+        "directions": 8,
+        "durations": [
+          30,
+          12,
+          2,
+          2,
+          2,
+          2,
+          2,
+          12
+        ],
+        "emptyFrames": [],
+        "distinctPosesPerDirection": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "sha256": "431e7549539896a87c614ab28ee0e142eeede27e19420061eedfcf38604a4a36",
+        "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+      },
+      "Walk": {
+        "status": "structurally-valid",
+        "frameSize": [
+          56,
+          72
+        ],
+        "frames": 4,
+        "directions": 8,
+        "durations": [
+          10,
+          10,
+          10,
+          10
+        ],
+        "emptyFrames": [],
+        "distinctPosesPerDirection": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "sha256": "2dc7e18a30d341d0f9eacf0cfbdf6693c7645ae6fe909f2fe832a13052771e13",
+        "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+      },
+      "battleReference": {
+        "file": "research/battle-form-audit-20261022/battle-references/zamazenta-crowned/normal.gif",
+        "sha256": "6dfa6a66def84c6ca059de27a55c3a62f02cb31568895aa29372e2815f39c053",
+        "size": [
+          111,
+          112
+        ],
+        "frames": 70,
+        "status": "battle-animation-only-not-directional-walk"
+      }
+    },
+    {
+      "identifier": "zamazenta-crowned",
+      "number": 889,
+      "color": "shiny",
+      "sourcePath": "0889/0001/0001",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credit": {
+        "primary": "<@!272761782269902848>",
+        "secondary": [],
+        "total": 1
+      },
+      "folder": "research/battle-form-audit-20261022/sources/zamazenta-crowned/shiny",
+      "Idle": {
+        "status": "structurally-valid",
+        "frameSize": [
+          56,
+          72
+        ],
+        "frames": 8,
+        "directions": 8,
+        "durations": [
+          30,
+          12,
+          2,
+          2,
+          2,
+          2,
+          2,
+          12
+        ],
+        "emptyFrames": [],
+        "distinctPosesPerDirection": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "sha256": "846464cc1901e94b93cc23a99a3fe3dcf5e2e23bb6ab8dc231db8a0ea5d7eac2",
+        "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+      },
+      "Walk": {
+        "status": "structurally-valid",
+        "frameSize": [
+          56,
+          72
+        ],
+        "frames": 4,
+        "directions": 8,
+        "durations": [
+          10,
+          10,
+          10,
+          10
+        ],
+        "emptyFrames": [],
+        "distinctPosesPerDirection": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "sha256": "2ab3b5850bf6ffe5df11473fb635c56157146c82ade8e8851c8202c70a8e5373",
+        "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+      },
+      "battleReference": {
+        "file": "research/battle-form-audit-20261022/battle-references/zamazenta-crowned/shiny.gif",
+        "sha256": "176d9ccc1978bd1d61f66db4f91ff329985ba07ef94d64f2cfcdf72d719c24ac",
+        "size": [
+          111,
+          112
+        ],
+        "frames": 70,
+        "status": "battle-animation-only-not-directional-walk"
+      }
+    },
+    {
+      "identifier": "eternatus-eternamax",
+      "number": 890,
+      "color": "normal",
+      "sourcePath": "0890/0001",
+      "sourceListed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "credit": {
+        "primary": "<@!702275233125630042>",
+        "secondary": [
+          "<@!350050109741858829>"
+        ],
+        "total": 2
+      },
+      "folder": "research/battle-form-audit-20261022/sources/eternatus-eternamax/normal",
+      "Idle": {
+        "status": "structurally-valid",
+        "frameSize": [
+          128,
+          192
+        ],
+        "frames": 6,
+        "directions": 8,
+        "durations": [
+          20,
+          12,
+          12,
+          8,
+          12,
+          12
+        ],
+        "emptyFrames": [],
+        "distinctPosesPerDirection": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "sha256": "4294fac89b3d78cde4f96509282ddfedeec78180b03c1310fd2e2744314c0ee4",
+        "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+      },
+      "Walk": {
+        "status": "structurally-valid",
+        "frameSize": [
+          128,
+          192
+        ],
+        "frames": 1,
+        "directions": 8,
+        "durations": [
+          16
+        ],
+        "emptyFrames": [],
+        "distinctPosesPerDirection": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "sha256": "e02ee9c2ae58694c054ee67927eb0fc7444d9698f713a99cea519240e87dcad3",
+        "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+      },
+      "battleReference": {
+        "file": "research/battle-form-audit-20261022/battle-references/eternatus-eternamax/normal.gif",
+        "sha256": "12c02d5bfe165c06617347b19beda0bc4d46677c853f5e3bdb30f88cac11b36f",
+        "size": [
+          183,
+          151
+        ],
+        "frames": 599,
+        "status": "battle-animation-only-not-directional-walk"
+      }
+    },
+    {
+      "identifier": "eternatus-eternamax",
+      "number": 890,
+      "color": "shiny",
+      "sourcePath": "0890/0001/0001",
+      "sourceListed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "credit": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "folder": "research/battle-form-audit-20261022/sources/eternatus-eternamax/shiny",
+      "Idle": {
+        "status": "missing",
+        "missing": [
+          "AnimData.xml",
+          "Idle-Anim.png"
+        ]
+      },
+      "Walk": {
+        "status": "missing",
+        "missing": [
+          "AnimData.xml",
+          "Walk-Anim.png"
+        ]
+      },
+      "battleReference": {
+        "file": "research/battle-form-audit-20261022/battle-references/eternatus-eternamax/shiny.gif",
+        "sha256": "56f8da3ad2e3cc8508e3d0fbddf5c409dcb5728fcbaca0fb599e9ce7126fbf80",
+        "size": [
+          183,
+          151
+        ],
+        "frames": 600,
+        "status": "battle-animation-only-not-directional-walk"
+      }
+    }
+  ],
+  "downloads": [
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0888/0001/AnimData.xml",
+      "file": "C:/Projects/pokechi/research/battle-form-audit-20261022/sources/zacian-crowned/normal/AnimData.xml",
+      "status": "downloaded",
+      "bytes": 6175,
+      "sha256": "0d258b81e4a0ffb04cd8cccd4d286becb16a89f07554536f99cdf31695c4830a"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0888/0001/Idle-Anim.png",
+      "file": "C:/Projects/pokechi/research/battle-form-audit-20261022/sources/zacian-crowned/normal/Idle-Anim.png",
+      "status": "downloaded",
+      "bytes": 29846,
+      "sha256": "e5ea3f7f70d2b1201c2b4c655aad124afae4709b50f8d0552bbb11a6762cb760"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0888/0001/Walk-Anim.png",
+      "file": "C:/Projects/pokechi/research/battle-form-audit-20261022/sources/zacian-crowned/normal/Walk-Anim.png",
+      "status": "downloaded",
+      "bytes": 23711,
+      "sha256": "64a8bf270268d9b85b6658d60a6aba946dd36b3adb31c53a859e03e7aad41396"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0888/0001/credits.txt",
+      "file": "C:/Projects/pokechi/research/battle-form-audit-20261022/sources/zacian-crowned/normal/credits.txt",
+      "status": "downloaded",
+      "bytes": 269,
+      "sha256": "4fd46852457b77c939c944b62889af5cb2a4f334e19647be9c5bb29eb981e88c"
+    },
+    {
+      "url": "https://play.pokemonshowdown.com/sprites/ani/zacian-crowned.gif",
+      "file": "C:/Projects/pokechi/research/battle-form-audit-20261022/battle-references/zacian-crowned/normal.gif",
+      "status": "downloaded",
+      "bytes": 212658,
+      "sha256": "a2180eb2e276876f7a3fda60dbe83ee6a0a126a97a77702d46a2aa832ca51ebf"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0888/0001/0001/AnimData.xml",
+      "file": "C:/Projects/pokechi/research/battle-form-audit-20261022/sources/zacian-crowned/shiny/AnimData.xml",
+      "status": "downloaded",
+      "bytes": 6175,
+      "sha256": "0d258b81e4a0ffb04cd8cccd4d286becb16a89f07554536f99cdf31695c4830a"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0888/0001/0001/Idle-Anim.png",
+      "file": "C:/Projects/pokechi/research/battle-form-audit-20261022/sources/zacian-crowned/shiny/Idle-Anim.png",
+      "status": "downloaded",
+      "bytes": 32416,
+      "sha256": "3f755cdf7dc0a1f44a4f28aef0d0cf439a448b89eac2d7125bfa61ecc49ba30d"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0888/0001/0001/Walk-Anim.png",
+      "file": "C:/Projects/pokechi/research/battle-form-audit-20261022/sources/zacian-crowned/shiny/Walk-Anim.png",
+      "status": "downloaded",
+      "bytes": 25984,
+      "sha256": "ecf2bcc25b38124489a81be5d78bd4c6c3f6758b38e4e19af215e30fe944fafa"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0888/0001/0001/credits.txt",
+      "file": "C:/Projects/pokechi/research/battle-form-audit-20261022/sources/zacian-crowned/shiny/credits.txt",
+      "status": "downloaded",
+      "bytes": 144,
+      "sha256": "1d133d6269bad2dc8c025b8581cb9626f0c7c3da79138c39fff8997c35440507"
+    },
+    {
+      "url": "https://play.pokemonshowdown.com/sprites/ani-shiny/zacian-crowned.gif",
+      "file": "C:/Projects/pokechi/research/battle-form-audit-20261022/battle-references/zacian-crowned/shiny.gif",
+      "status": "downloaded",
+      "bytes": 212633,
+      "sha256": "57f72438d7420035fc2668367781483a41fd36b3f2309c6f7e7ad0106aa165fa"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0889/0001/AnimData.xml",
+      "file": "C:/Projects/pokechi/research/battle-form-audit-20261022/sources/zamazenta-crowned/normal/AnimData.xml",
+      "status": "downloaded",
+      "bytes": 6305,
+      "sha256": "3b0c6e5a077732420e79f45d2495e769c6a38c2a7a0912833fce97040aa1ad60"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0889/0001/Idle-Anim.png",
+      "file": "C:/Projects/pokechi/research/battle-form-audit-20261022/sources/zamazenta-crowned/normal/Idle-Anim.png",
+      "status": "downloaded",
+      "bytes": 22204,
+      "sha256": "431e7549539896a87c614ab28ee0e142eeede27e19420061eedfcf38604a4a36"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0889/0001/Walk-Anim.png",
+      "file": "C:/Projects/pokechi/research/battle-form-audit-20261022/sources/zamazenta-crowned/normal/Walk-Anim.png",
+      "status": "downloaded",
+      "bytes": 19500,
+      "sha256": "2dc7e18a30d341d0f9eacf0cfbdf6693c7645ae6fe909f2fe832a13052771e13"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0889/0001/credits.txt",
+      "file": "C:/Projects/pokechi/research/battle-form-audit-20261022/sources/zamazenta-crowned/normal/credits.txt",
+      "status": "downloaded",
+      "bytes": 282,
+      "sha256": "8d66a491063181a8aec56b2143d99105d840a9c4368b04ec05a4a7803dfe6a1f"
+    },
+    {
+      "url": "https://play.pokemonshowdown.com/sprites/ani/zamazenta-crowned.gif",
+      "file": "C:/Projects/pokechi/research/battle-form-audit-20261022/battle-references/zamazenta-crowned/normal.gif",
+      "status": "downloaded",
+      "bytes": 220489,
+      "sha256": "6dfa6a66def84c6ca059de27a55c3a62f02cb31568895aa29372e2815f39c053"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0889/0001/0001/AnimData.xml",
+      "file": "C:/Projects/pokechi/research/battle-form-audit-20261022/sources/zamazenta-crowned/shiny/AnimData.xml",
+      "status": "downloaded",
+      "bytes": 6305,
+      "sha256": "3b0c6e5a077732420e79f45d2495e769c6a38c2a7a0912833fce97040aa1ad60"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0889/0001/0001/Idle-Anim.png",
+      "file": "C:/Projects/pokechi/research/battle-form-audit-20261022/sources/zamazenta-crowned/shiny/Idle-Anim.png",
+      "status": "downloaded",
+      "bytes": 26913,
+      "sha256": "846464cc1901e94b93cc23a99a3fe3dcf5e2e23bb6ab8dc231db8a0ea5d7eac2"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0889/0001/0001/Walk-Anim.png",
+      "file": "C:/Projects/pokechi/research/battle-form-audit-20261022/sources/zamazenta-crowned/shiny/Walk-Anim.png",
+      "status": "downloaded",
+      "bytes": 22813,
+      "sha256": "2ab3b5850bf6ffe5df11473fb635c56157146c82ade8e8851c8202c70a8e5373"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0889/0001/0001/credits.txt",
+      "file": "C:/Projects/pokechi/research/battle-form-audit-20261022/sources/zamazenta-crowned/shiny/credits.txt",
+      "status": "downloaded",
+      "bytes": 148,
+      "sha256": "f383e179cae056f1e29f7cd3151ef88abab97c4b39b281799cc8a62704c668e5"
+    },
+    {
+      "url": "https://play.pokemonshowdown.com/sprites/ani-shiny/zamazenta-crowned.gif",
+      "file": "C:/Projects/pokechi/research/battle-form-audit-20261022/battle-references/zamazenta-crowned/shiny.gif",
+      "status": "downloaded",
+      "bytes": 225047,
+      "sha256": "176d9ccc1978bd1d61f66db4f91ff329985ba07ef94d64f2cfcdf72d719c24ac"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0890/0001/AnimData.xml",
+      "file": "C:/Projects/pokechi/research/battle-form-audit-20261022/sources/eternatus-eternamax/normal/AnimData.xml",
+      "status": "downloaded",
+      "bytes": 4252,
+      "sha256": "cc4cf8955019ce9d2fcf8e40820edbbc4bef801333d15b1ae62bf14db7b62ebf"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0890/0001/Idle-Anim.png",
+      "file": "C:/Projects/pokechi/research/battle-form-audit-20261022/sources/eternatus-eternamax/normal/Idle-Anim.png",
+      "status": "downloaded",
+      "bytes": 110174,
+      "sha256": "4294fac89b3d78cde4f96509282ddfedeec78180b03c1310fd2e2744314c0ee4"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0890/0001/Walk-Anim.png",
+      "file": "C:/Projects/pokechi/research/battle-form-audit-20261022/sources/eternatus-eternamax/normal/Walk-Anim.png",
+      "status": "downloaded",
+      "bytes": 49515,
+      "sha256": "e02ee9c2ae58694c054ee67927eb0fc7444d9698f713a99cea519240e87dcad3"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0890/0001/credits.txt",
+      "file": "C:/Projects/pokechi/research/battle-form-audit-20261022/sources/eternatus-eternamax/normal/credits.txt",
+      "status": "downloaded",
+      "bytes": 244,
+      "sha256": "3f99f7212e3c0af66a173d581d28909710c3cbf4fc6088a91f735e95b847fd5b"
+    },
+    {
+      "url": "https://play.pokemonshowdown.com/sprites/ani/eternatus-eternamax.gif",
+      "file": "C:/Projects/pokechi/research/battle-form-audit-20261022/battle-references/eternatus-eternamax/normal.gif",
+      "status": "downloaded",
+      "bytes": 2425380,
+      "sha256": "12c02d5bfe165c06617347b19beda0bc4d46677c853f5e3bdb30f88cac11b36f"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0890/0001/0001/AnimData.xml",
+      "file": "C:/Projects/pokechi/research/battle-form-audit-20261022/sources/eternatus-eternamax/shiny/AnimData.xml",
+      "status": "http-404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0890/0001/0001/Idle-Anim.png",
+      "file": "C:/Projects/pokechi/research/battle-form-audit-20261022/sources/eternatus-eternamax/shiny/Idle-Anim.png",
+      "status": "http-404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0890/0001/0001/Walk-Anim.png",
+      "file": "C:/Projects/pokechi/research/battle-form-audit-20261022/sources/eternatus-eternamax/shiny/Walk-Anim.png",
+      "status": "http-404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0890/0001/0001/credits.txt",
+      "file": "C:/Projects/pokechi/research/battle-form-audit-20261022/sources/eternatus-eternamax/shiny/credits.txt",
+      "status": "http-404"
+    },
+    {
+      "url": "https://play.pokemonshowdown.com/sprites/ani-shiny/eternatus-eternamax.gif",
+      "file": "C:/Projects/pokechi/research/battle-form-audit-20261022/battle-references/eternatus-eternamax/shiny.gif",
+      "status": "downloaded",
+      "bytes": 2478662,
+      "sha256": "56f8da3ad2e3cc8508e3d0fbddf5c409dcb5728fcbaca0fb599e9ce7126fbf80"
+    }
+  ],
+  "missing_form_inventory": [
+    {
+      "number": 716,
+      "identifier": "xerneas-active",
+      "korean_name": "제르네아스",
+      "korean_form": "액티브모드",
+      "category": "other-transformation",
+      "introduced_generation": "6",
+      "app_registered": false,
+      "metadata_form_id": "716"
+    },
+    {
+      "number": 351,
+      "identifier": "castform-sunny",
+      "korean_name": "캐스퐁",
+      "korean_form": "태양의 모습",
+      "category": "other-transformation",
+      "introduced_generation": "3",
+      "app_registered": false,
+      "metadata_form_id": "10028"
+    },
+    {
+      "number": 351,
+      "identifier": "castform-rainy",
+      "korean_name": "캐스퐁",
+      "korean_form": "빗방울의 모습",
+      "category": "other-transformation",
+      "introduced_generation": "3",
+      "app_registered": false,
+      "metadata_form_id": "10029"
+    },
+    {
+      "number": 351,
+      "identifier": "castform-snowy",
+      "korean_name": "캐스퐁",
+      "korean_form": "설운의 모습",
+      "category": "other-transformation",
+      "introduced_generation": "3",
+      "app_registered": false,
+      "metadata_form_id": "10030"
+    },
+    {
+      "number": 421,
+      "identifier": "cherrim-sunshine",
+      "korean_name": "체리꼬",
+      "korean_form": "포지폼",
+      "category": "other-transformation",
+      "introduced_generation": "4",
+      "app_registered": false,
+      "metadata_form_id": "10038"
+    },
+    {
+      "number": 555,
+      "identifier": "darmanitan-zen",
+      "korean_name": "불비달마",
+      "korean_form": "달마모드",
+      "category": "other-transformation",
+      "introduced_generation": "5",
+      "app_registered": false,
+      "metadata_form_id": "10067"
+    },
+    {
+      "number": 648,
+      "identifier": "meloetta-pirouette",
+      "korean_name": "메로엣타",
+      "korean_form": "스텝폼",
+      "category": "other-transformation",
+      "introduced_generation": "5",
+      "app_registered": false,
+      "metadata_form_id": "10074"
+    },
+    {
+      "number": 681,
+      "identifier": "aegislash-blade",
+      "korean_name": "킬가르도",
+      "korean_form": "블레이드폼",
+      "category": "other-transformation",
+      "introduced_generation": "6",
+      "app_registered": false,
+      "metadata_form_id": "10125"
+    },
+    {
+      "number": 3,
+      "identifier": "venusaur-mega",
+      "korean_name": "이상해꽃",
+      "korean_form": "메가이상해꽃",
+      "category": "mega",
+      "introduced_generation": "6",
+      "app_registered": false,
+      "metadata_form_id": "10133"
+    },
+    {
+      "number": 6,
+      "identifier": "charizard-mega-x",
+      "korean_name": "리자몽",
+      "korean_form": "메가리자몽X",
+      "category": "mega",
+      "introduced_generation": "6",
+      "app_registered": false,
+      "metadata_form_id": "10134"
+    },
+    {
+      "number": 6,
+      "identifier": "charizard-mega-y",
+      "korean_name": "리자몽",
+      "korean_form": "메가리자몽Y",
+      "category": "mega",
+      "introduced_generation": "6",
+      "app_registered": false,
+      "metadata_form_id": "10135"
+    },
+    {
+      "number": 9,
+      "identifier": "blastoise-mega",
+      "korean_name": "거북왕",
+      "korean_form": "메가거북왕",
+      "category": "mega",
+      "introduced_generation": "6",
+      "app_registered": false,
+      "metadata_form_id": "10136"
+    },
+    {
+      "number": 65,
+      "identifier": "alakazam-mega",
+      "korean_name": "후딘",
+      "korean_form": "메가후딘",
+      "category": "mega",
+      "introduced_generation": "6",
+      "app_registered": false,
+      "metadata_form_id": "10137"
+    },
+    {
+      "number": 94,
+      "identifier": "gengar-mega",
+      "korean_name": "팬텀",
+      "korean_form": "메가팬텀",
+      "category": "mega",
+      "introduced_generation": "6",
+      "app_registered": false,
+      "metadata_form_id": "10138"
+    },
+    {
+      "number": 115,
+      "identifier": "kangaskhan-mega",
+      "korean_name": "캥카",
+      "korean_form": "메가캥카",
+      "category": "mega",
+      "introduced_generation": "6",
+      "app_registered": false,
+      "metadata_form_id": "10139"
+    },
+    {
+      "number": 127,
+      "identifier": "pinsir-mega",
+      "korean_name": "쁘사이저",
+      "korean_form": "메가쁘사이저",
+      "category": "mega",
+      "introduced_generation": "6",
+      "app_registered": false,
+      "metadata_form_id": "10140"
+    },
+    {
+      "number": 130,
+      "identifier": "gyarados-mega",
+      "korean_name": "갸라도스",
+      "korean_form": "메가갸라도스",
+      "category": "mega",
+      "introduced_generation": "6",
+      "app_registered": false,
+      "metadata_form_id": "10141"
+    },
+    {
+      "number": 142,
+      "identifier": "aerodactyl-mega",
+      "korean_name": "프테라",
+      "korean_form": "메가프테라",
+      "category": "mega",
+      "introduced_generation": "6",
+      "app_registered": false,
+      "metadata_form_id": "10142"
+    },
+    {
+      "number": 150,
+      "identifier": "mewtwo-mega-x",
+      "korean_name": "뮤츠",
+      "korean_form": "메가뮤츠X",
+      "category": "mega",
+      "introduced_generation": "6",
+      "app_registered": false,
+      "metadata_form_id": "10143"
+    },
+    {
+      "number": 150,
+      "identifier": "mewtwo-mega-y",
+      "korean_name": "뮤츠",
+      "korean_form": "메가뮤츠Y",
+      "category": "mega",
+      "introduced_generation": "6",
+      "app_registered": false,
+      "metadata_form_id": "10144"
+    },
+    {
+      "number": 181,
+      "identifier": "ampharos-mega",
+      "korean_name": "전룡",
+      "korean_form": "메가전룡",
+      "category": "mega",
+      "introduced_generation": "6",
+      "app_registered": false,
+      "metadata_form_id": "10145"
+    },
+    {
+      "number": 212,
+      "identifier": "scizor-mega",
+      "korean_name": "핫삼",
+      "korean_form": "메가핫삼",
+      "category": "mega",
+      "introduced_generation": "6",
+      "app_registered": false,
+      "metadata_form_id": "10146"
+    },
+    {
+      "number": 214,
+      "identifier": "heracross-mega",
+      "korean_name": "헤라크로스",
+      "korean_form": "메가헤라크로스",
+      "category": "mega",
+      "introduced_generation": "6",
+      "app_registered": false,
+      "metadata_form_id": "10147"
+    },
+    {
+      "number": 229,
+      "identifier": "houndoom-mega",
+      "korean_name": "헬가",
+      "korean_form": "메가헬가",
+      "category": "mega",
+      "introduced_generation": "6",
+      "app_registered": false,
+      "metadata_form_id": "10148"
+    },
+    {
+      "number": 248,
+      "identifier": "tyranitar-mega",
+      "korean_name": "마기라스",
+      "korean_form": "메가마기라스",
+      "category": "mega",
+      "introduced_generation": "6",
+      "app_registered": false,
+      "metadata_form_id": "10149"
+    },
+    {
+      "number": 257,
+      "identifier": "blaziken-mega",
+      "korean_name": "번치코",
+      "korean_form": "메가번치코",
+      "category": "mega",
+      "introduced_generation": "6",
+      "app_registered": false,
+      "metadata_form_id": "10150"
+    },
+    {
+      "number": 282,
+      "identifier": "gardevoir-mega",
+      "korean_name": "가디안",
+      "korean_form": "메가가디안",
+      "category": "mega",
+      "introduced_generation": "6",
+      "app_registered": false,
+      "metadata_form_id": "10151"
+    },
+    {
+      "number": 303,
+      "identifier": "mawile-mega",
+      "korean_name": "입치트",
+      "korean_form": "메가입치트",
+      "category": "mega",
+      "introduced_generation": "6",
+      "app_registered": false,
+      "metadata_form_id": "10152"
+    },
+    {
+      "number": 306,
+      "identifier": "aggron-mega",
+      "korean_name": "보스로라",
+      "korean_form": "메가보스로라",
+      "category": "mega",
+      "introduced_generation": "6",
+      "app_registered": false,
+      "metadata_form_id": "10153"
+    },
+    {
+      "number": 308,
+      "identifier": "medicham-mega",
+      "korean_name": "요가램",
+      "korean_form": "메가요가램",
+      "category": "mega",
+      "introduced_generation": "6",
+      "app_registered": false,
+      "metadata_form_id": "10154"
+    },
+    {
+      "number": 310,
+      "identifier": "manectric-mega",
+      "korean_name": "썬더볼트",
+      "korean_form": "메가썬더볼트",
+      "category": "mega",
+      "introduced_generation": "6",
+      "app_registered": false,
+      "metadata_form_id": "10155"
+    },
+    {
+      "number": 354,
+      "identifier": "banette-mega",
+      "korean_name": "다크펫",
+      "korean_form": "메가다크펫",
+      "category": "mega",
+      "introduced_generation": "6",
+      "app_registered": false,
+      "metadata_form_id": "10156"
+    },
+    {
+      "number": 359,
+      "identifier": "absol-mega",
+      "korean_name": "앱솔",
+      "korean_form": "메가앱솔",
+      "category": "mega",
+      "introduced_generation": "6",
+      "app_registered": false,
+      "metadata_form_id": "10157"
+    },
+    {
+      "number": 445,
+      "identifier": "garchomp-mega",
+      "korean_name": "한카리아스",
+      "korean_form": "메가한카리아스",
+      "category": "mega",
+      "introduced_generation": "6",
+      "app_registered": false,
+      "metadata_form_id": "10158"
+    },
+    {
+      "number": 448,
+      "identifier": "lucario-mega",
+      "korean_name": "루카리오",
+      "korean_form": "메가루카리오",
+      "category": "mega",
+      "introduced_generation": "6",
+      "app_registered": false,
+      "metadata_form_id": "10159"
+    },
+    {
+      "number": 460,
+      "identifier": "abomasnow-mega",
+      "korean_name": "눈설왕",
+      "korean_form": "메가눈설왕",
+      "category": "mega",
+      "introduced_generation": "6",
+      "app_registered": false,
+      "metadata_form_id": "10160"
+    },
+    {
+      "number": 380,
+      "identifier": "latias-mega",
+      "korean_name": "라티아스",
+      "korean_form": "메가라티아스",
+      "category": "mega",
+      "introduced_generation": "6",
+      "app_registered": false,
+      "metadata_form_id": "10164"
+    },
+    {
+      "number": 381,
+      "identifier": "latios-mega",
+      "korean_name": "라티오스",
+      "korean_form": "메가라티오스",
+      "category": "mega",
+      "introduced_generation": "6",
+      "app_registered": false,
+      "metadata_form_id": "10165"
+    },
+    {
+      "number": 260,
+      "identifier": "swampert-mega",
+      "korean_name": "대짱이",
+      "korean_form": "메가대짱이",
+      "category": "mega",
+      "introduced_generation": "6",
+      "app_registered": false,
+      "metadata_form_id": "10166"
+    },
+    {
+      "number": 254,
+      "identifier": "sceptile-mega",
+      "korean_name": "나무킹",
+      "korean_form": "메가나무킹",
+      "category": "mega",
+      "introduced_generation": "6",
+      "app_registered": false,
+      "metadata_form_id": "10167"
+    },
+    {
+      "number": 302,
+      "identifier": "sableye-mega",
+      "korean_name": "깜까미",
+      "korean_form": "메가깜까미",
+      "category": "mega",
+      "introduced_generation": "6",
+      "app_registered": false,
+      "metadata_form_id": "10168"
+    },
+    {
+      "number": 334,
+      "identifier": "altaria-mega",
+      "korean_name": "파비코리",
+      "korean_form": "메가파비코리",
+      "category": "mega",
+      "introduced_generation": "6",
+      "app_registered": false,
+      "metadata_form_id": "10169"
+    },
+    {
+      "number": 475,
+      "identifier": "gallade-mega",
+      "korean_name": "엘레이드",
+      "korean_form": "메가엘레이드",
+      "category": "mega",
+      "introduced_generation": "6",
+      "app_registered": false,
+      "metadata_form_id": "10170"
+    },
+    {
+      "number": 531,
+      "identifier": "audino-mega",
+      "korean_name": "다부니",
+      "korean_form": "메가다부니",
+      "category": "mega",
+      "introduced_generation": "6",
+      "app_registered": false,
+      "metadata_form_id": "10171"
+    },
+    {
+      "number": 319,
+      "identifier": "sharpedo-mega",
+      "korean_name": "샤크니아",
+      "korean_form": "메가샤크니아",
+      "category": "mega",
+      "introduced_generation": "6",
+      "app_registered": false,
+      "metadata_form_id": "10172"
+    },
+    {
+      "number": 80,
+      "identifier": "slowbro-mega",
+      "korean_name": "야도란",
+      "korean_form": "메가야도란",
+      "category": "mega",
+      "introduced_generation": "6",
+      "app_registered": false,
+      "metadata_form_id": "10173"
+    },
+    {
+      "number": 208,
+      "identifier": "steelix-mega",
+      "korean_name": "강철톤",
+      "korean_form": "메가강철톤",
+      "category": "mega",
+      "introduced_generation": "6",
+      "app_registered": false,
+      "metadata_form_id": "10174"
+    },
+    {
+      "number": 18,
+      "identifier": "pidgeot-mega",
+      "korean_name": "피죤투",
+      "korean_form": "메가피죤투",
+      "category": "mega",
+      "introduced_generation": "6",
+      "app_registered": false,
+      "metadata_form_id": "10175"
+    },
+    {
+      "number": 362,
+      "identifier": "glalie-mega",
+      "korean_name": "얼음귀신",
+      "korean_form": "메가얼음귀신",
+      "category": "mega",
+      "introduced_generation": "6",
+      "app_registered": false,
+      "metadata_form_id": "10176"
+    },
+    {
+      "number": 719,
+      "identifier": "diancie-mega",
+      "korean_name": "디안시",
+      "korean_form": "메가디안시",
+      "category": "mega",
+      "introduced_generation": "6",
+      "app_registered": false,
+      "metadata_form_id": "10177"
+    },
+    {
+      "number": 376,
+      "identifier": "metagross-mega",
+      "korean_name": "메타그로스",
+      "korean_form": "메가메타그로스",
+      "category": "mega",
+      "introduced_generation": "6",
+      "app_registered": false,
+      "metadata_form_id": "10178"
+    },
+    {
+      "number": 382,
+      "identifier": "kyogre-primal",
+      "korean_name": "가이오가",
+      "korean_form": "원시회귀의 모습",
+      "category": "primal",
+      "introduced_generation": "6",
+      "app_registered": false,
+      "metadata_form_id": "10179"
+    },
+    {
+      "number": 383,
+      "identifier": "groudon-primal",
+      "korean_name": "그란돈",
+      "korean_form": "원시회귀의 모습",
+      "category": "primal",
+      "introduced_generation": "6",
+      "app_registered": false,
+      "metadata_form_id": "10180"
+    },
+    {
+      "number": 384,
+      "identifier": "rayquaza-mega",
+      "korean_name": "레쿠쟈",
+      "korean_form": "메가레쿠쟈",
+      "category": "mega",
+      "introduced_generation": "6",
+      "app_registered": false,
+      "metadata_form_id": "10181"
+    },
+    {
+      "number": 323,
+      "identifier": "camerupt-mega",
+      "korean_name": "폭타",
+      "korean_form": "메가폭타",
+      "category": "mega",
+      "introduced_generation": "6",
+      "app_registered": false,
+      "metadata_form_id": "10189"
+    },
+    {
+      "number": 428,
+      "identifier": "lopunny-mega",
+      "korean_name": "이어롭",
+      "korean_form": "메가이어롭",
+      "category": "mega",
+      "introduced_generation": "6",
+      "app_registered": false,
+      "metadata_form_id": "10190"
+    },
+    {
+      "number": 373,
+      "identifier": "salamence-mega",
+      "korean_name": "보만다",
+      "korean_form": "메가보만다",
+      "category": "mega",
+      "introduced_generation": "6",
+      "app_registered": false,
+      "metadata_form_id": "10191"
+    },
+    {
+      "number": 15,
+      "identifier": "beedrill-mega",
+      "korean_name": "독침붕",
+      "korean_form": "메가독침붕",
+      "category": "mega",
+      "introduced_generation": "6",
+      "app_registered": false,
+      "metadata_form_id": "10192"
+    },
+    {
+      "number": 658,
+      "identifier": "greninja-ash",
+      "korean_name": "개굴닌자",
+      "korean_form": "지우개굴닌자",
+      "category": "other-transformation",
+      "introduced_generation": "7",
+      "app_registered": false,
+      "metadata_form_id": "10219"
+    },
+    {
+      "number": 718,
+      "identifier": "zygarde-complete",
+      "korean_name": "지가르데",
+      "korean_form": "퍼펙트폼",
+      "category": "other-transformation",
+      "introduced_generation": "7",
+      "app_registered": false,
+      "metadata_form_id": "10222"
+    },
+    {
+      "number": 746,
+      "identifier": "wishiwashi-school",
+      "korean_name": "약어리",
+      "korean_form": "군집의 모습",
+      "category": "other-transformation",
+      "introduced_generation": "7",
+      "app_registered": false,
+      "metadata_form_id": "10229"
+    },
+    {
+      "number": 778,
+      "identifier": "mimikyu-busted",
+      "korean_name": "따라큐",
+      "korean_form": "들킨 모습",
+      "category": "other-transformation",
+      "introduced_generation": "7",
+      "app_registered": false,
+      "metadata_form_id": "10262"
+    },
+    {
+      "number": 778,
+      "identifier": "mimikyu-totem-busted",
+      "korean_name": "따라큐",
+      "korean_form": "",
+      "category": "other-transformation",
+      "introduced_generation": "7",
+      "app_registered": false,
+      "metadata_form_id": "10264"
+    },
+    {
+      "number": 800,
+      "identifier": "necrozma-ultra",
+      "korean_name": "네크로즈마",
+      "korean_form": "울트라네크로즈마",
+      "category": "other-transformation",
+      "introduced_generation": "7",
+      "app_registered": false,
+      "metadata_form_id": "10316"
+    },
+    {
+      "number": 555,
+      "identifier": "darmanitan-galar-zen",
+      "korean_name": "불비달마",
+      "korean_form": "달마모드",
+      "category": "other-transformation",
+      "introduced_generation": "8",
+      "app_registered": false,
+      "metadata_form_id": "10337"
+    },
+    {
+      "number": 845,
+      "identifier": "cramorant-gulping",
+      "korean_name": "윽우지",
+      "korean_form": "그대로 삼킨 모습",
+      "category": "other-transformation",
+      "introduced_generation": "8",
+      "app_registered": false,
+      "metadata_form_id": "10341"
+    },
+    {
+      "number": 845,
+      "identifier": "cramorant-gorging",
+      "korean_name": "윽우지",
+      "korean_form": "통째로 삼킨 모습",
+      "category": "other-transformation",
+      "introduced_generation": "8",
+      "app_registered": false,
+      "metadata_form_id": "10342"
+    },
+    {
+      "number": 875,
+      "identifier": "eiscue-noice",
+      "korean_name": "빙큐보",
+      "korean_form": "나이스페이스",
+      "category": "other-transformation",
+      "introduced_generation": "8",
+      "app_registered": false,
+      "metadata_form_id": "10354"
+    },
+    {
+      "number": 877,
+      "identifier": "morpeko-hangry",
+      "korean_name": "모르페코",
+      "korean_form": "배고픈 모양",
+      "category": "other-transformation",
+      "introduced_generation": "8",
+      "app_registered": false,
+      "metadata_form_id": "10356"
+    },
+    {
+      "number": 888,
+      "identifier": "zacian-crowned",
+      "korean_name": "자시안",
+      "korean_form": "검왕",
+      "category": "requested-three",
+      "introduced_generation": "8",
+      "app_registered": false,
+      "metadata_form_id": "10357"
+    },
+    {
+      "number": 889,
+      "identifier": "zamazenta-crowned",
+      "korean_name": "자마젠타",
+      "korean_form": "방패왕",
+      "category": "requested-three",
+      "introduced_generation": "8",
+      "app_registered": false,
+      "metadata_form_id": "10358"
+    },
+    {
+      "number": 890,
+      "identifier": "eternatus-eternamax",
+      "korean_name": "무한다이노",
+      "korean_form": "무한다이맥스",
+      "category": "requested-three",
+      "introduced_generation": "8",
+      "app_registered": false,
+      "metadata_form_id": "10359"
+    },
+    {
+      "number": 3,
+      "identifier": "venusaur-gmax",
+      "korean_name": "이상해꽃",
+      "korean_form": "",
+      "category": "gigantamax",
+      "introduced_generation": "8",
+      "app_registered": false,
+      "metadata_form_id": "10364"
+    },
+    {
+      "number": 6,
+      "identifier": "charizard-gmax",
+      "korean_name": "리자몽",
+      "korean_form": "",
+      "category": "gigantamax",
+      "introduced_generation": "8",
+      "app_registered": false,
+      "metadata_form_id": "10365"
+    },
+    {
+      "number": 9,
+      "identifier": "blastoise-gmax",
+      "korean_name": "거북왕",
+      "korean_form": "",
+      "category": "gigantamax",
+      "introduced_generation": "8",
+      "app_registered": false,
+      "metadata_form_id": "10366"
+    },
+    {
+      "number": 12,
+      "identifier": "butterfree-gmax",
+      "korean_name": "버터플",
+      "korean_form": "",
+      "category": "gigantamax",
+      "introduced_generation": "8",
+      "app_registered": false,
+      "metadata_form_id": "10367"
+    },
+    {
+      "number": 25,
+      "identifier": "pikachu-gmax",
+      "korean_name": "피카츄",
+      "korean_form": "",
+      "category": "gigantamax",
+      "introduced_generation": "8",
+      "app_registered": false,
+      "metadata_form_id": "10368"
+    },
+    {
+      "number": 52,
+      "identifier": "meowth-gmax",
+      "korean_name": "나옹",
+      "korean_form": "",
+      "category": "gigantamax",
+      "introduced_generation": "8",
+      "app_registered": false,
+      "metadata_form_id": "10369"
+    },
+    {
+      "number": 68,
+      "identifier": "machamp-gmax",
+      "korean_name": "괴력몬",
+      "korean_form": "",
+      "category": "gigantamax",
+      "introduced_generation": "8",
+      "app_registered": false,
+      "metadata_form_id": "10370"
+    },
+    {
+      "number": 94,
+      "identifier": "gengar-gmax",
+      "korean_name": "팬텀",
+      "korean_form": "",
+      "category": "gigantamax",
+      "introduced_generation": "8",
+      "app_registered": false,
+      "metadata_form_id": "10371"
+    },
+    {
+      "number": 99,
+      "identifier": "kingler-gmax",
+      "korean_name": "킹크랩",
+      "korean_form": "",
+      "category": "gigantamax",
+      "introduced_generation": "8",
+      "app_registered": false,
+      "metadata_form_id": "10372"
+    },
+    {
+      "number": 131,
+      "identifier": "lapras-gmax",
+      "korean_name": "라프라스",
+      "korean_form": "",
+      "category": "gigantamax",
+      "introduced_generation": "8",
+      "app_registered": false,
+      "metadata_form_id": "10373"
+    },
+    {
+      "number": 133,
+      "identifier": "eevee-gmax",
+      "korean_name": "이브이",
+      "korean_form": "",
+      "category": "gigantamax",
+      "introduced_generation": "8",
+      "app_registered": false,
+      "metadata_form_id": "10374"
+    },
+    {
+      "number": 143,
+      "identifier": "snorlax-gmax",
+      "korean_name": "잠만보",
+      "korean_form": "",
+      "category": "gigantamax",
+      "introduced_generation": "8",
+      "app_registered": false,
+      "metadata_form_id": "10375"
+    },
+    {
+      "number": 569,
+      "identifier": "garbodor-gmax",
+      "korean_name": "더스트나",
+      "korean_form": "",
+      "category": "gigantamax",
+      "introduced_generation": "8",
+      "app_registered": false,
+      "metadata_form_id": "10376"
+    },
+    {
+      "number": 809,
+      "identifier": "melmetal-gmax",
+      "korean_name": "멜메탈",
+      "korean_form": "",
+      "category": "gigantamax",
+      "introduced_generation": "8",
+      "app_registered": false,
+      "metadata_form_id": "10377"
+    },
+    {
+      "number": 812,
+      "identifier": "rillaboom-gmax",
+      "korean_name": "고릴타",
+      "korean_form": "",
+      "category": "gigantamax",
+      "introduced_generation": "8",
+      "app_registered": false,
+      "metadata_form_id": "10378"
+    },
+    {
+      "number": 815,
+      "identifier": "cinderace-gmax",
+      "korean_name": "에이스번",
+      "korean_form": "",
+      "category": "gigantamax",
+      "introduced_generation": "8",
+      "app_registered": false,
+      "metadata_form_id": "10379"
+    },
+    {
+      "number": 818,
+      "identifier": "inteleon-gmax",
+      "korean_name": "인텔리레온",
+      "korean_form": "",
+      "category": "gigantamax",
+      "introduced_generation": "8",
+      "app_registered": false,
+      "metadata_form_id": "10380"
+    },
+    {
+      "number": 823,
+      "identifier": "corviknight-gmax",
+      "korean_name": "아머까오",
+      "korean_form": "",
+      "category": "gigantamax",
+      "introduced_generation": "8",
+      "app_registered": false,
+      "metadata_form_id": "10381"
+    },
+    {
+      "number": 826,
+      "identifier": "orbeetle-gmax",
+      "korean_name": "이올브",
+      "korean_form": "",
+      "category": "gigantamax",
+      "introduced_generation": "8",
+      "app_registered": false,
+      "metadata_form_id": "10382"
+    },
+    {
+      "number": 834,
+      "identifier": "drednaw-gmax",
+      "korean_name": "갈가부기",
+      "korean_form": "",
+      "category": "gigantamax",
+      "introduced_generation": "8",
+      "app_registered": false,
+      "metadata_form_id": "10383"
+    },
+    {
+      "number": 839,
+      "identifier": "coalossal-gmax",
+      "korean_name": "석탄산",
+      "korean_form": "",
+      "category": "gigantamax",
+      "introduced_generation": "8",
+      "app_registered": false,
+      "metadata_form_id": "10384"
+    },
+    {
+      "number": 841,
+      "identifier": "flapple-gmax",
+      "korean_name": "애프룡",
+      "korean_form": "",
+      "category": "gigantamax",
+      "introduced_generation": "8",
+      "app_registered": false,
+      "metadata_form_id": "10385"
+    },
+    {
+      "number": 842,
+      "identifier": "appletun-gmax",
+      "korean_name": "단지래플",
+      "korean_form": "",
+      "category": "gigantamax",
+      "introduced_generation": "8",
+      "app_registered": false,
+      "metadata_form_id": "10386"
+    },
+    {
+      "number": 844,
+      "identifier": "sandaconda-gmax",
+      "korean_name": "사다이사",
+      "korean_form": "",
+      "category": "gigantamax",
+      "introduced_generation": "8",
+      "app_registered": false,
+      "metadata_form_id": "10387"
+    },
+    {
+      "number": 849,
+      "identifier": "toxtricity-amped-gmax",
+      "korean_name": "스트린더",
+      "korean_form": "",
+      "category": "gigantamax",
+      "introduced_generation": "8",
+      "app_registered": false,
+      "metadata_form_id": "10388"
+    },
+    {
+      "number": 851,
+      "identifier": "centiskorch-gmax",
+      "korean_name": "다태우지네",
+      "korean_form": "",
+      "category": "gigantamax",
+      "introduced_generation": "8",
+      "app_registered": false,
+      "metadata_form_id": "10389"
+    },
+    {
+      "number": 858,
+      "identifier": "hatterene-gmax",
+      "korean_name": "브리무음",
+      "korean_form": "",
+      "category": "gigantamax",
+      "introduced_generation": "8",
+      "app_registered": false,
+      "metadata_form_id": "10390"
+    },
+    {
+      "number": 861,
+      "identifier": "grimmsnarl-gmax",
+      "korean_name": "오롱털",
+      "korean_form": "",
+      "category": "gigantamax",
+      "introduced_generation": "8",
+      "app_registered": false,
+      "metadata_form_id": "10391"
+    },
+    {
+      "number": 869,
+      "identifier": "alcremie-gmax",
+      "korean_name": "마휘핑",
+      "korean_form": "",
+      "category": "gigantamax",
+      "introduced_generation": "8",
+      "app_registered": false,
+      "metadata_form_id": "10392"
+    },
+    {
+      "number": 879,
+      "identifier": "copperajah-gmax",
+      "korean_name": "대왕끼리동",
+      "korean_form": "",
+      "category": "gigantamax",
+      "introduced_generation": "8",
+      "app_registered": false,
+      "metadata_form_id": "10393"
+    },
+    {
+      "number": 884,
+      "identifier": "duraludon-gmax",
+      "korean_name": "두랄루돈",
+      "korean_form": "",
+      "category": "gigantamax",
+      "introduced_generation": "8",
+      "app_registered": false,
+      "metadata_form_id": "10394"
+    },
+    {
+      "number": 892,
+      "identifier": "urshifu-single-strike-gmax",
+      "korean_name": "우라오스",
+      "korean_form": "",
+      "category": "gigantamax",
+      "introduced_generation": "8",
+      "app_registered": false,
+      "metadata_form_id": "10395"
+    },
+    {
+      "number": 892,
+      "identifier": "urshifu-rapid-strike-gmax",
+      "korean_name": "우라오스",
+      "korean_form": "",
+      "category": "gigantamax",
+      "introduced_generation": "8",
+      "app_registered": false,
+      "metadata_form_id": "10396"
+    },
+    {
+      "number": 849,
+      "identifier": "toxtricity-low-key-gmax",
+      "korean_name": "스트린더",
+      "korean_form": "",
+      "category": "gigantamax",
+      "introduced_generation": "8",
+      "app_registered": false,
+      "metadata_form_id": "10397"
+    },
+    {
+      "number": 964,
+      "identifier": "palafin-hero",
+      "korean_name": "돌핀맨",
+      "korean_form": "",
+      "category": "other-transformation",
+      "introduced_generation": "9",
+      "app_registered": false,
+      "metadata_form_id": "10425"
+    },
+    {
+      "number": 1024,
+      "identifier": "terapagos-terastal",
+      "korean_name": "테라파고스",
+      "korean_form": "",
+      "category": "other-transformation",
+      "introduced_generation": "9",
+      "app_registered": false,
+      "metadata_form_id": "10445"
+    },
+    {
+      "number": 1024,
+      "identifier": "terapagos-stellar",
+      "korean_name": "테라파고스",
+      "korean_form": "",
+      "category": "other-transformation",
+      "introduced_generation": "9",
+      "app_registered": false,
+      "metadata_form_id": "10446"
+    },
+    {
+      "number": 36,
+      "identifier": "clefable-mega",
+      "korean_name": "픽시",
+      "korean_form": "",
+      "category": "mega",
+      "introduced_generation": "9",
+      "app_registered": false,
+      "metadata_form_id": "10503"
+    },
+    {
+      "number": 71,
+      "identifier": "victreebel-mega",
+      "korean_name": "우츠보트",
+      "korean_form": "",
+      "category": "mega",
+      "introduced_generation": "9",
+      "app_registered": false,
+      "metadata_form_id": "10504"
+    },
+    {
+      "number": 121,
+      "identifier": "starmie-mega",
+      "korean_name": "아쿠스타",
+      "korean_form": "",
+      "category": "mega",
+      "introduced_generation": "9",
+      "app_registered": false,
+      "metadata_form_id": "10505"
+    },
+    {
+      "number": 149,
+      "identifier": "dragonite-mega",
+      "korean_name": "망나뇽",
+      "korean_form": "",
+      "category": "mega",
+      "introduced_generation": "9",
+      "app_registered": false,
+      "metadata_form_id": "10506"
+    },
+    {
+      "number": 154,
+      "identifier": "meganium-mega",
+      "korean_name": "메가니움",
+      "korean_form": "",
+      "category": "mega",
+      "introduced_generation": "9",
+      "app_registered": false,
+      "metadata_form_id": "10507"
+    },
+    {
+      "number": 160,
+      "identifier": "feraligatr-mega",
+      "korean_name": "장크로다일",
+      "korean_form": "",
+      "category": "mega",
+      "introduced_generation": "9",
+      "app_registered": false,
+      "metadata_form_id": "10508"
+    },
+    {
+      "number": 227,
+      "identifier": "skarmory-mega",
+      "korean_name": "무장조",
+      "korean_form": "",
+      "category": "mega",
+      "introduced_generation": "9",
+      "app_registered": false,
+      "metadata_form_id": "10509"
+    },
+    {
+      "number": 478,
+      "identifier": "froslass-mega",
+      "korean_name": "눈여아",
+      "korean_form": "",
+      "category": "mega",
+      "introduced_generation": "9",
+      "app_registered": false,
+      "metadata_form_id": "10510"
+    },
+    {
+      "number": 500,
+      "identifier": "emboar-mega",
+      "korean_name": "염무왕",
+      "korean_form": "",
+      "category": "mega",
+      "introduced_generation": "9",
+      "app_registered": false,
+      "metadata_form_id": "10511"
+    },
+    {
+      "number": 530,
+      "identifier": "excadrill-mega",
+      "korean_name": "몰드류",
+      "korean_form": "",
+      "category": "mega",
+      "introduced_generation": "9",
+      "app_registered": false,
+      "metadata_form_id": "10512"
+    },
+    {
+      "number": 545,
+      "identifier": "scolipede-mega",
+      "korean_name": "펜드라",
+      "korean_form": "",
+      "category": "mega",
+      "introduced_generation": "9",
+      "app_registered": false,
+      "metadata_form_id": "10513"
+    },
+    {
+      "number": 560,
+      "identifier": "scrafty-mega",
+      "korean_name": "곤율거니",
+      "korean_form": "",
+      "category": "mega",
+      "introduced_generation": "9",
+      "app_registered": false,
+      "metadata_form_id": "10514"
+    },
+    {
+      "number": 604,
+      "identifier": "eelektross-mega",
+      "korean_name": "저리더프",
+      "korean_form": "",
+      "category": "mega",
+      "introduced_generation": "9",
+      "app_registered": false,
+      "metadata_form_id": "10515"
+    },
+    {
+      "number": 609,
+      "identifier": "chandelure-mega",
+      "korean_name": "샹델라",
+      "korean_form": "",
+      "category": "mega",
+      "introduced_generation": "9",
+      "app_registered": false,
+      "metadata_form_id": "10516"
+    },
+    {
+      "number": 652,
+      "identifier": "chesnaught-mega",
+      "korean_name": "브리가론",
+      "korean_form": "",
+      "category": "mega",
+      "introduced_generation": "9",
+      "app_registered": false,
+      "metadata_form_id": "10517"
+    },
+    {
+      "number": 655,
+      "identifier": "delphox-mega",
+      "korean_name": "마폭시",
+      "korean_form": "",
+      "category": "mega",
+      "introduced_generation": "9",
+      "app_registered": false,
+      "metadata_form_id": "10518"
+    },
+    {
+      "number": 658,
+      "identifier": "greninja-mega",
+      "korean_name": "개굴닌자",
+      "korean_form": "",
+      "category": "mega",
+      "introduced_generation": "9",
+      "app_registered": false,
+      "metadata_form_id": "10519"
+    },
+    {
+      "number": 668,
+      "identifier": "pyroar-mega",
+      "korean_name": "화염레오",
+      "korean_form": "",
+      "category": "mega",
+      "introduced_generation": "9",
+      "app_registered": false,
+      "metadata_form_id": "10520"
+    },
+    {
+      "number": 670,
+      "identifier": "floette-mega",
+      "korean_name": "플라엣테",
+      "korean_form": "",
+      "category": "mega",
+      "introduced_generation": "9",
+      "app_registered": false,
+      "metadata_form_id": "10521"
+    },
+    {
+      "number": 687,
+      "identifier": "malamar-mega",
+      "korean_name": "칼라마네로",
+      "korean_form": "",
+      "category": "mega",
+      "introduced_generation": "9",
+      "app_registered": false,
+      "metadata_form_id": "10522"
+    },
+    {
+      "number": 689,
+      "identifier": "barbaracle-mega",
+      "korean_name": "거북손데스",
+      "korean_form": "",
+      "category": "mega",
+      "introduced_generation": "9",
+      "app_registered": false,
+      "metadata_form_id": "10523"
+    },
+    {
+      "number": 691,
+      "identifier": "dragalge-mega",
+      "korean_name": "드래캄",
+      "korean_form": "",
+      "category": "mega",
+      "introduced_generation": "9",
+      "app_registered": false,
+      "metadata_form_id": "10524"
+    },
+    {
+      "number": 701,
+      "identifier": "hawlucha-mega",
+      "korean_name": "루차불",
+      "korean_form": "",
+      "category": "mega",
+      "introduced_generation": "9",
+      "app_registered": false,
+      "metadata_form_id": "10525"
+    },
+    {
+      "number": 718,
+      "identifier": "zygarde-mega",
+      "korean_name": "지가르데",
+      "korean_form": "",
+      "category": "mega",
+      "introduced_generation": "9",
+      "app_registered": false,
+      "metadata_form_id": "10526"
+    },
+    {
+      "number": 780,
+      "identifier": "drampa-mega",
+      "korean_name": "할비롱",
+      "korean_form": "",
+      "category": "mega",
+      "introduced_generation": "9",
+      "app_registered": false,
+      "metadata_form_id": "10527"
+    },
+    {
+      "number": 870,
+      "identifier": "falinks-mega",
+      "korean_name": "대여르",
+      "korean_form": "",
+      "category": "mega",
+      "introduced_generation": "9",
+      "app_registered": false,
+      "metadata_form_id": "10528"
+    },
+    {
+      "number": 26,
+      "identifier": "raichu-mega-x",
+      "korean_name": "라이츄",
+      "korean_form": "",
+      "category": "mega",
+      "introduced_generation": "9",
+      "app_registered": false,
+      "metadata_form_id": "10529"
+    },
+    {
+      "number": 26,
+      "identifier": "raichu-mega-y",
+      "korean_name": "라이츄",
+      "korean_form": "",
+      "category": "mega",
+      "introduced_generation": "9",
+      "app_registered": false,
+      "metadata_form_id": "10530"
+    },
+    {
+      "number": 358,
+      "identifier": "chimecho-mega",
+      "korean_name": "치렁",
+      "korean_form": "",
+      "category": "mega",
+      "introduced_generation": "9",
+      "app_registered": false,
+      "metadata_form_id": "10531"
+    },
+    {
+      "number": 359,
+      "identifier": "absol-mega-z",
+      "korean_name": "앱솔",
+      "korean_form": "",
+      "category": "mega",
+      "introduced_generation": "9",
+      "app_registered": false,
+      "metadata_form_id": "10532"
+    },
+    {
+      "number": 398,
+      "identifier": "staraptor-mega",
+      "korean_name": "찌르호크",
+      "korean_form": "",
+      "category": "mega",
+      "introduced_generation": "9",
+      "app_registered": false,
+      "metadata_form_id": "10533"
+    },
+    {
+      "number": 445,
+      "identifier": "garchomp-mega-z",
+      "korean_name": "한카리아스",
+      "korean_form": "",
+      "category": "mega",
+      "introduced_generation": "9",
+      "app_registered": false,
+      "metadata_form_id": "10534"
+    },
+    {
+      "number": 448,
+      "identifier": "lucario-mega-z",
+      "korean_name": "루카리오",
+      "korean_form": "",
+      "category": "mega",
+      "introduced_generation": "9",
+      "app_registered": false,
+      "metadata_form_id": "10535"
+    },
+    {
+      "number": 485,
+      "identifier": "heatran-mega",
+      "korean_name": "히드런",
+      "korean_form": "",
+      "category": "mega",
+      "introduced_generation": "9",
+      "app_registered": false,
+      "metadata_form_id": "10536"
+    },
+    {
+      "number": 491,
+      "identifier": "darkrai-mega",
+      "korean_name": "다크라이",
+      "korean_form": "",
+      "category": "mega",
+      "introduced_generation": "9",
+      "app_registered": false,
+      "metadata_form_id": "10537"
+    },
+    {
+      "number": 623,
+      "identifier": "golurk-mega",
+      "korean_name": "골루그",
+      "korean_form": "",
+      "category": "mega",
+      "introduced_generation": "9",
+      "app_registered": false,
+      "metadata_form_id": "10538"
+    },
+    {
+      "number": 678,
+      "identifier": "meowstic-male-mega",
+      "korean_name": "냐오닉스",
+      "korean_form": "",
+      "category": "mega",
+      "introduced_generation": "9",
+      "app_registered": false,
+      "metadata_form_id": "10539"
+    },
+    {
+      "number": 740,
+      "identifier": "crabominable-mega",
+      "korean_name": "모단단게",
+      "korean_form": "",
+      "category": "mega",
+      "introduced_generation": "9",
+      "app_registered": false,
+      "metadata_form_id": "10540"
+    },
+    {
+      "number": 768,
+      "identifier": "golisopod-mega",
+      "korean_name": "갑주무사",
+      "korean_form": "",
+      "category": "mega",
+      "introduced_generation": "9",
+      "app_registered": false,
+      "metadata_form_id": "10541"
+    },
+    {
+      "number": 801,
+      "identifier": "magearna-mega",
+      "korean_name": "마기아나",
+      "korean_form": "",
+      "category": "mega",
+      "introduced_generation": "9",
+      "app_registered": false,
+      "metadata_form_id": "10542"
+    },
+    {
+      "number": 801,
+      "identifier": "magearna-original-mega",
+      "korean_name": "마기아나",
+      "korean_form": "",
+      "category": "mega",
+      "introduced_generation": "9",
+      "app_registered": false,
+      "metadata_form_id": "10543"
+    },
+    {
+      "number": 807,
+      "identifier": "zeraora-mega",
+      "korean_name": "제라오라",
+      "korean_form": "",
+      "category": "mega",
+      "introduced_generation": "9",
+      "app_registered": false,
+      "metadata_form_id": "10544"
+    },
+    {
+      "number": 952,
+      "identifier": "scovillain-mega",
+      "korean_name": "스코빌런",
+      "korean_form": "",
+      "category": "mega",
+      "introduced_generation": "9",
+      "app_registered": false,
+      "metadata_form_id": "10545"
+    },
+    {
+      "number": 970,
+      "identifier": "glimmora-mega",
+      "korean_name": "킬라플로르",
+      "korean_form": "",
+      "category": "mega",
+      "introduced_generation": "9",
+      "app_registered": false,
+      "metadata_form_id": "10546"
+    },
+    {
+      "number": 978,
+      "identifier": "tatsugiri-curly-mega",
+      "korean_name": "싸리용",
+      "korean_form": "",
+      "category": "mega",
+      "introduced_generation": "9",
+      "app_registered": false,
+      "metadata_form_id": "10547"
+    },
+    {
+      "number": 978,
+      "identifier": "tatsugiri-droopy-mega",
+      "korean_name": "싸리용",
+      "korean_form": "",
+      "category": "mega",
+      "introduced_generation": "9",
+      "app_registered": false,
+      "metadata_form_id": "10548"
+    },
+    {
+      "number": 978,
+      "identifier": "tatsugiri-stretchy-mega",
+      "korean_name": "싸리용",
+      "korean_form": "",
+      "category": "mega",
+      "introduced_generation": "9",
+      "app_registered": false,
+      "metadata_form_id": "10549"
+    },
+    {
+      "number": 998,
+      "identifier": "baxcalibur-mega",
+      "korean_name": "드닐레이브",
+      "korean_form": "",
+      "category": "mega",
+      "introduced_generation": "9",
+      "app_registered": false,
+      "metadata_form_id": "10550"
+    },
+    {
+      "number": 678,
+      "identifier": "meowstic-female-mega",
+      "korean_name": "냐오닉스",
+      "korean_form": "",
+      "category": "mega",
+      "introduced_generation": "9",
+      "app_registered": false,
+      "metadata_form_id": "10554"
+    }
+  ],
+  "counts": {
+    "cases": {
+      "structurally-valid": 15,
+      "missing": 3
+    },
+    "missing_by_category": {
+      "other-transformation": 22,
+      "mega": 97,
+      "primal": 2,
+      "requested-three": 3,
+      "gigantamax": 34
+    }
+  }
+}

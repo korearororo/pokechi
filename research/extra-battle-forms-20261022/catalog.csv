@@ -1,0 +1,26 @@
+key,number,name,type1,type2,rarity,sprite,region,generation,base_key
+xerneas_active,716,제르네아스 (액티브모드),fairy,,legendary,xerneas_active,kalos,6,xerneas_neutral
+castform_sunny,351,캐스퐁 (태양의 모습),fire,,normal,castform_sunny,hoenn,3,castform
+castform_rainy,351,캐스퐁 (빗방울의 모습),water,,normal,castform_rainy,hoenn,3,castform
+castform_snowy,351,캐스퐁 (설운의 모습),ice,,normal,castform_snowy,hoenn,3,castform
+cherrim_sunshine,421,체리꼬 (포지폼),grass,,normal,cherrim_sunshine,sinnoh,4,cherrim
+darmanitan_zen,555,불비달마 (달마모드),fire,psychic,normal,darmanitan_zen,unova,5,darmanitan_standard
+meloetta_pirouette,648,메로엣타 (스텝폼),normal,fighting,mythical,meloetta_pirouette,unova,5,meloetta_aria
+aegislash_blade,681,킬가르도 (블레이드폼),steel,ghost,normal,aegislash_blade,kalos,6,aegislash_shield
+greninja_ash,658,개굴닌자 (지우개굴닌자),water,dark,normal,greninja_ash,alola,7,greninja
+zygarde_complete,718,지가르데 (퍼펙트폼),dragon,ground,legendary,zygarde_complete,alola,7,zygarde_50
+wishiwashi_school,746,약어리 (군집의 모습),water,,normal,wishiwashi_school,alola,7,wishiwashi_solo
+mimikyu_busted,778,따라큐 (들킨 모습),ghost,fairy,normal,mimikyu_busted,alola,7,mimikyu_disguised
+mimikyu_totem_busted,778,따라큐 (주인 포켓몬 · 들킨 모습),ghost,fairy,normal,mimikyu_totem_busted,alola,7,mimikyu_totem_disguised
+necrozma_ultra,800,네크로즈마 (울트라네크로즈마),psychic,dragon,legendary,necrozma_ultra,alola,7,necrozma
+darmanitan_galar_zen,555,불비달마 (가라르의 모습 · 달마모드),ice,fire,normal,darmanitan_galar_zen,galar,8,darmanitan_galar_standard
+cramorant_gulping,845,윽우지 (그대로 삼킨 모습),flying,water,normal,cramorant_gulping,galar,8,cramorant
+cramorant_gorging,845,윽우지 (통째로 삼킨 모습),flying,water,normal,cramorant_gorging,galar,8,cramorant
+eiscue_noice,875,빙큐보 (나이스페이스),ice,,normal,eiscue_noice,galar,8,eiscue_ice
+morpeko_hangry,877,모르페코 (배고픈 모양),electric,dark,normal,morpeko_hangry,galar,8,morpeko_full_belly
+zacian_crowned,888,자시안 (검왕),fairy,steel,legendary,zacian_crowned,galar,8,zacian
+zamazenta_crowned,889,자마젠타 (방패왕),fighting,steel,legendary,zamazenta_crowned,galar,8,zamazenta
+eternatus_eternamax,890,무한다이노 (무한다이맥스),poison,dragon,legendary,eternatus_eternamax,galar,8,eternatus
+palafin_hero,964,돌핀맨 (마이티폼),water,,normal,palafin_hero,paldea,9,palafin_zero
+terapagos_terastal,1024,테라파고스 (테라스탈폼),normal,,legendary,terapagos_terastal,paldea,9,terapagos
+terapagos_stellar,1024,테라파고스 (스텔라폼),normal,,legendary,terapagos_stellar,paldea,9,terapagos

@@ -18,8 +18,8 @@ namespace PokechiDesktop
             var catalog = new PokemonCatalog(root);
             var gen6 = catalog.Species.Where(species => species.Generation == 6).ToList();
             Check(catalog.HasGen5 && catalog.HasGen6 && catalog.HasGen7, "Generation loader missing");
-            Check(catalog.Species.Count == 1353 && gen6.Count == 119, "Catalog form count");
-            Check(catalog.Species.Count(species => species.Generation <= 6) == 849, "Existing catalog form count");
+            Check(catalog.Species.Count == 1379 && gen6.Count == 121, "Catalog form count");
+            Check(catalog.Species.Count(species => species.Generation <= 6) == 857, "Existing catalog plus approved battle forms");
             Check(gen6.Select(species => species.Number).Distinct().Count() == 72, "Gen6 species count");
             Check(gen6.Select(species => species.Number).Min() == 650 &&
                   gen6.Select(species => species.Number).Max() == 721, "Gen6 dex span");
@@ -30,7 +30,7 @@ namespace PokechiDesktop
             Check(PokemonNameLayout.Split("피카츄").SequenceEqual(new[] { "피카츄", "" }), "Single-line name preservation");
             Check(PokemonNameLayout.SpriteViewport("hoopa") == new System.Drawing.Rectangle(19, 36, 27, 26) &&
                   gen6.Where(species => species.Key != "hoopa").All(species => PokemonNameLayout.SpriteViewport(species.Key).IsEmpty), "Only base Hoopa should use the opaque viewport");
-            Check(gen6.Count(species => species.IsRare) == 7, "Legendary/mythical form count");
+            Check(gen6.Count(species => species.IsRare) == 8, "Legendary/mythical form count");
             Check(gen6.Where(species => species.IsRare).All(species =>
                 (species.Number <= 718 && species.Rarity == "legendary") ||
                 (species.Number >= 719 && species.Rarity == "mythical")), "Rarity assignment");

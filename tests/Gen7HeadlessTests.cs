@@ -32,16 +32,16 @@ namespace PokechiDesktop
                 var gen7 = catalog.Species.Where(species => species.Generation == 7).ToList();
                 Check(catalog.HasGen5 && catalog.HasGen6 && catalog.HasGen7 && !catalog.Gen5Only,
                     "Full generation catalog missing");
-                Check(catalog.Species.Count == 1353 && gen7.Count == 157, "Form count");
-                var reviewPages = Enumerable.Range(0, 27)
+                Check(catalog.Species.Count == 1379 && gen7.Count == 163, "Form count");
+                var reviewPages = Enumerable.Range(0, 28)
                     .SelectMany(page => PetUiPreview.ReviewSpecies(catalog, 7, page)).ToList();
                 Check(reviewPages.Select(species => species.Key).SequenceEqual(gen7
                     .OrderBy(species => species.Number).ThenBy(species => species.Key)
                     .Select(species => species.Key)), "Gen7 review pages must cover each form exactly once");
-                Check(PetUiPreview.ReviewSpecies(catalog, 7, 26).Length == 1,
+                Check(PetUiPreview.ReviewSpecies(catalog, 7, 27).Length == 1,
                     "Gen7 final review page must contain the last form");
                 int evolvedPageStarts = 0;
-                for (int page = 0; page < 27; page++)
+                for (int page = 0; page < 28; page++)
                 {
                     string firstKey = PetUiPreview.ReviewSpecies(catalog, 7, page)[0].Key;
                     PetState preview = PetUiPreview.CreatePreviewState(catalog, firstKey);
@@ -53,19 +53,19 @@ namespace PokechiDesktop
                 }
                 Check(evolvedPageStarts > 0, "Review page stage test did not cover an evolved starter");
                 bool outsideReviewPageRejected = false;
-                try { PetUiPreview.ReviewSpecies(catalog, 7, 27); }
+                try { PetUiPreview.ReviewSpecies(catalog, 7, 28); }
                 catch (ArgumentException) { outsideReviewPageRejected = true; }
                 Check(outsideReviewPageRejected, "Out-of-range Gen7 review page accepted");
                 Check(catalog.ForGeneration(7).Select(species => species.Key).SequenceEqual(
                     gen7.Select(species => species.Key)), "Gen7 Pokedex filter roster");
-                Check(catalog.ForGeneration(0).Count() == 1353, "All-generation Pokedex filter roster");
-                Check(catalog.Species.Select(species => species.Name).Distinct().Count() == 1353,
+                Check(catalog.ForGeneration(0).Count() == 1379, "All-generation Pokedex filter roster");
+                Check(catalog.Species.Select(species => species.Name).Distinct().Count() == 1379,
                     "Korean display labels are not unique");
-                Check(gen7.Select(species => species.Number).Distinct().Count() == 108, "Gen7 national number count");
-                Check(gen7.Count(species => species.IsRare) == 37, "Gen7 rare form count");
-                Check(gen7.Count(species => species.Number >= 722) == 129 &&
-                      gen7.Count(species => species.Number < 722) == 28, "New/older-number Gen7 appearances");
-                Check(catalog.Species.Where(species => species.Generation <= 6).Count() == 849,
+                Check(gen7.Select(species => species.Number).Distinct().Count() == 109, "Gen7 national number count including Ash Greninja");
+                Check(gen7.Count(species => species.IsRare) == 39, "Gen7 rare form count");
+                Check(gen7.Count(species => species.Number >= 722) == 133 &&
+                      gen7.Count(species => species.Number < 722) == 30, "New/older-number Gen7 appearances");
+                Check(catalog.Species.Where(species => species.Generation <= 6).Count() == 857,
                     "Existing generations changed");
                 var legacyCatalog = new PokemonCatalog(root, false);
                 Check(!legacyCatalog.HasGen5 && !legacyCatalog.HasGen7 && legacyCatalog.Species.Count == 554,
@@ -215,11 +215,11 @@ namespace PokechiDesktop
                 try
                 {
                     var isolated = new PokemonCatalog(builtRoot);
-                    Check(isolated.Gen5Only && isolated.Species.Count == 1353 &&
-                          isolated.AvailableSpecies.Count() == 176 &&
+                    Check(isolated.Gen5Only && isolated.Species.Count == 1379 &&
+                          isolated.AvailableSpecies.Count() == 178 &&
                           isolated.AvailableSpecies.All(species => species.Generation == 5),
                         "Gen5-only mode escaped its filter");
-                    Check(isolated.ForGeneration(7).Count() == 0 && isolated.ForGeneration(0).Count() == 176,
+                    Check(isolated.ForGeneration(7).Count() == 0 && isolated.ForGeneration(0).Count() == 178,
                         "Gen5-only Pokedex filter isolation");
                     Check(PokemonCatalog.SavePath(builtRoot, testDirectory).EndsWith("state.gen5-test.txt"),
                         "Gen5-only save isolation");
@@ -266,7 +266,7 @@ namespace PokechiDesktop
                     "Legacy save migration");
                 ancient.Save(ancientSave);
                 Check(File.Exists(ancientSave + ".legacy.bak"), "Legacy save backup");
-                Console.WriteLine("PASS: 157 Gen7 forms, 314 isolated draws and selection/save restores, 37 rare frames/particles, all sprites/directions, Gen5 isolation");
+                Console.WriteLine("PASS: 163 Gen7 forms, 326 isolated draws and selection/save restores, 39 rare frames/particles, all sprites/directions, Gen5 isolation");
                 return 0;
             }
             catch (Exception error)

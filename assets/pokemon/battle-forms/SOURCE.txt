@@ -1,0 +1,20 @@
+Extra battle forms: 25 appearances / 150 GIFs, added 2026-10-22.
+
+Source pixels only; no generated poses or inferred shiny colors.
+PMDCollab/SpriteCollab revision 88d8dce4d2906234178f0018479a6fbc5727e3c7:
+https://github.com/PMDCollab/SpriteCollab/tree/88d8dce4d2906234178f0018479a6fbc5727e3c7
+Per-form artist credits are preserved in the repository's collected sources.
+Credits include CC_BY-NC_4 entries; download does not establish commercial or redistribution clearance.
+
+Exact indexed follower sprites and published normal/shiny palettes:
+https://github.com/rh-hideout/pokeemerald-expansion/tree/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7
+Upstream README/CREDITS and the original palette files are preserved with the research corpus.
+
+User-approved front battle animation for Cramorant Gulping/Gorging and Eternamax:
+https://play.pokemonshowdown.com/sprites/ani/
+https://play.pokemonshowdown.com/sprites/ani-shiny/
+This does not provide native side-walking poses. Eternamax retains original orientation.
+
+provenance.json records source/output hashes, method, palette/XML and limitations.
+Full source/credits and reproducible tools are in research/extra-battle-forms-20261022/
+and docs/EXTRA_BATTLE_FORMS.md in the source repository. Rights review remains separate.

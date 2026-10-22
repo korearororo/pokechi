@@ -18,20 +18,20 @@ namespace PokechiDesktop
                 string data = Path.Combine(root, "save");
                 string config = Path.Combine(root, PokemonCatalog.ModeFile);
                 var normal = new PokemonCatalog(root);
-                Check(!normal.Gen5Only && normal.AvailableSpecies.Count() == 1353, "Default catalog changed");
+                Check(!normal.Gen5Only && normal.AvailableSpecies.Count() == 1379, "Default catalog changed");
                 string normalSave = PokemonCatalog.SavePath(root, data);
                 var original = new PetState { ActiveKey = "pikachu", HatchKey = "pikachu", Stage = 1, ActivePath = normal.PickPath("pikachu", null).Id };
                 original.DiscoveredKeys.Add("pikachu"); original.ShinyKeys.Add("pikachu"); original.Save(normalSave);
                 byte[] before = File.ReadAllBytes(normalSave);
                 File.WriteAllText(config, "gen5-only");
                 var catalog = new PokemonCatalog(root);
-                Check(catalog.Gen5Only && catalog.Species.Count == 1353 && catalog.AvailableSpecies.Count() == 176, "Gen5 filter/data preservation failed");
+                Check(catalog.Gen5Only && catalog.Species.Count == 1379 && catalog.AvailableSpecies.Count() == 178, "Gen5 filter/data preservation failed");
                 string testSave = PokemonCatalog.SavePath(root, data);
                 Check(testSave != normalSave, "Test save must be separate");
                 for (int i = 0; i < 20; i++)
                     Check(catalog.Get(PetState.Load(testSave, catalog).HatchKey).Generation == 5, "Non-Gen5 starter");
                 var discovered = new HashSet<string>();
-                for (int i = 0; i < 176; i++)
+                for (int i = 0; i < 178; i++)
                 {
                     var next = catalog.Draw(discovered);
                     Check(next != null && next.Generation == 5 && discovered.Add(next.Key), "Draw escaped Gen5 or duplicated");
@@ -44,7 +44,7 @@ namespace PokechiDesktop
                 using (var dex = new PokedexWindow(catalog, state, null))
                 {
                     var grid = dex.Controls.OfType<PokedexGrid>().Single();
-                    Check(grid.Controls.Count == 176 && grid.FilteredCount == 176, "Dex must show only Gen5");
+                    Check(grid.Controls.Count == 178 && grid.FilteredCount == 178, "Dex must show only Gen5");
                     Check(dex.Controls.OfType<PokedexRegionButton>().All(b => b.GenerationIndex == 5), "Old region filter visible");
                 }
                 File.WriteAllText(config, "all");

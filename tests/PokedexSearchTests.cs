@@ -37,7 +37,7 @@ namespace PokechiDesktop
                     var clear = dex.Controls.OfType<Button>().Single(b => b.Name == "ClearPokemonSearch");
                     var discovered = dex.Controls.OfType<CheckBox>().Single();
                     var grid = dex.Controls.OfType<PokedexGrid>().Single();
-                    Check(grid.FilteredCount == 1353 && !clear.Enabled, "Initial full catalog");
+                    Check(grid.FilteredCount == 1379 && !clear.Enabled, "Initial full catalog");
                     Check(search.Bottom < grid.Top && clear.Right < 590, "Search overlaps grid or collection count");
                     Check(search.AccessibleName == "포켓몬 이름 검색", "Search accessibility label");
                     search.Text = "라이츄";
@@ -72,9 +72,9 @@ namespace PokechiDesktop
                     typeof(PokedexWindow).GetMethod("SelectRegion", Private).Invoke(dex, new object[] { 8, "hisui" });
                     Check(grid.FilteredCount == 0, "Galar World Cap must not leak into Hisui");
                     search.Clear();
-                    Check(grid.FilteredCount == 29, "Hisui filter count");
+                    Check(grid.FilteredCount == 30, "Hisui filter count");
                     Generation(dex, 8);
-                    Check(grid.FilteredCount == 179, "Galar filter count excludes Hisui");
+                    Check(grid.FilteredCount == 187, "Galar filter count excludes Hisui");
                     var buttons = dex.Controls.OfType<PokedexRegionButton>().ToArray();
                     Check(buttons.Length == 11 && buttons.Count(b => b.GenerationIndex == 8) == 2, "Galar/Hisui have separate filters");
                     Check(buttons.All(b => b.Bottom < discovered.Top) && buttons.Select(b => b.Left).Distinct().Count() == 2, "Two-column filter layout fits sidebar");
@@ -90,10 +90,10 @@ namespace PokechiDesktop
                     Check(grid.FilteredCount == 1, "Gen9 name query");
                     Capture(dex, "gen9");
                     search.Text = "   ";
-                    Check(grid.FilteredCount == 139, "Whitespace-only restores current generation");
+                    Check(grid.FilteredCount == 142, "Whitespace-only restores current generation");
                     Generation(dex, 0); search.Clear();
-                    Check(grid.FilteredCount == 1353, "Full catalog restoration");
-                    Check(state.DiscoveredKeys.Count == 1353 && state.ShinyKeys.SetEquals(new[] { "raichu" }), "Search must not alter shiny collection");
+                    Check(grid.FilteredCount == 1379, "Full catalog restoration");
+                    Check(state.DiscoveredKeys.Count == 1379 && state.ShinyKeys.SetEquals(new[] { "raichu" }), "Search must not alter shiny collection");
                     search.Text = "라이츄"; Generation(dex, 1);
                     if (card.IsShowingShiny) typeof(PokedexCard).GetMethod("ToggleShinyPreview", Private).Invoke(card, null);
                     Capture(dex, "shiny-star-off");

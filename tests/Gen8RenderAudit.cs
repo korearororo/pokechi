@@ -125,9 +125,9 @@ namespace PokechiDesktop
                     }
                 }
             }
-            Check(forms.Length == 208 && selections == 416 && cases == 1248, "Coverage gap");
+            Check(forms.Length == 217 && selections == 434 && cases == 1302, "Coverage gap");
             File.WriteAllLines(Path.Combine(output, "results.csv"), lines);
-            string result = "PASS: 208 forms; 416 card-toggle/click-to-pet/save cases; 1248 direction cases; " + frames + " GDI+ frames. Offscreen only; no visible-window/DPI/live-account test.";
+            string result = "PASS: 217 forms; 434 card-toggle/click-to-pet/save cases; 1302 direction cases; " + frames + " GDI+ frames. Offscreen only; no visible-window/DPI/live-account test.";
             File.WriteAllText(Path.Combine(output, "RESULT.txt"), result);
             Console.WriteLine(result);
         }

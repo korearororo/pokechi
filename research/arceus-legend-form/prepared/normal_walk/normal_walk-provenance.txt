@@ -1,0 +1,11 @@
+Original-pixel palette animation; no new body pixels.
+Source file: default_walk_8fps.gif
+Normal mask: default_walk_8fps.gif; mask SHA256: 7DFB645E35439D45F36F93B797E14C5BEC64E74F9F02884563B59F56CAFFA49F; mirrored: False
+Source SHA256: 7DFB645E35439D45F36F93B797E14C5BEC64E74F9F02884563B59F56CAFFA49F
+Source frames: 2; delays(ms): 300,300
+Mask: gold/yellow pixels only, including forehead accent. White body/eyes/outlines unchanged.
+Palette profile: light-gold-v3: saturation 0.60; pale-gold highlights 0.38 * brightness^3; no warm substrate
+120 frames x50ms = 6 seconds; infinite GIF loop.
+Native SHA256: DA4070874C9728BDF8C90B0C53744D0CA952053728756DBCE49615D68569925C
+Zoom SHA256: not generated
+Mask pixels at t0: 86; verified pixel/frame cases: 491520

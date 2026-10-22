@@ -19,11 +19,11 @@ namespace PokechiDesktop
             {
                 var catalog=new PokemonCatalog(root);
                 var gen8=catalog.ForGeneration(8).ToArray();
-                Check(catalog.HasGen8 && catalog.Species.Count==1353 && gen8.Length==208,"Complete catalog");
+                Check(catalog.HasGen8 && catalog.Species.Count==1379 && gen8.Length==217,"Complete catalog");
                 Check(catalog.Species.Select(s=>s.Number).Distinct().Count()==1025,"National species");
-                Check(catalog.Species.Where(s=>s.Generation<8).Count()==1006,"Prior catalog preserved");
-                Check(gen8.Count(s=>s.Region=="galar")==179 && gen8.Count(s=>s.Region=="hisui")==29,"Region split");
-                Check(catalog.Species.Select(s=>s.Name).Distinct().Count()==1353,"Unique Korean labels");
+                Check(catalog.Species.Where(s=>s.Generation<8).Count()==1020,"Prior catalog plus approved battle forms");
+                Check(gen8.Count(s=>s.Region=="galar")==187 && gen8.Count(s=>s.Region=="hisui")==30,"Region split");
+                Check(catalog.Species.Select(s=>s.Name).Distinct().Count()==1379,"Unique Korean labels");
                 Check(catalog.Get("sneasel_hisui_female").Tier==0 && catalog.Get("sneasler").Tier==1,"Female regional evolution tier");
                 foreach(string key in new[]{"typhlosion_hisui","samurott_hisui","decidueye_hisui","ursaluna"})
                     Check(catalog.Get(key).Tier==2 && catalog.PickPath(key,null).Keys.Length==3,"Earlier generation full ancestry "+key);
@@ -86,11 +86,11 @@ namespace PokechiDesktop
                 {
                     var found=new HashSet<string>(StringComparer.OrdinalIgnoreCase);
                     int last=-1;
-                    for(int i=0;i<1353;i++)
+                    for(int i=0;i<catalog.Species.Count;i++)
                     {
                         bool drawnShiny;
                         var next=color?catalog.Draw(all,found,out drawnShiny):catalog.Draw(found);
-                        Check(next!=null && next.Tier>=last && found.Add(next.Key),"Tier order/exhaustion");last=next.Tier;
+                        Check(next!=null && (next.Tier>=last || color && next.Key=="arceus_legend" && found.Count==catalog.Species.Count-1) && found.Add(next.Key),"Tier order/exhaustion");last=next.Tier;
                     }
                 }
                 var weights=(int[])typeof(PokemonCatalog).GetField("EggWeights",BindingFlags.Static|BindingFlags.NonPublic).GetValue(null);
@@ -104,8 +104,8 @@ namespace PokechiDesktop
                 var old=PetState.Load(prior,catalog);Check(old.ActiveKey=="ivysaur" && old.Progress[old.ActivePath].Xp==73,"Old save preserved");
                 // Reflection only alters this isolated in-memory catalog, never mode files.
                 typeof(PokemonCatalog).GetProperty("Gen5Only").GetSetMethod(true).Invoke(catalog,new object[]{true});
-                Check(catalog.AvailableSpecies.Count()==176 && !catalog.ForGeneration(8).Any(),"Gen5-only filter");
-                Console.WriteLine("PASS Gen8 integration: "+checks+" checks; 208 identities, 416 color save/cloud protocol restores, 133 edges, 1248 sprite routes; isolated data only. Cloud server/network and visible UI not exercised.");
+                Check(catalog.AvailableSpecies.Count()==178 && !catalog.ForGeneration(8).Any(),"Gen5-only filter");
+                Console.WriteLine("PASS Gen8 integration: "+checks+" checks; 217 identities, 434 color save/cloud protocol restores, 133 original edges; isolated data only. Cloud server/network and visible UI not exercised.");
                 return 0;
             }
             catch(Exception e){Console.Error.WriteLine(e);return 1;}

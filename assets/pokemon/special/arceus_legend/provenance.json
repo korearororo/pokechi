@@ -1,0 +1,80 @@
+﻿[
+    {
+        "source":  "assets/pokemon/gen4/arceus/default_idle_8fps.gif",
+        "sourceSha256":  "BB1139D7A3A6DEAB99EF0DF87E54D63F27F123674AB24BE2489A0CD057CBF17C",
+        "mask":  "assets/pokemon/gen4/arceus/default_idle_8fps.gif",
+        "maskSha256":  "BB1139D7A3A6DEAB99EF0DF87E54D63F27F123674AB24BE2489A0CD057CBF17C",
+        "target":  "assets/pokemon/special/arceus_legend/normal_idle.gif",
+        "sha256":  "B382211A2EA317F09D5036F43A6CBFFB9285C07BBBF92ACFDBABF58F70B1AA41",
+        "mirrored":  false,
+        "profile":  "light-gold-v3",
+        "frames":  120,
+        "delayMs":  50,
+        "durationMs":  6000
+    },
+    {
+        "source":  "assets/pokemon/gen4/arceus/default_walk_8fps.gif",
+        "sourceSha256":  "7DFB645E35439D45F36F93B797E14C5BEC64E74F9F02884563B59F56CAFFA49F",
+        "mask":  "assets/pokemon/gen4/arceus/default_walk_8fps.gif",
+        "maskSha256":  "7DFB645E35439D45F36F93B797E14C5BEC64E74F9F02884563B59F56CAFFA49F",
+        "target":  "assets/pokemon/special/arceus_legend/normal_walk.gif",
+        "sha256":  "DA4070874C9728BDF8C90B0C53744D0CA952053728756DBCE49615D68569925C",
+        "mirrored":  false,
+        "profile":  "light-gold-v3",
+        "frames":  120,
+        "delayMs":  50,
+        "durationMs":  6000
+    },
+    {
+        "source":  "assets/pokemon/gen4/arceus/default_walk_8fps.gif",
+        "sourceSha256":  "7DFB645E35439D45F36F93B797E14C5BEC64E74F9F02884563B59F56CAFFA49F",
+        "mask":  "assets/pokemon/gen4/arceus/default_walk_8fps.gif",
+        "maskSha256":  "7DFB645E35439D45F36F93B797E14C5BEC64E74F9F02884563B59F56CAFFA49F",
+        "target":  "assets/pokemon/special/arceus_legend/normal_walk_left.gif",
+        "sha256":  "9701C6D6F6660ACB1A2FB51715D1742678BBEFF092B208C5B09A5B5A0B8AE3F7",
+        "mirrored":  true,
+        "profile":  "light-gold-v3",
+        "frames":  120,
+        "delayMs":  50,
+        "durationMs":  6000
+    },
+    {
+        "source":  "assets/pokemon/gen4/arceus/shiny_idle_8fps.gif",
+        "sourceSha256":  "9A7FDE2A351FF37B082D7DB2E38519FD4F2ADD34E4C897A56D02F407F7935B33",
+        "mask":  "assets/pokemon/gen4/arceus/default_idle_8fps.gif",
+        "maskSha256":  "BB1139D7A3A6DEAB99EF0DF87E54D63F27F123674AB24BE2489A0CD057CBF17C",
+        "target":  "assets/pokemon/special/arceus_legend/shiny_idle.gif",
+        "sha256":  "A6AC79EF6E632ACA6E875A4677961A5B987004CD9CBFC23D87F8B0674BF38B69",
+        "mirrored":  false,
+        "profile":  "light-gold-v3",
+        "frames":  120,
+        "delayMs":  50,
+        "durationMs":  6000
+    },
+    {
+        "source":  "assets/pokemon/gen4/arceus/shiny_walk_8fps.gif",
+        "sourceSha256":  "99D53809C953A4C7922FE581B584E89B0A6C61970265F8070DD5AFE29F8F218B",
+        "mask":  "assets/pokemon/gen4/arceus/default_walk_8fps.gif",
+        "maskSha256":  "7DFB645E35439D45F36F93B797E14C5BEC64E74F9F02884563B59F56CAFFA49F",
+        "target":  "assets/pokemon/special/arceus_legend/shiny_walk.gif",
+        "sha256":  "A1805AEA0807EFB886F166F9685B88B78E6B4C4D2C4391E4CB9FCF2759BDF216",
+        "mirrored":  false,
+        "profile":  "light-gold-v3",
+        "frames":  120,
+        "delayMs":  50,
+        "durationMs":  6000
+    },
+    {
+        "source":  "assets/pokemon/gen4/arceus/shiny_walk_8fps.gif",
+        "sourceSha256":  "99D53809C953A4C7922FE581B584E89B0A6C61970265F8070DD5AFE29F8F218B",
+        "mask":  "assets/pokemon/gen4/arceus/default_walk_8fps.gif",
+        "maskSha256":  "7DFB645E35439D45F36F93B797E14C5BEC64E74F9F02884563B59F56CAFFA49F",
+        "target":  "assets/pokemon/special/arceus_legend/shiny_walk_left.gif",
+        "sha256":  "99881B0E4318765F9B18BEE50408DF4D7E09C8EC56DA28CB9CF0E8D054A48DC8",
+        "mirrored":  true,
+        "profile":  "light-gold-v3",
+        "frames":  120,
+        "delayMs":  50,
+        "durationMs":  6000
+    }
+]

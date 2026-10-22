@@ -60,3 +60,13 @@ research/gen5-9-sprites/gen9-updated-tracker.json -text -whitespace
 research/gen5-9-sprites/supplement-gen9-20261020/** -text -whitespace
 assets/pokemon-gen9-*.csv -text
 assets/pokemon/gen9/provenance.json -text
+
+# Preserve every new sprite source, palette, provenance hash and QA evidence byte.
+research/arceus-legend-form/** -text -whitespace
+research/battle-form-audit-20261022/** -text -whitespace
+research/extra-battle-forms-20261022/** -text -whitespace
+research/handoff-20261022/** -text -whitespace
+assets/pokemon/battle-forms/** -text -whitespace
+assets/pokemon/special/** -text -whitespace
+assets/pokemon-battle-forms.csv -text -whitespace
+assets/pokemon-special-forms.csv -text -whitespace

@@ -1,0 +1,11 @@
+Original-pixel palette animation; no new body pixels.
+Source file: shiny_idle_8fps.gif
+Normal mask: default_idle_8fps.gif; mask SHA256: BB1139D7A3A6DEAB99EF0DF87E54D63F27F123674AB24BE2489A0CD057CBF17C; mirrored: False
+Source SHA256: 9A7FDE2A351FF37B082D7DB2E38519FD4F2ADD34E4C897A56D02F407F7935B33
+Source frames: 2; delays(ms): 300,300
+Mask: gold/yellow pixels only, including forehead accent. White body/eyes/outlines unchanged.
+Palette profile: light-gold-v3: saturation 0.60; pale-gold highlights 0.38 * brightness^3; no warm substrate
+120 frames x50ms = 6 seconds; infinite GIF loop.
+Native SHA256: A6AC79EF6E632ACA6E875A4677961A5B987004CD9CBFC23D87F8B0674BF38B69
+Zoom SHA256: not generated
+Mask pixels at t0: 118; verified pixel/frame cases: 491520

@@ -1,0 +1,263 @@
+{
+  "revision": "7b4344c7ee867c98c8fb9d6026791df4f8eaecf7",
+  "files": [
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/terapagos/terastal/overworld.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/alternatives/graphics/pokemon/terapagos/terastal/overworld.png",
+      "status": "downloaded",
+      "bytes": 1084,
+      "sha256": "b6be50bc951108b57ecff9bdd12828f64e1b929d5c1a0636567899c70fd54d1b"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/terapagos/terastal/overworld_normal.pal",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/alternatives/graphics/pokemon/terapagos/terastal/overworld_normal.pal",
+      "status": "downloaded",
+      "bytes": 194,
+      "sha256": "9dbff93da4ef350d11c89fb74742de9151e704d694dd8c7a93058384a8688961"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/terapagos/terastal/overworld_shiny.pal",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/alternatives/graphics/pokemon/terapagos/terastal/overworld_shiny.pal",
+      "status": "downloaded",
+      "bytes": 195,
+      "sha256": "f28546affe59fe3d72a024f815ba217cd3a3566b13412c3b678d273dc82f5788"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/terapagos/terastal/front.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/alternatives/graphics/pokemon/terapagos/terastal/front.png",
+      "status": "downloaded",
+      "bytes": 1216,
+      "sha256": "1e724ad0fab7ea18be98934628fc655c9e7a691ef1f9a213a56ce699ad950128"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/terapagos/terastal/normal.pal",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/alternatives/graphics/pokemon/terapagos/terastal/normal.pal",
+      "status": "downloaded",
+      "bytes": 189,
+      "sha256": "9cda7ba84315104c9b6020e36037299e02975f6714b0166929b6519ad4c5ec2f"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/terapagos/terastal/shiny.pal",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/alternatives/graphics/pokemon/terapagos/terastal/shiny.pal",
+      "status": "downloaded",
+      "bytes": 190,
+      "sha256": "8abf9c13443b5c1164f2bb233f98771b057cb8434675b485f498b2d2e9e08347"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/cramorant/gulping/overworld.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/alternatives/graphics/pokemon/cramorant/gulping/overworld.png",
+      "status": "http-404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/cramorant/gulping/overworld_normal.pal",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/alternatives/graphics/pokemon/cramorant/gulping/overworld_normal.pal",
+      "status": "http-404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/cramorant/gulping/overworld_shiny.pal",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/alternatives/graphics/pokemon/cramorant/gulping/overworld_shiny.pal",
+      "status": "http-404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/cramorant/gulping/front.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/alternatives/graphics/pokemon/cramorant/gulping/front.png",
+      "status": "downloaded",
+      "bytes": 831,
+      "sha256": "e97503911dfe9a566ec273f062c8a5b90c79b99e3133339129435045df715e73"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/cramorant/gulping/normal.pal",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/alternatives/graphics/pokemon/cramorant/gulping/normal.pal",
+      "status": "downloaded",
+      "bytes": 185,
+      "sha256": "fa93a49160018ee7bb544d09a15808acc6caf8ad325c83ca8e319663d61c6371"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/cramorant/gulping/shiny.pal",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/alternatives/graphics/pokemon/cramorant/gulping/shiny.pal",
+      "status": "downloaded",
+      "bytes": 186,
+      "sha256": "3442deb25aa951b373d6ffe7e6a6d8f881a7a8d2e438628ad1a1ed13822fcb72"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/cramorant/gorging/overworld.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/alternatives/graphics/pokemon/cramorant/gorging/overworld.png",
+      "status": "http-404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/cramorant/gorging/overworld_normal.pal",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/alternatives/graphics/pokemon/cramorant/gorging/overworld_normal.pal",
+      "status": "http-404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/cramorant/gorging/overworld_shiny.pal",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/alternatives/graphics/pokemon/cramorant/gorging/overworld_shiny.pal",
+      "status": "http-404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/cramorant/gorging/front.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/alternatives/graphics/pokemon/cramorant/gorging/front.png",
+      "status": "downloaded",
+      "bytes": 891,
+      "sha256": "765a7c6dc7d7a3ed3b8fcef01b6e5f0eb73c444ff8d75d182c51e6728f2fd6e8"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/cramorant/gorging/normal.pal",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/alternatives/graphics/pokemon/cramorant/gorging/normal.pal",
+      "status": "downloaded",
+      "bytes": 174,
+      "sha256": "b0afa43a6a5dcaef0aa02957f58323cbe508e45efbd398909013c1d0ec136861"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/cramorant/gorging/shiny.pal",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/alternatives/graphics/pokemon/cramorant/gorging/shiny.pal",
+      "status": "downloaded",
+      "bytes": 175,
+      "sha256": "25dd25105f049663ec7d8481ae0e08b62fd45d5a91e1172614b16727c21a6926"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/eternatus/eternamax/overworld.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/alternatives/graphics/pokemon/eternatus/eternamax/overworld.png",
+      "status": "http-404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/eternatus/eternamax/overworld_normal.pal",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/alternatives/graphics/pokemon/eternatus/eternamax/overworld_normal.pal",
+      "status": "http-404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/eternatus/eternamax/overworld_shiny.pal",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/alternatives/graphics/pokemon/eternatus/eternamax/overworld_shiny.pal",
+      "status": "http-404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/eternatus/eternamax/front.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/alternatives/graphics/pokemon/eternatus/eternamax/front.png",
+      "status": "downloaded",
+      "bytes": 1079,
+      "sha256": "4e7923f3d23345a9cf70e2899595a94d16bd65a258b7cf57bb2db931e6829306"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/eternatus/eternamax/normal.pal",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/alternatives/graphics/pokemon/eternatus/eternamax/normal.pal",
+      "status": "downloaded",
+      "bytes": 184,
+      "sha256": "d45c2b6b497737ac13dc9dce25157d9ea946a807e9fb656049b9b818d04fd110"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/eternatus/eternamax/shiny.pal",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/alternatives/graphics/pokemon/eternatus/eternamax/shiny.pal",
+      "status": "downloaded",
+      "bytes": 187,
+      "sha256": "382115698745c312c3da948248de8b9cf72cb2ffcaacd3ebc1f79135a0283722"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/darmanitan/zen/overworld.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/alternatives/graphics/pokemon/darmanitan/zen/overworld.png",
+      "status": "downloaded",
+      "bytes": 649,
+      "sha256": "0728301a9c913198fdcd61b80d459bfbe319991e8bcc86a11096a81d04ba9c94"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/darmanitan/zen/overworld_normal.pal",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/alternatives/graphics/pokemon/darmanitan/zen/overworld_normal.pal",
+      "status": "downloaded",
+      "bytes": 162,
+      "sha256": "4c6cbe22e8342bf48a19a16cd1858f10c919570f52a6c3adffbae5cf821b8617"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/darmanitan/zen/overworld_shiny.pal",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/alternatives/graphics/pokemon/darmanitan/zen/overworld_shiny.pal",
+      "status": "downloaded",
+      "bytes": 160,
+      "sha256": "5bb89f9c396cc1707ae353de2ae170a07a601fa9e25eb54b265933fe7c0c83b8"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/darmanitan/zen/front.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/alternatives/graphics/pokemon/darmanitan/zen/front.png",
+      "status": "http-404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/darmanitan/zen/normal.pal",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/alternatives/graphics/pokemon/darmanitan/zen/normal.pal",
+      "status": "downloaded",
+      "bytes": 176,
+      "sha256": "9fab34322bd106753e26a91e6772ed031d0e8b573f9bd632d2514f6907d08a98"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/darmanitan/zen/shiny.pal",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/alternatives/graphics/pokemon/darmanitan/zen/shiny.pal",
+      "status": "downloaded",
+      "bytes": 174,
+      "sha256": "1295c4b2c61330997db16cafdf5c0864a90d51b5b4ded5d2a7fc5d4016e07a27"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/aegislash/blade/overworld.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/alternatives/graphics/pokemon/aegislash/blade/overworld.png",
+      "status": "downloaded",
+      "bytes": 1075,
+      "sha256": "a5bfe2dd50fcd001b07e0ebf54139d98d82b41714bdff976035a55a1b13ba895"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/aegislash/blade/overworld_normal.pal",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/alternatives/graphics/pokemon/aegislash/blade/overworld_normal.pal",
+      "status": "downloaded",
+      "bytes": 172,
+      "sha256": "69926599075011d4f39d234462c1849dd24a29596cc6bcfaecf64e8a73272c1b"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/aegislash/blade/overworld_shiny.pal",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/alternatives/graphics/pokemon/aegislash/blade/overworld_shiny.pal",
+      "status": "downloaded",
+      "bytes": 168,
+      "sha256": "2bc5a7bc4a454762a2178356a833ca6e1b567896d3016ec75b71ab44c941188d"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/aegislash/blade/front.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/alternatives/graphics/pokemon/aegislash/blade/front.png",
+      "status": "http-404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/aegislash/blade/normal.pal",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/alternatives/graphics/pokemon/aegislash/blade/normal.pal",
+      "status": "downloaded",
+      "bytes": 186,
+      "sha256": "5954c9d2a685e3eb68626a4b487270128facf4619845474e3c989b4a3210f71f"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/aegislash/blade/shiny.pal",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/alternatives/graphics/pokemon/aegislash/blade/shiny.pal",
+      "status": "downloaded",
+      "bytes": 177,
+      "sha256": "86f3907aa9ab45a35a446e8179e40e9d831a36fe89e99b91bcb1d256196935c3"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/README.md",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/alternatives/README.md",
+      "status": "downloaded",
+      "bytes": 4502,
+      "sha256": "d582524c553dcc66c4dcb37dd02c6e1d639ff794aa7c90f4110f99857fe0d5eb"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/CREDITS.md",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/alternatives/CREDITS.md",
+      "status": "downloaded",
+      "bytes": 31586,
+      "sha256": "fcbe3c3bdeb477a02d307c7b7a4437aadbd518b07392f679f07134dafd209a6e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/src/data/pokemon/species_info/gen_8_families.h",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/alternatives/src/data/pokemon/species_info/gen_8_families.h",
+      "status": "downloaded",
+      "bytes": 323141,
+      "sha256": "eba507ea0e8d3f5101266335384bff7818dd3223bef0c909d36b25220910b798"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/src/data/pokemon/species_info/gen_9_families.h",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/alternatives/src/data/pokemon/species_info/gen_9_families.h",
+      "status": "downloaded",
+      "bytes": 317262,
+      "sha256": "652cb3d1bbf2968d2e91a8ff7cad7274b15ac8fce3708efc3158c261b23217c1"
+    }
+  ]
+}

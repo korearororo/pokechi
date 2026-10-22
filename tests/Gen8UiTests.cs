@@ -20,7 +20,7 @@ namespace PokechiDesktop
             {
                 string root=Directory.GetCurrentDirectory();var catalog=new PokemonCatalog(root);
                 var forms=catalog.ForGeneration(8).ToArray();
-                string output=Path.Combine(root,"research/gen5-9-sprites/gen8-ui-review-20261020");Directory.CreateDirectory(output);
+                string output=Path.Combine(root,"research/arceus-legend-form","ui-regression-"+DateTime.UtcNow.ToString("yyyyMMdd-HHmmss")+"-"+Guid.NewGuid().ToString("N"));Directory.CreateDirectory(output);
                 var ledger=new List<string>{"key,region,theme,rarity,frame_body,frame_accent,display_form,render_file"};
                 for(int page=0;page<(forms.Length+7)/8;page++)
                 using(var sheet=new Bitmap(1040,8*199))
@@ -79,7 +79,7 @@ namespace PokechiDesktop
                 using(var bitmap=new Bitmap(200,30))using(var g=Graphics.FromImage(bitmap))
                 using(var font=new Font("Malgun Gothic",8.5f,FontStyle.Bold))
                     Check(g.MeasureString("8세대 · 가라르/히스이",font).Width<=139,"Generation filter label clipping");
-                Console.WriteLine("PASS Gen8 UI: "+checks+" checks, 416 offscreen pet/dex renders, all region themes/rare palettes/particles and color selection callbacks; 26 comparison sheets. No visible windows, hooks, user input or data.");return 0;
+                Console.WriteLine("PASS Gen8 UI: "+checks+" checks, "+(forms.Length*2)+" offscreen pet/dex renders, all region themes/rare palettes/particles and color selection callbacks. No visible windows, hooks, user input or data.");return 0;
             }
             catch(Exception error){Console.Error.WriteLine(error);return 1;}
         }

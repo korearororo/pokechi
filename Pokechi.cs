@@ -257,8 +257,10 @@ namespace PokechiDesktop
         internal static string[] PickThree(PokemonCatalog catalog, PetState state)
         {
             var random = new Random();
-            var allGroups = catalog.AvailableSpecies.GroupBy(item => item.Number).ToList();
-            var groups = catalog.AvailableSpecies.Where(item => !state.ShinyKeys.Contains(item.Key))
+            bool legendUnlocked = catalog.IsLegendFormUnlocked(state.DiscoveredKeys, state.ShinyKeys, true);
+            var available = catalog.AvailableSpecies.Where(item => item.Key != "arceus_legend" || legendUnlocked).ToList();
+            var allGroups = available.GroupBy(item => item.Number).ToList();
+            var groups = available.Where(item => !state.ShinyKeys.Contains(item.Key))
                 .GroupBy(item => item.Number).ToList();
             var keys = new List<string>();
             var usedNumbers = new HashSet<int>();
@@ -783,6 +785,9 @@ namespace PokechiDesktop
     {
         public bool FlipHorizontal { get; set; }
         public Rectangle SourceViewport { get; set; }
+        internal bool UseLegendPaletteClock { get; set; }
+        internal static int LegendPaletteFrame(long utcTicks)
+        { return (int)((utcTicks / TimeSpan.TicksPerMillisecond / 50) % 120); }
 
         public PixelPictureBox()
         {
@@ -793,6 +798,18 @@ namespace PokechiDesktop
         {
             e.Graphics.InterpolationMode = InterpolationMode.NearestNeighbor;
             e.Graphics.PixelOffsetMode = PixelOffsetMode.Half;
+            if (Image != null && UseLegendPaletteClock)
+            {
+                // Palette phase must not restart when idle/walk/direction changes.
+                lock (Image)
+                {
+                    Image.SelectActiveFrame(System.Drawing.Imaging.FrameDimension.Time, LegendPaletteFrame(DateTime.UtcNow.Ticks));
+                    float scale = Math.Min(Width / (float)Image.Width, Height / (float)Image.Height);
+                    int width = (int)Math.Round(Image.Width * scale), height = (int)Math.Round(Image.Height * scale);
+                    e.Graphics.DrawImage(Image, new Rectangle((Width - width) / 2, (Height - height) / 2, width, height));
+                }
+                return;
+            }
             if (Image != null && !SourceViewport.IsEmpty)
             {
                 ImageAnimator.UpdateFrames(Image);
@@ -1075,7 +1092,16 @@ namespace PokechiDesktop
         };
         private static readonly Dictionary<string, FramePalette> formPalettes = new Dictionary<string, FramePalette>(StringComparer.Ordinal) {
             { "necrozma_dusk", new FramePalette(0x6A6258, 0xDBBC75) },
-            { "necrozma_dawn", new FramePalette(0x354B70, 0x91AEDD) }
+            { "necrozma_dawn", new FramePalette(0x354B70, 0x91AEDD) },
+            { "meloetta_pirouette", new FramePalette(0xB77C56, 0xEAC68E) },
+            { "xerneas_active", new FramePalette(0x688CAB, 0xE0C174) },
+            { "zygarde_complete", new FramePalette(0x566E60, 0xA1D45B) },
+            { "necrozma_ultra", new FramePalette(0xD5C595, 0xF3E6BD) },
+            { "zacian_crowned", new FramePalette(0x749DBA, 0xD8C283) },
+            { "zamazenta_crowned", new FramePalette(0xA77988, 0xD7BB7D) },
+            { "eternatus_eternamax", new FramePalette(0x735A8C, 0xD2789B) },
+            { "terapagos_terastal", new FramePalette(0x8FBCC5, 0xD8DAA2) },
+            { "terapagos_stellar", new FramePalette(0xB5C7C9, 0xDAC99D) }
         };
         private static readonly HashSet<int> superLegendaries = new HashSet<int> { 150, 249, 250, 382, 383, 384, 483, 484, 487, 643, 644, 646, 716, 717, 718, 791, 792, 800, 888, 889, 890, 898, 1007, 1008, 1024 };
         private static readonly Dictionary<string, Color> typeInlays = new Dictionary<string, Color>(StringComparer.Ordinal) {
@@ -1327,6 +1353,72 @@ namespace PokechiDesktop
         }
     }
 
+    internal static class LegendArceusThemeCycle
+    {
+        // Theme 9 is Hisui, 10 is Paldea. Never include the egg theme.
+        private static readonly int[] order = { 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 };
+        internal static void Sample(double elapsedSeconds, out int current, out int next, out float blend)
+        {
+            double phase = Math.Max(0, elapsedSeconds) % (order.Length * 8.0);
+            int index = (int)(phase / 8);
+            current = order[index]; next = order[(index + 1) % order.Length];
+            double transition = Math.Max(0, (phase % 8 - 5) / 3);
+            blend = (float)(transition * transition * (3 - 2 * transition));
+        }
+    }
+
+    // Persistent pixel points; opaque colors avoid color-key magenta fringes.
+    internal sealed class LegendArceusAura
+    {
+        private readonly DateTime appearedAt;
+        private static readonly Color[] prism = {
+            Color.FromArgb(164, 215, 238), Color.FromArgb(181, 227, 192),
+            Color.FromArgb(235, 219, 155), Color.FromArgb(238, 184, 192),
+            Color.FromArgb(207, 187, 235), Color.FromArgb(166, 228, 224)
+        };
+        internal LegendArceusAura(DateTime now) { appearedAt = now; }
+        internal static bool Supports(PokemonSpecies species)
+        { return species != null && species.Key == "arceus_legend"; }
+        private static Point Orbit(Point center, double angle, double radius, double flatten)
+        {
+            return new Point((int)Math.Round(center.X + Math.Cos(angle) * radius),
+                (int)Math.Round(center.Y + 8 + Math.Sin(angle) * radius * flatten + Math.Cos(angle) * 3));
+        }
+        internal void Draw(Graphics graphics, Point center, DateTime now, bool shinyBurst)
+        {
+            double seconds = now.Ticks / (double)TimeSpan.TicksPerSecond;
+            double entrance = Math.Max(0, 1 - Math.Max(0, (now - appearedAt).TotalSeconds) / 1.4);
+            var saved = graphics.Save();
+            graphics.SmoothingMode = SmoothingMode.None;
+            graphics.SetClip(new Rectangle(0, 82, 260, 58), CombineMode.Intersect);
+            try
+            {
+                // Only orbiting points: no continuous halo around the sprite.
+                int count = shinyBurst ? 3 : 6;
+                for (int i = 0; i < count; i++)
+                {
+                    double angle = seconds * Math.PI / 4 + i * Math.PI * 2 / count;
+                    Point point = Orbit(center, angle, 29 + entrance * 3, .49);
+                    Color tint = prism[(i + (int)(seconds % 6)) % prism.Length];
+                    using (var color = new SolidBrush(tint))
+                    using (var white = new SolidBrush(Color.FromArgb(255, 247, 214)))
+                    {
+                        graphics.FillRectangle(color, point.X - 1, point.Y - 1, 3, 3);
+                        graphics.FillRectangle(white, point.X, point.Y, 1, 1);
+                        if (entrance > .25 || Math.Sin(seconds * 2.1 + i) > .65)
+                        {
+                            graphics.FillRectangle(color, point.X, point.Y - 2, 1, 1);
+                            graphics.FillRectangle(color, point.X, point.Y + 2, 1, 1);
+                            graphics.FillRectangle(color, point.X - 2, point.Y, 1, 1);
+                            graphics.FillRectangle(color, point.X + 2, point.Y, 1, 1);
+                        }
+                    }
+                }
+            }
+            finally { graphics.Restore(saved); }
+        }
+    }
+
     internal sealed class LegendaryEntranceParticles
     {
         private const int LifetimeMs = 1750;
@@ -1466,6 +1558,8 @@ namespace PokechiDesktop
         private bool isIdle;
         private ShinySparkles shinySparkles;
         private LegendaryEntranceParticles legendaryParticles;
+        private LegendArceusAura legendAura;
+        private DateTime? legendThemeStartedAt;
         private static readonly Rectangle autoRerollButtonBounds = new Rectangle(133, 11, 40, 20);
         private static readonly Rectangle newPokemonButtonBounds = new Rectangle(176, 11, 20, 20);
         private static readonly Rectangle dexButtonBounds = new Rectangle(199, 11, 20, 20);
@@ -1582,8 +1676,15 @@ namespace PokechiDesktop
             bool canEvolve = state.Stage == 0 || state.Stage < catalog.GetPath(state.ActivePath).Keys.Length;
             float ratio = state.CanGain == 0 || !canEvolve ? 1f : Math.Min(1f, state.Xp / (float)required[state.Stage]);
             string progressLabel = state.CanGain == 0 ? "감상 중" : (!canEvolve ? "성장 완료" : state.Xp + " / " + required[state.Stage]);
+            int nextTheme = theme;
+            float themeBlend = 0;
+            if (LegendArceusAura.Supports(activeSpecies) && legendThemeStartedAt.HasValue)
+                LegendArceusThemeCycle.Sample((DateTime.UtcNow - legendThemeStartedAt.Value).TotalSeconds,
+                    out theme, out nextTheme, out themeBlend);
             DrawInfoCard(e.Graphics, cardThemes[theme], name, state.ActiveShiny, stageText, state.Total, ratio, progressLabel,
-                activeSpecies, LegendaryFrameRenderer.HasArceusReward(state.DiscoveredKeys));
+                activeSpecies, LegendaryFrameRenderer.HasArceusReward(state.DiscoveredKeys), cardThemes[nextTheme], themeBlend);
+            if (legendAura != null)
+                legendAura.Draw(e.Graphics, new Point(sprite.Left + sprite.Width / 2, sprite.Top + sprite.Height / 2), DateTime.UtcNow, shinySparkles != null);
             if (legendaryParticles != null)
                 legendaryParticles.Draw(e.Graphics, new Point(sprite.Left + sprite.Width / 2, sprite.Top + sprite.Height / 2),
                     DateTime.UtcNow, shinySparkles != null);
@@ -1603,6 +1704,11 @@ namespace PokechiDesktop
 
         internal static void DrawInfoCard(Graphics graphics, Image theme, string name, bool shiny, string stageText, long total, float ratio, string progressLabel, PokemonSpecies species, bool arceusReward)
         {
+            DrawInfoCard(graphics, theme, name, shiny, stageText, total, ratio, progressLabel, species, arceusReward, null, 0);
+        }
+
+        internal static void DrawInfoCard(Graphics graphics, Image theme, string name, bool shiny, string stageText, long total, float ratio, string progressLabel, PokemonSpecies species, bool arceusReward, Image nextTheme, float themeBlend)
+        {
             graphics.SmoothingMode = SmoothingMode.None;
             graphics.PixelOffsetMode = PixelOffsetMode.Half;
             var card = new Rectangle(5, 5, 248, 74);
@@ -1611,6 +1717,16 @@ namespace PokechiDesktop
                 var previousInterpolation = graphics.InterpolationMode;
                 graphics.InterpolationMode = InterpolationMode.HighQualityBicubic;
                 graphics.DrawImage(theme, card);
+                if (nextTheme != null && themeBlend > 0)
+                {
+                    using (var attributes = new System.Drawing.Imaging.ImageAttributes())
+                    {
+                        var matrix = new System.Drawing.Imaging.ColorMatrix();
+                        matrix.Matrix33 = Math.Min(1, themeBlend);
+                        attributes.SetColorMatrix(matrix);
+                        graphics.DrawImage(nextTheme, card, 0, 0, nextTheme.Width, nextTheme.Height, GraphicsUnit.Pixel, attributes);
+                    }
+                }
                 graphics.InterpolationMode = previousInterpolation;
                 using (var shade = new SolidBrush(Color.FromArgb(150, 9, 13, 24))) graphics.FillRectangle(shade, card);
             }
@@ -1762,7 +1878,10 @@ namespace PokechiDesktop
             sprite.FlipHorizontal = false;
             shinySparkles = state.Stage > 0 && state.ActiveShiny ? new ShinySparkles(motionRandom, DateTime.UtcNow) : null;
             PokemonSpecies activeSpecies = state.Stage > 0 ? catalog.Get(state.ActiveKey) : null;
-            legendaryParticles = activeSpecies != null && activeSpecies.IsRare
+            legendAura = LegendArceusAura.Supports(activeSpecies) ? new LegendArceusAura(DateTime.UtcNow) : null;
+            if (legendAura == null) legendThemeStartedAt = null;
+            else if (!legendThemeStartedAt.HasValue) legendThemeStartedAt = DateTime.UtcNow;
+            legendaryParticles = activeSpecies != null && activeSpecies.IsRare && legendAura == null
                 ? new LegendaryEntranceParticles(activeSpecies, DateTime.UtcNow) : null;
             Invalidate();
         }
@@ -1774,6 +1893,7 @@ namespace PokechiDesktop
                 : catalog.Sprite(state.ActiveKey, walking, state.ActiveShiny, walkDirection);
             if (sprite.Image != null) sprite.Image.Dispose();
             if (File.Exists(path)) sprite.Image = Image.FromFile(path);
+            sprite.UseLegendPaletteClock = state.Stage > 0 && state.ActiveKey == "arceus_legend";
             sprite.SourceViewport = state.Stage == 0 ? Rectangle.Empty : PokemonNameLayout.SpriteViewport(state.ActiveKey);
             sprite.Invalidate();
         }
@@ -1781,6 +1901,8 @@ namespace PokechiDesktop
         private void WalkStep()
         {
             if (state.Stage == 0 || dragging || !Visible || WindowState == FormWindowState.Minimized) return;
+            if (sprite.UseLegendPaletteClock) sprite.Invalidate();
+            if (legendAura != null) Invalidate();
             DateTime now = DateTime.UtcNow;
             if (legendaryParticles != null && !legendaryParticles.IsActive(now)) legendaryParticles = null;
             if (legendaryParticles != null) Invalidate();
@@ -1938,7 +2060,8 @@ namespace PokechiDesktop
                 PokemonSpecies activeSpecies = catalog.Get(state.ActiveKey);
                 if (activeSpecies != null && activeSpecies.IsRare)
                 {
-                    legendaryParticles = new LegendaryEntranceParticles(activeSpecies, DateTime.UtcNow);
+                    if (LegendArceusAura.Supports(activeSpecies)) legendAura = new LegendArceusAura(DateTime.UtcNow);
+                    else legendaryParticles = new LegendaryEntranceParticles(activeSpecies, DateTime.UtcNow);
                     Invalidate();
                 }
             }

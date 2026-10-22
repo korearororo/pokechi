@@ -20,6 +20,7 @@ namespace PokechiDesktop
         public int ThemeIndex { get { return Generation == 9 ? 10 : Generation == 8 && Region == "hisui" ? 9 : Generation; } }
         public int Generation { get { return IntroducedGeneration != 0 ? IntroducedGeneration : Number <= 151 ? 1 : Number <= 251 ? 2 : Number <= 386 ? 3 : Number <= 493 ? 4 : Number <= 649 ? 5 : 6; } }
         public string Folder;
+        public bool UsesModernSprites;
         public int Tier = int.MaxValue;
     }
 
@@ -136,6 +137,8 @@ namespace PokechiDesktop
                 LoadGen7Assets(basePath);
                 LoadGen8Assets(basePath);
                 LoadGen9Assets(basePath);
+                LoadBattleForms(basePath);
+                LoadSpecialForms(basePath);
             }
             Gen5Only = includeGen5 && IsGen5Only(basePath);
         }
@@ -384,6 +387,61 @@ namespace PokechiDesktop
             HasGen9 = true;
         }
 
+        // Explicit user-approved battle forms stay outside the original generation
+        // manifests, preserving the earlier source/audit corpus byte-for-byte.
+        private void LoadBattleForms(string basePath)
+        {
+            string[] rows = File.ReadAllLines(Path.Combine(basePath, "assets", "pokemon-battle-forms.csv"));
+            if (rows.Length != 26 || rows[0] != "key,number,name,type1,type2,rarity,sprite,region,generation,base_key")
+                throw new InvalidDataException("Invalid extra battle form manifest.");
+            foreach (string row in rows.Skip(1))
+            {
+                string[] fields = row.Split(',');
+                int number, generation;
+                if (fields.Length != 10 || !int.TryParse(fields[1], out number) || !int.TryParse(fields[8], out generation) ||
+                    generation < 3 || generation > 9 || !Regex.IsMatch(fields[0], "^[a-z0-9_]+$") || fields[6] != fields[0] ||
+                    byKey.ContainsKey(fields[0]) || !byKey.ContainsKey(fields[9]) || byKey[fields[9]].Number != number ||
+                    string.IsNullOrWhiteSpace(fields[2]) || (fields[5] != "normal" && fields[5] != "legendary" && fields[5] != "mythical"))
+                    throw new InvalidDataException("Invalid extra battle form: " + row);
+                var species = new PokemonSpecies { Key = fields[0], Number = number, Name = fields[2],
+                    Types = string.IsNullOrEmpty(fields[4]) ? new[] { fields[3] } : new[] { fields[3], fields[4] },
+                    Rarity = fields[5], Folder = Path.Combine(root, "battle-forms", fields[6]),
+                    IntroducedGeneration = generation, Region = fields[7], UsesModernSprites = true,
+                    Tier = byKey[fields[9]].Tier };
+                if (species.Types.Any(type => !KnownTypes.Contains(type))) throw new InvalidDataException("Unknown battle form type");
+                foreach (string color in new[] { "normal", "shiny" })
+                    foreach (string motion in new[] { "idle", "walk", "walk_left" })
+                        if (!File.Exists(Path.Combine(species.Folder, color + "_" + motion + ".gif")))
+                            throw new InvalidDataException("Missing extra battle form sprite: " + species.Key + " " + color + " " + motion);
+                Species.Add(species); byKey.Add(species.Key, species);
+                var path = new EvolutionPath { Keys = new[] { species.Key } };
+                Paths.Add(path); byPath.Add(path.Id, path);
+            }
+        }
+
+        // App-specific cosmetic forms stay separate from official-generation
+        // source manifests, so re-promoting Gen8 cannot silently remove them.
+        private void LoadSpecialForms(string basePath)
+        {
+            string[] rows = File.ReadAllLines(Path.Combine(basePath, "assets", "pokemon-special-forms.csv"));
+            if (rows.Length != 2 || rows[0] != "key,number,name,type1,rarity,sprite,region,theme,generation")
+                throw new InvalidDataException("Invalid app-specific form manifest.");
+            string[] fields = rows[1].Split(',');
+            if (fields.Length != 9 || fields[0] != "arceus_legend" || fields[1] != "493" ||
+                fields[2] != "아르세우스 (레전드폼)" || fields[3] != "normal" || fields[4] != "mythical" ||
+                fields[5] != fields[0] || fields[6] != "hisui" || fields[7] != "legends-arceus" || fields[8] != "8")
+                throw new InvalidDataException("Invalid Legend Arceus metadata.");
+            var species = new PokemonSpecies { Key = fields[0], Number = 493, Name = fields[2], Types = new[] { "normal" },
+                Rarity = "mythical", IntroducedGeneration = 8, Region = "hisui", ThemeKey = fields[7],
+                Folder = Path.Combine(root, "special", fields[5]), Tier = 0 };
+            foreach (string color in new[] { "normal", "shiny" })
+                foreach (string motion in new[] { "idle", "walk", "walk_left" })
+                    if (!File.Exists(Path.Combine(species.Folder, color + "_" + motion + ".gif")))
+                        throw new InvalidDataException("Missing Legend Arceus asset: " + color + "_" + motion);
+            Species.Add(species); byKey.Add(species.Key, species);
+            var path = new EvolutionPath { Keys = new[] { species.Key } }; Paths.Add(path); byPath.Add(path.Id, path);
+        }
+
         private static readonly HashSet<string> KnownTypes = new HashSet<string>(StringComparer.Ordinal)
         {
             "normal", "fighting", "flying", "poison", "ground", "rock", "bug", "ghost", "steel",
@@ -440,7 +498,21 @@ namespace PokechiDesktop
         // Normal-only inventory draw retained for catalog audits and older callers.
         public PokemonSpecies Draw(HashSet<string> discovered)
         {
-            return DrawCandidates(AvailableSpecies.Where(species => !discovered.Contains(species.Key)).ToList());
+            bool legendUnlocked = IsLegendFormUnlocked(discovered, null, false);
+            return DrawCandidates(AvailableSpecies.Where(species => !discovered.Contains(species.Key) &&
+                (species.Key != "arceus_legend" || legendUnlocked)).ToList());
+        }
+
+        // Collection gates affect new acquisitions, never revoke saved discoveries.
+        // Exclude the reward form itself so completing the dex cannot deadlock.
+        internal bool IsLegendFormUnlocked(ISet<string> discovered, ISet<string> discoveredShiny, bool shiny)
+        {
+            if (discovered == null) return false;
+            if (shiny)
+                return discoveredShiny != null && Species.Where(s => s.Key != "arceus_legend")
+                    .All(s => discovered.Contains(s.Key) && discoveredShiny.Contains(s.Key));
+            var forms = Species.Where(s => s.Number == 493 && s.Key != "arceus_legend").ToList();
+            return forms.Count == 18 && forms.All(s => discovered.Contains(s.Key));
         }
 
         public PokemonSpecies Draw(HashSet<string> discovered, HashSet<string> discoveredShiny, out bool shiny)
@@ -450,8 +522,12 @@ namespace PokechiDesktop
             // eligible for a later egg. The four mutually exclusive outcome
             // weights are normal/common, normal/rare, shiny/common, shiny/rare.
             var available = AvailableSpecies.ToList();
-            var normalRemaining = available.Where(species => !discovered.Contains(species.Key) && !discoveredShiny.Contains(species.Key)).ToList();
-            var shinyRemaining = available.Where(species => !discoveredShiny.Contains(species.Key)).ToList();
+            bool normalLegendUnlocked = IsLegendFormUnlocked(discovered, discoveredShiny, false);
+            bool shinyLegendUnlocked = IsLegendFormUnlocked(discovered, discoveredShiny, true);
+            var normalRemaining = available.Where(species => !discovered.Contains(species.Key) && !discoveredShiny.Contains(species.Key) &&
+                (species.Key != "arceus_legend" || normalLegendUnlocked)).ToList();
+            var shinyRemaining = available.Where(species => !discoveredShiny.Contains(species.Key) &&
+                (species.Key != "arceus_legend" || shinyLegendUnlocked)).ToList();
             var normalTier = FirstTier(normalRemaining);
             var shinyTier = FirstTier(shinyRemaining);
             var groups = new[]
@@ -511,7 +587,7 @@ namespace PokechiDesktop
         {
             PokemonSpecies species = Get(key);
             if (species == null) return null;
-            if ((HasGen5 && species.Generation == 5) || (HasGen6 && species.Generation == 6) ||
+            if (species.UsesModernSprites || (HasGen5 && species.Generation == 5) || (HasGen6 && species.Generation == 6) ||
                 (HasGen7 && species.Generation == 7) || (HasGen8 && species.Generation == 8) || (HasGen9 && species.Generation == 9))
             {
                 string previewColor = shiny ? "shiny" : "normal";

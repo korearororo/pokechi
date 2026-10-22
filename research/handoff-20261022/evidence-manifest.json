@@ -1,0 +1,805 @@
+{
+  "records": [
+    {
+      "original": "diagnostics/arceus-legend-preview/source-8x.png",
+      "archived": "research/handoff-20261022/evidence/arceus-legend-preview/source-8x.png",
+      "bytes": 11122,
+      "sha256": "11c95bc3404e7ac0cd9ec8dffdb3239536cfec6e3d789afd035a858117cdaac3"
+    },
+    {
+      "original": "diagnostics/arceus-legend-preview/source-frame.png",
+      "archived": "research/handoff-20261022/evidence/arceus-legend-preview/source-frame.png",
+      "bytes": 714,
+      "sha256": "b795357fd150481cbd647814b35707e95527cf04ec12e4e5d5327e4d75ceeb1c"
+    },
+    {
+      "original": "diagnostics/extra-battle-forms-22db78f054ce48b194518f2a6739518f/aegislash_blade-normal.png",
+      "archived": "research/handoff-20261022/evidence/extra-battle-forms-22db78f054ce48b194518f2a6739518f/aegislash_blade-normal.png",
+      "bytes": 21653,
+      "sha256": "96b45452cd5d779775efb4ff75f16c7dab21cd39d64f16f5d58638615de4c02e"
+    },
+    {
+      "original": "diagnostics/extra-battle-forms-22db78f054ce48b194518f2a6739518f/aegislash_blade-shiny.png",
+      "archived": "research/handoff-20261022/evidence/extra-battle-forms-22db78f054ce48b194518f2a6739518f/aegislash_blade-shiny.png",
+      "bytes": 21695,
+      "sha256": "6d472bf9b7d0c752af98b55c1e40de9d62fc07337d47af9564da25cf006ad29f"
+    },
+    {
+      "original": "diagnostics/extra-battle-forms-22db78f054ce48b194518f2a6739518f/castform_rainy-normal.png",
+      "archived": "research/handoff-20261022/evidence/extra-battle-forms-22db78f054ce48b194518f2a6739518f/castform_rainy-normal.png",
+      "bytes": 23678,
+      "sha256": "d062fcbfb208746874964fc93008d197ba78cc76986dd7186a2557dfc651c30e"
+    },
+    {
+      "original": "diagnostics/extra-battle-forms-22db78f054ce48b194518f2a6739518f/castform_rainy-shiny.png",
+      "archived": "research/handoff-20261022/evidence/extra-battle-forms-22db78f054ce48b194518f2a6739518f/castform_rainy-shiny.png",
+      "bytes": 23736,
+      "sha256": "3d59d01131ab411b2a5d8373958a6b6465e43f534911e448d372a1abf29df5f7"
+    },
+    {
+      "original": "diagnostics/extra-battle-forms-22db78f054ce48b194518f2a6739518f/castform_snowy-normal.png",
+      "archived": "research/handoff-20261022/evidence/extra-battle-forms-22db78f054ce48b194518f2a6739518f/castform_snowy-normal.png",
+      "bytes": 23667,
+      "sha256": "b2aac3f224b5dd0e86f32517110761da1bebfdfff03a894b93e6e743bec6e56b"
+    },
+    {
+      "original": "diagnostics/extra-battle-forms-22db78f054ce48b194518f2a6739518f/castform_snowy-shiny.png",
+      "archived": "research/handoff-20261022/evidence/extra-battle-forms-22db78f054ce48b194518f2a6739518f/castform_snowy-shiny.png",
+      "bytes": 23759,
+      "sha256": "c4efa5f12b77cb867b8eea6a4b3aabfe636636a24026ba762b3ba836dc44f667"
+    },
+    {
+      "original": "diagnostics/extra-battle-forms-22db78f054ce48b194518f2a6739518f/castform_sunny-normal.png",
+      "archived": "research/handoff-20261022/evidence/extra-battle-forms-22db78f054ce48b194518f2a6739518f/castform_sunny-normal.png",
+      "bytes": 23647,
+      "sha256": "8f4456de6a229002008e242adeee8bed6085f53136cf494f32971c3b990cc9af"
+    },
+    {
+      "original": "diagnostics/extra-battle-forms-22db78f054ce48b194518f2a6739518f/castform_sunny-shiny.png",
+      "archived": "research/handoff-20261022/evidence/extra-battle-forms-22db78f054ce48b194518f2a6739518f/castform_sunny-shiny.png",
+      "bytes": 23752,
+      "sha256": "a2fed2ee2cb98b0ebe4c656f0ac460a14a12b06bc8e9db8d0eb76e7e5cbea648"
+    },
+    {
+      "original": "diagnostics/extra-battle-forms-22db78f054ce48b194518f2a6739518f/cherrim_sunshine-normal.png",
+      "archived": "research/handoff-20261022/evidence/extra-battle-forms-22db78f054ce48b194518f2a6739518f/cherrim_sunshine-normal.png",
+      "bytes": 22077,
+      "sha256": "3e48ef3ab9251a182b8b3317b82e232281895d6dfcbdc3822bcdf7e3a2c9ed82"
+    },
+    {
+      "original": "diagnostics/extra-battle-forms-22db78f054ce48b194518f2a6739518f/cherrim_sunshine-shiny.png",
+      "archived": "research/handoff-20261022/evidence/extra-battle-forms-22db78f054ce48b194518f2a6739518f/cherrim_sunshine-shiny.png",
+      "bytes": 22187,
+      "sha256": "ca195036259e02908439de599bac4bda2e05368db046ee9705c032863cdc45ab"
+    },
+    {
+      "original": "diagnostics/extra-battle-forms-22db78f054ce48b194518f2a6739518f/cramorant_gorging-normal.png",
+      "archived": "research/handoff-20261022/evidence/extra-battle-forms-22db78f054ce48b194518f2a6739518f/cramorant_gorging-normal.png",
+      "bytes": 24493,
+      "sha256": "e72d4df1b31be315bb0f891b413040feb77362e6b6919535b5abb09841c52178"
+    },
+    {
+      "original": "diagnostics/extra-battle-forms-22db78f054ce48b194518f2a6739518f/cramorant_gorging-shiny.png",
+      "archived": "research/handoff-20261022/evidence/extra-battle-forms-22db78f054ce48b194518f2a6739518f/cramorant_gorging-shiny.png",
+      "bytes": 24633,
+      "sha256": "86a49f388345c605d6a7b226d6e5b691bf2a536a63de1a269d383030ad10b386"
+    },
+    {
+      "original": "diagnostics/extra-battle-forms-22db78f054ce48b194518f2a6739518f/cramorant_gulping-normal.png",
+      "archived": "research/handoff-20261022/evidence/extra-battle-forms-22db78f054ce48b194518f2a6739518f/cramorant_gulping-normal.png",
+      "bytes": 24349,
+      "sha256": "f5922917701e84f374f7f9915a50edafe34f0f0060a82b309031bec5c42ba925"
+    },
+    {
+      "original": "diagnostics/extra-battle-forms-22db78f054ce48b194518f2a6739518f/cramorant_gulping-shiny.png",
+      "archived": "research/handoff-20261022/evidence/extra-battle-forms-22db78f054ce48b194518f2a6739518f/cramorant_gulping-shiny.png",
+      "bytes": 24508,
+      "sha256": "352d77014e5d60079e2c849c6691413d567b2e60b9d4696b9c34e828fda177d7"
+    },
+    {
+      "original": "diagnostics/extra-battle-forms-22db78f054ce48b194518f2a6739518f/darmanitan_galar_zen-normal.png",
+      "archived": "research/handoff-20261022/evidence/extra-battle-forms-22db78f054ce48b194518f2a6739518f/darmanitan_galar_zen-normal.png",
+      "bytes": 23725,
+      "sha256": "9efcca378011d53ba86e1efe495c86e2daff45550bafa40db70adf42966e1e6a"
+    },
+    {
+      "original": "diagnostics/extra-battle-forms-22db78f054ce48b194518f2a6739518f/darmanitan_galar_zen-shiny.png",
+      "archived": "research/handoff-20261022/evidence/extra-battle-forms-22db78f054ce48b194518f2a6739518f/darmanitan_galar_zen-shiny.png",
+      "bytes": 23835,
+      "sha256": "9aa339129c05937cc55a763a49f894daf9bdab68073bf59df2da75a255cd7084"
+    },
+    {
+      "original": "diagnostics/extra-battle-forms-22db78f054ce48b194518f2a6739518f/darmanitan_zen-normal.png",
+      "archived": "research/handoff-20261022/evidence/extra-battle-forms-22db78f054ce48b194518f2a6739518f/darmanitan_zen-normal.png",
+      "bytes": 18026,
+      "sha256": "664221d5cdd5eec9bb839aac593af6b98e6dc0ab00048c98db6ef1d6f007ff44"
+    },
+    {
+      "original": "diagnostics/extra-battle-forms-22db78f054ce48b194518f2a6739518f/darmanitan_zen-shiny.png",
+      "archived": "research/handoff-20261022/evidence/extra-battle-forms-22db78f054ce48b194518f2a6739518f/darmanitan_zen-shiny.png",
+      "bytes": 18154,
+      "sha256": "dd01f8225d92f480a44ca502d9c7ee26b43f74b1f394f84acc61d6274b74d22b"
+    },
+    {
+      "original": "diagnostics/extra-battle-forms-22db78f054ce48b194518f2a6739518f/eiscue_noice-normal.png",
+      "archived": "research/handoff-20261022/evidence/extra-battle-forms-22db78f054ce48b194518f2a6739518f/eiscue_noice-normal.png",
+      "bytes": 23565,
+      "sha256": "0ac4e65f6a6e03e880853f574408c0c2b9c336c8b80a3a8f88407260165cdd81"
+    },
+    {
+      "original": "diagnostics/extra-battle-forms-22db78f054ce48b194518f2a6739518f/eiscue_noice-shiny.png",
+      "archived": "research/handoff-20261022/evidence/extra-battle-forms-22db78f054ce48b194518f2a6739518f/eiscue_noice-shiny.png",
+      "bytes": 23626,
+      "sha256": "fccd1fa573b3bfdd4c45149730303318545952545e5fe8fb7318ad4676026c90"
+    },
+    {
+      "original": "diagnostics/extra-battle-forms-22db78f054ce48b194518f2a6739518f/eternatus_eternamax-normal.png",
+      "archived": "research/handoff-20261022/evidence/extra-battle-forms-22db78f054ce48b194518f2a6739518f/eternatus_eternamax-normal.png",
+      "bytes": 26724,
+      "sha256": "d0a68e4eec8fb5f757f64511f79d1da79230150db7b0acc15413ab63e3f0e87c"
+    },
+    {
+      "original": "diagnostics/extra-battle-forms-22db78f054ce48b194518f2a6739518f/eternatus_eternamax-shiny.png",
+      "archived": "research/handoff-20261022/evidence/extra-battle-forms-22db78f054ce48b194518f2a6739518f/eternatus_eternamax-shiny.png",
+      "bytes": 26952,
+      "sha256": "fa651c73e220868670ff4f8c50b71bbbebd110c6944c828fcd6c8a1da3ad7d99"
+    },
+    {
+      "original": "diagnostics/extra-battle-forms-22db78f054ce48b194518f2a6739518f/greninja_ash-normal.png",
+      "archived": "research/handoff-20261022/evidence/extra-battle-forms-22db78f054ce48b194518f2a6739518f/greninja_ash-normal.png",
+      "bytes": 25228,
+      "sha256": "5142b5dd994147ef48ed947c8d465e5a8d9ecf38fb6183b9be69411ce8be40c6"
+    },
+    {
+      "original": "diagnostics/extra-battle-forms-22db78f054ce48b194518f2a6739518f/greninja_ash-shiny.png",
+      "archived": "research/handoff-20261022/evidence/extra-battle-forms-22db78f054ce48b194518f2a6739518f/greninja_ash-shiny.png",
+      "bytes": 25298,
+      "sha256": "437684578dbc81207b71e6a4d1e280ab6a8e05762bd432481dd368022edefeaf"
+    },
+    {
+      "original": "diagnostics/extra-battle-forms-22db78f054ce48b194518f2a6739518f/meloetta_pirouette-normal.png",
+      "archived": "research/handoff-20261022/evidence/extra-battle-forms-22db78f054ce48b194518f2a6739518f/meloetta_pirouette-normal.png",
+      "bytes": 21878,
+      "sha256": "e83a811adab97139db246116bb97419f1dc6a6748502a9d6280cfb4f217cc1b0"
+    },
+    {
+      "original": "diagnostics/extra-battle-forms-22db78f054ce48b194518f2a6739518f/meloetta_pirouette-shiny.png",
+      "archived": "research/handoff-20261022/evidence/extra-battle-forms-22db78f054ce48b194518f2a6739518f/meloetta_pirouette-shiny.png",
+      "bytes": 22009,
+      "sha256": "495dd924838e1910af59d41b62fd60a901fcffe756f3b864dbff921e6545ba3d"
+    },
+    {
+      "original": "diagnostics/extra-battle-forms-22db78f054ce48b194518f2a6739518f/mimikyu_busted-normal.png",
+      "archived": "research/handoff-20261022/evidence/extra-battle-forms-22db78f054ce48b194518f2a6739518f/mimikyu_busted-normal.png",
+      "bytes": 24995,
+      "sha256": "45c87b14be3fc1c7fc0f661310b0c30e669468f76565d4b07df5e896c0067877"
+    },
+    {
+      "original": "diagnostics/extra-battle-forms-22db78f054ce48b194518f2a6739518f/mimikyu_busted-shiny.png",
+      "archived": "research/handoff-20261022/evidence/extra-battle-forms-22db78f054ce48b194518f2a6739518f/mimikyu_busted-shiny.png",
+      "bytes": 25121,
+      "sha256": "eef2a48b3f2c0a65207e43c45ea3fdba35e134ea7d583fd509cd42e266d0bfad"
+    },
+    {
+      "original": "diagnostics/extra-battle-forms-22db78f054ce48b194518f2a6739518f/mimikyu_totem_busted-normal.png",
+      "archived": "research/handoff-20261022/evidence/extra-battle-forms-22db78f054ce48b194518f2a6739518f/mimikyu_totem_busted-normal.png",
+      "bytes": 25199,
+      "sha256": "822ec5d8b867f28e9fbe17a6a8025726281463944001de140078c559dbd179ef"
+    },
+    {
+      "original": "diagnostics/extra-battle-forms-22db78f054ce48b194518f2a6739518f/mimikyu_totem_busted-shiny.png",
+      "archived": "research/handoff-20261022/evidence/extra-battle-forms-22db78f054ce48b194518f2a6739518f/mimikyu_totem_busted-shiny.png",
+      "bytes": 25428,
+      "sha256": "7a71c953fd402ebe11dd6181d4840c05b5941902eb04e6b5008a8c32e2e35c91"
+    },
+    {
+      "original": "diagnostics/extra-battle-forms-22db78f054ce48b194518f2a6739518f/morpeko_hangry-normal.png",
+      "archived": "research/handoff-20261022/evidence/extra-battle-forms-22db78f054ce48b194518f2a6739518f/morpeko_hangry-normal.png",
+      "bytes": 23392,
+      "sha256": "43e7416bc381813e8d45008ac7c6cc4f5bf46410a0c9dcc7c39a622e9c950589"
+    },
+    {
+      "original": "diagnostics/extra-battle-forms-22db78f054ce48b194518f2a6739518f/morpeko_hangry-shiny.png",
+      "archived": "research/handoff-20261022/evidence/extra-battle-forms-22db78f054ce48b194518f2a6739518f/morpeko_hangry-shiny.png",
+      "bytes": 23492,
+      "sha256": "b0805f35d7e7acaf80a2965eae2a0eb2e0e3148c74cdee34ce26776fa2612716"
+    },
+    {
+      "original": "diagnostics/extra-battle-forms-22db78f054ce48b194518f2a6739518f/necrozma_ultra-normal.png",
+      "archived": "research/handoff-20261022/evidence/extra-battle-forms-22db78f054ce48b194518f2a6739518f/necrozma_ultra-normal.png",
+      "bytes": 28032,
+      "sha256": "d2e99b86670ba6e56892ccd326edb9ac37db729593f96cba6fe2af02d06b594b"
+    },
+    {
+      "original": "diagnostics/extra-battle-forms-22db78f054ce48b194518f2a6739518f/necrozma_ultra-shiny.png",
+      "archived": "research/handoff-20261022/evidence/extra-battle-forms-22db78f054ce48b194518f2a6739518f/necrozma_ultra-shiny.png",
+      "bytes": 28134,
+      "sha256": "c348ef8e5f1f98f70549eca8374d77f22696eac46ce1a30eeea6ea0916f01d0f"
+    },
+    {
+      "original": "diagnostics/extra-battle-forms-22db78f054ce48b194518f2a6739518f/palafin_hero-normal.png",
+      "archived": "research/handoff-20261022/evidence/extra-battle-forms-22db78f054ce48b194518f2a6739518f/palafin_hero-normal.png",
+      "bytes": 26044,
+      "sha256": "0306e9c7e7045d51971c73ef414e465476ca220a3e4c87c9c1762a687cc232ea"
+    },
+    {
+      "original": "diagnostics/extra-battle-forms-22db78f054ce48b194518f2a6739518f/palafin_hero-shiny.png",
+      "archived": "research/handoff-20261022/evidence/extra-battle-forms-22db78f054ce48b194518f2a6739518f/palafin_hero-shiny.png",
+      "bytes": 26165,
+      "sha256": "aec36a8a4f5ca7f8369b7aa3d29db7280113670f39733f38ab70e1f4ef30bbb3"
+    },
+    {
+      "original": "diagnostics/extra-battle-forms-22db78f054ce48b194518f2a6739518f/terapagos_stellar-normal.png",
+      "archived": "research/handoff-20261022/evidence/extra-battle-forms-22db78f054ce48b194518f2a6739518f/terapagos_stellar-normal.png",
+      "bytes": 28836,
+      "sha256": "0f9aeb123c4bb3c1ea1d9496176c5f567aab01319fef3883d16bfd0a594c9830"
+    },
+    {
+      "original": "diagnostics/extra-battle-forms-22db78f054ce48b194518f2a6739518f/terapagos_stellar-shiny.png",
+      "archived": "research/handoff-20261022/evidence/extra-battle-forms-22db78f054ce48b194518f2a6739518f/terapagos_stellar-shiny.png",
+      "bytes": 28860,
+      "sha256": "83246e91d6355c8b92f5f220324d3cd82b940aeebf116d19c3160332e8dc39db"
+    },
+    {
+      "original": "diagnostics/extra-battle-forms-22db78f054ce48b194518f2a6739518f/terapagos_terastal-normal.png",
+      "archived": "research/handoff-20261022/evidence/extra-battle-forms-22db78f054ce48b194518f2a6739518f/terapagos_terastal-normal.png",
+      "bytes": 28462,
+      "sha256": "2ad449b6d5c2f14361841088fe78000a6393250108b7ba3ce6cf5431858dfb65"
+    },
+    {
+      "original": "diagnostics/extra-battle-forms-22db78f054ce48b194518f2a6739518f/terapagos_terastal-shiny.png",
+      "archived": "research/handoff-20261022/evidence/extra-battle-forms-22db78f054ce48b194518f2a6739518f/terapagos_terastal-shiny.png",
+      "bytes": 28508,
+      "sha256": "a40f2860b04be1b3a9718c94580db1d88162a7c23da83216dcc4d1ecec8d485c"
+    },
+    {
+      "original": "diagnostics/extra-battle-forms-22db78f054ce48b194518f2a6739518f/wishiwashi_school-normal.png",
+      "archived": "research/handoff-20261022/evidence/extra-battle-forms-22db78f054ce48b194518f2a6739518f/wishiwashi_school-normal.png",
+      "bytes": 25272,
+      "sha256": "a19c679741b04c75ee68fe5e75694870783d79d5bd26fe0c27e93e46f9dc2b65"
+    },
+    {
+      "original": "diagnostics/extra-battle-forms-22db78f054ce48b194518f2a6739518f/wishiwashi_school-shiny.png",
+      "archived": "research/handoff-20261022/evidence/extra-battle-forms-22db78f054ce48b194518f2a6739518f/wishiwashi_school-shiny.png",
+      "bytes": 25359,
+      "sha256": "828ed3168fb9ced6702da089589109fbf70f9596e9a7ffe0ee370dc768d7da5b"
+    },
+    {
+      "original": "diagnostics/extra-battle-forms-22db78f054ce48b194518f2a6739518f/xerneas_active-normal.png",
+      "archived": "research/handoff-20261022/evidence/extra-battle-forms-22db78f054ce48b194518f2a6739518f/xerneas_active-normal.png",
+      "bytes": 25713,
+      "sha256": "ef19b26e889db28ee3aa084498bb941889ee715a622d70d396449fdc308f548c"
+    },
+    {
+      "original": "diagnostics/extra-battle-forms-22db78f054ce48b194518f2a6739518f/xerneas_active-shiny.png",
+      "archived": "research/handoff-20261022/evidence/extra-battle-forms-22db78f054ce48b194518f2a6739518f/xerneas_active-shiny.png",
+      "bytes": 25837,
+      "sha256": "ea72d1b3a1471e1e2c78798730b37a5811e01a4810abd332b1b482378915281b"
+    },
+    {
+      "original": "diagnostics/extra-battle-forms-22db78f054ce48b194518f2a6739518f/zacian_crowned-normal.png",
+      "archived": "research/handoff-20261022/evidence/extra-battle-forms-22db78f054ce48b194518f2a6739518f/zacian_crowned-normal.png",
+      "bytes": 27034,
+      "sha256": "632f93ce054c071da1f0abea1ac17c7225b8f0340fbdfb6eebc437e0133816a3"
+    },
+    {
+      "original": "diagnostics/extra-battle-forms-22db78f054ce48b194518f2a6739518f/zacian_crowned-shiny.png",
+      "archived": "research/handoff-20261022/evidence/extra-battle-forms-22db78f054ce48b194518f2a6739518f/zacian_crowned-shiny.png",
+      "bytes": 27145,
+      "sha256": "15a2a7a7dc8c52a4acf4dcc29eaeb90320878e7456b1f02604929cb9688ad59a"
+    },
+    {
+      "original": "diagnostics/extra-battle-forms-22db78f054ce48b194518f2a6739518f/zamazenta_crowned-normal.png",
+      "archived": "research/handoff-20261022/evidence/extra-battle-forms-22db78f054ce48b194518f2a6739518f/zamazenta_crowned-normal.png",
+      "bytes": 26699,
+      "sha256": "033b8b69c5d2e768f7221460cefc1274eefca1c0e8b0782c4ce5297cff42bfc8"
+    },
+    {
+      "original": "diagnostics/extra-battle-forms-22db78f054ce48b194518f2a6739518f/zamazenta_crowned-shiny.png",
+      "archived": "research/handoff-20261022/evidence/extra-battle-forms-22db78f054ce48b194518f2a6739518f/zamazenta_crowned-shiny.png",
+      "bytes": 26841,
+      "sha256": "70f529ecbb2e1e32fa67f2b690e307e223e86020d756e705199b1b9e92f8f532"
+    },
+    {
+      "original": "diagnostics/extra-battle-forms-22db78f054ce48b194518f2a6739518f/zygarde_complete-normal.png",
+      "archived": "research/handoff-20261022/evidence/extra-battle-forms-22db78f054ce48b194518f2a6739518f/zygarde_complete-normal.png",
+      "bytes": 27426,
+      "sha256": "57cadc0b9d9fceb77dc10bd2b8aa629cfd7871cfaa97d25161bf117b23927bd5"
+    },
+    {
+      "original": "diagnostics/extra-battle-forms-22db78f054ce48b194518f2a6739518f/zygarde_complete-shiny.png",
+      "archived": "research/handoff-20261022/evidence/extra-battle-forms-22db78f054ce48b194518f2a6739518f/zygarde_complete-shiny.png",
+      "bytes": 27582,
+      "sha256": "1c9cf28c200571b7e6b51aa71c8b0b906a117a49a1d35eef3092f372a7530a3f"
+    },
+    {
+      "original": "diagnostics/extra-battle-playback-e6ae4b619ecb434d8d30fef2d42e8561.csv",
+      "archived": "research/handoff-20261022/evidence/extra-battle-playback-e6ae4b619ecb434d8d30fef2d42e8561.csv",
+      "bytes": 5433,
+      "sha256": "08692a1ab0c0daa25bf5a735430209d46dd788ab5633140a11cda297c6d4f982"
+    },
+    {
+      "original": "diagnostics/gen1-legendary-frames.png",
+      "archived": "research/handoff-20261022/evidence/gen1-legendary-frames.png",
+      "bytes": 70147,
+      "sha256": "a19d28cf4ffb6f191f4e819b26fb9a6418bf3e976b4446fffde74c7c71e7eebe"
+    },
+    {
+      "original": "diagnostics/legend-arceus-499edd94cb2e419693c84daf50d271ac/legend-aura-normal.png",
+      "archived": "research/handoff-20261022/evidence/legend-arceus-499edd94cb2e419693c84daf50d271ac/legend-aura-normal.png",
+      "bytes": 27874,
+      "sha256": "e047e8fffcb88a2b6728cdb86dc8d9cec025825c3facb05bdb276e8e06e0703a"
+    },
+    {
+      "original": "diagnostics/legend-arceus-499edd94cb2e419693c84daf50d271ac/legend-aura-shiny.png",
+      "archived": "research/handoff-20261022/evidence/legend-arceus-499edd94cb2e419693c84daf50d271ac/legend-aura-shiny.png",
+      "bytes": 27745,
+      "sha256": "ff78179509119629982acab4b56bfedccc7aba639cad816bb25b36a5ad9e07e7"
+    },
+    {
+      "original": "diagnostics/legend-arceus-499edd94cb2e419693c84daf50d271ac/normal-theme-0.png",
+      "archived": "research/handoff-20261022/evidence/legend-arceus-499edd94cb2e419693c84daf50d271ac/normal-theme-0.png",
+      "bytes": 22524,
+      "sha256": "2b81dc17c227fd8526e47ac505534b1c7281b9050b1245d8854e368a1db54d5e"
+    },
+    {
+      "original": "diagnostics/legend-arceus-499edd94cb2e419693c84daf50d271ac/normal-theme-24.png",
+      "archived": "research/handoff-20261022/evidence/legend-arceus-499edd94cb2e419693c84daf50d271ac/normal-theme-24.png",
+      "bytes": 25674,
+      "sha256": "50e4599ab1bd707fa1becd461e789d348415ace33f7be0f492fe4d171ac79687"
+    },
+    {
+      "original": "diagnostics/legend-arceus-499edd94cb2e419693c84daf50d271ac/normal-theme-48.png",
+      "archived": "research/handoff-20261022/evidence/legend-arceus-499edd94cb2e419693c84daf50d271ac/normal-theme-48.png",
+      "bytes": 28109,
+      "sha256": "8e6d24076d3cce72130c3236ede06f7a169539f27501a2cef80af6a9ac49cac0"
+    },
+    {
+      "original": "diagnostics/legend-arceus-499edd94cb2e419693c84daf50d271ac/normal-theme-6.png",
+      "archived": "research/handoff-20261022/evidence/legend-arceus-499edd94cb2e419693c84daf50d271ac/normal-theme-6.png",
+      "bytes": 23951,
+      "sha256": "5a596bc32a7512d217dbbc349873073587d2209765204f9d8a287f07fd36df25"
+    },
+    {
+      "original": "diagnostics/legend-arceus-499edd94cb2e419693c84daf50d271ac/normal-theme-64.png",
+      "archived": "research/handoff-20261022/evidence/legend-arceus-499edd94cb2e419693c84daf50d271ac/normal-theme-64.png",
+      "bytes": 26002,
+      "sha256": "f23c120c5331915a348439426dd8e52e341ebaee81a3fad5974ea9442a9bd4ac"
+    },
+    {
+      "original": "diagnostics/legend-arceus-499edd94cb2e419693c84daf50d271ac/normal-theme-72.png",
+      "archived": "research/handoff-20261022/evidence/legend-arceus-499edd94cb2e419693c84daf50d271ac/normal-theme-72.png",
+      "bytes": 28915,
+      "sha256": "31cccbce351035f16bf58be4be9dc88d3c376746b6a47bfa2d8f4cc16139d3ca"
+    },
+    {
+      "original": "diagnostics/legend-arceus-499edd94cb2e419693c84daf50d271ac/normal-theme-78.png",
+      "archived": "research/handoff-20261022/evidence/legend-arceus-499edd94cb2e419693c84daf50d271ac/normal-theme-78.png",
+      "bytes": 27863,
+      "sha256": "fb85588bd5e025102270650a11ef9fa039b284ac41e1698a2caec16dab1bd28f"
+    },
+    {
+      "original": "diagnostics/legend-arceus-499edd94cb2e419693c84daf50d271ac/normal-theme-8.png",
+      "archived": "research/handoff-20261022/evidence/legend-arceus-499edd94cb2e419693c84daf50d271ac/normal-theme-8.png",
+      "bytes": 24561,
+      "sha256": "7bc224793b2c4536ed2aab5e461d3e14844ca5c5aa0a4edd29d235fbf25b2527"
+    },
+    {
+      "original": "diagnostics/legend-arceus-499edd94cb2e419693c84daf50d271ac/shiny-theme-0.png",
+      "archived": "research/handoff-20261022/evidence/legend-arceus-499edd94cb2e419693c84daf50d271ac/shiny-theme-0.png",
+      "bytes": 22625,
+      "sha256": "69598ace4395f51f7fe47700ba010f846959ab5b6b93ccada11161027bc41b96"
+    },
+    {
+      "original": "diagnostics/legend-arceus-499edd94cb2e419693c84daf50d271ac/shiny-theme-24.png",
+      "archived": "research/handoff-20261022/evidence/legend-arceus-499edd94cb2e419693c84daf50d271ac/shiny-theme-24.png",
+      "bytes": 25931,
+      "sha256": "d735d3e3cf4be4f85f876e6744e155bb025afc81020f0cfc6ee01adeeb648ef7"
+    },
+    {
+      "original": "diagnostics/legend-arceus-499edd94cb2e419693c84daf50d271ac/shiny-theme-48.png",
+      "archived": "research/handoff-20261022/evidence/legend-arceus-499edd94cb2e419693c84daf50d271ac/shiny-theme-48.png",
+      "bytes": 28334,
+      "sha256": "938f39a8a1af9c5996f93a82a74305fe0f2d22141e7f97e30b89d3ffc8626624"
+    },
+    {
+      "original": "diagnostics/legend-arceus-499edd94cb2e419693c84daf50d271ac/shiny-theme-6.png",
+      "archived": "research/handoff-20261022/evidence/legend-arceus-499edd94cb2e419693c84daf50d271ac/shiny-theme-6.png",
+      "bytes": 24157,
+      "sha256": "f719f899633167666ed7af82266109e6d6ea5564081586c15b5361aa04cb6667"
+    },
+    {
+      "original": "diagnostics/legend-arceus-499edd94cb2e419693c84daf50d271ac/shiny-theme-64.png",
+      "archived": "research/handoff-20261022/evidence/legend-arceus-499edd94cb2e419693c84daf50d271ac/shiny-theme-64.png",
+      "bytes": 26227,
+      "sha256": "9ccdb2807f6f1685025263c51d2b2934587fc9755e2833ecc5d4be845cc9d4e5"
+    },
+    {
+      "original": "diagnostics/legend-arceus-499edd94cb2e419693c84daf50d271ac/shiny-theme-72.png",
+      "archived": "research/handoff-20261022/evidence/legend-arceus-499edd94cb2e419693c84daf50d271ac/shiny-theme-72.png",
+      "bytes": 29170,
+      "sha256": "64ae5e93649fa7953351f5e5c9134f76eb1a9e2f3d3a9b2f6077442bbd8f6039"
+    },
+    {
+      "original": "diagnostics/legend-arceus-499edd94cb2e419693c84daf50d271ac/shiny-theme-78.png",
+      "archived": "research/handoff-20261022/evidence/legend-arceus-499edd94cb2e419693c84daf50d271ac/shiny-theme-78.png",
+      "bytes": 28085,
+      "sha256": "165e1b602e10881eeebe7370d163356785083553aa4f210872c2b99bde49bddd"
+    },
+    {
+      "original": "diagnostics/legend-arceus-499edd94cb2e419693c84daf50d271ac/shiny-theme-8.png",
+      "archived": "research/handoff-20261022/evidence/legend-arceus-499edd94cb2e419693c84daf50d271ac/shiny-theme-8.png",
+      "bytes": 24687,
+      "sha256": "2f1375bcf90504612881f53d8583f678d7f7db57827519d40f0d3de70aad9855"
+    },
+    {
+      "original": "diagnostics/legend-arceus-64325ec5a1c944edbc1e99b4c48e3b27/legend-aura-normal.png",
+      "archived": "research/handoff-20261022/evidence/legend-arceus-64325ec5a1c944edbc1e99b4c48e3b27/legend-aura-normal.png",
+      "bytes": 27777,
+      "sha256": "681dad7db7f1c92fecab8aa1d16e9ca7ebeb1ffff1c1eb22ef287210c72f3edd"
+    },
+    {
+      "original": "diagnostics/legend-arceus-64325ec5a1c944edbc1e99b4c48e3b27/legend-aura-shiny.png",
+      "archived": "research/handoff-20261022/evidence/legend-arceus-64325ec5a1c944edbc1e99b4c48e3b27/legend-aura-shiny.png",
+      "bytes": 27825,
+      "sha256": "c60ac37214f7ec3ce62ef154477c62b008db9f0461e7ecb4b70585efae6a8ea3"
+    },
+    {
+      "original": "diagnostics/legend-arceus-64325ec5a1c944edbc1e99b4c48e3b27/normal-theme-0.png",
+      "archived": "research/handoff-20261022/evidence/legend-arceus-64325ec5a1c944edbc1e99b4c48e3b27/normal-theme-0.png",
+      "bytes": 22508,
+      "sha256": "244b221e4c71c79a6cf704398f7a18b007ae91681c3c27a556842e31af52484f"
+    },
+    {
+      "original": "diagnostics/legend-arceus-64325ec5a1c944edbc1e99b4c48e3b27/normal-theme-24.png",
+      "archived": "research/handoff-20261022/evidence/legend-arceus-64325ec5a1c944edbc1e99b4c48e3b27/normal-theme-24.png",
+      "bytes": 25653,
+      "sha256": "a459acf0dda3e6324e90b9bc7037356dd701c5aa5a90deeed305c9383cf6ea5e"
+    },
+    {
+      "original": "diagnostics/legend-arceus-64325ec5a1c944edbc1e99b4c48e3b27/normal-theme-48.png",
+      "archived": "research/handoff-20261022/evidence/legend-arceus-64325ec5a1c944edbc1e99b4c48e3b27/normal-theme-48.png",
+      "bytes": 28084,
+      "sha256": "031aecc0f67352c1ee80ff80aaca74f4857ca55df3a3d3b2a1e40924a56a3116"
+    },
+    {
+      "original": "diagnostics/legend-arceus-64325ec5a1c944edbc1e99b4c48e3b27/normal-theme-6.png",
+      "archived": "research/handoff-20261022/evidence/legend-arceus-64325ec5a1c944edbc1e99b4c48e3b27/normal-theme-6.png",
+      "bytes": 23939,
+      "sha256": "be6caf4f8274ca24f22c69a9684733e1dfaee9c66192013944bc1c347df9b84c"
+    },
+    {
+      "original": "diagnostics/legend-arceus-64325ec5a1c944edbc1e99b4c48e3b27/normal-theme-64.png",
+      "archived": "research/handoff-20261022/evidence/legend-arceus-64325ec5a1c944edbc1e99b4c48e3b27/normal-theme-64.png",
+      "bytes": 25998,
+      "sha256": "cb0e4a204d4f365b7cf0ebf6ef8458f141829a2274276ac810f9e4749f2ce9bb"
+    },
+    {
+      "original": "diagnostics/legend-arceus-64325ec5a1c944edbc1e99b4c48e3b27/normal-theme-72.png",
+      "archived": "research/handoff-20261022/evidence/legend-arceus-64325ec5a1c944edbc1e99b4c48e3b27/normal-theme-72.png",
+      "bytes": 28918,
+      "sha256": "e46fceb9907bd678311eaef25c2e4789f531342e73f44483833fb77ec97da6b6"
+    },
+    {
+      "original": "diagnostics/legend-arceus-64325ec5a1c944edbc1e99b4c48e3b27/normal-theme-78.png",
+      "archived": "research/handoff-20261022/evidence/legend-arceus-64325ec5a1c944edbc1e99b4c48e3b27/normal-theme-78.png",
+      "bytes": 27861,
+      "sha256": "d2c96c2bbd7c362985f9bbec4a3183e6c87bd3c66d36033f05133be4b62d27c4"
+    },
+    {
+      "original": "diagnostics/legend-arceus-64325ec5a1c944edbc1e99b4c48e3b27/normal-theme-8.png",
+      "archived": "research/handoff-20261022/evidence/legend-arceus-64325ec5a1c944edbc1e99b4c48e3b27/normal-theme-8.png",
+      "bytes": 24541,
+      "sha256": "b64170c1b3caaaf632d868cd0c671f562d549f41ddcc6e69da27c39095d0e630"
+    },
+    {
+      "original": "diagnostics/legend-arceus-64325ec5a1c944edbc1e99b4c48e3b27/shiny-theme-0.png",
+      "archived": "research/handoff-20261022/evidence/legend-arceus-64325ec5a1c944edbc1e99b4c48e3b27/shiny-theme-0.png",
+      "bytes": 22566,
+      "sha256": "f4a30496e2b56fbe76f1b4525fbb72345cba422b706b51a954eaea25ef42b9da"
+    },
+    {
+      "original": "diagnostics/legend-arceus-64325ec5a1c944edbc1e99b4c48e3b27/shiny-theme-24.png",
+      "archived": "research/handoff-20261022/evidence/legend-arceus-64325ec5a1c944edbc1e99b4c48e3b27/shiny-theme-24.png",
+      "bytes": 25914,
+      "sha256": "c90d182489bf7795e354b100f8de39a115a1b27096f9b736737c82796578f0e1"
+    },
+    {
+      "original": "diagnostics/legend-arceus-64325ec5a1c944edbc1e99b4c48e3b27/shiny-theme-48.png",
+      "archived": "research/handoff-20261022/evidence/legend-arceus-64325ec5a1c944edbc1e99b4c48e3b27/shiny-theme-48.png",
+      "bytes": 28334,
+      "sha256": "4f766a9513e65430d47b0de34f282927805dbae3178a0f817f5db888d495ebfc"
+    },
+    {
+      "original": "diagnostics/legend-arceus-64325ec5a1c944edbc1e99b4c48e3b27/shiny-theme-6.png",
+      "archived": "research/handoff-20261022/evidence/legend-arceus-64325ec5a1c944edbc1e99b4c48e3b27/shiny-theme-6.png",
+      "bytes": 24129,
+      "sha256": "3187c70f44af2d1d34567d036557cb3aa84263a6cf0ca7ddd8b588c29eb70eed"
+    },
+    {
+      "original": "diagnostics/legend-arceus-64325ec5a1c944edbc1e99b4c48e3b27/shiny-theme-64.png",
+      "archived": "research/handoff-20261022/evidence/legend-arceus-64325ec5a1c944edbc1e99b4c48e3b27/shiny-theme-64.png",
+      "bytes": 26202,
+      "sha256": "d454b032e8b74691058dd5b6b9c95457c61500b3636087659f1fe8c6debc0118"
+    },
+    {
+      "original": "diagnostics/legend-arceus-64325ec5a1c944edbc1e99b4c48e3b27/shiny-theme-72.png",
+      "archived": "research/handoff-20261022/evidence/legend-arceus-64325ec5a1c944edbc1e99b4c48e3b27/shiny-theme-72.png",
+      "bytes": 29135,
+      "sha256": "921c94f8a9de255b21c937cd8cecf475654f4242c921967b634acca4ec435266"
+    },
+    {
+      "original": "diagnostics/legend-arceus-64325ec5a1c944edbc1e99b4c48e3b27/shiny-theme-78.png",
+      "archived": "research/handoff-20261022/evidence/legend-arceus-64325ec5a1c944edbc1e99b4c48e3b27/shiny-theme-78.png",
+      "bytes": 28069,
+      "sha256": "7105402e4aeb791388eaf2e91ecda2ff438f0a2c4cbaacaaef7744d63b51d709"
+    },
+    {
+      "original": "diagnostics/legend-arceus-64325ec5a1c944edbc1e99b4c48e3b27/shiny-theme-8.png",
+      "archived": "research/handoff-20261022/evidence/legend-arceus-64325ec5a1c944edbc1e99b4c48e3b27/shiny-theme-8.png",
+      "bytes": 24651,
+      "sha256": "53ac10dd8a7da0f7b68ae64cbcadb5334ed8d111478d01d32cd0a51aa61d9520"
+    },
+    {
+      "original": "diagnostics/legend-arceus-72cd585f0c434024842df03940d5fad3/legend-aura-normal.png",
+      "archived": "research/handoff-20261022/evidence/legend-arceus-72cd585f0c434024842df03940d5fad3/legend-aura-normal.png",
+      "bytes": 25993,
+      "sha256": "02b5b43bee5399cf4b014cd5e7435aaec153a42019425f22d5bd592fa5a6e00e"
+    },
+    {
+      "original": "diagnostics/legend-arceus-72cd585f0c434024842df03940d5fad3/legend-aura-shiny.png",
+      "archived": "research/handoff-20261022/evidence/legend-arceus-72cd585f0c434024842df03940d5fad3/legend-aura-shiny.png",
+      "bytes": 25992,
+      "sha256": "e8254383a8b11e8e7bb5d41238040deb8f6d6dc0def3be4899ddb6b6e6057283"
+    },
+    {
+      "original": "diagnostics/legend-arceus-a1eef48c3dc14637824a7c88419d05de/legend-aura-normal.png",
+      "archived": "research/handoff-20261022/evidence/legend-arceus-a1eef48c3dc14637824a7c88419d05de/legend-aura-normal.png",
+      "bytes": 26146,
+      "sha256": "eb0fb1caa17ee580fe5c7c05bb5e1b5c4fb46874f193702d1d28ea91f5b6e365"
+    },
+    {
+      "original": "diagnostics/legend-arceus-a1eef48c3dc14637824a7c88419d05de/legend-aura-shiny.png",
+      "archived": "research/handoff-20261022/evidence/legend-arceus-a1eef48c3dc14637824a7c88419d05de/legend-aura-shiny.png",
+      "bytes": 26146,
+      "sha256": "0e8a798a211657361aa436448cc0284947c90d1ee2aff38e23918d015c0c1f33"
+    },
+    {
+      "original": "diagnostics/legend-arceus-d8f58611456a498097e088f2d4a94c18/legend-aura-normal.png",
+      "archived": "research/handoff-20261022/evidence/legend-arceus-d8f58611456a498097e088f2d4a94c18/legend-aura-normal.png",
+      "bytes": 26161,
+      "sha256": "c75914addc15d1a5aeaf38fb4f6f083c5e2357cf8c60a1e6d257a71a811dd640"
+    },
+    {
+      "original": "diagnostics/legend-arceus-d8f58611456a498097e088f2d4a94c18/legend-aura-shiny.png",
+      "archived": "research/handoff-20261022/evidence/legend-arceus-d8f58611456a498097e088f2d4a94c18/legend-aura-shiny.png",
+      "bytes": 26249,
+      "sha256": "c6bf8627766ec0768e0800939248485efc9485b183525c6a63f2ff15272ee539"
+    },
+    {
+      "original": "diagnostics/legend-arceus-db1fb7131ff940a9a84e7b9acd5a42a1/legend-aura-normal.png",
+      "archived": "research/handoff-20261022/evidence/legend-arceus-db1fb7131ff940a9a84e7b9acd5a42a1/legend-aura-normal.png",
+      "bytes": 27774,
+      "sha256": "b6de1417a0630e3d66e9435504724692335b15eef04b309bbe5f29e332802ffa"
+    },
+    {
+      "original": "diagnostics/legend-arceus-db1fb7131ff940a9a84e7b9acd5a42a1/legend-aura-shiny.png",
+      "archived": "research/handoff-20261022/evidence/legend-arceus-db1fb7131ff940a9a84e7b9acd5a42a1/legend-aura-shiny.png",
+      "bytes": 27848,
+      "sha256": "014f28414bb516f9c1f6b6ca06c6c846daa43f1543af72e29475d6a3ee9559da"
+    },
+    {
+      "original": "diagnostics/legend-arceus-db1fb7131ff940a9a84e7b9acd5a42a1/normal-theme-0.png",
+      "archived": "research/handoff-20261022/evidence/legend-arceus-db1fb7131ff940a9a84e7b9acd5a42a1/normal-theme-0.png",
+      "bytes": 22521,
+      "sha256": "f2c7f56b18e310cf1f3b17b2599efb279f6541902420301d755c662f0e1ac355"
+    },
+    {
+      "original": "diagnostics/legend-arceus-db1fb7131ff940a9a84e7b9acd5a42a1/normal-theme-24.png",
+      "archived": "research/handoff-20261022/evidence/legend-arceus-db1fb7131ff940a9a84e7b9acd5a42a1/normal-theme-24.png",
+      "bytes": 25680,
+      "sha256": "2c31386e21ee0bf29b0a8628ca58c0693cf614876d17ee198020a6b338086190"
+    },
+    {
+      "original": "diagnostics/legend-arceus-db1fb7131ff940a9a84e7b9acd5a42a1/normal-theme-48.png",
+      "archived": "research/handoff-20261022/evidence/legend-arceus-db1fb7131ff940a9a84e7b9acd5a42a1/normal-theme-48.png",
+      "bytes": 28111,
+      "sha256": "638f7c273a6c58d463c7214febc9838ee3b21598fdd9b40b7fc34b7e6f13bc76"
+    },
+    {
+      "original": "diagnostics/legend-arceus-db1fb7131ff940a9a84e7b9acd5a42a1/normal-theme-6.png",
+      "archived": "research/handoff-20261022/evidence/legend-arceus-db1fb7131ff940a9a84e7b9acd5a42a1/normal-theme-6.png",
+      "bytes": 23960,
+      "sha256": "70bd6462cb7edd1da04ca77a3f949cb0e3c2d3d064e47e2497fcba15caf684eb"
+    },
+    {
+      "original": "diagnostics/legend-arceus-db1fb7131ff940a9a84e7b9acd5a42a1/normal-theme-64.png",
+      "archived": "research/handoff-20261022/evidence/legend-arceus-db1fb7131ff940a9a84e7b9acd5a42a1/normal-theme-64.png",
+      "bytes": 26005,
+      "sha256": "66185df5672be3342dd8c3792ff34dce68a7701feff85deeae8c800e8582a5f2"
+    },
+    {
+      "original": "diagnostics/legend-arceus-db1fb7131ff940a9a84e7b9acd5a42a1/normal-theme-72.png",
+      "archived": "research/handoff-20261022/evidence/legend-arceus-db1fb7131ff940a9a84e7b9acd5a42a1/normal-theme-72.png",
+      "bytes": 28931,
+      "sha256": "f4c91519fb47a700044d1c2293750835abbe9fa7d5e0cb8f3cecaf4001191de3"
+    },
+    {
+      "original": "diagnostics/legend-arceus-db1fb7131ff940a9a84e7b9acd5a42a1/normal-theme-78.png",
+      "archived": "research/handoff-20261022/evidence/legend-arceus-db1fb7131ff940a9a84e7b9acd5a42a1/normal-theme-78.png",
+      "bytes": 27869,
+      "sha256": "3fbbc8671a464ce0c05b4a66cecd07bd9be5568619989247f55a9d7cf94d18b7"
+    },
+    {
+      "original": "diagnostics/legend-arceus-db1fb7131ff940a9a84e7b9acd5a42a1/normal-theme-8.png",
+      "archived": "research/handoff-20261022/evidence/legend-arceus-db1fb7131ff940a9a84e7b9acd5a42a1/normal-theme-8.png",
+      "bytes": 24565,
+      "sha256": "7283ca4f6301a10a7eb59a97e80f254d1cc20b7a320fd3462b985986e133c991"
+    },
+    {
+      "original": "diagnostics/legend-arceus-db1fb7131ff940a9a84e7b9acd5a42a1/shiny-theme-0.png",
+      "archived": "research/handoff-20261022/evidence/legend-arceus-db1fb7131ff940a9a84e7b9acd5a42a1/shiny-theme-0.png",
+      "bytes": 22577,
+      "sha256": "2e370c0a37c472b143a2507508a22bdca969c35065f4bb9ab40620509285e45a"
+    },
+    {
+      "original": "diagnostics/legend-arceus-db1fb7131ff940a9a84e7b9acd5a42a1/shiny-theme-24.png",
+      "archived": "research/handoff-20261022/evidence/legend-arceus-db1fb7131ff940a9a84e7b9acd5a42a1/shiny-theme-24.png",
+      "bytes": 25805,
+      "sha256": "5849472036d76962781edb3135f5348fd1f87dc58e54b49385ba5958de00a01a"
+    },
+    {
+      "original": "diagnostics/legend-arceus-db1fb7131ff940a9a84e7b9acd5a42a1/shiny-theme-48.png",
+      "archived": "research/handoff-20261022/evidence/legend-arceus-db1fb7131ff940a9a84e7b9acd5a42a1/shiny-theme-48.png",
+      "bytes": 28252,
+      "sha256": "b2a7e0a8b99ec43cf9dcbbe43a36e604ae15d47ab49bf2869fee3a5711b2e0ee"
+    },
+    {
+      "original": "diagnostics/legend-arceus-db1fb7131ff940a9a84e7b9acd5a42a1/shiny-theme-6.png",
+      "archived": "research/handoff-20261022/evidence/legend-arceus-db1fb7131ff940a9a84e7b9acd5a42a1/shiny-theme-6.png",
+      "bytes": 24051,
+      "sha256": "166324a5b5d6a4ac0910cba7eea52626fee08a4ec0ec0609ec5c37ab2367e30c"
+    },
+    {
+      "original": "diagnostics/legend-arceus-db1fb7131ff940a9a84e7b9acd5a42a1/shiny-theme-64.png",
+      "archived": "research/handoff-20261022/evidence/legend-arceus-db1fb7131ff940a9a84e7b9acd5a42a1/shiny-theme-64.png",
+      "bytes": 26098,
+      "sha256": "37bedcbdc7ac790e1e66e5ec7d5737f61874839d0691bfa56190d4770e0b2bc1"
+    },
+    {
+      "original": "diagnostics/legend-arceus-db1fb7131ff940a9a84e7b9acd5a42a1/shiny-theme-72.png",
+      "archived": "research/handoff-20261022/evidence/legend-arceus-db1fb7131ff940a9a84e7b9acd5a42a1/shiny-theme-72.png",
+      "bytes": 29030,
+      "sha256": "9ec51e357471c263dbbdbe7aa281415592121cfa6e1043c967bc8dea6757a17f"
+    },
+    {
+      "original": "diagnostics/legend-arceus-db1fb7131ff940a9a84e7b9acd5a42a1/shiny-theme-78.png",
+      "archived": "research/handoff-20261022/evidence/legend-arceus-db1fb7131ff940a9a84e7b9acd5a42a1/shiny-theme-78.png",
+      "bytes": 27932,
+      "sha256": "2221fe6aefe9bca0852584537d71dab89d062846dc16494727fde108377c0057"
+    },
+    {
+      "original": "diagnostics/legend-arceus-db1fb7131ff940a9a84e7b9acd5a42a1/shiny-theme-8.png",
+      "archived": "research/handoff-20261022/evidence/legend-arceus-db1fb7131ff940a9a84e7b9acd5a42a1/shiny-theme-8.png",
+      "bytes": 24600,
+      "sha256": "2a201dd19170f59b7344d5de7673e6b8b636209c39315d326b00476014b6bf1b"
+    },
+    {
+      "original": "diagnostics/legendary-frame-arceus-reward.png",
+      "archived": "research/handoff-20261022/evidence/legendary-frame-arceus-reward.png",
+      "bytes": 21482,
+      "sha256": "8fe75a21b24bfca5bf8b92f1ff26d452823be36f98fadbbe06de70515dd0b5e4"
+    },
+    {
+      "original": "diagnostics/legendary-frame-arceus_fairy-reward.png",
+      "archived": "research/handoff-20261022/evidence/legendary-frame-arceus_fairy-reward.png",
+      "bytes": 21690,
+      "sha256": "761845e805fa1720f21b8cae56bd011fd55f406e2986b77ca51af6c0af3912a8"
+    },
+    {
+      "original": "diagnostics/legendary-frame-articuno-particles.png",
+      "archived": "research/handoff-20261022/evidence/legendary-frame-articuno-particles.png",
+      "bytes": 21057,
+      "sha256": "1412b1b08db74e643334cde874c5cc01232f9d83604dc061a79f4987ffd02710"
+    },
+    {
+      "original": "diagnostics/legendary-frame-articuno.png",
+      "archived": "research/handoff-20261022/evidence/legendary-frame-articuno.png",
+      "bytes": 17886,
+      "sha256": "442c301825b972a206dd0ed3e4734ac4b910822dee98e6e63ad94d8e0d541602"
+    },
+    {
+      "original": "diagnostics/legendary-frame-darkrai-particles.png",
+      "archived": "research/handoff-20261022/evidence/legendary-frame-darkrai-particles.png",
+      "bytes": 23347,
+      "sha256": "d08a3429f5ebb8d6a7ebb9e4b9e8e660e120554afe4e774e17b6c8d220806d2a"
+    },
+    {
+      "original": "diagnostics/legendary-frame-darkrai.png",
+      "archived": "research/handoff-20261022/evidence/legendary-frame-darkrai.png",
+      "bytes": 23235,
+      "sha256": "a3d9224bfb9bb419a956bb913445cf21178c05ba483cfcbfe1724ae1966c188e"
+    },
+    {
+      "original": "diagnostics/legendary-frame-lugia-particles.png",
+      "archived": "research/handoff-20261022/evidence/legendary-frame-lugia-particles.png",
+      "bytes": 21289,
+      "sha256": "47e17151ef336bd4f94a08a32d22cff9dec7dff551213ef960987c3aca1647fa"
+    },
+    {
+      "original": "diagnostics/legendary-frame-mew-particles.png",
+      "archived": "research/handoff-20261022/evidence/legendary-frame-mew-particles.png",
+      "bytes": 21587,
+      "sha256": "babe5341c5260f0e1f67da1a25197e3591a4602f3275975404f3e83d00fdadaa"
+    },
+    {
+      "original": "diagnostics/legendary-frame-mew.png",
+      "archived": "research/handoff-20261022/evidence/legendary-frame-mew.png",
+      "bytes": 21377,
+      "sha256": "36bd38fcc146ab43aaa2bbab28e95f9969696d3bc4f05fce272a6a7a1cc68675"
+    },
+    {
+      "original": "diagnostics/legendary-frame-mewtwo-particles.png",
+      "archived": "research/handoff-20261022/evidence/legendary-frame-mewtwo-particles.png",
+      "bytes": 20507,
+      "sha256": "83e52e71133f4a572cc5919f8bfb08610ac29c4417300cff64eeaab64beebc00"
+    },
+    {
+      "original": "diagnostics/legendary-frame-mewtwo.png",
+      "archived": "research/handoff-20261022/evidence/legendary-frame-mewtwo.png",
+      "bytes": 20377,
+      "sha256": "44931b14bd9c65491bdb6c80eec46078aeb3bc6410e1ae78df79614afd121065"
+    },
+    {
+      "original": "diagnostics/legendary-frame-moltres-particles.png",
+      "archived": "research/handoff-20261022/evidence/legendary-frame-moltres-particles.png",
+      "bytes": 21319,
+      "sha256": "c8db941631f12d1612be8073d4cb69a435e969fc2cb2f013f480af79aaa72407"
+    },
+    {
+      "original": "diagnostics/legendary-frame-rayquaza-particles.png",
+      "archived": "research/handoff-20261022/evidence/legendary-frame-rayquaza-particles.png",
+      "bytes": 26508,
+      "sha256": "8c791b8dfc811617d3cc5fe628b3f4f7deaee2ee52b460004891950d4a84d209"
+    },
+    {
+      "original": "diagnostics/legendary-frame-zapdos-particles.png",
+      "archived": "research/handoff-20261022/evidence/legendary-frame-zapdos-particles.png",
+      "bytes": 21256,
+      "sha256": "1a065ca1a33b2114b4c5125599734ecece8f687b6e8d172078801e77b43a73a3"
+    },
+    {
+      "original": "diagnostics/legendary-frame-zapdos.png",
+      "archived": "research/handoff-20261022/evidence/legendary-frame-zapdos.png",
+      "bytes": 21083,
+      "sha256": "cb47741597037472f08736ba6e009f0bb2ebd02bc311a3c21ad147b7500f87a1"
+    },
+    {
+      "original": "diagnostics/legendary-material-palette-jewel.png",
+      "archived": "research/handoff-20261022/evidence/legendary-material-palette-jewel.png",
+      "bytes": 48880,
+      "sha256": "09a2f986b6d46a44c85d524da4b7ec0d0820fa2c572d2899c3e6081a62980bbe"
+    },
+    {
+      "original": "diagnostics/legendary-material-palette-top.png",
+      "archived": "research/handoff-20261022/evidence/legendary-material-palette-top.png",
+      "bytes": 80843,
+      "sha256": "26fca7434d181dca1c73680de1e7d8d0e61cd54f9af85c39020f5f848f420e0b"
+    },
+    {
+      "original": "diagnostics/legendary-palette-board-top.png",
+      "archived": "research/handoff-20261022/evidence/legendary-palette-board-top.png",
+      "bytes": 41909,
+      "sha256": "e2a5b9a782ae61f3fb61883dfb08fba5e8179ccf20d2141040647fd2e99969c2"
+    },
+    {
+      "original": "diagnostics/legendary-palette-board-v2-top.png",
+      "archived": "research/handoff-20261022/evidence/legendary-palette-board-v2-top.png",
+      "bytes": 60892,
+      "sha256": "3179af60bc6b271149915613db93b73d2c824b57eb9a5245916587fa25e7c04c"
+    }
+  ],
+  "count": 133,
+  "policy": "All PNG/GIF/CSV/Markdown in the explicitly named source-generated test folders and named root previews; no quality-based filtering.",
+  "excluded": "Real profile/account/installer backups, save files, test credentials, binaries, ZIPs, caches, unrelated historical diagnostic folders. Product assets and research sources are staged independently in full."
+}

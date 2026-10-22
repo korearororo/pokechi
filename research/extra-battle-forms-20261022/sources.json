@@ -1,0 +1,5436 @@
+{
+  "scope": [
+    {
+      "number": 716,
+      "identifier": "xerneas-active",
+      "korean_name": "제르네아스",
+      "korean_form": "액티브모드",
+      "category": "other-transformation",
+      "introduced_generation": "6",
+      "app_registered": false,
+      "metadata_form_id": "716"
+    },
+    {
+      "number": 351,
+      "identifier": "castform-sunny",
+      "korean_name": "캐스퐁",
+      "korean_form": "태양의 모습",
+      "category": "other-transformation",
+      "introduced_generation": "3",
+      "app_registered": false,
+      "metadata_form_id": "10028"
+    },
+    {
+      "number": 351,
+      "identifier": "castform-rainy",
+      "korean_name": "캐스퐁",
+      "korean_form": "빗방울의 모습",
+      "category": "other-transformation",
+      "introduced_generation": "3",
+      "app_registered": false,
+      "metadata_form_id": "10029"
+    },
+    {
+      "number": 351,
+      "identifier": "castform-snowy",
+      "korean_name": "캐스퐁",
+      "korean_form": "설운의 모습",
+      "category": "other-transformation",
+      "introduced_generation": "3",
+      "app_registered": false,
+      "metadata_form_id": "10030"
+    },
+    {
+      "number": 421,
+      "identifier": "cherrim-sunshine",
+      "korean_name": "체리꼬",
+      "korean_form": "포지폼",
+      "category": "other-transformation",
+      "introduced_generation": "4",
+      "app_registered": false,
+      "metadata_form_id": "10038"
+    },
+    {
+      "number": 555,
+      "identifier": "darmanitan-zen",
+      "korean_name": "불비달마",
+      "korean_form": "달마모드",
+      "category": "other-transformation",
+      "introduced_generation": "5",
+      "app_registered": false,
+      "metadata_form_id": "10067"
+    },
+    {
+      "number": 648,
+      "identifier": "meloetta-pirouette",
+      "korean_name": "메로엣타",
+      "korean_form": "스텝폼",
+      "category": "other-transformation",
+      "introduced_generation": "5",
+      "app_registered": false,
+      "metadata_form_id": "10074"
+    },
+    {
+      "number": 681,
+      "identifier": "aegislash-blade",
+      "korean_name": "킬가르도",
+      "korean_form": "블레이드폼",
+      "category": "other-transformation",
+      "introduced_generation": "6",
+      "app_registered": false,
+      "metadata_form_id": "10125"
+    },
+    {
+      "number": 658,
+      "identifier": "greninja-ash",
+      "korean_name": "개굴닌자",
+      "korean_form": "지우개굴닌자",
+      "category": "other-transformation",
+      "introduced_generation": "7",
+      "app_registered": false,
+      "metadata_form_id": "10219"
+    },
+    {
+      "number": 718,
+      "identifier": "zygarde-complete",
+      "korean_name": "지가르데",
+      "korean_form": "퍼펙트폼",
+      "category": "other-transformation",
+      "introduced_generation": "7",
+      "app_registered": false,
+      "metadata_form_id": "10222"
+    },
+    {
+      "number": 746,
+      "identifier": "wishiwashi-school",
+      "korean_name": "약어리",
+      "korean_form": "군집의 모습",
+      "category": "other-transformation",
+      "introduced_generation": "7",
+      "app_registered": false,
+      "metadata_form_id": "10229"
+    },
+    {
+      "number": 778,
+      "identifier": "mimikyu-busted",
+      "korean_name": "따라큐",
+      "korean_form": "들킨 모습",
+      "category": "other-transformation",
+      "introduced_generation": "7",
+      "app_registered": false,
+      "metadata_form_id": "10262"
+    },
+    {
+      "number": 778,
+      "identifier": "mimikyu-totem-busted",
+      "korean_name": "따라큐",
+      "korean_form": "",
+      "category": "other-transformation",
+      "introduced_generation": "7",
+      "app_registered": false,
+      "metadata_form_id": "10264"
+    },
+    {
+      "number": 800,
+      "identifier": "necrozma-ultra",
+      "korean_name": "네크로즈마",
+      "korean_form": "울트라네크로즈마",
+      "category": "other-transformation",
+      "introduced_generation": "7",
+      "app_registered": false,
+      "metadata_form_id": "10316"
+    },
+    {
+      "number": 555,
+      "identifier": "darmanitan-galar-zen",
+      "korean_name": "불비달마",
+      "korean_form": "달마모드",
+      "category": "other-transformation",
+      "introduced_generation": "8",
+      "app_registered": false,
+      "metadata_form_id": "10337"
+    },
+    {
+      "number": 845,
+      "identifier": "cramorant-gulping",
+      "korean_name": "윽우지",
+      "korean_form": "그대로 삼킨 모습",
+      "category": "other-transformation",
+      "introduced_generation": "8",
+      "app_registered": false,
+      "metadata_form_id": "10341"
+    },
+    {
+      "number": 845,
+      "identifier": "cramorant-gorging",
+      "korean_name": "윽우지",
+      "korean_form": "통째로 삼킨 모습",
+      "category": "other-transformation",
+      "introduced_generation": "8",
+      "app_registered": false,
+      "metadata_form_id": "10342"
+    },
+    {
+      "number": 875,
+      "identifier": "eiscue-noice",
+      "korean_name": "빙큐보",
+      "korean_form": "나이스페이스",
+      "category": "other-transformation",
+      "introduced_generation": "8",
+      "app_registered": false,
+      "metadata_form_id": "10354"
+    },
+    {
+      "number": 877,
+      "identifier": "morpeko-hangry",
+      "korean_name": "모르페코",
+      "korean_form": "배고픈 모양",
+      "category": "other-transformation",
+      "introduced_generation": "8",
+      "app_registered": false,
+      "metadata_form_id": "10356"
+    },
+    {
+      "number": 888,
+      "identifier": "zacian-crowned",
+      "korean_name": "자시안",
+      "korean_form": "검왕",
+      "category": "requested-three",
+      "introduced_generation": "8",
+      "app_registered": false,
+      "metadata_form_id": "10357"
+    },
+    {
+      "number": 889,
+      "identifier": "zamazenta-crowned",
+      "korean_name": "자마젠타",
+      "korean_form": "방패왕",
+      "category": "requested-three",
+      "introduced_generation": "8",
+      "app_registered": false,
+      "metadata_form_id": "10358"
+    },
+    {
+      "number": 890,
+      "identifier": "eternatus-eternamax",
+      "korean_name": "무한다이노",
+      "korean_form": "무한다이맥스",
+      "category": "requested-three",
+      "introduced_generation": "8",
+      "app_registered": false,
+      "metadata_form_id": "10359"
+    },
+    {
+      "number": 964,
+      "identifier": "palafin-hero",
+      "korean_name": "돌핀맨",
+      "korean_form": "",
+      "category": "other-transformation",
+      "introduced_generation": "9",
+      "app_registered": false,
+      "metadata_form_id": "10425"
+    },
+    {
+      "number": 1024,
+      "identifier": "terapagos-terastal",
+      "korean_name": "테라파고스",
+      "korean_form": "",
+      "category": "other-transformation",
+      "introduced_generation": "9",
+      "app_registered": false,
+      "metadata_form_id": "10445"
+    },
+    {
+      "number": 1024,
+      "identifier": "terapagos-stellar",
+      "korean_name": "테라파고스",
+      "korean_form": "",
+      "category": "other-transformation",
+      "introduced_generation": "9",
+      "app_registered": false,
+      "metadata_form_id": "10446"
+    }
+  ],
+  "pmdSource": {
+    "commit": "88d8dce4d2906234178f0018479a6fbc5727e3c7",
+    "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/tracker.json",
+    "sha256": "d79a064b451e430c586423e58dc17f3357e07d6c118a5928ae89e1bcdb4fbd08",
+    "commitLookup": "https://api.github.com/repos/PMDCollab/SpriteCollab/commits?path=tracker.json&per_page=1"
+  },
+  "followerRevision": "7b4344c7ee867c98c8fb9d6026791df4f8eaecf7",
+  "variants": [
+    {
+      "identifier": "xerneas-active",
+      "color": "normal",
+      "sourcePath": "0716",
+      "folder": "research/extra-battle-forms-20261022/pmd/xerneas-active/normal",
+      "sourceName": "Xerneas",
+      "credit": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "listed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "animations": {
+        "Idle": {
+          "status": "structurally-valid",
+          "frameSize": [
+            56,
+            120
+          ],
+          "frames": 6,
+          "directions": 8,
+          "durations": [
+            60,
+            8,
+            8,
+            8,
+            40,
+            8
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          "sha256": "7f4b1e46189a5d81cd867ae2f8738e7f0ff72c8f4ae5f697a2bc4e2caca0ac5f",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        },
+        "Walk": {
+          "status": "structurally-valid",
+          "frameSize": [
+            64,
+            120
+          ],
+          "frames": 4,
+          "directions": 8,
+          "durations": [
+            10,
+            12,
+            10,
+            12
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "sha256": "ffa1535652f9c2ad8ab4561826cab2fca3d97fa11583c13c91e305cbfd145557",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        }
+      }
+    },
+    {
+      "identifier": "xerneas-active",
+      "color": "shiny",
+      "sourcePath": "0716/0000/0001",
+      "folder": "research/extra-battle-forms-20261022/pmd/xerneas-active/shiny",
+      "sourceName": "Shiny",
+      "credit": {
+        "primary": "<@!576876006636519434>",
+        "secondary": [],
+        "total": 1
+      },
+      "listed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "animations": {
+        "Idle": {
+          "status": "structurally-valid",
+          "frameSize": [
+            56,
+            120
+          ],
+          "frames": 6,
+          "directions": 8,
+          "durations": [
+            60,
+            8,
+            8,
+            8,
+            40,
+            8
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          "sha256": "233e064a8689bb2ecac388dfc552fa49f2274f593486aa8041a58e98344bf5a8",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        },
+        "Walk": {
+          "status": "structurally-valid",
+          "frameSize": [
+            64,
+            120
+          ],
+          "frames": 4,
+          "directions": 8,
+          "durations": [
+            10,
+            12,
+            10,
+            12
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "sha256": "7ef850dc718d9a0f0cbd0c3ce4da67cb2ec2b21960ff6b5cec0977fc06dd607f",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        }
+      }
+    },
+    {
+      "identifier": "castform-sunny",
+      "color": "normal",
+      "sourcePath": "0351/0001",
+      "folder": "research/extra-battle-forms-20261022/pmd/castform-sunny/normal",
+      "sourceName": "Sunny",
+      "credit": {
+        "primary": "CHUNSOFT",
+        "secondary": [],
+        "total": 1
+      },
+      "listed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "animations": {
+        "Idle": {
+          "status": "structurally-valid",
+          "frameSize": [
+            24,
+            40
+          ],
+          "frames": 9,
+          "directions": 8,
+          "durations": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "sha256": "4cdbd606dfb644af642dd0fb6ec2031e167a695d0083c4185ba5e3030950810b",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        },
+        "Walk": {
+          "status": "structurally-valid",
+          "frameSize": [
+            32,
+            48
+          ],
+          "frames": 9,
+          "directions": 8,
+          "durations": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            6,
+            6,
+            6,
+            6
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "sha256": "87a1c5240090fd192e39e0db4663bb0988c530be6c3aaf1e9308a93ec2c38a4d",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        }
+      }
+    },
+    {
+      "identifier": "castform-sunny",
+      "color": "shiny",
+      "sourcePath": "0351/0001/0001",
+      "folder": "research/extra-battle-forms-20261022/pmd/castform-sunny/shiny",
+      "sourceName": "Shiny",
+      "credit": {
+        "primary": "<@!207188665959448576>",
+        "secondary": [
+          "<@!576876006636519434>"
+        ],
+        "total": 2
+      },
+      "listed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "animations": {
+        "Idle": {
+          "status": "structurally-valid",
+          "frameSize": [
+            24,
+            40
+          ],
+          "frames": 9,
+          "directions": 8,
+          "durations": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "sha256": "afff9f5d90b5f77f5cc6317eb1ddb32d17ff35bc8e7661ea8c1cb4a9908728b0",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        },
+        "Walk": {
+          "status": "structurally-valid",
+          "frameSize": [
+            32,
+            48
+          ],
+          "frames": 9,
+          "directions": 8,
+          "durations": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            6,
+            6,
+            6,
+            6
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "sha256": "1768b12f0c7c16ef08006776db0ef2a6974d507045d3ab64c0b5fa6f976f581e",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        }
+      }
+    },
+    {
+      "identifier": "castform-rainy",
+      "color": "normal",
+      "sourcePath": "0351/0002",
+      "folder": "research/extra-battle-forms-20261022/pmd/castform-rainy/normal",
+      "sourceName": "Rainy",
+      "credit": {
+        "primary": "CHUNSOFT",
+        "secondary": [],
+        "total": 1
+      },
+      "listed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "animations": {
+        "Idle": {
+          "status": "structurally-valid",
+          "frameSize": [
+            24,
+            48
+          ],
+          "frames": 8,
+          "directions": 8,
+          "durations": [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "sha256": "76e0b17ef467843c0892b21dfb9b2dfe527b613eb95c66e52063b1ab544a2544",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        },
+        "Walk": {
+          "status": "structurally-valid",
+          "frameSize": [
+            24,
+            48
+          ],
+          "frames": 8,
+          "directions": 8,
+          "durations": [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "sha256": "d085caddbe96ec16d95fac4368d100cd0a4e4f78fef3814e97da86bbc4e043f3",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        }
+      }
+    },
+    {
+      "identifier": "castform-rainy",
+      "color": "shiny",
+      "sourcePath": "0351/0002/0001",
+      "folder": "research/extra-battle-forms-20261022/pmd/castform-rainy/shiny",
+      "sourceName": "Shiny",
+      "credit": {
+        "primary": "<@!207188665959448576>",
+        "secondary": [
+          "<@!576876006636519434>"
+        ],
+        "total": 2
+      },
+      "listed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "animations": {
+        "Idle": {
+          "status": "structurally-valid",
+          "frameSize": [
+            24,
+            48
+          ],
+          "frames": 8,
+          "directions": 8,
+          "durations": [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "sha256": "d6f252aefc3fdfdc47833a2d225f7d0229ff0d9b86009e39812abd95bf597956",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        },
+        "Walk": {
+          "status": "structurally-valid",
+          "frameSize": [
+            24,
+            48
+          ],
+          "frames": 8,
+          "directions": 8,
+          "durations": [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "sha256": "3f21ff530f1cfe311e6274e39919793d18ae78ee70e124578065698cf5f4bf32",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        }
+      }
+    },
+    {
+      "identifier": "castform-snowy",
+      "color": "normal",
+      "sourcePath": "0351/0003",
+      "folder": "research/extra-battle-forms-20261022/pmd/castform-snowy/normal",
+      "sourceName": "Snowy",
+      "credit": {
+        "primary": "CHUNSOFT",
+        "secondary": [],
+        "total": 1
+      },
+      "listed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "animations": {
+        "Idle": {
+          "status": "structurally-valid",
+          "frameSize": [
+            24,
+            48
+          ],
+          "frames": 4,
+          "directions": 8,
+          "durations": [
+            8,
+            12,
+            8,
+            12
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "sha256": "f9b3635f1565b5fb4b2a8f0e30259328fdcfd384d48219f38488214d95afe940",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        },
+        "Walk": {
+          "status": "structurally-valid",
+          "frameSize": [
+            24,
+            56
+          ],
+          "frames": 8,
+          "directions": 8,
+          "durations": [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "sha256": "fa9d32929fda6e1f8fa4086118a9fd83003b17fb7a1ab04f9ede2c16f5ce75f6",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        }
+      }
+    },
+    {
+      "identifier": "castform-snowy",
+      "color": "shiny",
+      "sourcePath": "0351/0003/0001",
+      "folder": "research/extra-battle-forms-20261022/pmd/castform-snowy/shiny",
+      "sourceName": "Shiny",
+      "credit": {
+        "primary": "<@!207188665959448576>",
+        "secondary": [
+          "<@!576876006636519434>"
+        ],
+        "total": 2
+      },
+      "listed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "animations": {
+        "Idle": {
+          "status": "structurally-valid",
+          "frameSize": [
+            24,
+            48
+          ],
+          "frames": 4,
+          "directions": 8,
+          "durations": [
+            8,
+            12,
+            8,
+            12
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "sha256": "e1460fe1f82929b789e50ec37fb11e824b4f9888abdce5e4ae3d1d778ea2b0b2",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        },
+        "Walk": {
+          "status": "structurally-valid",
+          "frameSize": [
+            24,
+            56
+          ],
+          "frames": 8,
+          "directions": 8,
+          "durations": [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "sha256": "fa60fe64418bc9d0199d06f0c3051d5330e9244364ceeab7a633d495da2c64e9",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        }
+      }
+    },
+    {
+      "identifier": "cherrim-sunshine",
+      "color": "normal",
+      "sourcePath": "0421/0001",
+      "folder": "research/extra-battle-forms-20261022/pmd/cherrim-sunshine/normal",
+      "sourceName": "Sunshine",
+      "credit": {
+        "primary": "CHUNSOFT",
+        "secondary": [
+          "<@!330751862590406656>"
+        ],
+        "total": 2
+      },
+      "listed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "animations": {
+        "Idle": {
+          "status": "structurally-valid",
+          "frameSize": [
+            24,
+            40
+          ],
+          "frames": 4,
+          "directions": 8,
+          "durations": [
+            30,
+            2,
+            8,
+            2
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "sha256": "955f287b359e307dc4e98d2686a2ac82a1f7f1275b14791a5e98ce7c86231ebd",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        },
+        "Walk": {
+          "status": "structurally-valid",
+          "frameSize": [
+            24,
+            40
+          ],
+          "frames": 12,
+          "directions": 8,
+          "durations": [
+            4,
+            2,
+            2,
+            6,
+            4,
+            2,
+            4,
+            2,
+            2,
+            6,
+            4,
+            2
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "sha256": "339c09877e90c82be78dcac688df00418c706145c2d735ea72151ff3d72a3b09",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        }
+      }
+    },
+    {
+      "identifier": "cherrim-sunshine",
+      "color": "shiny",
+      "sourcePath": "0421/0001/0001",
+      "folder": "research/extra-battle-forms-20261022/pmd/cherrim-sunshine/shiny",
+      "sourceName": "Shiny",
+      "credit": {
+        "primary": "<@!95650095034273792>",
+        "secondary": [
+          "<@!330751862590406656>"
+        ],
+        "total": 2
+      },
+      "listed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "animations": {
+        "Idle": {
+          "status": "structurally-valid",
+          "frameSize": [
+            24,
+            40
+          ],
+          "frames": 4,
+          "directions": 8,
+          "durations": [
+            30,
+            2,
+            8,
+            2
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "sha256": "720e46a086ca7a734063cece9cee5f028300e42273de60218ffad6d3dc71469f",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        },
+        "Walk": {
+          "status": "structurally-valid",
+          "frameSize": [
+            24,
+            40
+          ],
+          "frames": 12,
+          "directions": 8,
+          "durations": [
+            4,
+            2,
+            2,
+            6,
+            4,
+            2,
+            4,
+            2,
+            2,
+            6,
+            4,
+            2
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "sha256": "f597a73020616a28d4c86c8864009a2aa4f052cbaa430f907f8a0c9d349524fc",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        }
+      }
+    },
+    {
+      "identifier": "darmanitan-zen",
+      "color": "normal",
+      "sourcePath": "0555/0001",
+      "folder": "research/extra-battle-forms-20261022/pmd/darmanitan-zen/normal",
+      "sourceName": "Zen",
+      "credit": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "listed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "animations": {
+        "Idle": {
+          "status": "structurally-valid",
+          "frameSize": [
+            32,
+            32
+          ],
+          "frames": 1,
+          "directions": 8,
+          "durations": [
+            20
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "sha256": "4d4a0abbbb08411885704c01c1bfe2dbb195b5574f2c191e10d3ed43fb2eec45",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        },
+        "Walk": {
+          "status": "structurally-valid",
+          "frameSize": [
+            32,
+            48
+          ],
+          "frames": 4,
+          "directions": 8,
+          "durations": [
+            12,
+            8,
+            12,
+            8
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "sha256": "132557b809ddf90d9e0818dd0884174dd326612a5d7d687b1ab66cd49bee78bf",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        }
+      }
+    },
+    {
+      "identifier": "darmanitan-zen",
+      "color": "shiny",
+      "sourcePath": "0555/0001/0001",
+      "folder": "research/extra-battle-forms-20261022/pmd/darmanitan-zen/shiny",
+      "sourceName": "Shiny",
+      "credit": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "listed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "animations": {
+        "Idle": {
+          "status": "structurally-valid",
+          "frameSize": [
+            32,
+            32
+          ],
+          "frames": 1,
+          "directions": 8,
+          "durations": [
+            20
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "sha256": "8e93e84333470fdaec031621889c2a026496d48ba5b67d8c9e2f4522cab23360",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        },
+        "Walk": {
+          "status": "structurally-valid",
+          "frameSize": [
+            32,
+            48
+          ],
+          "frames": 4,
+          "directions": 8,
+          "durations": [
+            12,
+            8,
+            12,
+            8
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "sha256": "e6e71215ce9072515af3d5915d88aaa62bd2fa2309027971ff17302f92aa2fde",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        }
+      }
+    },
+    {
+      "identifier": "meloetta-pirouette",
+      "color": "normal",
+      "sourcePath": "0648/0001",
+      "folder": "research/extra-battle-forms-20261022/pmd/meloetta-pirouette/normal",
+      "sourceName": "Pirouette",
+      "credit": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "listed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "animations": {
+        "Idle": {
+          "status": "structurally-valid",
+          "frameSize": [
+            24,
+            56
+          ],
+          "frames": 9,
+          "directions": 8,
+          "durations": [
+            60,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            6,
+            24
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            9,
+            9,
+            9,
+            9,
+            9,
+            9,
+            9,
+            9
+          ],
+          "sha256": "e17afa69a2681ddcc9fdab8b160b90596a02727c04b534aec1930a5fc78f1e98",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        },
+        "Walk": {
+          "status": "structurally-valid",
+          "frameSize": [
+            32,
+            64
+          ],
+          "frames": 13,
+          "directions": 8,
+          "durations": [
+            1,
+            2,
+            3,
+            3,
+            1,
+            4,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            9,
+            9,
+            9,
+            9,
+            9,
+            9,
+            9,
+            9
+          ],
+          "sha256": "64b8e1c88e05ec3f43718ff685e1ac1d6a75898868c9e9cbe670ca97cef1a73d",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        }
+      }
+    },
+    {
+      "identifier": "meloetta-pirouette",
+      "color": "shiny",
+      "sourcePath": "0648/0001/0001",
+      "folder": "research/extra-battle-forms-20261022/pmd/meloetta-pirouette/shiny",
+      "sourceName": "Shiny",
+      "credit": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "listed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "animations": {
+        "Idle": {
+          "status": "structurally-valid",
+          "frameSize": [
+            24,
+            56
+          ],
+          "frames": 9,
+          "directions": 8,
+          "durations": [
+            60,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            6,
+            24
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            9,
+            9,
+            9,
+            9,
+            9,
+            9,
+            9,
+            9
+          ],
+          "sha256": "ee379ae70524ac13ac3002ddfdde49ad5beeb448378b2485ed4d07ce4baaedf2",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        },
+        "Walk": {
+          "status": "structurally-valid",
+          "frameSize": [
+            32,
+            64
+          ],
+          "frames": 13,
+          "directions": 8,
+          "durations": [
+            1,
+            2,
+            3,
+            3,
+            1,
+            4,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            9,
+            9,
+            9,
+            9,
+            9,
+            9,
+            9,
+            9
+          ],
+          "sha256": "713995983e9781a72af7ab83215a60570e0ab092736ca287d1036e2235f6bfaf",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        }
+      }
+    },
+    {
+      "identifier": "aegislash-blade",
+      "color": "normal",
+      "sourcePath": "0681/0001",
+      "folder": "research/extra-battle-forms-20261022/pmd/aegislash-blade/normal",
+      "sourceName": "Blade",
+      "credit": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "listed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "animations": {
+        "Idle": {
+          "status": "structurally-valid",
+          "frameSize": [
+            32,
+            56
+          ],
+          "frames": 8,
+          "directions": 8,
+          "durations": [
+            12,
+            10,
+            9,
+            9,
+            12,
+            10,
+            9,
+            9
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "sha256": "350fc0d4d77cfc5c7eb4617df2dc6b187bda1fc1b4da4c0dc8eb584d1e2cce2f",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        },
+        "Walk": {
+          "status": "structurally-valid",
+          "frameSize": [
+            32,
+            56
+          ],
+          "frames": 8,
+          "directions": 8,
+          "durations": [
+            10,
+            10,
+            6,
+            6,
+            10,
+            10,
+            6,
+            6
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "sha256": "14b8b303dd79c16d4e51c255b1c5c104a352a785bd70fe4c428f46cd7f455485",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        }
+      }
+    },
+    {
+      "identifier": "aegislash-blade",
+      "color": "shiny",
+      "sourcePath": "0681/0001/0001",
+      "folder": "research/extra-battle-forms-20261022/pmd/aegislash-blade/shiny",
+      "sourceName": "Shiny",
+      "credit": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "listed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "animations": {
+        "Idle": {
+          "status": "structurally-valid",
+          "frameSize": [
+            32,
+            56
+          ],
+          "frames": 8,
+          "directions": 8,
+          "durations": [
+            12,
+            10,
+            9,
+            9,
+            12,
+            10,
+            9,
+            9
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "sha256": "09e297d77279eaae18c50846565acf400f5b9bee08a1324f8d8c685410c4f3bf",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        },
+        "Walk": {
+          "status": "structurally-valid",
+          "frameSize": [
+            32,
+            56
+          ],
+          "frames": 8,
+          "directions": 8,
+          "durations": [
+            10,
+            10,
+            6,
+            6,
+            10,
+            10,
+            6,
+            6
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "sha256": "e9a228a74a0630654e0f98c402d0f1be97d4a7242b2f88499d66683f119ba97a",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        }
+      }
+    },
+    {
+      "identifier": "greninja-ash",
+      "color": "normal",
+      "sourcePath": "0658/0001",
+      "folder": "research/extra-battle-forms-20261022/pmd/greninja-ash/normal",
+      "sourceName": "Ash",
+      "credit": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "listed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "animations": {
+        "Idle": {
+          "status": "missing",
+          "missing": [
+            "AnimData.xml",
+            "Idle-Anim.png"
+          ]
+        },
+        "Walk": {
+          "status": "missing",
+          "missing": [
+            "AnimData.xml",
+            "Walk-Anim.png"
+          ]
+        }
+      }
+    },
+    {
+      "identifier": "greninja-ash",
+      "color": "shiny",
+      "sourcePath": "0658/0001/0001",
+      "folder": "research/extra-battle-forms-20261022/pmd/greninja-ash/shiny",
+      "sourceName": "Shiny",
+      "credit": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "listed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "animations": {
+        "Idle": {
+          "status": "missing",
+          "missing": [
+            "AnimData.xml",
+            "Idle-Anim.png"
+          ]
+        },
+        "Walk": {
+          "status": "missing",
+          "missing": [
+            "AnimData.xml",
+            "Walk-Anim.png"
+          ]
+        }
+      }
+    },
+    {
+      "identifier": "zygarde-complete",
+      "color": "normal",
+      "sourcePath": "0718/0002",
+      "folder": "research/extra-battle-forms-20261022/pmd/zygarde-complete/normal",
+      "sourceName": "Complete",
+      "credit": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "listed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "animations": {
+        "Idle": {
+          "status": "structurally-valid",
+          "frameSize": [
+            88,
+            112
+          ],
+          "frames": 8,
+          "directions": 8,
+          "durations": [
+            60,
+            12,
+            4,
+            4,
+            4,
+            4,
+            4,
+            20
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "sha256": "ee12ffeb4209ac8c2b5a48d488aa4d3b1c5dbc111f2aa3afebf40727dd3adb6c",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        },
+        "Walk": {
+          "status": "structurally-valid",
+          "frameSize": [
+            88,
+            104
+          ],
+          "frames": 4,
+          "directions": 8,
+          "durations": [
+            8,
+            12,
+            8,
+            12
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "sha256": "dbb8faecbef077b5f1b1814e05a4a249c6f5a99696de5283a9f4906f10df879c",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        }
+      }
+    },
+    {
+      "identifier": "zygarde-complete",
+      "color": "shiny",
+      "sourcePath": "0718/0002/0001",
+      "folder": "research/extra-battle-forms-20261022/pmd/zygarde-complete/shiny",
+      "sourceName": "Shiny",
+      "credit": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "listed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "animations": {
+        "Idle": {
+          "status": "structurally-valid",
+          "frameSize": [
+            88,
+            112
+          ],
+          "frames": 8,
+          "directions": 8,
+          "durations": [
+            60,
+            12,
+            4,
+            4,
+            4,
+            4,
+            4,
+            20
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "sha256": "7e624483a8cf37f214ecf8ad29520d1d567070d2c4d4001efb230d55b051c669",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        },
+        "Walk": {
+          "status": "structurally-valid",
+          "frameSize": [
+            88,
+            104
+          ],
+          "frames": 4,
+          "directions": 8,
+          "durations": [
+            8,
+            12,
+            8,
+            12
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "sha256": "6916ce2078d1d5fcf509e60549193c784de921574bfc92844f5bbfef117bbb04",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        }
+      }
+    },
+    {
+      "identifier": "wishiwashi-school",
+      "color": "normal",
+      "sourcePath": "0746/0001",
+      "folder": "research/extra-battle-forms-20261022/pmd/wishiwashi-school/normal",
+      "sourceName": "School",
+      "credit": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "listed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "animations": {
+        "Idle": {
+          "status": "structurally-valid",
+          "frameSize": [
+            112,
+            136
+          ],
+          "frames": 10,
+          "directions": 8,
+          "durations": [
+            10,
+            14,
+            14,
+            14,
+            14,
+            10,
+            14,
+            14,
+            14,
+            14
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "sha256": "f2083dfe08bc9ae9dabf1f41b9a6c7f35e46769ea4729210957c1f51ff6c02ed",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        },
+        "Walk": {
+          "status": "structurally-valid",
+          "frameSize": [
+            112,
+            128
+          ],
+          "frames": 12,
+          "directions": 8,
+          "durations": [
+            10,
+            8,
+            6,
+            6,
+            8,
+            8,
+            10,
+            8,
+            6,
+            6,
+            6,
+            8
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "sha256": "c793c9d40182f8d9ce6b683478da22b1abf20fffcef4c33bd376720ec3dacbec",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        }
+      }
+    },
+    {
+      "identifier": "wishiwashi-school",
+      "color": "shiny",
+      "sourcePath": "0746/0001/0001",
+      "folder": "research/extra-battle-forms-20261022/pmd/wishiwashi-school/shiny",
+      "sourceName": "Shiny",
+      "credit": {
+        "primary": "<@!276369635304275968>",
+        "secondary": [],
+        "total": 1
+      },
+      "listed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "animations": {
+        "Idle": {
+          "status": "structurally-valid",
+          "frameSize": [
+            112,
+            136
+          ],
+          "frames": 10,
+          "directions": 8,
+          "durations": [
+            10,
+            14,
+            14,
+            14,
+            14,
+            10,
+            14,
+            14,
+            14,
+            14
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "sha256": "5596f3b03f1ec068fdfa0ae8e2eb063596a1e229eff637913e475a662c5bd6f2",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        },
+        "Walk": {
+          "status": "structurally-valid",
+          "frameSize": [
+            112,
+            128
+          ],
+          "frames": 12,
+          "directions": 8,
+          "durations": [
+            10,
+            8,
+            6,
+            6,
+            8,
+            8,
+            10,
+            8,
+            6,
+            6,
+            6,
+            8
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "sha256": "e942c45ce5349d87a0dfa706962ae7dd4a58ba30a999e9aa377df5c0bac2b68b",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        }
+      }
+    },
+    {
+      "identifier": "mimikyu-busted",
+      "color": "normal",
+      "sourcePath": "0778/0001",
+      "folder": "research/extra-battle-forms-20261022/pmd/mimikyu-busted/normal",
+      "sourceName": "Busted",
+      "credit": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "listed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "animations": {
+        "Idle": {
+          "status": "structurally-valid",
+          "frameSize": [
+            32,
+            32
+          ],
+          "frames": 4,
+          "directions": 8,
+          "durations": [
+            40,
+            6,
+            6,
+            6
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "sha256": "255ad8b241ca3d85799f1c605f9151eda80fdc7ef815700ff7cd2c9fb1d9468c",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        },
+        "Walk": {
+          "status": "structurally-valid",
+          "frameSize": [
+            32,
+            32
+          ],
+          "frames": 4,
+          "directions": 8,
+          "durations": [
+            8,
+            10,
+            8,
+            10
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "sha256": "b3775761932e4f7b6cd81d29d6e0c2fd4c1fec1fa367869f846680fc215afd8c",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        }
+      }
+    },
+    {
+      "identifier": "mimikyu-busted",
+      "color": "shiny",
+      "sourcePath": "0778/0001/0001",
+      "folder": "research/extra-battle-forms-20261022/pmd/mimikyu-busted/shiny",
+      "sourceName": "Shiny",
+      "credit": {
+        "primary": "<@!576876006636519434>",
+        "secondary": [],
+        "total": 1
+      },
+      "listed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "animations": {
+        "Idle": {
+          "status": "structurally-valid",
+          "frameSize": [
+            32,
+            32
+          ],
+          "frames": 4,
+          "directions": 8,
+          "durations": [
+            40,
+            6,
+            6,
+            6
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "sha256": "be0ad147d10b4c39fdd596f9181b7ac4ec9292fc2465d242f4be95c0bb614095",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        },
+        "Walk": {
+          "status": "structurally-valid",
+          "frameSize": [
+            32,
+            32
+          ],
+          "frames": 4,
+          "directions": 8,
+          "durations": [
+            8,
+            10,
+            8,
+            10
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "sha256": "4782876df55ff826721edf23524360d4c8c6f04dfe87b0880a4e2991b27655a8",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        }
+      }
+    },
+    {
+      "identifier": "mimikyu-totem-busted",
+      "color": "normal",
+      "sourcePath": "0778/0001",
+      "folder": "research/extra-battle-forms-20261022/pmd/mimikyu-totem-busted/normal",
+      "sourceName": "Busted",
+      "credit": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "listed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "animations": {
+        "Idle": {
+          "status": "structurally-valid",
+          "frameSize": [
+            32,
+            32
+          ],
+          "frames": 4,
+          "directions": 8,
+          "durations": [
+            40,
+            6,
+            6,
+            6
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "sha256": "255ad8b241ca3d85799f1c605f9151eda80fdc7ef815700ff7cd2c9fb1d9468c",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        },
+        "Walk": {
+          "status": "structurally-valid",
+          "frameSize": [
+            32,
+            32
+          ],
+          "frames": 4,
+          "directions": 8,
+          "durations": [
+            8,
+            10,
+            8,
+            10
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "sha256": "b3775761932e4f7b6cd81d29d6e0c2fd4c1fec1fa367869f846680fc215afd8c",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        }
+      }
+    },
+    {
+      "identifier": "mimikyu-totem-busted",
+      "color": "shiny",
+      "sourcePath": "0778/0001/0001",
+      "folder": "research/extra-battle-forms-20261022/pmd/mimikyu-totem-busted/shiny",
+      "sourceName": "Shiny",
+      "credit": {
+        "primary": "<@!576876006636519434>",
+        "secondary": [],
+        "total": 1
+      },
+      "listed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "animations": {
+        "Idle": {
+          "status": "structurally-valid",
+          "frameSize": [
+            32,
+            32
+          ],
+          "frames": 4,
+          "directions": 8,
+          "durations": [
+            40,
+            6,
+            6,
+            6
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "sha256": "be0ad147d10b4c39fdd596f9181b7ac4ec9292fc2465d242f4be95c0bb614095",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        },
+        "Walk": {
+          "status": "structurally-valid",
+          "frameSize": [
+            32,
+            32
+          ],
+          "frames": 4,
+          "directions": 8,
+          "durations": [
+            8,
+            10,
+            8,
+            10
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "sha256": "4782876df55ff826721edf23524360d4c8c6f04dfe87b0880a4e2991b27655a8",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        }
+      }
+    },
+    {
+      "identifier": "necrozma-ultra",
+      "color": "normal",
+      "sourcePath": "0800/0003",
+      "folder": "research/extra-battle-forms-20261022/pmd/necrozma-ultra/normal",
+      "sourceName": "Ultra",
+      "credit": {
+        "primary": "<@!544245909639397378>",
+        "secondary": [],
+        "total": 1
+      },
+      "listed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "animations": {
+        "Idle": {
+          "status": "structurally-valid",
+          "frameSize": [
+            72,
+            96
+          ],
+          "frames": 2,
+          "directions": 8,
+          "durations": [
+            40,
+            30
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "sha256": "68f4a37e2097e434ddc161e8882dc28e31a1b8d67e938ef67645125a03c1ea28",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        },
+        "Walk": {
+          "status": "structurally-valid",
+          "frameSize": [
+            72,
+            104
+          ],
+          "frames": 4,
+          "directions": 8,
+          "durations": [
+            8,
+            12,
+            8,
+            12
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "sha256": "aa0375a83a11cc61f8b39d22c03b013f0741ee7ceb7c66ba08ca2fba1aeefeaa",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        }
+      }
+    },
+    {
+      "identifier": "necrozma-ultra",
+      "color": "shiny",
+      "sourcePath": "0800/0003/0001",
+      "folder": "research/extra-battle-forms-20261022/pmd/necrozma-ultra/shiny",
+      "sourceName": "Shiny",
+      "credit": {
+        "primary": "<@!237286997645983744>",
+        "secondary": [],
+        "total": 1
+      },
+      "listed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "animations": {
+        "Idle": {
+          "status": "structurally-valid",
+          "frameSize": [
+            72,
+            96
+          ],
+          "frames": 2,
+          "directions": 8,
+          "durations": [
+            40,
+            30
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "sha256": "41f14b6d0474a5d1aa51cb90ad4e4bf9d58f2b6905ee75c268ce4e03470e7d83",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        },
+        "Walk": {
+          "status": "structurally-valid",
+          "frameSize": [
+            72,
+            104
+          ],
+          "frames": 4,
+          "directions": 8,
+          "durations": [
+            8,
+            12,
+            8,
+            12
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "sha256": "e8e43b3ee36cf589ecc1ce190b745387d46a241a43133c39ace4dced6ee5cc62",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        }
+      }
+    },
+    {
+      "identifier": "darmanitan-galar-zen",
+      "color": "normal",
+      "sourcePath": "0555/0003",
+      "folder": "research/extra-battle-forms-20261022/pmd/darmanitan-galar-zen/normal",
+      "sourceName": "Galar_Zen",
+      "credit": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "listed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "animations": {
+        "Idle": {
+          "status": "missing",
+          "missing": [
+            "AnimData.xml",
+            "Idle-Anim.png"
+          ]
+        },
+        "Walk": {
+          "status": "missing",
+          "missing": [
+            "AnimData.xml",
+            "Walk-Anim.png"
+          ]
+        }
+      }
+    },
+    {
+      "identifier": "darmanitan-galar-zen",
+      "color": "shiny",
+      "sourcePath": "0555/0003/0001",
+      "folder": "research/extra-battle-forms-20261022/pmd/darmanitan-galar-zen/shiny",
+      "sourceName": "Shiny",
+      "credit": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "listed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "animations": {
+        "Idle": {
+          "status": "missing",
+          "missing": [
+            "AnimData.xml",
+            "Idle-Anim.png"
+          ]
+        },
+        "Walk": {
+          "status": "missing",
+          "missing": [
+            "AnimData.xml",
+            "Walk-Anim.png"
+          ]
+        }
+      }
+    },
+    {
+      "identifier": "cramorant-gulping",
+      "color": "normal",
+      "sourcePath": "0845/0001",
+      "folder": "research/extra-battle-forms-20261022/pmd/cramorant-gulping/normal",
+      "sourceName": "Gulping",
+      "credit": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "listed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "animations": {
+        "Idle": {
+          "status": "missing",
+          "missing": [
+            "AnimData.xml",
+            "Idle-Anim.png"
+          ]
+        },
+        "Walk": {
+          "status": "missing",
+          "missing": [
+            "AnimData.xml",
+            "Walk-Anim.png"
+          ]
+        }
+      }
+    },
+    {
+      "identifier": "cramorant-gulping",
+      "color": "shiny",
+      "sourcePath": "0845/0001/0001",
+      "folder": "research/extra-battle-forms-20261022/pmd/cramorant-gulping/shiny",
+      "sourceName": "Shiny",
+      "credit": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "listed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "animations": {
+        "Idle": {
+          "status": "missing",
+          "missing": [
+            "AnimData.xml",
+            "Idle-Anim.png"
+          ]
+        },
+        "Walk": {
+          "status": "missing",
+          "missing": [
+            "AnimData.xml",
+            "Walk-Anim.png"
+          ]
+        }
+      }
+    },
+    {
+      "identifier": "cramorant-gorging",
+      "color": "normal",
+      "sourcePath": "0845/0002",
+      "folder": "research/extra-battle-forms-20261022/pmd/cramorant-gorging/normal",
+      "sourceName": "Gorging",
+      "credit": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "listed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "animations": {
+        "Idle": {
+          "status": "missing",
+          "missing": [
+            "AnimData.xml",
+            "Idle-Anim.png"
+          ]
+        },
+        "Walk": {
+          "status": "missing",
+          "missing": [
+            "AnimData.xml",
+            "Walk-Anim.png"
+          ]
+        }
+      }
+    },
+    {
+      "identifier": "cramorant-gorging",
+      "color": "shiny",
+      "sourcePath": "0845/0002/0001",
+      "folder": "research/extra-battle-forms-20261022/pmd/cramorant-gorging/shiny",
+      "sourceName": "Shiny",
+      "credit": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "listed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "animations": {
+        "Idle": {
+          "status": "missing",
+          "missing": [
+            "AnimData.xml",
+            "Idle-Anim.png"
+          ]
+        },
+        "Walk": {
+          "status": "missing",
+          "missing": [
+            "AnimData.xml",
+            "Walk-Anim.png"
+          ]
+        }
+      }
+    },
+    {
+      "identifier": "eiscue-noice",
+      "color": "normal",
+      "sourcePath": "0875/0001",
+      "folder": "research/extra-battle-forms-20261022/pmd/eiscue-noice/normal",
+      "sourceName": "Noice",
+      "credit": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [
+          "<@!544245909639397378>"
+        ],
+        "total": 2
+      },
+      "listed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "animations": {
+        "Idle": {
+          "status": "structurally-valid",
+          "frameSize": [
+            24,
+            64
+          ],
+          "frames": 8,
+          "directions": 8,
+          "durations": [
+            30,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            2
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "sha256": "6c7ec365375549a467628123741ae74557b0262a78c7aa24209da05932e86c82",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        },
+        "Walk": {
+          "status": "structurally-valid",
+          "frameSize": [
+            24,
+            56
+          ],
+          "frames": 4,
+          "directions": 8,
+          "durations": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "sha256": "6872b228a0d86e549c3e9ccbfa5fac3a57756ef663b8c5b2dd8d276426bacdc5",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        }
+      }
+    },
+    {
+      "identifier": "eiscue-noice",
+      "color": "shiny",
+      "sourcePath": "0875/0001/0001",
+      "folder": "research/extra-battle-forms-20261022/pmd/eiscue-noice/shiny",
+      "sourceName": "Shiny",
+      "credit": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "listed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "animations": {
+        "Idle": {
+          "status": "structurally-valid",
+          "frameSize": [
+            24,
+            64
+          ],
+          "frames": 8,
+          "directions": 8,
+          "durations": [
+            30,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            2
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "sha256": "a0f6af65c19acb3885e3c2c5cdbf64527cfccf1af23961d2efdfd2d6afb223b7",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        },
+        "Walk": {
+          "status": "structurally-valid",
+          "frameSize": [
+            24,
+            56
+          ],
+          "frames": 4,
+          "directions": 8,
+          "durations": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "sha256": "379ab8836da805e7322be642aaaa5c76986336a115137ed2c41a96f9ef6ae9c6",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        }
+      }
+    },
+    {
+      "identifier": "morpeko-hangry",
+      "color": "normal",
+      "sourcePath": "0877/0001",
+      "folder": "research/extra-battle-forms-20261022/pmd/morpeko-hangry/normal",
+      "sourceName": "Hangry",
+      "credit": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [
+          "<@!702275233125630042>"
+        ],
+        "total": 2
+      },
+      "listed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "animations": {
+        "Idle": {
+          "status": "structurally-valid",
+          "frameSize": [
+            24,
+            32
+          ],
+          "frames": 2,
+          "directions": 8,
+          "durations": [
+            36,
+            18
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "sha256": "b77b44df4218cbc15e030eb66f032d2541a66267b7f091d4d5f2cc3dd0bf3205",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        },
+        "Walk": {
+          "status": "structurally-valid",
+          "frameSize": [
+            40,
+            40
+          ],
+          "frames": 7,
+          "directions": 8,
+          "durations": [
+            6,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "sha256": "ed899556ef2fa567af1583246f8cbacda858efcdece3e5289850fae96ccacbc4",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        }
+      }
+    },
+    {
+      "identifier": "morpeko-hangry",
+      "color": "shiny",
+      "sourcePath": "0877/0001/0001",
+      "folder": "research/extra-battle-forms-20261022/pmd/morpeko-hangry/shiny",
+      "sourceName": "Shiny",
+      "credit": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "listed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "animations": {
+        "Idle": {
+          "status": "structurally-valid",
+          "frameSize": [
+            24,
+            32
+          ],
+          "frames": 2,
+          "directions": 8,
+          "durations": [
+            36,
+            18
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "sha256": "9e3d3d040a98b38fb4cdf31a247bbc1fa5cc9f171bb4409089a7a0b179daaa68",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        },
+        "Walk": {
+          "status": "structurally-valid",
+          "frameSize": [
+            40,
+            40
+          ],
+          "frames": 7,
+          "directions": 8,
+          "durations": [
+            6,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "sha256": "29ec7e042b784fb3a74c02305a7811d0c6f6d659fd96cbceff3be433172d6768",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        }
+      }
+    },
+    {
+      "identifier": "zacian-crowned",
+      "color": "normal",
+      "sourcePath": "0888/0001",
+      "folder": "research/extra-battle-forms-20261022/pmd/zacian-crowned/normal",
+      "sourceName": "Crowned_Sword",
+      "credit": {
+        "primary": "JHONY_REX",
+        "secondary": [
+          "<@!544245909639397378>"
+        ],
+        "total": 2
+      },
+      "listed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "animations": {
+        "Idle": {
+          "status": "structurally-valid",
+          "frameSize": [
+            88,
+            72
+          ],
+          "frames": 8,
+          "directions": 8,
+          "durations": [
+            30,
+            12,
+            2,
+            2,
+            2,
+            2,
+            2,
+            12
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "sha256": "e5ea3f7f70d2b1201c2b4c655aad124afae4709b50f8d0552bbb11a6762cb760",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        },
+        "Walk": {
+          "status": "structurally-valid",
+          "frameSize": [
+            80,
+            72
+          ],
+          "frames": 4,
+          "directions": 8,
+          "durations": [
+            10,
+            10,
+            10,
+            10
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "sha256": "64a8bf270268d9b85b6658d60a6aba946dd36b3adb31c53a859e03e7aad41396",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        }
+      }
+    },
+    {
+      "identifier": "zacian-crowned",
+      "color": "shiny",
+      "sourcePath": "0888/0001/0001",
+      "folder": "research/extra-battle-forms-20261022/pmd/zacian-crowned/shiny",
+      "sourceName": "Shiny",
+      "credit": {
+        "primary": "<@!356635814668664832>",
+        "secondary": [],
+        "total": 1
+      },
+      "listed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "animations": {
+        "Idle": {
+          "status": "structurally-valid",
+          "frameSize": [
+            88,
+            72
+          ],
+          "frames": 8,
+          "directions": 8,
+          "durations": [
+            30,
+            12,
+            2,
+            2,
+            2,
+            2,
+            2,
+            12
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "sha256": "3f755cdf7dc0a1f44a4f28aef0d0cf439a448b89eac2d7125bfa61ecc49ba30d",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        },
+        "Walk": {
+          "status": "structurally-valid",
+          "frameSize": [
+            80,
+            72
+          ],
+          "frames": 4,
+          "directions": 8,
+          "durations": [
+            10,
+            10,
+            10,
+            10
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "sha256": "ecf2bcc25b38124489a81be5d78bd4c6c3f6758b38e4e19af215e30fe944fafa",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        }
+      }
+    },
+    {
+      "identifier": "zamazenta-crowned",
+      "color": "normal",
+      "sourcePath": "0889/0001",
+      "folder": "research/extra-battle-forms-20261022/pmd/zamazenta-crowned/normal",
+      "sourceName": "Crowned_Shield",
+      "credit": {
+        "primary": "FERMRACK",
+        "secondary": [
+          "<@!272761782269902848>"
+        ],
+        "total": 2
+      },
+      "listed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "animations": {
+        "Idle": {
+          "status": "structurally-valid",
+          "frameSize": [
+            56,
+            72
+          ],
+          "frames": 8,
+          "directions": 8,
+          "durations": [
+            30,
+            12,
+            2,
+            2,
+            2,
+            2,
+            2,
+            12
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "sha256": "431e7549539896a87c614ab28ee0e142eeede27e19420061eedfcf38604a4a36",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        },
+        "Walk": {
+          "status": "structurally-valid",
+          "frameSize": [
+            56,
+            72
+          ],
+          "frames": 4,
+          "directions": 8,
+          "durations": [
+            10,
+            10,
+            10,
+            10
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "sha256": "2dc7e18a30d341d0f9eacf0cfbdf6693c7645ae6fe909f2fe832a13052771e13",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        }
+      }
+    },
+    {
+      "identifier": "zamazenta-crowned",
+      "color": "shiny",
+      "sourcePath": "0889/0001/0001",
+      "folder": "research/extra-battle-forms-20261022/pmd/zamazenta-crowned/shiny",
+      "sourceName": "Shiny",
+      "credit": {
+        "primary": "<@!272761782269902848>",
+        "secondary": [],
+        "total": 1
+      },
+      "listed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "animations": {
+        "Idle": {
+          "status": "structurally-valid",
+          "frameSize": [
+            56,
+            72
+          ],
+          "frames": 8,
+          "directions": 8,
+          "durations": [
+            30,
+            12,
+            2,
+            2,
+            2,
+            2,
+            2,
+            12
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "sha256": "846464cc1901e94b93cc23a99a3fe3dcf5e2e23bb6ab8dc231db8a0ea5d7eac2",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        },
+        "Walk": {
+          "status": "structurally-valid",
+          "frameSize": [
+            56,
+            72
+          ],
+          "frames": 4,
+          "directions": 8,
+          "durations": [
+            10,
+            10,
+            10,
+            10
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "sha256": "2ab3b5850bf6ffe5df11473fb635c56157146c82ade8e8851c8202c70a8e5373",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        }
+      }
+    },
+    {
+      "identifier": "eternatus-eternamax",
+      "color": "normal",
+      "sourcePath": "0890/0001",
+      "folder": "research/extra-battle-forms-20261022/pmd/eternatus-eternamax/normal",
+      "sourceName": "Eternamax",
+      "credit": {
+        "primary": "<@!702275233125630042>",
+        "secondary": [
+          "<@!350050109741858829>"
+        ],
+        "total": 2
+      },
+      "listed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "animations": {
+        "Idle": {
+          "status": "structurally-valid",
+          "frameSize": [
+            128,
+            192
+          ],
+          "frames": 6,
+          "directions": 8,
+          "durations": [
+            20,
+            12,
+            12,
+            8,
+            12,
+            12
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "sha256": "4294fac89b3d78cde4f96509282ddfedeec78180b03c1310fd2e2744314c0ee4",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        },
+        "Walk": {
+          "status": "structurally-valid",
+          "frameSize": [
+            128,
+            192
+          ],
+          "frames": 1,
+          "directions": 8,
+          "durations": [
+            16
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "sha256": "e02ee9c2ae58694c054ee67927eb0fc7444d9698f713a99cea519240e87dcad3",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        }
+      }
+    },
+    {
+      "identifier": "eternatus-eternamax",
+      "color": "shiny",
+      "sourcePath": "0890/0001/0001",
+      "folder": "research/extra-battle-forms-20261022/pmd/eternatus-eternamax/shiny",
+      "sourceName": "Shiny",
+      "credit": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "listed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "animations": {
+        "Idle": {
+          "status": "missing",
+          "missing": [
+            "AnimData.xml",
+            "Idle-Anim.png"
+          ]
+        },
+        "Walk": {
+          "status": "missing",
+          "missing": [
+            "AnimData.xml",
+            "Walk-Anim.png"
+          ]
+        }
+      }
+    },
+    {
+      "identifier": "palafin-hero",
+      "color": "normal",
+      "sourcePath": "0964/0001",
+      "folder": "research/extra-battle-forms-20261022/pmd/palafin-hero/normal",
+      "sourceName": "Hero",
+      "credit": {
+        "primary": "<@!350050109741858829>",
+        "secondary": [],
+        "total": 1
+      },
+      "listed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "animations": {
+        "Idle": {
+          "status": "structurally-valid",
+          "frameSize": [
+            32,
+            64
+          ],
+          "frames": 8,
+          "directions": 8,
+          "durations": [
+            40,
+            2,
+            4,
+            6,
+            8,
+            6,
+            4,
+            2
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "sha256": "4fee31fe1302bb356a2ae09bef5e652da6f41912af68835a256297102c220552",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        },
+        "Walk": {
+          "status": "structurally-valid",
+          "frameSize": [
+            40,
+            72
+          ],
+          "frames": 17,
+          "directions": 8,
+          "durations": [
+            4,
+            4,
+            4,
+            8,
+            8,
+            8,
+            4,
+            4,
+            4,
+            4,
+            8,
+            8,
+            8,
+            8,
+            8,
+            2,
+            2
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "sha256": "ff5502803bd01e716027fc66b3dd04c25e91f24d041ad7e90f0edc6b7f63e6a8",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        }
+      }
+    },
+    {
+      "identifier": "palafin-hero",
+      "color": "shiny",
+      "sourcePath": "0964/0001/0001",
+      "folder": "research/extra-battle-forms-20261022/pmd/palafin-hero/shiny",
+      "sourceName": "Shiny",
+      "credit": {
+        "primary": "<@!350050109741858829>",
+        "secondary": [],
+        "total": 1
+      },
+      "listed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "animations": {
+        "Idle": {
+          "status": "structurally-valid",
+          "frameSize": [
+            32,
+            64
+          ],
+          "frames": 8,
+          "directions": 8,
+          "durations": [
+            40,
+            2,
+            4,
+            6,
+            8,
+            6,
+            4,
+            2
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "sha256": "9c736c86de7d0eafa8b518a8d2159f5358984055913c94f76b02aa3f9d7da206",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        },
+        "Walk": {
+          "status": "structurally-valid",
+          "frameSize": [
+            40,
+            72
+          ],
+          "frames": 17,
+          "directions": 8,
+          "durations": [
+            4,
+            4,
+            4,
+            8,
+            8,
+            8,
+            4,
+            4,
+            4,
+            4,
+            8,
+            8,
+            8,
+            8,
+            8,
+            2,
+            2
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "sha256": "73d795a04bd8b9324d25888b928fc0513b85e50444d3ff6346bac3ea4e6d91f3",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        }
+      }
+    },
+    {
+      "identifier": "terapagos-terastal",
+      "color": "normal",
+      "sourcePath": "1024/0001",
+      "folder": "research/extra-battle-forms-20261022/pmd/terapagos-terastal/normal",
+      "sourceName": "Terastal",
+      "credit": {
+        "primary": "<@!350050109741858829>",
+        "secondary": [
+          "<@!702275233125630042>"
+        ],
+        "total": 2
+      },
+      "listed": {
+        "Idle": true,
+        "Walk": true
+      },
+      "animations": {
+        "Idle": {
+          "status": "structurally-valid",
+          "frameSize": [
+            40,
+            48
+          ],
+          "frames": 13,
+          "directions": 8,
+          "durations": [
+            12,
+            12,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            12,
+            12,
+            12
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "sha256": "bf5962a7488c8dc41cee92c381f74952aef16ff1c8de42224a5a7187c83e0f03",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        },
+        "Walk": {
+          "status": "structurally-valid",
+          "frameSize": [
+            40,
+            48
+          ],
+          "frames": 6,
+          "directions": 8,
+          "durations": [
+            8,
+            6,
+            6,
+            8,
+            6,
+            6
+          ],
+          "emptyFrames": [],
+          "distinctPosesPerDirection": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "sha256": "bdbb8f15509bfec52c86b3e115728cefc7f497365424480505f4dc73356c3de2",
+          "note": "Structural checks do not establish correct anatomy, palette or convincing walking."
+        }
+      }
+    },
+    {
+      "identifier": "terapagos-terastal",
+      "color": "shiny",
+      "sourcePath": "1024/0001/0001",
+      "folder": "research/extra-battle-forms-20261022/pmd/terapagos-terastal/shiny",
+      "sourceName": "Shiny",
+      "credit": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "listed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "animations": {
+        "Idle": {
+          "status": "missing",
+          "missing": [
+            "AnimData.xml",
+            "Idle-Anim.png"
+          ]
+        },
+        "Walk": {
+          "status": "missing",
+          "missing": [
+            "AnimData.xml",
+            "Walk-Anim.png"
+          ]
+        }
+      }
+    },
+    {
+      "identifier": "terapagos-stellar",
+      "color": "normal",
+      "sourcePath": "1024/0002",
+      "folder": "research/extra-battle-forms-20261022/pmd/terapagos-stellar/normal",
+      "sourceName": "Stellar",
+      "credit": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "listed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "animations": {
+        "Idle": {
+          "status": "missing",
+          "missing": [
+            "AnimData.xml",
+            "Idle-Anim.png"
+          ]
+        },
+        "Walk": {
+          "status": "missing",
+          "missing": [
+            "AnimData.xml",
+            "Walk-Anim.png"
+          ]
+        }
+      }
+    },
+    {
+      "identifier": "terapagos-stellar",
+      "color": "shiny",
+      "sourcePath": "1024/0002/0001",
+      "folder": "research/extra-battle-forms-20261022/pmd/terapagos-stellar/shiny",
+      "sourceName": "Shiny",
+      "credit": {
+        "primary": "",
+        "secondary": [],
+        "total": 0
+      },
+      "listed": {
+        "Idle": false,
+        "Walk": false
+      },
+      "animations": {
+        "Idle": {
+          "status": "missing",
+          "missing": [
+            "AnimData.xml",
+            "Idle-Anim.png"
+          ]
+        },
+        "Walk": {
+          "status": "missing",
+          "missing": [
+            "AnimData.xml",
+            "Walk-Anim.png"
+          ]
+        }
+      }
+    }
+  ],
+  "downloads": [
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0716/AnimData.xml",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/xerneas-active/normal/AnimData.xml",
+      "status": "downloaded",
+      "bytes": 5593,
+      "sha256": "485256a42b16d8336ecf7e51403ec7972844aa322de037ebe17d21ee781f0f38"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0716/Idle-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/xerneas-active/normal/Idle-Anim.png",
+      "status": "downloaded",
+      "bytes": 33589,
+      "sha256": "7f4b1e46189a5d81cd867ae2f8738e7f0ff72c8f4ae5f697a2bc4e2caca0ac5f"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0716/Walk-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/xerneas-active/normal/Walk-Anim.png",
+      "status": "downloaded",
+      "bytes": 27751,
+      "sha256": "ffa1535652f9c2ad8ab4561826cab2fca3d97fa11583c13c91e305cbfd145557"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0716/credits.txt",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/xerneas-active/normal/credits.txt",
+      "status": "downloaded",
+      "bytes": 145,
+      "sha256": "b2a18ff4b599b3dc413bc10b3fba65960acabc12169dbd3b3bb63d4075764eb2"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0716/0000/0001/AnimData.xml",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/xerneas-active/shiny/AnimData.xml",
+      "status": "downloaded",
+      "bytes": 5593,
+      "sha256": "485256a42b16d8336ecf7e51403ec7972844aa322de037ebe17d21ee781f0f38"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0716/0000/0001/Idle-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/xerneas-active/shiny/Idle-Anim.png",
+      "status": "downloaded",
+      "bytes": 37300,
+      "sha256": "233e064a8689bb2ecac388dfc552fa49f2274f593486aa8041a58e98344bf5a8"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0716/0000/0001/Walk-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/xerneas-active/shiny/Walk-Anim.png",
+      "status": "downloaded",
+      "bytes": 31535,
+      "sha256": "7ef850dc718d9a0f0cbd0c3ce4da67cb2ec2b21960ff6b5cec0977fc06dd607f"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0716/0000/0001/credits.txt",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/xerneas-active/shiny/credits.txt",
+      "status": "downloaded",
+      "bytes": 145,
+      "sha256": "f36699c4e6982ce7a3f2c7c89180652ff296cd3e0f50b973e73f08e0be170135"
+    },
+    {
+      "url": "https://play.pokemonshowdown.com/sprites/ani/xerneas-active.gif",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/battle/xerneas-active/normal.gif",
+      "status": "http-404"
+    },
+    {
+      "url": "https://play.pokemonshowdown.com/sprites/ani-shiny/xerneas-active.gif",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/battle/xerneas-active/shiny.gif",
+      "status": "downloaded",
+      "bytes": 143496,
+      "sha256": "e60ee79cdb5bd0f9f402c9feb158bb4e24277a93a262bad5cc42a620be851883"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0351/0001/AnimData.xml",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/castform-sunny/normal/AnimData.xml",
+      "status": "downloaded",
+      "bytes": 5646,
+      "sha256": "887e15bf2c4deb75e4c276f76cf6130ba4f43d2418c09f6d0ec0999fe1d0e834"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0351/0001/Idle-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/castform-sunny/normal/Idle-Anim.png",
+      "status": "downloaded",
+      "bytes": 8388,
+      "sha256": "4cdbd606dfb644af642dd0fb6ec2031e167a695d0083c4185ba5e3030950810b"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0351/0001/Walk-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/castform-sunny/normal/Walk-Anim.png",
+      "status": "downloaded",
+      "bytes": 10587,
+      "sha256": "87a1c5240090fd192e39e0db4663bb0988c530be6c3aaf1e9308a93ec2c38a4d"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0351/0001/credits.txt",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/castform-sunny/normal/credits.txt",
+      "status": "downloaded",
+      "bytes": 130,
+      "sha256": "fbbe048ddb5a56181211b6c65c36c0584364b43406e41e332f5d868d25fafe68"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0351/0001/0001/AnimData.xml",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/castform-sunny/shiny/AnimData.xml",
+      "status": "downloaded",
+      "bytes": 5646,
+      "sha256": "887e15bf2c4deb75e4c276f76cf6130ba4f43d2418c09f6d0ec0999fe1d0e834"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0351/0001/0001/Idle-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/castform-sunny/shiny/Idle-Anim.png",
+      "status": "downloaded",
+      "bytes": 8998,
+      "sha256": "afff9f5d90b5f77f5cc6317eb1ddb32d17ff35bc8e7661ea8c1cb4a9908728b0"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0351/0001/0001/Walk-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/castform-sunny/shiny/Walk-Anim.png",
+      "status": "downloaded",
+      "bytes": 11563,
+      "sha256": "1768b12f0c7c16ef08006776db0ef2a6974d507045d3ab64c0b5fa6f976f581e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0351/0001/0001/credits.txt",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/castform-sunny/shiny/credits.txt",
+      "status": "downloaded",
+      "bytes": 281,
+      "sha256": "0eadcac0a63e61dbd7de7ffc66465b74f80f5293c032de319d4668938ea067a2"
+    },
+    {
+      "url": "https://play.pokemonshowdown.com/sprites/ani/castform-sunny.gif",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/battle/castform-sunny/normal.gif",
+      "status": "downloaded",
+      "bytes": 42184,
+      "sha256": "a511b9a8aad74c37ce73a045b652ac9e04a58f6627362c0e4c20a345c6174e9a"
+    },
+    {
+      "url": "https://play.pokemonshowdown.com/sprites/ani-shiny/castform-sunny.gif",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/battle/castform-sunny/shiny.gif",
+      "status": "downloaded",
+      "bytes": 39590,
+      "sha256": "5b24bc78b31c03287abc5557ae39d08cd81d717cdbe50afe689ca166a94561b7"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0351/0002/AnimData.xml",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/castform-rainy/normal/AnimData.xml",
+      "status": "downloaded",
+      "bytes": 5592,
+      "sha256": "8692a09d1f4a34f7ede8e4273640b2681f80449543add7d5118a2f2c52ce716e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0351/0002/Idle-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/castform-rainy/normal/Idle-Anim.png",
+      "status": "downloaded",
+      "bytes": 7069,
+      "sha256": "76e0b17ef467843c0892b21dfb9b2dfe527b613eb95c66e52063b1ab544a2544"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0351/0002/Walk-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/castform-rainy/normal/Walk-Anim.png",
+      "status": "downloaded",
+      "bytes": 7115,
+      "sha256": "d085caddbe96ec16d95fac4368d100cd0a4e4f78fef3814e97da86bbc4e043f3"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0351/0002/credits.txt",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/castform-rainy/normal/credits.txt",
+      "status": "downloaded",
+      "bytes": 130,
+      "sha256": "d58b8f6daa87f62c0727242dfa88555cfa51b8dccb37c817f061ad7ee243e940"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0351/0002/0001/AnimData.xml",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/castform-rainy/shiny/AnimData.xml",
+      "status": "downloaded",
+      "bytes": 5592,
+      "sha256": "8692a09d1f4a34f7ede8e4273640b2681f80449543add7d5118a2f2c52ce716e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0351/0002/0001/Idle-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/castform-rainy/shiny/Idle-Anim.png",
+      "status": "downloaded",
+      "bytes": 7759,
+      "sha256": "d6f252aefc3fdfdc47833a2d225f7d0229ff0d9b86009e39812abd95bf597956"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0351/0002/0001/Walk-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/castform-rainy/shiny/Walk-Anim.png",
+      "status": "downloaded",
+      "bytes": 7713,
+      "sha256": "3f21ff530f1cfe311e6274e39919793d18ae78ee70e124578065698cf5f4bf32"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0351/0002/0001/credits.txt",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/castform-rainy/shiny/credits.txt",
+      "status": "downloaded",
+      "bytes": 281,
+      "sha256": "586e85bfae6d07cd8c92edcb3a4ff6c0a7aeeb95e001acb3921e75b6517826a8"
+    },
+    {
+      "url": "https://play.pokemonshowdown.com/sprites/ani/castform-rainy.gif",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/battle/castform-rainy/normal.gif",
+      "status": "downloaded",
+      "bytes": 32869,
+      "sha256": "a37b78cbd4526ddaf021b947d5cf924616aa6f35683115572e2a1b2b460e8695"
+    },
+    {
+      "url": "https://play.pokemonshowdown.com/sprites/ani-shiny/castform-rainy.gif",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/battle/castform-rainy/shiny.gif",
+      "status": "downloaded",
+      "bytes": 32381,
+      "sha256": "4abe9f0d92d35a62b0fd977a8a78fb32ee35153d1b72f73bc25c73d3c53488ec"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0351/0003/AnimData.xml",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/castform-snowy/normal/AnimData.xml",
+      "status": "downloaded",
+      "bytes": 5486,
+      "sha256": "b8b011df796a90fc810fd994682ea21e3e03d1324b1a9b41cfba46e8b44972aa"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0351/0003/Idle-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/castform-snowy/normal/Idle-Anim.png",
+      "status": "downloaded",
+      "bytes": 5934,
+      "sha256": "f9b3635f1565b5fb4b2a8f0e30259328fdcfd384d48219f38488214d95afe940"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0351/0003/Walk-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/castform-snowy/normal/Walk-Anim.png",
+      "status": "downloaded",
+      "bytes": 9564,
+      "sha256": "fa9d32929fda6e1f8fa4086118a9fd83003b17fb7a1ab04f9ede2c16f5ce75f6"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0351/0003/credits.txt",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/castform-snowy/normal/credits.txt",
+      "status": "downloaded",
+      "bytes": 130,
+      "sha256": "9ddc6e542dd8824ef3a1a79960103108fa71402f7e3f5d14cf5a81f5e9900338"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0351/0003/0001/AnimData.xml",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/castform-snowy/shiny/AnimData.xml",
+      "status": "downloaded",
+      "bytes": 5486,
+      "sha256": "b8b011df796a90fc810fd994682ea21e3e03d1324b1a9b41cfba46e8b44972aa"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0351/0003/0001/Idle-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/castform-snowy/shiny/Idle-Anim.png",
+      "status": "downloaded",
+      "bytes": 6011,
+      "sha256": "e1460fe1f82929b789e50ec37fb11e824b4f9888abdce5e4ae3d1d778ea2b0b2"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0351/0003/0001/Walk-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/castform-snowy/shiny/Walk-Anim.png",
+      "status": "downloaded",
+      "bytes": 10101,
+      "sha256": "fa60fe64418bc9d0199d06f0c3051d5330e9244364ceeab7a633d495da2c64e9"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0351/0003/0001/credits.txt",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/castform-snowy/shiny/credits.txt",
+      "status": "downloaded",
+      "bytes": 281,
+      "sha256": "7a695e4b1c9e783da23db4eff28d4180aa4ff78c9542d21226da4b9fa0d234f4"
+    },
+    {
+      "url": "https://play.pokemonshowdown.com/sprites/ani/castform-snowy.gif",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/battle/castform-snowy/normal.gif",
+      "status": "downloaded",
+      "bytes": 47619,
+      "sha256": "f62a56c0f180cba7018322609ab8d91fa3574b00295ee3ee34df5519d9bad4d3"
+    },
+    {
+      "url": "https://play.pokemonshowdown.com/sprites/ani-shiny/castform-snowy.gif",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/battle/castform-snowy/shiny.gif",
+      "status": "downloaded",
+      "bytes": 44530,
+      "sha256": "a290bc56826556c47c30fbd99331907311d1fd072cf31442efdc2ff1844c8610"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0421/0001/AnimData.xml",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/cherrim-sunshine/normal/AnimData.xml",
+      "status": "downloaded",
+      "bytes": 8734,
+      "sha256": "ea7b8494f500b3420363ff0c70fc73729dccd4427c05d394c6e2c3dc9184adfb"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0421/0001/Idle-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/cherrim-sunshine/normal/Idle-Anim.png",
+      "status": "downloaded",
+      "bytes": 4406,
+      "sha256": "955f287b359e307dc4e98d2686a2ac82a1f7f1275b14791a5e98ce7c86231ebd"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0421/0001/Walk-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/cherrim-sunshine/normal/Walk-Anim.png",
+      "status": "downloaded",
+      "bytes": 8027,
+      "sha256": "339c09877e90c82be78dcac688df00418c706145c2d735ea72151ff3d72a3b09"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0421/0001/credits.txt",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/cherrim-sunshine/normal/credits.txt",
+      "status": "downloaded",
+      "bytes": 233,
+      "sha256": "832055b275925299939f44762f362a8d4d170759a74828bd0c96d13af3f8ebd8"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0421/0001/0001/AnimData.xml",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/cherrim-sunshine/shiny/AnimData.xml",
+      "status": "downloaded",
+      "bytes": 8734,
+      "sha256": "ea7b8494f500b3420363ff0c70fc73729dccd4427c05d394c6e2c3dc9184adfb"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0421/0001/0001/Idle-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/cherrim-sunshine/shiny/Idle-Anim.png",
+      "status": "downloaded",
+      "bytes": 5309,
+      "sha256": "720e46a086ca7a734063cece9cee5f028300e42273de60218ffad6d3dc71469f"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0421/0001/0001/Walk-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/cherrim-sunshine/shiny/Walk-Anim.png",
+      "status": "downloaded",
+      "bytes": 9574,
+      "sha256": "f597a73020616a28d4c86c8864009a2aa4f052cbaa430f907f8a0c9d349524fc"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0421/0001/0001/credits.txt",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/cherrim-sunshine/shiny/credits.txt",
+      "status": "downloaded",
+      "bytes": 246,
+      "sha256": "a5f352e443f26c376e0f4ae5c23258aec9628d21847558a021f1385d36ee2ed6"
+    },
+    {
+      "url": "https://play.pokemonshowdown.com/sprites/ani/cherrim-sunshine.gif",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/battle/cherrim-sunshine/normal.gif",
+      "status": "downloaded",
+      "bytes": 24761,
+      "sha256": "488690ec3630c0457978a49c880554254428284bc513a712b8ea78032f9f017d"
+    },
+    {
+      "url": "https://play.pokemonshowdown.com/sprites/ani-shiny/cherrim-sunshine.gif",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/battle/cherrim-sunshine/shiny.gif",
+      "status": "downloaded",
+      "bytes": 19927,
+      "sha256": "190a87f18544e10b7f5823b01ab436b5a35c195b8b92efbfb73c8018585a5f1f"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0555/0001/AnimData.xml",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/darmanitan-zen/normal/AnimData.xml",
+      "status": "downloaded",
+      "bytes": 4975,
+      "sha256": "8a537285fbd6bd7872b02af9e496a9a9f421f9377ce831cac92334d5487fa297"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0555/0001/Idle-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/darmanitan-zen/normal/Idle-Anim.png",
+      "status": "downloaded",
+      "bytes": 3093,
+      "sha256": "4d4a0abbbb08411885704c01c1bfe2dbb195b5574f2c191e10d3ed43fb2eec45"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0555/0001/Walk-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/darmanitan-zen/normal/Walk-Anim.png",
+      "status": "downloaded",
+      "bytes": 6178,
+      "sha256": "132557b809ddf90d9e0818dd0884174dd326612a5d7d687b1ab66cd49bee78bf"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0555/0001/credits.txt",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/darmanitan-zen/normal/credits.txt",
+      "status": "downloaded",
+      "bytes": 215,
+      "sha256": "0163787c62a45e1dd5fb791c10fb5417fb992944ccc2ccb0068e8d79e2634b77"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0555/0001/0001/AnimData.xml",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/darmanitan-zen/shiny/AnimData.xml",
+      "status": "downloaded",
+      "bytes": 4975,
+      "sha256": "8a537285fbd6bd7872b02af9e496a9a9f421f9377ce831cac92334d5487fa297"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0555/0001/0001/Idle-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/darmanitan-zen/shiny/Idle-Anim.png",
+      "status": "downloaded",
+      "bytes": 3681,
+      "sha256": "8e93e84333470fdaec031621889c2a026496d48ba5b67d8c9e2f4522cab23360"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0555/0001/0001/Walk-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/darmanitan-zen/shiny/Walk-Anim.png",
+      "status": "downloaded",
+      "bytes": 7480,
+      "sha256": "e6e71215ce9072515af3d5915d88aaa62bd2fa2309027971ff17302f92aa2fde"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0555/0001/0001/credits.txt",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/darmanitan-zen/shiny/credits.txt",
+      "status": "downloaded",
+      "bytes": 143,
+      "sha256": "f233690b76c327b8d1ecf7429f5cb241a5505b987361c01fbd56c04e352110d8"
+    },
+    {
+      "url": "https://play.pokemonshowdown.com/sprites/ani/darmanitan-zen.gif",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/battle/darmanitan-zen/normal.gif",
+      "status": "downloaded",
+      "bytes": 1051,
+      "sha256": "21b2de9729315ffbd67cd6a389b049111c42d8b0196d4a893b0ea8cb45260a32"
+    },
+    {
+      "url": "https://play.pokemonshowdown.com/sprites/ani-shiny/darmanitan-zen.gif",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/battle/darmanitan-zen/shiny.gif",
+      "status": "downloaded",
+      "bytes": 1260,
+      "sha256": "23cf69a7cdaa6ab1674f6c460b3e2b34fa831c3bc06dfdf3298847aa9941ecf4"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0648/0001/AnimData.xml",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/meloetta-pirouette/normal/AnimData.xml",
+      "status": "downloaded",
+      "bytes": 6096,
+      "sha256": "26ecc452128313994b6189b9f750ee8de446f04bfc71a4c52652261f3c17731e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0648/0001/Idle-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/meloetta-pirouette/normal/Idle-Anim.png",
+      "status": "downloaded",
+      "bytes": 25782,
+      "sha256": "e17afa69a2681ddcc9fdab8b160b90596a02727c04b534aec1930a5fc78f1e98"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0648/0001/Walk-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/meloetta-pirouette/normal/Walk-Anim.png",
+      "status": "downloaded",
+      "bytes": 33894,
+      "sha256": "64b8e1c88e05ec3f43718ff685e1ac1d6a75898868c9e9cbe670ca97cef1a73d"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0648/0001/credits.txt",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/meloetta-pirouette/normal/credits.txt",
+      "status": "downloaded",
+      "bytes": 153,
+      "sha256": "50bb7722958f7e06ef1b256e9d9ab49e233960a859bc3e745571695b5c698d60"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0648/0001/0001/AnimData.xml",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/meloetta-pirouette/shiny/AnimData.xml",
+      "status": "downloaded",
+      "bytes": 6096,
+      "sha256": "26ecc452128313994b6189b9f750ee8de446f04bfc71a4c52652261f3c17731e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0648/0001/0001/Idle-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/meloetta-pirouette/shiny/Idle-Anim.png",
+      "status": "downloaded",
+      "bytes": 29874,
+      "sha256": "ee379ae70524ac13ac3002ddfdde49ad5beeb448378b2485ed4d07ce4baaedf2"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0648/0001/0001/Walk-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/meloetta-pirouette/shiny/Walk-Anim.png",
+      "status": "downloaded",
+      "bytes": 37942,
+      "sha256": "713995983e9781a72af7ab83215a60570e0ab092736ca287d1036e2235f6bfaf"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0648/0001/0001/credits.txt",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/meloetta-pirouette/shiny/credits.txt",
+      "status": "downloaded",
+      "bytes": 153,
+      "sha256": "c3074a293c7308910afb43300dc860598362a51bbf2a8eaa813ef76e4e0bfa8b"
+    },
+    {
+      "url": "https://play.pokemonshowdown.com/sprites/ani/meloetta-pirouette.gif",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/battle/meloetta-pirouette/normal.gif",
+      "status": "downloaded",
+      "bytes": 37420,
+      "sha256": "f4c3d9c3c1f4ffb3c58df3821551906bfefe40ccfdd679ad105572afd10dff5a"
+    },
+    {
+      "url": "https://play.pokemonshowdown.com/sprites/ani-shiny/meloetta-pirouette.gif",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/battle/meloetta-pirouette/shiny.gif",
+      "status": "downloaded",
+      "bytes": 33705,
+      "sha256": "200da615108527c369eca359c8e45a31654c5686a383d17ac8b2fb9f67c279a1"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0681/0001/AnimData.xml",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/aegislash-blade/normal/AnimData.xml",
+      "status": "downloaded",
+      "bytes": 6551,
+      "sha256": "a33b3205ac5b433857b6159c9f4eab7aee88cfbb05b777e56423e97f3383a41a"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0681/0001/Idle-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/aegislash-blade/normal/Idle-Anim.png",
+      "status": "downloaded",
+      "bytes": 11260,
+      "sha256": "350fc0d4d77cfc5c7eb4617df2dc6b187bda1fc1b4da4c0dc8eb584d1e2cce2f"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0681/0001/Walk-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/aegislash-blade/normal/Walk-Anim.png",
+      "status": "downloaded",
+      "bytes": 11361,
+      "sha256": "14b8b303dd79c16d4e51c255b1c5c104a352a785bd70fe4c428f46cd7f455485"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0681/0001/credits.txt",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/aegislash-blade/normal/credits.txt",
+      "status": "downloaded",
+      "bytes": 354,
+      "sha256": "33a76b31d7e1ca680e7812be5d9f3f1a3eb2064b045881ec2435eefd941fd70f"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0681/0001/0001/AnimData.xml",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/aegislash-blade/shiny/AnimData.xml",
+      "status": "downloaded",
+      "bytes": 6551,
+      "sha256": "a33b3205ac5b433857b6159c9f4eab7aee88cfbb05b777e56423e97f3383a41a"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0681/0001/0001/Idle-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/aegislash-blade/shiny/Idle-Anim.png",
+      "status": "downloaded",
+      "bytes": 11011,
+      "sha256": "09e297d77279eaae18c50846565acf400f5b9bee08a1324f8d8c685410c4f3bf"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0681/0001/0001/Walk-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/aegislash-blade/shiny/Walk-Anim.png",
+      "status": "downloaded",
+      "bytes": 11246,
+      "sha256": "e9a228a74a0630654e0f98c402d0f1be97d4a7242b2f88499d66683f119ba97a"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0681/0001/0001/credits.txt",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/aegislash-blade/shiny/credits.txt",
+      "status": "downloaded",
+      "bytes": 353,
+      "sha256": "e29d46968b96dd4b2dff085dc282f329bd0a5b7b2f96ff0d0ca4a68e2e3e76f6"
+    },
+    {
+      "url": "https://play.pokemonshowdown.com/sprites/ani/aegislash-blade.gif",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/battle/aegislash-blade/normal.gif",
+      "status": "downloaded",
+      "bytes": 87022,
+      "sha256": "20a33efe42d5c0894091288d02cfa0010518524036545f5db53d29c8a3b15115"
+    },
+    {
+      "url": "https://play.pokemonshowdown.com/sprites/ani-shiny/aegislash-blade.gif",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/battle/aegislash-blade/shiny.gif",
+      "status": "downloaded",
+      "bytes": 87443,
+      "sha256": "9d10b5bc5c98aea03c1e456ee4e377cc7110ccd2fe0ead62ff28f28ec1964a8d"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0658/0001/AnimData.xml",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/greninja-ash/normal/AnimData.xml",
+      "status": "http-404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0658/0001/Idle-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/greninja-ash/normal/Idle-Anim.png",
+      "status": "http-404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0658/0001/Walk-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/greninja-ash/normal/Walk-Anim.png",
+      "status": "http-404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0658/0001/credits.txt",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/greninja-ash/normal/credits.txt",
+      "status": "http-404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0658/0001/0001/AnimData.xml",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/greninja-ash/shiny/AnimData.xml",
+      "status": "http-404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0658/0001/0001/Idle-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/greninja-ash/shiny/Idle-Anim.png",
+      "status": "http-404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0658/0001/0001/Walk-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/greninja-ash/shiny/Walk-Anim.png",
+      "status": "http-404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0658/0001/0001/credits.txt",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/greninja-ash/shiny/credits.txt",
+      "status": "http-404"
+    },
+    {
+      "url": "https://play.pokemonshowdown.com/sprites/ani/greninja-ash.gif",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/battle/greninja-ash/normal.gif",
+      "status": "downloaded",
+      "bytes": 157115,
+      "sha256": "78cc7a7fb4229d8bbc706fe4c751eff653286f7e1592c780b6b850132b043d95"
+    },
+    {
+      "url": "https://play.pokemonshowdown.com/sprites/ani-shiny/greninja-ash.gif",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/battle/greninja-ash/shiny.gif",
+      "status": "downloaded",
+      "bytes": 446354,
+      "sha256": "7573ccdea553cd364f02059e913d2f79330bf2c33b752afaa077085cab792c5a"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0718/0002/AnimData.xml",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/zygarde-complete/normal/AnimData.xml",
+      "status": "downloaded",
+      "bytes": 6952,
+      "sha256": "34c8240fbad8d24e7102f49fac2c0e6284706f63a6de5bb486262a4974c9bb03"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0718/0002/Idle-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/zygarde-complete/normal/Idle-Anim.png",
+      "status": "downloaded",
+      "bytes": 40990,
+      "sha256": "ee12ffeb4209ac8c2b5a48d488aa4d3b1c5dbc111f2aa3afebf40727dd3adb6c"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0718/0002/Walk-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/zygarde-complete/normal/Walk-Anim.png",
+      "status": "downloaded",
+      "bytes": 38535,
+      "sha256": "dbb8faecbef077b5f1b1814e05a4a249c6f5a99696de5283a9f4906f10df879c"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0718/0002/credits.txt",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/zygarde-complete/normal/credits.txt",
+      "status": "downloaded",
+      "bytes": 149,
+      "sha256": "927097898735257d0cf00da9e564d485672019e4e0327ca3fca6a49d4b440410"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0718/0002/0001/AnimData.xml",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/zygarde-complete/shiny/AnimData.xml",
+      "status": "downloaded",
+      "bytes": 6952,
+      "sha256": "34c8240fbad8d24e7102f49fac2c0e6284706f63a6de5bb486262a4974c9bb03"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0718/0002/0001/Idle-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/zygarde-complete/shiny/Idle-Anim.png",
+      "status": "downloaded",
+      "bytes": 44483,
+      "sha256": "7e624483a8cf37f214ecf8ad29520d1d567070d2c4d4001efb230d55b051c669"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0718/0002/0001/Walk-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/zygarde-complete/shiny/Walk-Anim.png",
+      "status": "downloaded",
+      "bytes": 41259,
+      "sha256": "6916ce2078d1d5fcf509e60549193c784de921574bfc92844f5bbfef117bbb04"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0718/0002/0001/credits.txt",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/zygarde-complete/shiny/credits.txt",
+      "status": "downloaded",
+      "bytes": 149,
+      "sha256": "179aa5d3fe29f89f8f940deefc7cfac5f4c5e6edc448353c02f019cf5a90619c"
+    },
+    {
+      "url": "https://play.pokemonshowdown.com/sprites/ani/zygarde-complete.gif",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/battle/zygarde-complete/normal.gif",
+      "status": "downloaded",
+      "bytes": 251825,
+      "sha256": "5d7d44b79836b80892f9e00ca5aafc4bd2182aeb023bba45d1e0ad67b4f95b83"
+    },
+    {
+      "url": "https://play.pokemonshowdown.com/sprites/ani-shiny/zygarde-complete.gif",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/battle/zygarde-complete/shiny.gif",
+      "status": "downloaded",
+      "bytes": 213343,
+      "sha256": "d848612d7e93433ac94476717cb9d6d5131ea3043adc2efc94f0290fea91a170"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0746/0001/AnimData.xml",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/wishiwashi-school/normal/AnimData.xml",
+      "status": "downloaded",
+      "bytes": 6859,
+      "sha256": "8e1d64584f6d3c7c9c8ce7d759b75608969a67c83562b1bbbb5cd19385520ed1"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0746/0001/Idle-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/wishiwashi-school/normal/Idle-Anim.png",
+      "status": "downloaded",
+      "bytes": 72668,
+      "sha256": "f2083dfe08bc9ae9dabf1f41b9a6c7f35e46769ea4729210957c1f51ff6c02ed"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0746/0001/Walk-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/wishiwashi-school/normal/Walk-Anim.png",
+      "status": "downloaded",
+      "bytes": 79289,
+      "sha256": "c793c9d40182f8d9ce6b683478da22b1abf20fffcef4c33bd376720ec3dacbec"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0746/0001/credits.txt",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/wishiwashi-school/normal/credits.txt",
+      "status": "downloaded",
+      "bytes": 151,
+      "sha256": "2c29733f3992e9d39596539a299e3388eb52eab130f7105361e51a9435fb1220"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0746/0001/0001/AnimData.xml",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/wishiwashi-school/shiny/AnimData.xml",
+      "status": "downloaded",
+      "bytes": 6859,
+      "sha256": "8e1d64584f6d3c7c9c8ce7d759b75608969a67c83562b1bbbb5cd19385520ed1"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0746/0001/0001/Idle-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/wishiwashi-school/shiny/Idle-Anim.png",
+      "status": "downloaded",
+      "bytes": 77201,
+      "sha256": "5596f3b03f1ec068fdfa0ae8e2eb063596a1e229eff637913e475a662c5bd6f2"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0746/0001/0001/Walk-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/wishiwashi-school/shiny/Walk-Anim.png",
+      "status": "downloaded",
+      "bytes": 83028,
+      "sha256": "e942c45ce5349d87a0dfa706962ae7dd4a58ba30a999e9aa377df5c0bac2b68b"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0746/0001/0001/credits.txt",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/wishiwashi-school/shiny/credits.txt",
+      "status": "downloaded",
+      "bytes": 151,
+      "sha256": "d50b6d23f12c7c95e5008072e78567d7a6fc638d76b76b9e82fa10620283b1b2"
+    },
+    {
+      "url": "https://play.pokemonshowdown.com/sprites/ani/wishiwashi-school.gif",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/battle/wishiwashi-school/normal.gif",
+      "status": "downloaded",
+      "bytes": 233380,
+      "sha256": "b0ad5c8089c82e27b079dd8e2db5384626963694894aa3743d7c6608e424c093"
+    },
+    {
+      "url": "https://play.pokemonshowdown.com/sprites/ani-shiny/wishiwashi-school.gif",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/battle/wishiwashi-school/shiny.gif",
+      "status": "downloaded",
+      "bytes": 219928,
+      "sha256": "62a98e5e69baf9f2e87bfb95172b274f0547bd50fe2de3c4d223a8f4b8db95e7"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0778/0001/AnimData.xml",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/mimikyu-busted/normal/AnimData.xml",
+      "status": "downloaded",
+      "bytes": 6099,
+      "sha256": "a0db068319e5e782a6fdc15c14525c4f666a13f502c66ce8e39557ea32ecc3b3"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0778/0001/Idle-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/mimikyu-busted/normal/Idle-Anim.png",
+      "status": "downloaded",
+      "bytes": 6413,
+      "sha256": "255ad8b241ca3d85799f1c605f9151eda80fdc7ef815700ff7cd2c9fb1d9468c"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0778/0001/Walk-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/mimikyu-busted/normal/Walk-Anim.png",
+      "status": "downloaded",
+      "bytes": 6224,
+      "sha256": "b3775761932e4f7b6cd81d29d6e0c2fd4c1fec1fa367869f846680fc215afd8c"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0778/0001/credits.txt",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/mimikyu-busted/normal/credits.txt",
+      "status": "downloaded",
+      "bytes": 144,
+      "sha256": "a77d0d29b56d885a96155cc6e7a66c07bc864f8847510db6ca0de10b1855d767"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0778/0001/0001/AnimData.xml",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/mimikyu-busted/shiny/AnimData.xml",
+      "status": "downloaded",
+      "bytes": 6099,
+      "sha256": "a0db068319e5e782a6fdc15c14525c4f666a13f502c66ce8e39557ea32ecc3b3"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0778/0001/0001/Idle-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/mimikyu-busted/shiny/Idle-Anim.png",
+      "status": "downloaded",
+      "bytes": 7327,
+      "sha256": "be0ad147d10b4c39fdd596f9181b7ac4ec9292fc2465d242f4be95c0bb614095"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0778/0001/0001/Walk-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/mimikyu-busted/shiny/Walk-Anim.png",
+      "status": "downloaded",
+      "bytes": 7129,
+      "sha256": "4782876df55ff826721edf23524360d4c8c6f04dfe87b0880a4e2991b27655a8"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0778/0001/0001/credits.txt",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/mimikyu-busted/shiny/credits.txt",
+      "status": "downloaded",
+      "bytes": 144,
+      "sha256": "38245f0b26f4c0e59318baeea469df022fc6a335f544cc315349ed96fd1d55e1"
+    },
+    {
+      "url": "https://play.pokemonshowdown.com/sprites/ani/mimikyu-busted.gif",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/battle/mimikyu-busted/normal.gif",
+      "status": "downloaded",
+      "bytes": 24792,
+      "sha256": "982274d97b579755d89d3afeb815fbca48e54cbf99c4462c7642eabf03a6f7f7"
+    },
+    {
+      "url": "https://play.pokemonshowdown.com/sprites/ani-shiny/mimikyu-busted.gif",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/battle/mimikyu-busted/shiny.gif",
+      "status": "downloaded",
+      "bytes": 25927,
+      "sha256": "8f678440d06e79c2839549d221bc009604af9d1907ff51733c3e4f8066692eaf"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0778/0001/AnimData.xml",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/mimikyu-totem-busted/normal/AnimData.xml",
+      "status": "downloaded",
+      "bytes": 6099,
+      "sha256": "a0db068319e5e782a6fdc15c14525c4f666a13f502c66ce8e39557ea32ecc3b3"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0778/0001/Idle-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/mimikyu-totem-busted/normal/Idle-Anim.png",
+      "status": "downloaded",
+      "bytes": 6413,
+      "sha256": "255ad8b241ca3d85799f1c605f9151eda80fdc7ef815700ff7cd2c9fb1d9468c"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0778/0001/Walk-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/mimikyu-totem-busted/normal/Walk-Anim.png",
+      "status": "downloaded",
+      "bytes": 6224,
+      "sha256": "b3775761932e4f7b6cd81d29d6e0c2fd4c1fec1fa367869f846680fc215afd8c"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0778/0001/credits.txt",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/mimikyu-totem-busted/normal/credits.txt",
+      "status": "downloaded",
+      "bytes": 144,
+      "sha256": "a77d0d29b56d885a96155cc6e7a66c07bc864f8847510db6ca0de10b1855d767"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0778/0001/0001/AnimData.xml",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/mimikyu-totem-busted/shiny/AnimData.xml",
+      "status": "downloaded",
+      "bytes": 6099,
+      "sha256": "a0db068319e5e782a6fdc15c14525c4f666a13f502c66ce8e39557ea32ecc3b3"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0778/0001/0001/Idle-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/mimikyu-totem-busted/shiny/Idle-Anim.png",
+      "status": "downloaded",
+      "bytes": 7327,
+      "sha256": "be0ad147d10b4c39fdd596f9181b7ac4ec9292fc2465d242f4be95c0bb614095"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0778/0001/0001/Walk-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/mimikyu-totem-busted/shiny/Walk-Anim.png",
+      "status": "downloaded",
+      "bytes": 7129,
+      "sha256": "4782876df55ff826721edf23524360d4c8c6f04dfe87b0880a4e2991b27655a8"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0778/0001/0001/credits.txt",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/mimikyu-totem-busted/shiny/credits.txt",
+      "status": "downloaded",
+      "bytes": 144,
+      "sha256": "38245f0b26f4c0e59318baeea469df022fc6a335f544cc315349ed96fd1d55e1"
+    },
+    {
+      "url": "https://play.pokemonshowdown.com/sprites/ani/mimikyu-busted.gif",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/battle/mimikyu-totem-busted/normal.gif",
+      "status": "downloaded",
+      "bytes": 24792,
+      "sha256": "982274d97b579755d89d3afeb815fbca48e54cbf99c4462c7642eabf03a6f7f7"
+    },
+    {
+      "url": "https://play.pokemonshowdown.com/sprites/ani-shiny/mimikyu-busted.gif",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/battle/mimikyu-totem-busted/shiny.gif",
+      "status": "downloaded",
+      "bytes": 25927,
+      "sha256": "8f678440d06e79c2839549d221bc009604af9d1907ff51733c3e4f8066692eaf"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0800/0003/AnimData.xml",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/necrozma-ultra/normal/AnimData.xml",
+      "status": "downloaded",
+      "bytes": 6914,
+      "sha256": "79aa2e27326a8bcb131f7f1ccaa1988078aa6418f4d3e16509cda2c77ae7dc33"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0800/0003/Idle-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/necrozma-ultra/normal/Idle-Anim.png",
+      "status": "downloaded",
+      "bytes": 20521,
+      "sha256": "68f4a37e2097e434ddc161e8882dc28e31a1b8d67e938ef67645125a03c1ea28"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0800/0003/Walk-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/necrozma-ultra/normal/Walk-Anim.png",
+      "status": "downloaded",
+      "bytes": 30758,
+      "sha256": "aa0375a83a11cc61f8b39d22c03b013f0741ee7ceb7c66ba08ca2fba1aeefeaa"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0800/0003/credits.txt",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/necrozma-ultra/normal/credits.txt",
+      "status": "downloaded",
+      "bytes": 150,
+      "sha256": "4ab982bc427842371d2f4510a8df733a57a04f0459378732c3b37a20d3da4857"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0800/0003/0001/AnimData.xml",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/necrozma-ultra/shiny/AnimData.xml",
+      "status": "downloaded",
+      "bytes": 6914,
+      "sha256": "79aa2e27326a8bcb131f7f1ccaa1988078aa6418f4d3e16509cda2c77ae7dc33"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0800/0003/0001/Idle-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/necrozma-ultra/shiny/Idle-Anim.png",
+      "status": "downloaded",
+      "bytes": 28004,
+      "sha256": "41f14b6d0474a5d1aa51cb90ad4e4bf9d58f2b6905ee75c268ce4e03470e7d83"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0800/0003/0001/Walk-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/necrozma-ultra/shiny/Walk-Anim.png",
+      "status": "downloaded",
+      "bytes": 39878,
+      "sha256": "e8e43b3ee36cf589ecc1ce190b745387d46a241a43133c39ace4dced6ee5cc62"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0800/0003/0001/credits.txt",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/necrozma-ultra/shiny/credits.txt",
+      "status": "downloaded",
+      "bytes": 150,
+      "sha256": "2d406eaeea6abc29119ed7d587fde7e7e4e9b4474da52b4a003f639aaf1926a9"
+    },
+    {
+      "url": "https://play.pokemonshowdown.com/sprites/ani/necrozma-ultra.gif",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/battle/necrozma-ultra/normal.gif",
+      "status": "downloaded",
+      "bytes": 489971,
+      "sha256": "73e9d8b40b0db4ab3570b17c9ec119c510ed97cc3c7a877c3951c85aea6951a4"
+    },
+    {
+      "url": "https://play.pokemonshowdown.com/sprites/ani-shiny/necrozma-ultra.gif",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/battle/necrozma-ultra/shiny.gif",
+      "status": "downloaded",
+      "bytes": 504027,
+      "sha256": "2ffb7a035e8be7fe408ef063c482fa545a6b8473f0a0dcdc845ca6c2290f54d4"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0555/0003/AnimData.xml",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/darmanitan-galar-zen/normal/AnimData.xml",
+      "status": "http-404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0555/0003/Idle-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/darmanitan-galar-zen/normal/Idle-Anim.png",
+      "status": "http-404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0555/0003/Walk-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/darmanitan-galar-zen/normal/Walk-Anim.png",
+      "status": "http-404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0555/0003/credits.txt",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/darmanitan-galar-zen/normal/credits.txt",
+      "status": "http-404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0555/0003/0001/AnimData.xml",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/darmanitan-galar-zen/shiny/AnimData.xml",
+      "status": "http-404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0555/0003/0001/Idle-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/darmanitan-galar-zen/shiny/Idle-Anim.png",
+      "status": "http-404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0555/0003/0001/Walk-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/darmanitan-galar-zen/shiny/Walk-Anim.png",
+      "status": "http-404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0555/0003/0001/credits.txt",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/darmanitan-galar-zen/shiny/credits.txt",
+      "status": "http-404"
+    },
+    {
+      "url": "https://play.pokemonshowdown.com/sprites/ani/darmanitan-galar-zen.gif",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/battle/darmanitan-galar-zen/normal.gif",
+      "status": "http-404"
+    },
+    {
+      "url": "https://play.pokemonshowdown.com/sprites/ani-shiny/darmanitan-galar-zen.gif",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/battle/darmanitan-galar-zen/shiny.gif",
+      "status": "http-404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0845/0001/AnimData.xml",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/cramorant-gulping/normal/AnimData.xml",
+      "status": "http-404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0845/0001/Idle-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/cramorant-gulping/normal/Idle-Anim.png",
+      "status": "http-404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0845/0001/Walk-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/cramorant-gulping/normal/Walk-Anim.png",
+      "status": "http-404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0845/0001/credits.txt",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/cramorant-gulping/normal/credits.txt",
+      "status": "http-404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0845/0001/0001/AnimData.xml",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/cramorant-gulping/shiny/AnimData.xml",
+      "status": "http-404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0845/0001/0001/Idle-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/cramorant-gulping/shiny/Idle-Anim.png",
+      "status": "http-404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0845/0001/0001/Walk-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/cramorant-gulping/shiny/Walk-Anim.png",
+      "status": "http-404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0845/0001/0001/credits.txt",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/cramorant-gulping/shiny/credits.txt",
+      "status": "http-404"
+    },
+    {
+      "url": "https://play.pokemonshowdown.com/sprites/ani/cramorant-gulping.gif",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/battle/cramorant-gulping/normal.gif",
+      "status": "downloaded",
+      "bytes": 78841,
+      "sha256": "5aaec1eca0fb86579fed0d5e45098dd1560fa747ac395c85520ef5313fc1e9e5"
+    },
+    {
+      "url": "https://play.pokemonshowdown.com/sprites/ani-shiny/cramorant-gulping.gif",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/battle/cramorant-gulping/shiny.gif",
+      "status": "downloaded",
+      "bytes": 77512,
+      "sha256": "6569badaca955d577c7988606d42517acc47c05cd1e5db8c00b8fdf71f730311"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0845/0002/AnimData.xml",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/cramorant-gorging/normal/AnimData.xml",
+      "status": "http-404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0845/0002/Idle-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/cramorant-gorging/normal/Idle-Anim.png",
+      "status": "http-404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0845/0002/Walk-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/cramorant-gorging/normal/Walk-Anim.png",
+      "status": "http-404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0845/0002/credits.txt",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/cramorant-gorging/normal/credits.txt",
+      "status": "http-404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0845/0002/0001/AnimData.xml",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/cramorant-gorging/shiny/AnimData.xml",
+      "status": "http-404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0845/0002/0001/Idle-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/cramorant-gorging/shiny/Idle-Anim.png",
+      "status": "http-404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0845/0002/0001/Walk-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/cramorant-gorging/shiny/Walk-Anim.png",
+      "status": "http-404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0845/0002/0001/credits.txt",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/cramorant-gorging/shiny/credits.txt",
+      "status": "http-404"
+    },
+    {
+      "url": "https://play.pokemonshowdown.com/sprites/ani/cramorant-gorging.gif",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/battle/cramorant-gorging/normal.gif",
+      "status": "downloaded",
+      "bytes": 91124,
+      "sha256": "32b46fac8535cf618ddd51aa59909db371c77aa8bc4a9ba65f4a936453e28d70"
+    },
+    {
+      "url": "https://play.pokemonshowdown.com/sprites/ani-shiny/cramorant-gorging.gif",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/battle/cramorant-gorging/shiny.gif",
+      "status": "downloaded",
+      "bytes": 89881,
+      "sha256": "8af8a89fc9aa4b5f53bfa2dc6f83f400a4606f2ee49fd9724bd3de88052eee38"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0875/0001/AnimData.xml",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/eiscue-noice/normal/AnimData.xml",
+      "status": "downloaded",
+      "bytes": 6340,
+      "sha256": "3375145a6e371ba8d85326fef77bd300076d069f74e6ad3bf22afb4a27244975"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0875/0001/Idle-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/eiscue-noice/normal/Idle-Anim.png",
+      "status": "downloaded",
+      "bytes": 10779,
+      "sha256": "6c7ec365375549a467628123741ae74557b0262a78c7aa24209da05932e86c82"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0875/0001/Walk-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/eiscue-noice/normal/Walk-Anim.png",
+      "status": "downloaded",
+      "bytes": 5482,
+      "sha256": "6872b228a0d86e549c3e9ccbfa5fac3a57756ef663b8c5b2dd8d276426bacdc5"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0875/0001/credits.txt",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/eiscue-noice/normal/credits.txt",
+      "status": "downloaded",
+      "bytes": 316,
+      "sha256": "8ff7756145937b01cd487b7837c5a6dbf955ebef99286e7e4424093dcb69148e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0875/0001/0001/AnimData.xml",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/eiscue-noice/shiny/AnimData.xml",
+      "status": "downloaded",
+      "bytes": 6340,
+      "sha256": "3375145a6e371ba8d85326fef77bd300076d069f74e6ad3bf22afb4a27244975"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0875/0001/0001/Idle-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/eiscue-noice/shiny/Idle-Anim.png",
+      "status": "downloaded",
+      "bytes": 12157,
+      "sha256": "a0f6af65c19acb3885e3c2c5cdbf64527cfccf1af23961d2efdfd2d6afb223b7"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0875/0001/0001/Walk-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/eiscue-noice/shiny/Walk-Anim.png",
+      "status": "downloaded",
+      "bytes": 6324,
+      "sha256": "379ab8836da805e7322be642aaaa5c76986336a115137ed2c41a96f9ef6ae9c6"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0875/0001/0001/credits.txt",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/eiscue-noice/shiny/credits.txt",
+      "status": "downloaded",
+      "bytes": 227,
+      "sha256": "79edf90842c2d7396ee3cd738831fdab2d3825fe919069ec1a86bd3da2e75099"
+    },
+    {
+      "url": "https://play.pokemonshowdown.com/sprites/ani/eiscue-noice.gif",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/battle/eiscue-noice/normal.gif",
+      "status": "downloaded",
+      "bytes": 21933,
+      "sha256": "5442b7ad3feaedf7ec1e7023444136a1a86509003f03908d4995d010a676c6d6"
+    },
+    {
+      "url": "https://play.pokemonshowdown.com/sprites/ani-shiny/eiscue-noice.gif",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/battle/eiscue-noice/shiny.gif",
+      "status": "downloaded",
+      "bytes": 22829,
+      "sha256": "67f1fb0b939ef2ac7e3ad3641f14a5a5fc90d6fb0554ce8e0b63e0293108deea"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0877/0001/AnimData.xml",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/morpeko-hangry/normal/AnimData.xml",
+      "status": "downloaded",
+      "bytes": 4181,
+      "sha256": "67420cb98307056401558027d87a6248bd2da3cc5debc25526da7de955c66e4c"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0877/0001/Idle-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/morpeko-hangry/normal/Idle-Anim.png",
+      "status": "downloaded",
+      "bytes": 2874,
+      "sha256": "b77b44df4218cbc15e030eb66f032d2541a66267b7f091d4d5f2cc3dd0bf3205"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0877/0001/Walk-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/morpeko-hangry/normal/Walk-Anim.png",
+      "status": "downloaded",
+      "bytes": 8247,
+      "sha256": "ed899556ef2fa567af1583246f8cbacda858efcdece3e5289850fae96ccacbc4"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0877/0001/credits.txt",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/morpeko-hangry/normal/credits.txt",
+      "status": "downloaded",
+      "bytes": 255,
+      "sha256": "528c9fdbda326612f7039e42c1fd3a1f183c902d9645fa527aa1f4b9ea430c22"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0877/0001/0001/AnimData.xml",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/morpeko-hangry/shiny/AnimData.xml",
+      "status": "downloaded",
+      "bytes": 4181,
+      "sha256": "67420cb98307056401558027d87a6248bd2da3cc5debc25526da7de955c66e4c"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0877/0001/0001/Idle-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/morpeko-hangry/shiny/Idle-Anim.png",
+      "status": "downloaded",
+      "bytes": 3019,
+      "sha256": "9e3d3d040a98b38fb4cdf31a247bbc1fa5cc9f171bb4409089a7a0b179daaa68"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0877/0001/0001/Walk-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/morpeko-hangry/shiny/Walk-Anim.png",
+      "status": "downloaded",
+      "bytes": 8835,
+      "sha256": "29ec7e042b784fb3a74c02305a7811d0c6f6d659fd96cbceff3be433172d6768"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0877/0001/0001/credits.txt",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/morpeko-hangry/shiny/credits.txt",
+      "status": "downloaded",
+      "bytes": 264,
+      "sha256": "b32662c16fa70bd02b83f45fe9d666e8a19a2735be42ebc3ae6b9b4f299365a4"
+    },
+    {
+      "url": "https://play.pokemonshowdown.com/sprites/ani/morpeko-hangry.gif",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/battle/morpeko-hangry/normal.gif",
+      "status": "downloaded",
+      "bytes": 9895,
+      "sha256": "80183dee59859b27f3aec56555929d5926d61c7ce2b37aed42c2a2e5899a7784"
+    },
+    {
+      "url": "https://play.pokemonshowdown.com/sprites/ani-shiny/morpeko-hangry.gif",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/battle/morpeko-hangry/shiny.gif",
+      "status": "downloaded",
+      "bytes": 9982,
+      "sha256": "d612ecf022c89cef1f6e54512e867c61bdbcabfa823dff1c771bdf1b81629638"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0888/0001/AnimData.xml",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/zacian-crowned/normal/AnimData.xml",
+      "status": "downloaded",
+      "bytes": 6175,
+      "sha256": "0d258b81e4a0ffb04cd8cccd4d286becb16a89f07554536f99cdf31695c4830a"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0888/0001/Idle-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/zacian-crowned/normal/Idle-Anim.png",
+      "status": "downloaded",
+      "bytes": 29846,
+      "sha256": "e5ea3f7f70d2b1201c2b4c655aad124afae4709b50f8d0552bbb11a6762cb760"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0888/0001/Walk-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/zacian-crowned/normal/Walk-Anim.png",
+      "status": "downloaded",
+      "bytes": 23711,
+      "sha256": "64a8bf270268d9b85b6658d60a6aba946dd36b3adb31c53a859e03e7aad41396"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0888/0001/credits.txt",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/zacian-crowned/normal/credits.txt",
+      "status": "downloaded",
+      "bytes": 269,
+      "sha256": "4fd46852457b77c939c944b62889af5cb2a4f334e19647be9c5bb29eb981e88c"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0888/0001/0001/AnimData.xml",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/zacian-crowned/shiny/AnimData.xml",
+      "status": "downloaded",
+      "bytes": 6175,
+      "sha256": "0d258b81e4a0ffb04cd8cccd4d286becb16a89f07554536f99cdf31695c4830a"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0888/0001/0001/Idle-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/zacian-crowned/shiny/Idle-Anim.png",
+      "status": "downloaded",
+      "bytes": 32416,
+      "sha256": "3f755cdf7dc0a1f44a4f28aef0d0cf439a448b89eac2d7125bfa61ecc49ba30d"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0888/0001/0001/Walk-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/zacian-crowned/shiny/Walk-Anim.png",
+      "status": "downloaded",
+      "bytes": 25984,
+      "sha256": "ecf2bcc25b38124489a81be5d78bd4c6c3f6758b38e4e19af215e30fe944fafa"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0888/0001/0001/credits.txt",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/zacian-crowned/shiny/credits.txt",
+      "status": "downloaded",
+      "bytes": 144,
+      "sha256": "1d133d6269bad2dc8c025b8581cb9626f0c7c3da79138c39fff8997c35440507"
+    },
+    {
+      "url": "https://play.pokemonshowdown.com/sprites/ani/zacian-crowned.gif",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/battle/zacian-crowned/normal.gif",
+      "status": "downloaded",
+      "bytes": 212658,
+      "sha256": "a2180eb2e276876f7a3fda60dbe83ee6a0a126a97a77702d46a2aa832ca51ebf"
+    },
+    {
+      "url": "https://play.pokemonshowdown.com/sprites/ani-shiny/zacian-crowned.gif",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/battle/zacian-crowned/shiny.gif",
+      "status": "downloaded",
+      "bytes": 212633,
+      "sha256": "57f72438d7420035fc2668367781483a41fd36b3f2309c6f7e7ad0106aa165fa"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0889/0001/AnimData.xml",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/zamazenta-crowned/normal/AnimData.xml",
+      "status": "downloaded",
+      "bytes": 6305,
+      "sha256": "3b0c6e5a077732420e79f45d2495e769c6a38c2a7a0912833fce97040aa1ad60"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0889/0001/Idle-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/zamazenta-crowned/normal/Idle-Anim.png",
+      "status": "downloaded",
+      "bytes": 22204,
+      "sha256": "431e7549539896a87c614ab28ee0e142eeede27e19420061eedfcf38604a4a36"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0889/0001/Walk-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/zamazenta-crowned/normal/Walk-Anim.png",
+      "status": "downloaded",
+      "bytes": 19500,
+      "sha256": "2dc7e18a30d341d0f9eacf0cfbdf6693c7645ae6fe909f2fe832a13052771e13"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0889/0001/credits.txt",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/zamazenta-crowned/normal/credits.txt",
+      "status": "downloaded",
+      "bytes": 282,
+      "sha256": "8d66a491063181a8aec56b2143d99105d840a9c4368b04ec05a4a7803dfe6a1f"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0889/0001/0001/AnimData.xml",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/zamazenta-crowned/shiny/AnimData.xml",
+      "status": "downloaded",
+      "bytes": 6305,
+      "sha256": "3b0c6e5a077732420e79f45d2495e769c6a38c2a7a0912833fce97040aa1ad60"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0889/0001/0001/Idle-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/zamazenta-crowned/shiny/Idle-Anim.png",
+      "status": "downloaded",
+      "bytes": 26913,
+      "sha256": "846464cc1901e94b93cc23a99a3fe3dcf5e2e23bb6ab8dc231db8a0ea5d7eac2"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0889/0001/0001/Walk-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/zamazenta-crowned/shiny/Walk-Anim.png",
+      "status": "downloaded",
+      "bytes": 22813,
+      "sha256": "2ab3b5850bf6ffe5df11473fb635c56157146c82ade8e8851c8202c70a8e5373"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0889/0001/0001/credits.txt",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/zamazenta-crowned/shiny/credits.txt",
+      "status": "downloaded",
+      "bytes": 148,
+      "sha256": "f383e179cae056f1e29f7cd3151ef88abab97c4b39b281799cc8a62704c668e5"
+    },
+    {
+      "url": "https://play.pokemonshowdown.com/sprites/ani/zamazenta-crowned.gif",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/battle/zamazenta-crowned/normal.gif",
+      "status": "downloaded",
+      "bytes": 220489,
+      "sha256": "6dfa6a66def84c6ca059de27a55c3a62f02cb31568895aa29372e2815f39c053"
+    },
+    {
+      "url": "https://play.pokemonshowdown.com/sprites/ani-shiny/zamazenta-crowned.gif",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/battle/zamazenta-crowned/shiny.gif",
+      "status": "downloaded",
+      "bytes": 225047,
+      "sha256": "176d9ccc1978bd1d61f66db4f91ff329985ba07ef94d64f2cfcdf72d719c24ac"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0890/0001/AnimData.xml",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/eternatus-eternamax/normal/AnimData.xml",
+      "status": "downloaded",
+      "bytes": 4252,
+      "sha256": "cc4cf8955019ce9d2fcf8e40820edbbc4bef801333d15b1ae62bf14db7b62ebf"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0890/0001/Idle-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/eternatus-eternamax/normal/Idle-Anim.png",
+      "status": "downloaded",
+      "bytes": 110174,
+      "sha256": "4294fac89b3d78cde4f96509282ddfedeec78180b03c1310fd2e2744314c0ee4"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0890/0001/Walk-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/eternatus-eternamax/normal/Walk-Anim.png",
+      "status": "downloaded",
+      "bytes": 49515,
+      "sha256": "e02ee9c2ae58694c054ee67927eb0fc7444d9698f713a99cea519240e87dcad3"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0890/0001/credits.txt",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/eternatus-eternamax/normal/credits.txt",
+      "status": "downloaded",
+      "bytes": 244,
+      "sha256": "3f99f7212e3c0af66a173d581d28909710c3cbf4fc6088a91f735e95b847fd5b"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0890/0001/0001/AnimData.xml",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/eternatus-eternamax/shiny/AnimData.xml",
+      "status": "http-404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0890/0001/0001/Idle-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/eternatus-eternamax/shiny/Idle-Anim.png",
+      "status": "http-404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0890/0001/0001/Walk-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/eternatus-eternamax/shiny/Walk-Anim.png",
+      "status": "http-404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0890/0001/0001/credits.txt",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/eternatus-eternamax/shiny/credits.txt",
+      "status": "http-404"
+    },
+    {
+      "url": "https://play.pokemonshowdown.com/sprites/ani/eternatus-eternamax.gif",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/battle/eternatus-eternamax/normal.gif",
+      "status": "downloaded",
+      "bytes": 2425380,
+      "sha256": "12c02d5bfe165c06617347b19beda0bc4d46677c853f5e3bdb30f88cac11b36f"
+    },
+    {
+      "url": "https://play.pokemonshowdown.com/sprites/ani-shiny/eternatus-eternamax.gif",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/battle/eternatus-eternamax/shiny.gif",
+      "status": "downloaded",
+      "bytes": 2478662,
+      "sha256": "56f8da3ad2e3cc8508e3d0fbddf5c409dcb5728fcbaca0fb599e9ce7126fbf80"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0964/0001/AnimData.xml",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/palafin-hero/normal/AnimData.xml",
+      "status": "downloaded",
+      "bytes": 6379,
+      "sha256": "67c1d2bee3744665865117f0e0bb96ad175b17dca869ec1b47137ddcd539cf64"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0964/0001/Idle-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/palafin-hero/normal/Idle-Anim.png",
+      "status": "downloaded",
+      "bytes": 15196,
+      "sha256": "4fee31fe1302bb356a2ae09bef5e652da6f41912af68835a256297102c220552"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0964/0001/Walk-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/palafin-hero/normal/Walk-Anim.png",
+      "status": "downloaded",
+      "bytes": 33986,
+      "sha256": "ff5502803bd01e716027fc66b3dd04c25e91f24d041ad7e90f0edc6b7f63e6a8"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0964/0001/credits.txt",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/palafin-hero/normal/credits.txt",
+      "status": "downloaded",
+      "bytes": 224,
+      "sha256": "837de5e39430795c0afa5a67b53918061bcac1041b1ea5fe1e931a62dd957932"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0964/0001/0001/AnimData.xml",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/palafin-hero/shiny/AnimData.xml",
+      "status": "downloaded",
+      "bytes": 6379,
+      "sha256": "67c1d2bee3744665865117f0e0bb96ad175b17dca869ec1b47137ddcd539cf64"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0964/0001/0001/Idle-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/palafin-hero/shiny/Idle-Anim.png",
+      "status": "downloaded",
+      "bytes": 17625,
+      "sha256": "9c736c86de7d0eafa8b518a8d2159f5358984055913c94f76b02aa3f9d7da206"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0964/0001/0001/Walk-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/palafin-hero/shiny/Walk-Anim.png",
+      "status": "downloaded",
+      "bytes": 36911,
+      "sha256": "73d795a04bd8b9324d25888b928fc0513b85e50444d3ff6346bac3ea4e6d91f3"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/0964/0001/0001/credits.txt",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/palafin-hero/shiny/credits.txt",
+      "status": "downloaded",
+      "bytes": 153,
+      "sha256": "adfd310c61b7427a6cc1ce5726cc1fd0ca8f3e336c39f57365c0f319e533a77d"
+    },
+    {
+      "url": "https://play.pokemonshowdown.com/sprites/ani/palafin-hero.gif",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/battle/palafin-hero/normal.gif",
+      "status": "downloaded",
+      "bytes": 71293,
+      "sha256": "75cbf74d33d5f1e854db1984c0c0f3c79693e59615ae98a98212d51f36faa513"
+    },
+    {
+      "url": "https://play.pokemonshowdown.com/sprites/ani-shiny/palafin-hero.gif",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/battle/palafin-hero/shiny.gif",
+      "status": "downloaded",
+      "bytes": 78405,
+      "sha256": "75120116d540c676677c6577579d54f9a435b7e7cdd71cab2008e0d0ac472f4f"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/1024/0001/AnimData.xml",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/terapagos-terastal/normal/AnimData.xml",
+      "status": "downloaded",
+      "bytes": 6251,
+      "sha256": "8ba23ebc34602dc29f4e93f14fcae9c0c7ef1ce03895f23af71b72f9fb6b80f1"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/1024/0001/Idle-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/terapagos-terastal/normal/Idle-Anim.png",
+      "status": "downloaded",
+      "bytes": 16756,
+      "sha256": "bf5962a7488c8dc41cee92c381f74952aef16ff1c8de42224a5a7187c83e0f03"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/1024/0001/Walk-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/terapagos-terastal/normal/Walk-Anim.png",
+      "status": "downloaded",
+      "bytes": 12402,
+      "sha256": "bdbb8f15509bfec52c86b3e115728cefc7f497365424480505f4dc73356c3de2"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/1024/0001/credits.txt",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/terapagos-terastal/normal/credits.txt",
+      "status": "downloaded",
+      "bytes": 367,
+      "sha256": "64cfcca127c0fada8f3768f336697f17d54916c64787ac809e3928995755b32e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/1024/0001/0001/AnimData.xml",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/terapagos-terastal/shiny/AnimData.xml",
+      "status": "http-404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/1024/0001/0001/Idle-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/terapagos-terastal/shiny/Idle-Anim.png",
+      "status": "http-404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/1024/0001/0001/Walk-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/terapagos-terastal/shiny/Walk-Anim.png",
+      "status": "http-404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/1024/0001/0001/credits.txt",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/terapagos-terastal/shiny/credits.txt",
+      "status": "http-404"
+    },
+    {
+      "url": "https://play.pokemonshowdown.com/sprites/ani/terapagos-terastal.gif",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/battle/terapagos-terastal/normal.gif",
+      "status": "http-404"
+    },
+    {
+      "url": "https://play.pokemonshowdown.com/sprites/ani-shiny/terapagos-terastal.gif",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/battle/terapagos-terastal/shiny.gif",
+      "status": "http-404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/1024/0002/AnimData.xml",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/terapagos-stellar/normal/AnimData.xml",
+      "status": "http-404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/1024/0002/Idle-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/terapagos-stellar/normal/Idle-Anim.png",
+      "status": "http-404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/1024/0002/Walk-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/terapagos-stellar/normal/Walk-Anim.png",
+      "status": "http-404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/1024/0002/credits.txt",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/terapagos-stellar/normal/credits.txt",
+      "status": "http-404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/1024/0002/0001/AnimData.xml",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/terapagos-stellar/shiny/AnimData.xml",
+      "status": "http-404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/1024/0002/0001/Idle-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/terapagos-stellar/shiny/Idle-Anim.png",
+      "status": "http-404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/1024/0002/0001/Walk-Anim.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/terapagos-stellar/shiny/Walk-Anim.png",
+      "status": "http-404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/88d8dce4d2906234178f0018479a6fbc5727e3c7/sprite/1024/0002/0001/credits.txt",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/pmd/terapagos-stellar/shiny/credits.txt",
+      "status": "http-404"
+    },
+    {
+      "url": "https://play.pokemonshowdown.com/sprites/ani/terapagos-stellar.gif",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/battle/terapagos-stellar/normal.gif",
+      "status": "http-404"
+    },
+    {
+      "url": "https://play.pokemonshowdown.com/sprites/ani-shiny/terapagos-stellar.gif",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/battle/terapagos-stellar/shiny.gif",
+      "status": "http-404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/greninja/ash/overworld.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/follower/graphics/pokemon/greninja/ash/overworld.png",
+      "status": "downloaded",
+      "bytes": 1092,
+      "sha256": "25841e6cd8b9f9fe334d0010f1eb5ea5a620d8665c47492d8fb8c28c2d290fd2"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/greninja/ash/overworld_normal.pal",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/follower/graphics/pokemon/greninja/ash/overworld_normal.pal",
+      "status": "downloaded",
+      "bytes": 190,
+      "sha256": "1caba194c6dc5c25df3636629589fd6230807b8940a4b72d56452ac9693180e9"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/greninja/ash/overworld_shiny.pal",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/follower/graphics/pokemon/greninja/ash/overworld_shiny.pal",
+      "status": "downloaded",
+      "bytes": 186,
+      "sha256": "2cc74cebb5721d9e8e08777b92e12fc2d56d4a194cff5fecc472727c12d529df"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/darmanitan/galar_zen/overworld.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/follower/graphics/pokemon/darmanitan/galar_zen/overworld.png",
+      "status": "downloaded",
+      "bytes": 717,
+      "sha256": "9f328ffa90648f90242ad294cfcd98bf02bf00a5d099a0ac2f546898a2ef0ac4"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/darmanitan/galar_zen/overworld_normal.pal",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/follower/graphics/pokemon/darmanitan/galar_zen/overworld_normal.pal",
+      "status": "downloaded",
+      "bytes": 183,
+      "sha256": "e50342b3b40b4d9b35abe7f57bfebc03e9934e9e755d6de2150c867f3c5f0f6c"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/darmanitan/galar_zen/overworld_shiny.pal",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/follower/graphics/pokemon/darmanitan/galar_zen/overworld_shiny.pal",
+      "status": "downloaded",
+      "bytes": 180,
+      "sha256": "e073de54335750f94c0ec28637de28b46a51aea951a7e5c3ee51b49cb4a6187d"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/cramorant/gulping/overworld.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/follower/graphics/pokemon/cramorant/gulping/overworld.png",
+      "status": "http-404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/cramorant/gulping/overworld_normal.pal",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/follower/graphics/pokemon/cramorant/gulping/overworld_normal.pal",
+      "status": "http-404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/cramorant/gulping/overworld_shiny.pal",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/follower/graphics/pokemon/cramorant/gulping/overworld_shiny.pal",
+      "status": "http-404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/cramorant/gorging/overworld.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/follower/graphics/pokemon/cramorant/gorging/overworld.png",
+      "status": "http-404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/cramorant/gorging/overworld_normal.pal",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/follower/graphics/pokemon/cramorant/gorging/overworld_normal.pal",
+      "status": "http-404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/cramorant/gorging/overworld_shiny.pal",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/follower/graphics/pokemon/cramorant/gorging/overworld_shiny.pal",
+      "status": "http-404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/eternatus/eternamax/overworld.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/follower/graphics/pokemon/eternatus/eternamax/overworld.png",
+      "status": "http-404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/eternatus/eternamax/overworld_normal.pal",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/follower/graphics/pokemon/eternatus/eternamax/overworld_normal.pal",
+      "status": "http-404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/eternatus/eternamax/overworld_shiny.pal",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/follower/graphics/pokemon/eternatus/eternamax/overworld_shiny.pal",
+      "status": "http-404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/terapagos/stellar/overworld.png",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/follower/graphics/pokemon/terapagos/stellar/overworld.png",
+      "status": "downloaded",
+      "bytes": 3569,
+      "sha256": "1ee204ad06b6efee390f52763cbe2a6e6c71325261aeedf790da29050b9e2aa0"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/terapagos/stellar/overworld_normal.pal",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/follower/graphics/pokemon/terapagos/stellar/overworld_normal.pal",
+      "status": "downloaded",
+      "bytes": 188,
+      "sha256": "9b6dce49b5a6484a5c87941e5fe2041e35f1892236f0e0a61f96f0d824cac952"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/7b4344c7ee867c98c8fb9d6026791df4f8eaecf7/graphics/pokemon/terapagos/stellar/overworld_shiny.pal",
+      "file": "C:/Projects/pokechi/research/extra-battle-forms-20261022/follower/graphics/pokemon/terapagos/stellar/overworld_shiny.pal",
+      "status": "downloaded",
+      "bytes": 188,
+      "sha256": "19a54caeffdda7d219582dd453458722a77a5347978bad89dff521e25c40a668"
+    }
+  ],
+  "note": "Sources only; user requested 25 independent egg forms. No product/state modified. Totem Busted shares native Busted art with existing larger app rendering."
+}

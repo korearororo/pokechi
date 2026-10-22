@@ -1,0 +1,4908 @@
+{
+  "source": "research/extra-battle-forms-20261022/prepared.json",
+  "entries": [
+    {
+      "key": "xerneas_active",
+      "identifier": "xerneas-active",
+      "outputs": {
+        "normal_idle": {
+          "file": "research/extra-battle-forms-20261022/prepared/xerneas_active/normal_idle.gif",
+          "sha256": "db6bea599f49482260cb247764a5f725903de7098ce1dc70177d9e263fd46dbd",
+          "sourceFrames": 6,
+          "durationMs": 2200,
+          "size": [
+            72,
+            72
+          ],
+          "validation": {
+            "decodedFrames": 6,
+            "durationMs": 2200,
+            "distinctCroppedPoses": 5,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/xerneas-active/normal/Idle-Anim.png",
+            "sha256": "7f4b1e46189a5d81cd867ae2f8738e7f0ff72c8f4ae5f697a2bc4e2caca0ac5f",
+            "xml": "research/extra-battle-forms-20261022/pmd/xerneas-active/normal/AnimData.xml",
+            "xmlSha256": "485256a42b16d8336ecf7e51403ec7972844aa322de037ebe17d21ee781f0f38",
+            "direction": "front",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "normal_walk": {
+          "file": "research/extra-battle-forms-20261022/prepared/xerneas_active/normal_walk.gif",
+          "sha256": "d0ef3d218ff51cf215b0ec57c58110bd6dc2c92ed9b95e29e57e09feb7fd3abb",
+          "sourceFrames": 4,
+          "durationMs": 730,
+          "size": [
+            72,
+            72
+          ],
+          "validation": {
+            "decodedFrames": 4,
+            "durationMs": 730,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/xerneas-active/normal/Walk-Anim.png",
+            "sha256": "ffa1535652f9c2ad8ab4561826cab2fca3d97fa11583c13c91e305cbfd145557",
+            "xml": "research/extra-battle-forms-20261022/pmd/xerneas-active/normal/AnimData.xml",
+            "xmlSha256": "485256a42b16d8336ecf7e51403ec7972844aa322de037ebe17d21ee781f0f38",
+            "direction": "native-right",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "normal_walk_left": {
+          "file": "research/extra-battle-forms-20261022/prepared/xerneas_active/normal_walk_left.gif",
+          "sha256": "06da1a40bba787a000956d5f5e1a6a672a39f0dc48808187ea5c411abc749c45",
+          "sourceFrames": 4,
+          "durationMs": 730,
+          "size": [
+            72,
+            72
+          ],
+          "validation": {
+            "decodedFrames": 4,
+            "durationMs": 730,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/xerneas-active/normal/Walk-Anim.png",
+            "sha256": "ffa1535652f9c2ad8ab4561826cab2fca3d97fa11583c13c91e305cbfd145557",
+            "xml": "research/extra-battle-forms-20261022/pmd/xerneas-active/normal/AnimData.xml",
+            "xmlSha256": "485256a42b16d8336ecf7e51403ec7972844aa322de037ebe17d21ee781f0f38",
+            "direction": "native-left",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "shiny_idle": {
+          "file": "research/extra-battle-forms-20261022/prepared/xerneas_active/shiny_idle.gif",
+          "sha256": "dc05c4818e7a5eb387c60cd9af046efd5247ef2e32698e44588c17469c31bbae",
+          "sourceFrames": 6,
+          "durationMs": 2200,
+          "size": [
+            72,
+            72
+          ],
+          "validation": {
+            "decodedFrames": 6,
+            "durationMs": 2200,
+            "distinctCroppedPoses": 5,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/xerneas-active/shiny/Idle-Anim.png",
+            "sha256": "233e064a8689bb2ecac388dfc552fa49f2274f593486aa8041a58e98344bf5a8",
+            "xml": "research/extra-battle-forms-20261022/pmd/xerneas-active/shiny/AnimData.xml",
+            "xmlSha256": "485256a42b16d8336ecf7e51403ec7972844aa322de037ebe17d21ee781f0f38",
+            "direction": "front",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "shiny_walk": {
+          "file": "research/extra-battle-forms-20261022/prepared/xerneas_active/shiny_walk.gif",
+          "sha256": "a24f2ed09b0f5f4f6372a804108896bf5c1d5b6265b829dae34bce2df59b1ee2",
+          "sourceFrames": 4,
+          "durationMs": 730,
+          "size": [
+            72,
+            72
+          ],
+          "validation": {
+            "decodedFrames": 4,
+            "durationMs": 730,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/xerneas-active/shiny/Walk-Anim.png",
+            "sha256": "7ef850dc718d9a0f0cbd0c3ce4da67cb2ec2b21960ff6b5cec0977fc06dd607f",
+            "xml": "research/extra-battle-forms-20261022/pmd/xerneas-active/shiny/AnimData.xml",
+            "xmlSha256": "485256a42b16d8336ecf7e51403ec7972844aa322de037ebe17d21ee781f0f38",
+            "direction": "native-right",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "shiny_walk_left": {
+          "file": "research/extra-battle-forms-20261022/prepared/xerneas_active/shiny_walk_left.gif",
+          "sha256": "d8157b642beaaafe5642398873d6f5bc4fd05bc06aca022e849ec3807f15c1bc",
+          "sourceFrames": 4,
+          "durationMs": 730,
+          "size": [
+            72,
+            72
+          ],
+          "validation": {
+            "decodedFrames": 4,
+            "durationMs": 730,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/xerneas-active/shiny/Walk-Anim.png",
+            "sha256": "7ef850dc718d9a0f0cbd0c3ce4da67cb2ec2b21960ff6b5cec0977fc06dd607f",
+            "xml": "research/extra-battle-forms-20261022/pmd/xerneas-active/shiny/AnimData.xml",
+            "xmlSha256": "485256a42b16d8336ecf7e51403ec7972844aa322de037ebe17d21ee781f0f38",
+            "direction": "native-left",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        }
+      },
+      "layout": {
+        "canvas": 120,
+        "sourceUnion": [
+          32,
+          1,
+          88,
+          69
+        ],
+        "outputSize": 72,
+        "bottomBorder": 2
+      },
+      "metadata": {
+        "key": "xerneas_active",
+        "number": 716,
+        "name": "제르네아스 (액티브모드)",
+        "type1": "fairy",
+        "type2": "",
+        "rarity": "legendary",
+        "sprite": "xerneas_active",
+        "region": "kalos",
+        "generation": 6,
+        "base_key": "xerneas_neutral"
+      },
+      "artReview": "pending",
+      "sourcePolicy": "both colors use same source family; no inferred colors or new poses"
+    },
+    {
+      "key": "castform_sunny",
+      "identifier": "castform-sunny",
+      "outputs": {
+        "normal_idle": {
+          "file": "research/extra-battle-forms-20261022/prepared/castform_sunny/normal_idle.gif",
+          "sha256": "3734121bfcda37f5becfdcd3b8914a33751b8a93a392ad72e887b64b0da000c8",
+          "sourceFrames": 9,
+          "durationMs": 1200,
+          "size": [
+            28,
+            28
+          ],
+          "validation": {
+            "decodedFrames": 9,
+            "durationMs": 1200,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/castform-sunny/normal/Idle-Anim.png",
+            "sha256": "4cdbd606dfb644af642dd0fb6ec2031e167a695d0083c4185ba5e3030950810b",
+            "xml": "research/extra-battle-forms-20261022/pmd/castform-sunny/normal/AnimData.xml",
+            "xmlSha256": "887e15bf2c4deb75e4c276f76cf6130ba4f43d2418c09f6d0ec0999fe1d0e834",
+            "direction": "front",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "normal_walk": {
+          "file": "research/extra-battle-forms-20261022/prepared/castform_sunny/normal_walk.gif",
+          "sha256": "b9afb67ca7259eb4297aba12eb9e7dfa9184483a2cb4d5dd2f15380c59395002",
+          "sourceFrames": 9,
+          "durationMs": 730,
+          "size": [
+            28,
+            28
+          ],
+          "validation": {
+            "decodedFrames": 9,
+            "durationMs": 730,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/castform-sunny/normal/Walk-Anim.png",
+            "sha256": "87a1c5240090fd192e39e0db4663bb0988c530be6c3aaf1e9308a93ec2c38a4d",
+            "xml": "research/extra-battle-forms-20261022/pmd/castform-sunny/normal/AnimData.xml",
+            "xmlSha256": "887e15bf2c4deb75e4c276f76cf6130ba4f43d2418c09f6d0ec0999fe1d0e834",
+            "direction": "native-right",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "normal_walk_left": {
+          "file": "research/extra-battle-forms-20261022/prepared/castform_sunny/normal_walk_left.gif",
+          "sha256": "9686d406616a15a9168598c559e41d051030c50e9736f581023a581abefdb556",
+          "sourceFrames": 9,
+          "durationMs": 730,
+          "size": [
+            28,
+            28
+          ],
+          "validation": {
+            "decodedFrames": 9,
+            "durationMs": 730,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/castform-sunny/normal/Walk-Anim.png",
+            "sha256": "87a1c5240090fd192e39e0db4663bb0988c530be6c3aaf1e9308a93ec2c38a4d",
+            "xml": "research/extra-battle-forms-20261022/pmd/castform-sunny/normal/AnimData.xml",
+            "xmlSha256": "887e15bf2c4deb75e4c276f76cf6130ba4f43d2418c09f6d0ec0999fe1d0e834",
+            "direction": "native-left",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "shiny_idle": {
+          "file": "research/extra-battle-forms-20261022/prepared/castform_sunny/shiny_idle.gif",
+          "sha256": "bf7100055bce37e91d24633298462665d4ea2128d21b2a7b121038a88b0c07bd",
+          "sourceFrames": 9,
+          "durationMs": 1200,
+          "size": [
+            28,
+            28
+          ],
+          "validation": {
+            "decodedFrames": 9,
+            "durationMs": 1200,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/castform-sunny/shiny/Idle-Anim.png",
+            "sha256": "afff9f5d90b5f77f5cc6317eb1ddb32d17ff35bc8e7661ea8c1cb4a9908728b0",
+            "xml": "research/extra-battle-forms-20261022/pmd/castform-sunny/shiny/AnimData.xml",
+            "xmlSha256": "887e15bf2c4deb75e4c276f76cf6130ba4f43d2418c09f6d0ec0999fe1d0e834",
+            "direction": "front",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "shiny_walk": {
+          "file": "research/extra-battle-forms-20261022/prepared/castform_sunny/shiny_walk.gif",
+          "sha256": "0c9e833bb9a41292b4aa17c9254e05b737e0f926d1d581b25e5a274e1bb45ac3",
+          "sourceFrames": 9,
+          "durationMs": 730,
+          "size": [
+            28,
+            28
+          ],
+          "validation": {
+            "decodedFrames": 9,
+            "durationMs": 730,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/castform-sunny/shiny/Walk-Anim.png",
+            "sha256": "1768b12f0c7c16ef08006776db0ef2a6974d507045d3ab64c0b5fa6f976f581e",
+            "xml": "research/extra-battle-forms-20261022/pmd/castform-sunny/shiny/AnimData.xml",
+            "xmlSha256": "887e15bf2c4deb75e4c276f76cf6130ba4f43d2418c09f6d0ec0999fe1d0e834",
+            "direction": "native-right",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "shiny_walk_left": {
+          "file": "research/extra-battle-forms-20261022/prepared/castform_sunny/shiny_walk_left.gif",
+          "sha256": "21f1e90afb5b21b2e32ef012c883cf9fbcf5f47b79dc2ea5921a00fff6f3713f",
+          "sourceFrames": 9,
+          "durationMs": 730,
+          "size": [
+            28,
+            28
+          ],
+          "validation": {
+            "decodedFrames": 9,
+            "durationMs": 730,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/castform-sunny/shiny/Walk-Anim.png",
+            "sha256": "1768b12f0c7c16ef08006776db0ef2a6974d507045d3ab64c0b5fa6f976f581e",
+            "xml": "research/extra-battle-forms-20261022/pmd/castform-sunny/shiny/AnimData.xml",
+            "xmlSha256": "887e15bf2c4deb75e4c276f76cf6130ba4f43d2418c09f6d0ec0999fe1d0e834",
+            "direction": "native-left",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        }
+      },
+      "layout": {
+        "canvas": 48,
+        "sourceUnion": [
+          14,
+          3,
+          35,
+          27
+        ],
+        "outputSize": 28,
+        "bottomBorder": 2
+      },
+      "metadata": {
+        "key": "castform_sunny",
+        "number": 351,
+        "name": "캐스퐁 (태양의 모습)",
+        "type1": "fire",
+        "type2": "",
+        "rarity": "normal",
+        "sprite": "castform_sunny",
+        "region": "hoenn",
+        "generation": 3,
+        "base_key": "castform"
+      },
+      "artReview": "pending",
+      "sourcePolicy": "both colors use same source family; no inferred colors or new poses"
+    },
+    {
+      "key": "castform_rainy",
+      "identifier": "castform-rainy",
+      "outputs": {
+        "normal_idle": {
+          "file": "research/extra-battle-forms-20261022/prepared/castform_rainy/normal_idle.gif",
+          "sha256": "5d1b5d9fad7beea6bcb5f3800b7dab0f40a96aba487917fe061c9e65d0d1844e",
+          "sourceFrames": 8,
+          "durationMs": 800,
+          "size": [
+            31,
+            31
+          ],
+          "validation": {
+            "decodedFrames": 8,
+            "durationMs": 800,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/castform-rainy/normal/Idle-Anim.png",
+            "sha256": "76e0b17ef467843c0892b21dfb9b2dfe527b613eb95c66e52063b1ab544a2544",
+            "xml": "research/extra-battle-forms-20261022/pmd/castform-rainy/normal/AnimData.xml",
+            "xmlSha256": "8692a09d1f4a34f7ede8e4273640b2681f80449543add7d5118a2f2c52ce716e",
+            "direction": "front",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "normal_walk": {
+          "file": "research/extra-battle-forms-20261022/prepared/castform_rainy/normal_walk.gif",
+          "sha256": "d2a20e2459ecf3461effd762e597ff81f756a0a831b537a750527b522bca1a13",
+          "sourceFrames": 8,
+          "durationMs": 800,
+          "size": [
+            31,
+            31
+          ],
+          "validation": {
+            "decodedFrames": 8,
+            "durationMs": 800,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/castform-rainy/normal/Walk-Anim.png",
+            "sha256": "d085caddbe96ec16d95fac4368d100cd0a4e4f78fef3814e97da86bbc4e043f3",
+            "xml": "research/extra-battle-forms-20261022/pmd/castform-rainy/normal/AnimData.xml",
+            "xmlSha256": "8692a09d1f4a34f7ede8e4273640b2681f80449543add7d5118a2f2c52ce716e",
+            "direction": "native-right",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "normal_walk_left": {
+          "file": "research/extra-battle-forms-20261022/prepared/castform_rainy/normal_walk_left.gif",
+          "sha256": "eba34a27cda6bc49620057c5755c081ec27aff727975c6d0cf54d49a1eb61bfd",
+          "sourceFrames": 8,
+          "durationMs": 800,
+          "size": [
+            31,
+            31
+          ],
+          "validation": {
+            "decodedFrames": 8,
+            "durationMs": 800,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/castform-rainy/normal/Walk-Anim.png",
+            "sha256": "d085caddbe96ec16d95fac4368d100cd0a4e4f78fef3814e97da86bbc4e043f3",
+            "xml": "research/extra-battle-forms-20261022/pmd/castform-rainy/normal/AnimData.xml",
+            "xmlSha256": "8692a09d1f4a34f7ede8e4273640b2681f80449543add7d5118a2f2c52ce716e",
+            "direction": "native-left",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "shiny_idle": {
+          "file": "research/extra-battle-forms-20261022/prepared/castform_rainy/shiny_idle.gif",
+          "sha256": "7ba3fd9b3aaca4fcda7afdc05907aacdaa98419e45c7a7eea38fc7713acff764",
+          "sourceFrames": 8,
+          "durationMs": 800,
+          "size": [
+            31,
+            31
+          ],
+          "validation": {
+            "decodedFrames": 8,
+            "durationMs": 800,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/castform-rainy/shiny/Idle-Anim.png",
+            "sha256": "d6f252aefc3fdfdc47833a2d225f7d0229ff0d9b86009e39812abd95bf597956",
+            "xml": "research/extra-battle-forms-20261022/pmd/castform-rainy/shiny/AnimData.xml",
+            "xmlSha256": "8692a09d1f4a34f7ede8e4273640b2681f80449543add7d5118a2f2c52ce716e",
+            "direction": "front",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "shiny_walk": {
+          "file": "research/extra-battle-forms-20261022/prepared/castform_rainy/shiny_walk.gif",
+          "sha256": "0ae14abae258ae03c9543ad383686d1604318f4aaeac409ba527c7cdbbc95779",
+          "sourceFrames": 8,
+          "durationMs": 800,
+          "size": [
+            31,
+            31
+          ],
+          "validation": {
+            "decodedFrames": 8,
+            "durationMs": 800,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/castform-rainy/shiny/Walk-Anim.png",
+            "sha256": "3f21ff530f1cfe311e6274e39919793d18ae78ee70e124578065698cf5f4bf32",
+            "xml": "research/extra-battle-forms-20261022/pmd/castform-rainy/shiny/AnimData.xml",
+            "xmlSha256": "8692a09d1f4a34f7ede8e4273640b2681f80449543add7d5118a2f2c52ce716e",
+            "direction": "native-right",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "shiny_walk_left": {
+          "file": "research/extra-battle-forms-20261022/prepared/castform_rainy/shiny_walk_left.gif",
+          "sha256": "667b948048b77e503e9a93c2287115600108c23aa3409183ab1028de00362f1a",
+          "sourceFrames": 8,
+          "durationMs": 800,
+          "size": [
+            31,
+            31
+          ],
+          "validation": {
+            "decodedFrames": 8,
+            "durationMs": 800,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/castform-rainy/shiny/Walk-Anim.png",
+            "sha256": "3f21ff530f1cfe311e6274e39919793d18ae78ee70e124578065698cf5f4bf32",
+            "xml": "research/extra-battle-forms-20261022/pmd/castform-rainy/shiny/AnimData.xml",
+            "xmlSha256": "8692a09d1f4a34f7ede8e4273640b2681f80449543add7d5118a2f2c52ce716e",
+            "direction": "native-left",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        }
+      },
+      "layout": {
+        "canvas": 48,
+        "sourceUnion": [
+          16,
+          1,
+          31,
+          28
+        ],
+        "outputSize": 31,
+        "bottomBorder": 2
+      },
+      "metadata": {
+        "key": "castform_rainy",
+        "number": 351,
+        "name": "캐스퐁 (빗방울의 모습)",
+        "type1": "water",
+        "type2": "",
+        "rarity": "normal",
+        "sprite": "castform_rainy",
+        "region": "hoenn",
+        "generation": 3,
+        "base_key": "castform"
+      },
+      "artReview": "pending",
+      "sourcePolicy": "both colors use same source family; no inferred colors or new poses"
+    },
+    {
+      "key": "castform_snowy",
+      "identifier": "castform-snowy",
+      "outputs": {
+        "normal_idle": {
+          "file": "research/extra-battle-forms-20261022/prepared/castform_snowy/normal_idle.gif",
+          "sha256": "dbd067a53c5a86affc88dc9434adf37b0600767eb2e3e621dacd3fce4fef56ae",
+          "sourceFrames": 4,
+          "durationMs": 670,
+          "size": [
+            31,
+            31
+          ],
+          "validation": {
+            "decodedFrames": 4,
+            "durationMs": 670,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/castform-snowy/normal/Idle-Anim.png",
+            "sha256": "f9b3635f1565b5fb4b2a8f0e30259328fdcfd384d48219f38488214d95afe940",
+            "xml": "research/extra-battle-forms-20261022/pmd/castform-snowy/normal/AnimData.xml",
+            "xmlSha256": "b8b011df796a90fc810fd994682ea21e3e03d1324b1a9b41cfba46e8b44972aa",
+            "direction": "front",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "normal_walk": {
+          "file": "research/extra-battle-forms-20261022/prepared/castform_snowy/normal_walk.gif",
+          "sha256": "b79366e2ffd804b9029cdaed180f41dcded21cbea6efd680623635eea507f2ea",
+          "sourceFrames": 8,
+          "durationMs": 800,
+          "size": [
+            31,
+            31
+          ],
+          "validation": {
+            "decodedFrames": 8,
+            "durationMs": 800,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/castform-snowy/normal/Walk-Anim.png",
+            "sha256": "fa9d32929fda6e1f8fa4086118a9fd83003b17fb7a1ab04f9ede2c16f5ce75f6",
+            "xml": "research/extra-battle-forms-20261022/pmd/castform-snowy/normal/AnimData.xml",
+            "xmlSha256": "b8b011df796a90fc810fd994682ea21e3e03d1324b1a9b41cfba46e8b44972aa",
+            "direction": "native-right",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "normal_walk_left": {
+          "file": "research/extra-battle-forms-20261022/prepared/castform_snowy/normal_walk_left.gif",
+          "sha256": "ab034b047b095b99c03107858f18ca4aab070a4032af5fe538a5273335b2c8cd",
+          "sourceFrames": 8,
+          "durationMs": 800,
+          "size": [
+            31,
+            31
+          ],
+          "validation": {
+            "decodedFrames": 8,
+            "durationMs": 800,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/castform-snowy/normal/Walk-Anim.png",
+            "sha256": "fa9d32929fda6e1f8fa4086118a9fd83003b17fb7a1ab04f9ede2c16f5ce75f6",
+            "xml": "research/extra-battle-forms-20261022/pmd/castform-snowy/normal/AnimData.xml",
+            "xmlSha256": "b8b011df796a90fc810fd994682ea21e3e03d1324b1a9b41cfba46e8b44972aa",
+            "direction": "native-left",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "shiny_idle": {
+          "file": "research/extra-battle-forms-20261022/prepared/castform_snowy/shiny_idle.gif",
+          "sha256": "cfabf331896b5331f7a662a8635fbf073a412c58d47cb94741ef3f7a5b9f2cd3",
+          "sourceFrames": 4,
+          "durationMs": 670,
+          "size": [
+            31,
+            31
+          ],
+          "validation": {
+            "decodedFrames": 4,
+            "durationMs": 670,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/castform-snowy/shiny/Idle-Anim.png",
+            "sha256": "e1460fe1f82929b789e50ec37fb11e824b4f9888abdce5e4ae3d1d778ea2b0b2",
+            "xml": "research/extra-battle-forms-20261022/pmd/castform-snowy/shiny/AnimData.xml",
+            "xmlSha256": "b8b011df796a90fc810fd994682ea21e3e03d1324b1a9b41cfba46e8b44972aa",
+            "direction": "front",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "shiny_walk": {
+          "file": "research/extra-battle-forms-20261022/prepared/castform_snowy/shiny_walk.gif",
+          "sha256": "116e83b790e74e78e1d255d35a86aef1f5ce907640f4b0ebc1afbcc5fb0d1558",
+          "sourceFrames": 8,
+          "durationMs": 800,
+          "size": [
+            31,
+            31
+          ],
+          "validation": {
+            "decodedFrames": 8,
+            "durationMs": 800,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/castform-snowy/shiny/Walk-Anim.png",
+            "sha256": "fa60fe64418bc9d0199d06f0c3051d5330e9244364ceeab7a633d495da2c64e9",
+            "xml": "research/extra-battle-forms-20261022/pmd/castform-snowy/shiny/AnimData.xml",
+            "xmlSha256": "b8b011df796a90fc810fd994682ea21e3e03d1324b1a9b41cfba46e8b44972aa",
+            "direction": "native-right",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "shiny_walk_left": {
+          "file": "research/extra-battle-forms-20261022/prepared/castform_snowy/shiny_walk_left.gif",
+          "sha256": "3c5b9d2c547e1838229bd26daded001e963e5b40a1437fd18be49c1d4a55ab9d",
+          "sourceFrames": 8,
+          "durationMs": 800,
+          "size": [
+            31,
+            31
+          ],
+          "validation": {
+            "decodedFrames": 8,
+            "durationMs": 800,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/castform-snowy/shiny/Walk-Anim.png",
+            "sha256": "fa60fe64418bc9d0199d06f0c3051d5330e9244364ceeab7a633d495da2c64e9",
+            "xml": "research/extra-battle-forms-20261022/pmd/castform-snowy/shiny/AnimData.xml",
+            "xmlSha256": "b8b011df796a90fc810fd994682ea21e3e03d1324b1a9b41cfba46e8b44972aa",
+            "direction": "native-left",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        }
+      },
+      "layout": {
+        "canvas": 56,
+        "sourceUnion": [
+          17,
+          4,
+          38,
+          31
+        ],
+        "outputSize": 31,
+        "bottomBorder": 2
+      },
+      "metadata": {
+        "key": "castform_snowy",
+        "number": 351,
+        "name": "캐스퐁 (설운의 모습)",
+        "type1": "ice",
+        "type2": "",
+        "rarity": "normal",
+        "sprite": "castform_snowy",
+        "region": "hoenn",
+        "generation": 3,
+        "base_key": "castform"
+      },
+      "artReview": "pending",
+      "sourcePolicy": "both colors use same source family; no inferred colors or new poses"
+    },
+    {
+      "key": "cherrim_sunshine",
+      "identifier": "cherrim-sunshine",
+      "outputs": {
+        "normal_idle": {
+          "file": "research/extra-battle-forms-20261022/prepared/cherrim_sunshine/normal_idle.gif",
+          "sha256": "f453d4e2a7488855354612cb1530b3192c04c57958e3be7dd8fa43e4eb3ca1ff",
+          "sourceFrames": 4,
+          "durationMs": 700,
+          "size": [
+            27,
+            27
+          ],
+          "validation": {
+            "decodedFrames": 4,
+            "durationMs": 700,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/cherrim-sunshine/normal/Idle-Anim.png",
+            "sha256": "955f287b359e307dc4e98d2686a2ac82a1f7f1275b14791a5e98ce7c86231ebd",
+            "xml": "research/extra-battle-forms-20261022/pmd/cherrim-sunshine/normal/AnimData.xml",
+            "xmlSha256": "ea7b8494f500b3420363ff0c70fc73729dccd4427c05d394c6e2c3dc9184adfb",
+            "direction": "front",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "normal_walk": {
+          "file": "research/extra-battle-forms-20261022/prepared/cherrim_sunshine/normal_walk.gif",
+          "sha256": "86e9689817b47d25c8e1efe7e9e7456ec2c7df4b9d4f338306f9fff20e49b614",
+          "sourceFrames": 12,
+          "durationMs": 670,
+          "size": [
+            27,
+            27
+          ],
+          "validation": {
+            "decodedFrames": 12,
+            "durationMs": 670,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/cherrim-sunshine/normal/Walk-Anim.png",
+            "sha256": "339c09877e90c82be78dcac688df00418c706145c2d735ea72151ff3d72a3b09",
+            "xml": "research/extra-battle-forms-20261022/pmd/cherrim-sunshine/normal/AnimData.xml",
+            "xmlSha256": "ea7b8494f500b3420363ff0c70fc73729dccd4427c05d394c6e2c3dc9184adfb",
+            "direction": "native-right",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "normal_walk_left": {
+          "file": "research/extra-battle-forms-20261022/prepared/cherrim_sunshine/normal_walk_left.gif",
+          "sha256": "6e52acbf4c107c23e1c02a7bbe7a54820f30f28b1a0c1a3d8ce8c206bc5c8e59",
+          "sourceFrames": 12,
+          "durationMs": 670,
+          "size": [
+            27,
+            27
+          ],
+          "validation": {
+            "decodedFrames": 12,
+            "durationMs": 670,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/cherrim-sunshine/normal/Walk-Anim.png",
+            "sha256": "339c09877e90c82be78dcac688df00418c706145c2d735ea72151ff3d72a3b09",
+            "xml": "research/extra-battle-forms-20261022/pmd/cherrim-sunshine/normal/AnimData.xml",
+            "xmlSha256": "ea7b8494f500b3420363ff0c70fc73729dccd4427c05d394c6e2c3dc9184adfb",
+            "direction": "native-left",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "shiny_idle": {
+          "file": "research/extra-battle-forms-20261022/prepared/cherrim_sunshine/shiny_idle.gif",
+          "sha256": "b18e97e2368d63f47b1b1aed2f7b4d9fb28e4d328b8c4c81b8d41e79c8a7a15c",
+          "sourceFrames": 4,
+          "durationMs": 700,
+          "size": [
+            27,
+            27
+          ],
+          "validation": {
+            "decodedFrames": 4,
+            "durationMs": 700,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/cherrim-sunshine/shiny/Idle-Anim.png",
+            "sha256": "720e46a086ca7a734063cece9cee5f028300e42273de60218ffad6d3dc71469f",
+            "xml": "research/extra-battle-forms-20261022/pmd/cherrim-sunshine/shiny/AnimData.xml",
+            "xmlSha256": "ea7b8494f500b3420363ff0c70fc73729dccd4427c05d394c6e2c3dc9184adfb",
+            "direction": "front",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "shiny_walk": {
+          "file": "research/extra-battle-forms-20261022/prepared/cherrim_sunshine/shiny_walk.gif",
+          "sha256": "68ff399023533b8fee985c61e06655acb75663a0189c624f93ff8ebf6f695834",
+          "sourceFrames": 12,
+          "durationMs": 670,
+          "size": [
+            27,
+            27
+          ],
+          "validation": {
+            "decodedFrames": 12,
+            "durationMs": 670,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/cherrim-sunshine/shiny/Walk-Anim.png",
+            "sha256": "f597a73020616a28d4c86c8864009a2aa4f052cbaa430f907f8a0c9d349524fc",
+            "xml": "research/extra-battle-forms-20261022/pmd/cherrim-sunshine/shiny/AnimData.xml",
+            "xmlSha256": "ea7b8494f500b3420363ff0c70fc73729dccd4427c05d394c6e2c3dc9184adfb",
+            "direction": "native-right",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "shiny_walk_left": {
+          "file": "research/extra-battle-forms-20261022/prepared/cherrim_sunshine/shiny_walk_left.gif",
+          "sha256": "bf84425fc5f38d2ce20ac73c15046c148c801f11c5685fadeba2a85b0bc57e7b",
+          "sourceFrames": 12,
+          "durationMs": 670,
+          "size": [
+            27,
+            27
+          ],
+          "validation": {
+            "decodedFrames": 12,
+            "durationMs": 670,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/cherrim-sunshine/shiny/Walk-Anim.png",
+            "sha256": "f597a73020616a28d4c86c8864009a2aa4f052cbaa430f907f8a0c9d349524fc",
+            "xml": "research/extra-battle-forms-20261022/pmd/cherrim-sunshine/shiny/AnimData.xml",
+            "xmlSha256": "ea7b8494f500b3420363ff0c70fc73729dccd4427c05d394c6e2c3dc9184adfb",
+            "direction": "native-left",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        }
+      },
+      "layout": {
+        "canvas": 40,
+        "sourceUnion": [
+          10,
+          2,
+          29,
+          25
+        ],
+        "outputSize": 27,
+        "bottomBorder": 2
+      },
+      "metadata": {
+        "key": "cherrim_sunshine",
+        "number": 421,
+        "name": "체리꼬 (포지폼)",
+        "type1": "grass",
+        "type2": "",
+        "rarity": "normal",
+        "sprite": "cherrim_sunshine",
+        "region": "sinnoh",
+        "generation": 4,
+        "base_key": "cherrim"
+      },
+      "artReview": "pending",
+      "sourcePolicy": "both colors use same source family; no inferred colors or new poses"
+    },
+    {
+      "key": "darmanitan_zen",
+      "identifier": "darmanitan-zen",
+      "outputs": {
+        "normal_idle": {
+          "file": "research/extra-battle-forms-20261022/prepared/darmanitan_zen/normal_idle.gif",
+          "sha256": "c6829e9bec22e334f1e23f428d3a21d0ff6aaaeab7282e45fb2e55a71eb516a7",
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "size": [
+            28,
+            28
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 1000,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "published-indexed-follower",
+            "file": "research/extra-battle-forms-20261022/alternatives/graphics/pokemon/darmanitan/zen/overworld.png",
+            "sha256": "0728301a9c913198fdcd61b80d459bfbe319991e8bcc86a11096a81d04ba9c94",
+            "palette": "research/extra-battle-forms-20261022/alternatives/graphics/pokemon/darmanitan/zen/overworld_normal.pal",
+            "paletteSha256": "4c6cbe22e8342bf48a19a16cd1858f10c919570f52a6c3adffbae5cf821b8617",
+            "direction": "front"
+          },
+          "staticSource": true
+        },
+        "normal_walk": {
+          "file": "research/extra-battle-forms-20261022/prepared/darmanitan_zen/normal_walk.gif",
+          "sha256": "0fdb277998bfd85d22867e1b301275ebab6ef4e0d2ee5d2bc317172512b722a8",
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "size": [
+            28,
+            28
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 400,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "published-indexed-follower",
+            "file": "research/extra-battle-forms-20261022/alternatives/graphics/pokemon/darmanitan/zen/overworld.png",
+            "sha256": "0728301a9c913198fdcd61b80d459bfbe319991e8bcc86a11096a81d04ba9c94",
+            "palette": "research/extra-battle-forms-20261022/alternatives/graphics/pokemon/darmanitan/zen/overworld_normal.pal",
+            "paletteSha256": "4c6cbe22e8342bf48a19a16cd1858f10c919570f52a6c3adffbae5cf821b8617",
+            "direction": "mirrored-native-left"
+          },
+          "staticSource": true
+        },
+        "normal_walk_left": {
+          "file": "research/extra-battle-forms-20261022/prepared/darmanitan_zen/normal_walk_left.gif",
+          "sha256": "765438af5f1a9a9f788a3eb35c2178cca77595e44a84ff27bbbf8bf8d925f338",
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "size": [
+            28,
+            28
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 400,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "published-indexed-follower",
+            "file": "research/extra-battle-forms-20261022/alternatives/graphics/pokemon/darmanitan/zen/overworld.png",
+            "sha256": "0728301a9c913198fdcd61b80d459bfbe319991e8bcc86a11096a81d04ba9c94",
+            "palette": "research/extra-battle-forms-20261022/alternatives/graphics/pokemon/darmanitan/zen/overworld_normal.pal",
+            "paletteSha256": "4c6cbe22e8342bf48a19a16cd1858f10c919570f52a6c3adffbae5cf821b8617",
+            "direction": "native-left"
+          },
+          "staticSource": true
+        },
+        "shiny_idle": {
+          "file": "research/extra-battle-forms-20261022/prepared/darmanitan_zen/shiny_idle.gif",
+          "sha256": "1a9cf851eb18ee77c04b6e82af2fd350888d8cafa217d1ca795e4965089cb351",
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "size": [
+            28,
+            28
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 1000,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "published-indexed-follower",
+            "file": "research/extra-battle-forms-20261022/alternatives/graphics/pokemon/darmanitan/zen/overworld.png",
+            "sha256": "0728301a9c913198fdcd61b80d459bfbe319991e8bcc86a11096a81d04ba9c94",
+            "palette": "research/extra-battle-forms-20261022/alternatives/graphics/pokemon/darmanitan/zen/overworld_shiny.pal",
+            "paletteSha256": "5bb89f9c396cc1707ae353de2ae170a07a601fa9e25eb54b265933fe7c0c83b8",
+            "direction": "front"
+          },
+          "staticSource": true
+        },
+        "shiny_walk": {
+          "file": "research/extra-battle-forms-20261022/prepared/darmanitan_zen/shiny_walk.gif",
+          "sha256": "faf451799114b307393b3bf4e340f440cc2308ff709da6e34cca6b502aeffe15",
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "size": [
+            28,
+            28
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 400,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "published-indexed-follower",
+            "file": "research/extra-battle-forms-20261022/alternatives/graphics/pokemon/darmanitan/zen/overworld.png",
+            "sha256": "0728301a9c913198fdcd61b80d459bfbe319991e8bcc86a11096a81d04ba9c94",
+            "palette": "research/extra-battle-forms-20261022/alternatives/graphics/pokemon/darmanitan/zen/overworld_shiny.pal",
+            "paletteSha256": "5bb89f9c396cc1707ae353de2ae170a07a601fa9e25eb54b265933fe7c0c83b8",
+            "direction": "mirrored-native-left"
+          },
+          "staticSource": true
+        },
+        "shiny_walk_left": {
+          "file": "research/extra-battle-forms-20261022/prepared/darmanitan_zen/shiny_walk_left.gif",
+          "sha256": "079210c4750692a6d2589a5251bf3f3c409ae296f51645a680aeaa46061688d1",
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "size": [
+            28,
+            28
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 400,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "published-indexed-follower",
+            "file": "research/extra-battle-forms-20261022/alternatives/graphics/pokemon/darmanitan/zen/overworld.png",
+            "sha256": "0728301a9c913198fdcd61b80d459bfbe319991e8bcc86a11096a81d04ba9c94",
+            "palette": "research/extra-battle-forms-20261022/alternatives/graphics/pokemon/darmanitan/zen/overworld_shiny.pal",
+            "paletteSha256": "5bb89f9c396cc1707ae353de2ae170a07a601fa9e25eb54b265933fe7c0c83b8",
+            "direction": "native-left"
+          },
+          "staticSource": true
+        }
+      },
+      "layout": {
+        "canvas": 32,
+        "sourceUnion": [
+          4,
+          8,
+          28,
+          31
+        ],
+        "outputSize": 28,
+        "bottomBorder": 2
+      },
+      "metadata": {
+        "key": "darmanitan_zen",
+        "number": 555,
+        "name": "불비달마 (달마모드)",
+        "type1": "fire",
+        "type2": "psychic",
+        "rarity": "normal",
+        "sprite": "darmanitan_zen",
+        "region": "unova",
+        "generation": 5,
+        "base_key": "darmanitan_standard"
+      },
+      "artReview": "pending",
+      "sourcePolicy": "both colors use same source family; no inferred colors or new poses"
+    },
+    {
+      "key": "meloetta_pirouette",
+      "identifier": "meloetta-pirouette",
+      "outputs": {
+        "normal_idle": {
+          "file": "research/extra-battle-forms-20261022/prepared/meloetta_pirouette/normal_idle.gif",
+          "sha256": "81a0da4ecb1800f59ca3412701564e163b1eafc74e6e7373749d477424c533bf",
+          "sourceFrames": 9,
+          "durationMs": 1900,
+          "size": [
+            36,
+            36
+          ],
+          "validation": {
+            "decodedFrames": 9,
+            "durationMs": 1900,
+            "distinctCroppedPoses": 9,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/meloetta-pirouette/normal/Idle-Anim.png",
+            "sha256": "e17afa69a2681ddcc9fdab8b160b90596a02727c04b534aec1930a5fc78f1e98",
+            "xml": "research/extra-battle-forms-20261022/pmd/meloetta-pirouette/normal/AnimData.xml",
+            "xmlSha256": "26ecc452128313994b6189b9f750ee8de446f04bfc71a4c52652261f3c17731e",
+            "direction": "front",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "normal_walk": {
+          "file": "research/extra-battle-forms-20261022/prepared/meloetta_pirouette/normal_walk.gif",
+          "sha256": "de1c3950ec687925a107a6829d9e7727d2c96bc4b2e252a739c9a003ce27b2d7",
+          "sourceFrames": 13,
+          "durationMs": 470,
+          "size": [
+            36,
+            36
+          ],
+          "validation": {
+            "decodedFrames": 13,
+            "durationMs": 470,
+            "distinctCroppedPoses": 9,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/meloetta-pirouette/normal/Walk-Anim.png",
+            "sha256": "64b8e1c88e05ec3f43718ff685e1ac1d6a75898868c9e9cbe670ca97cef1a73d",
+            "xml": "research/extra-battle-forms-20261022/pmd/meloetta-pirouette/normal/AnimData.xml",
+            "xmlSha256": "26ecc452128313994b6189b9f750ee8de446f04bfc71a4c52652261f3c17731e",
+            "direction": "native-right",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "normal_walk_left": {
+          "file": "research/extra-battle-forms-20261022/prepared/meloetta_pirouette/normal_walk_left.gif",
+          "sha256": "2a760d4065f436e372612a380fea2813ef45d8b29e9b407bd8dcc49c24debae4",
+          "sourceFrames": 13,
+          "durationMs": 470,
+          "size": [
+            36,
+            36
+          ],
+          "validation": {
+            "decodedFrames": 13,
+            "durationMs": 470,
+            "distinctCroppedPoses": 9,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/meloetta-pirouette/normal/Walk-Anim.png",
+            "sha256": "64b8e1c88e05ec3f43718ff685e1ac1d6a75898868c9e9cbe670ca97cef1a73d",
+            "xml": "research/extra-battle-forms-20261022/pmd/meloetta-pirouette/normal/AnimData.xml",
+            "xmlSha256": "26ecc452128313994b6189b9f750ee8de446f04bfc71a4c52652261f3c17731e",
+            "direction": "native-left",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "shiny_idle": {
+          "file": "research/extra-battle-forms-20261022/prepared/meloetta_pirouette/shiny_idle.gif",
+          "sha256": "d24567f81c2bc1432a8fd51dd10d38a02f67d7d4b9673d17f4be6f22259824ad",
+          "sourceFrames": 9,
+          "durationMs": 1900,
+          "size": [
+            36,
+            36
+          ],
+          "validation": {
+            "decodedFrames": 9,
+            "durationMs": 1900,
+            "distinctCroppedPoses": 9,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/meloetta-pirouette/shiny/Idle-Anim.png",
+            "sha256": "ee379ae70524ac13ac3002ddfdde49ad5beeb448378b2485ed4d07ce4baaedf2",
+            "xml": "research/extra-battle-forms-20261022/pmd/meloetta-pirouette/shiny/AnimData.xml",
+            "xmlSha256": "26ecc452128313994b6189b9f750ee8de446f04bfc71a4c52652261f3c17731e",
+            "direction": "front",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "shiny_walk": {
+          "file": "research/extra-battle-forms-20261022/prepared/meloetta_pirouette/shiny_walk.gif",
+          "sha256": "d59e3e27dd786d080e6b491248cea30c089cd796c247b4be708a806429f49b49",
+          "sourceFrames": 13,
+          "durationMs": 470,
+          "size": [
+            36,
+            36
+          ],
+          "validation": {
+            "decodedFrames": 13,
+            "durationMs": 470,
+            "distinctCroppedPoses": 9,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/meloetta-pirouette/shiny/Walk-Anim.png",
+            "sha256": "713995983e9781a72af7ab83215a60570e0ab092736ca287d1036e2235f6bfaf",
+            "xml": "research/extra-battle-forms-20261022/pmd/meloetta-pirouette/shiny/AnimData.xml",
+            "xmlSha256": "26ecc452128313994b6189b9f750ee8de446f04bfc71a4c52652261f3c17731e",
+            "direction": "native-right",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "shiny_walk_left": {
+          "file": "research/extra-battle-forms-20261022/prepared/meloetta_pirouette/shiny_walk_left.gif",
+          "sha256": "541eee91be845ce653cec8e715fb909eb89a284a475a8dd82696ef2695079684",
+          "sourceFrames": 13,
+          "durationMs": 470,
+          "size": [
+            36,
+            36
+          ],
+          "validation": {
+            "decodedFrames": 13,
+            "durationMs": 470,
+            "distinctCroppedPoses": 9,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/meloetta-pirouette/shiny/Walk-Anim.png",
+            "sha256": "713995983e9781a72af7ab83215a60570e0ab092736ca287d1036e2235f6bfaf",
+            "xml": "research/extra-battle-forms-20261022/pmd/meloetta-pirouette/shiny/AnimData.xml",
+            "xmlSha256": "26ecc452128313994b6189b9f750ee8de446f04bfc71a4c52652261f3c17731e",
+            "direction": "native-left",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        }
+      },
+      "layout": {
+        "canvas": 64,
+        "sourceUnion": [
+          19,
+          6,
+          44,
+          38
+        ],
+        "outputSize": 36,
+        "bottomBorder": 2
+      },
+      "metadata": {
+        "key": "meloetta_pirouette",
+        "number": 648,
+        "name": "메로엣타 (스텝폼)",
+        "type1": "normal",
+        "type2": "fighting",
+        "rarity": "mythical",
+        "sprite": "meloetta_pirouette",
+        "region": "unova",
+        "generation": 5,
+        "base_key": "meloetta_aria"
+      },
+      "artReview": "pending",
+      "sourcePolicy": "both colors use same source family; no inferred colors or new poses"
+    },
+    {
+      "key": "aegislash_blade",
+      "identifier": "aegislash-blade",
+      "outputs": {
+        "normal_idle": {
+          "file": "research/extra-battle-forms-20261022/prepared/aegislash_blade/normal_idle.gif",
+          "sha256": "d149c70d81d597908d3d2152fed2fc79adca2b1d89a4b9d5fc491acdc25209d2",
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "size": [
+            31,
+            31
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 1000,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "published-indexed-follower",
+            "file": "research/extra-battle-forms-20261022/alternatives/graphics/pokemon/aegislash/blade/overworld.png",
+            "sha256": "a5bfe2dd50fcd001b07e0ebf54139d98d82b41714bdff976035a55a1b13ba895",
+            "palette": "research/extra-battle-forms-20261022/alternatives/graphics/pokemon/aegislash/blade/overworld_normal.pal",
+            "paletteSha256": "69926599075011d4f39d234462c1849dd24a29596cc6bcfaecf64e8a73272c1b",
+            "direction": "front"
+          },
+          "staticSource": true
+        },
+        "normal_walk": {
+          "file": "research/extra-battle-forms-20261022/prepared/aegislash_blade/normal_walk.gif",
+          "sha256": "6535b46af08f6f00b52812750e39ef0c314e753d615977f1f9939e64661866df",
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "size": [
+            31,
+            31
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "published-indexed-follower",
+            "file": "research/extra-battle-forms-20261022/alternatives/graphics/pokemon/aegislash/blade/overworld.png",
+            "sha256": "a5bfe2dd50fcd001b07e0ebf54139d98d82b41714bdff976035a55a1b13ba895",
+            "palette": "research/extra-battle-forms-20261022/alternatives/graphics/pokemon/aegislash/blade/overworld_normal.pal",
+            "paletteSha256": "69926599075011d4f39d234462c1849dd24a29596cc6bcfaecf64e8a73272c1b",
+            "direction": "native-right"
+          },
+          "staticSource": false
+        },
+        "normal_walk_left": {
+          "file": "research/extra-battle-forms-20261022/prepared/aegislash_blade/normal_walk_left.gif",
+          "sha256": "0993676506c3dec57a47b8dba1235b56f372391982ec7897cbe5dca59fc45907",
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "size": [
+            31,
+            31
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "published-indexed-follower",
+            "file": "research/extra-battle-forms-20261022/alternatives/graphics/pokemon/aegislash/blade/overworld.png",
+            "sha256": "a5bfe2dd50fcd001b07e0ebf54139d98d82b41714bdff976035a55a1b13ba895",
+            "palette": "research/extra-battle-forms-20261022/alternatives/graphics/pokemon/aegislash/blade/overworld_normal.pal",
+            "paletteSha256": "69926599075011d4f39d234462c1849dd24a29596cc6bcfaecf64e8a73272c1b",
+            "direction": "native-left"
+          },
+          "staticSource": false
+        },
+        "shiny_idle": {
+          "file": "research/extra-battle-forms-20261022/prepared/aegislash_blade/shiny_idle.gif",
+          "sha256": "996ce1d9043d90b1a5196b22cebdf724828032cd346751c2b03da5e8c271428a",
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "size": [
+            31,
+            31
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 1000,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "published-indexed-follower",
+            "file": "research/extra-battle-forms-20261022/alternatives/graphics/pokemon/aegislash/blade/overworld.png",
+            "sha256": "a5bfe2dd50fcd001b07e0ebf54139d98d82b41714bdff976035a55a1b13ba895",
+            "palette": "research/extra-battle-forms-20261022/alternatives/graphics/pokemon/aegislash/blade/overworld_shiny.pal",
+            "paletteSha256": "2bc5a7bc4a454762a2178356a833ca6e1b567896d3016ec75b71ab44c941188d",
+            "direction": "front"
+          },
+          "staticSource": true
+        },
+        "shiny_walk": {
+          "file": "research/extra-battle-forms-20261022/prepared/aegislash_blade/shiny_walk.gif",
+          "sha256": "e26b4e1f4540fde1ae7246a889ee52a4cee5d5bf10d722b2d943a20f52337a6c",
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "size": [
+            31,
+            31
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "published-indexed-follower",
+            "file": "research/extra-battle-forms-20261022/alternatives/graphics/pokemon/aegislash/blade/overworld.png",
+            "sha256": "a5bfe2dd50fcd001b07e0ebf54139d98d82b41714bdff976035a55a1b13ba895",
+            "palette": "research/extra-battle-forms-20261022/alternatives/graphics/pokemon/aegislash/blade/overworld_shiny.pal",
+            "paletteSha256": "2bc5a7bc4a454762a2178356a833ca6e1b567896d3016ec75b71ab44c941188d",
+            "direction": "native-right"
+          },
+          "staticSource": false
+        },
+        "shiny_walk_left": {
+          "file": "research/extra-battle-forms-20261022/prepared/aegislash_blade/shiny_walk_left.gif",
+          "sha256": "581ba5b6bb1364adc40672abd26c54bda8e324e06a53b934fa3afa6f648dcd53",
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "size": [
+            31,
+            31
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "published-indexed-follower",
+            "file": "research/extra-battle-forms-20261022/alternatives/graphics/pokemon/aegislash/blade/overworld.png",
+            "sha256": "a5bfe2dd50fcd001b07e0ebf54139d98d82b41714bdff976035a55a1b13ba895",
+            "palette": "research/extra-battle-forms-20261022/alternatives/graphics/pokemon/aegislash/blade/overworld_shiny.pal",
+            "paletteSha256": "2bc5a7bc4a454762a2178356a833ca6e1b567896d3016ec75b71ab44c941188d",
+            "direction": "native-left"
+          },
+          "staticSource": false
+        }
+      },
+      "layout": {
+        "canvas": 32,
+        "sourceUnion": [
+          3,
+          3,
+          30,
+          29
+        ],
+        "outputSize": 31,
+        "bottomBorder": 2
+      },
+      "metadata": {
+        "key": "aegislash_blade",
+        "number": 681,
+        "name": "킬가르도 (블레이드폼)",
+        "type1": "steel",
+        "type2": "ghost",
+        "rarity": "normal",
+        "sprite": "aegislash_blade",
+        "region": "kalos",
+        "generation": 6,
+        "base_key": "aegislash_shield"
+      },
+      "artReview": "pending",
+      "sourcePolicy": "both colors use same source family; no inferred colors or new poses"
+    },
+    {
+      "key": "greninja_ash",
+      "identifier": "greninja-ash",
+      "outputs": {
+        "normal_idle": {
+          "file": "research/extra-battle-forms-20261022/prepared/greninja_ash/normal_idle.gif",
+          "sha256": "c0c8995275b31be4ffdb1d0fe28d74d5f61218a88ec335df39e5ede19275cb8e",
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "size": [
+            29,
+            29
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 1000,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "published-indexed-follower",
+            "file": "research/extra-battle-forms-20261022/follower/graphics/pokemon/greninja/ash/overworld.png",
+            "sha256": "25841e6cd8b9f9fe334d0010f1eb5ea5a620d8665c47492d8fb8c28c2d290fd2",
+            "palette": "research/extra-battle-forms-20261022/follower/graphics/pokemon/greninja/ash/overworld_normal.pal",
+            "paletteSha256": "1caba194c6dc5c25df3636629589fd6230807b8940a4b72d56452ac9693180e9",
+            "direction": "front"
+          },
+          "staticSource": true
+        },
+        "normal_walk": {
+          "file": "research/extra-battle-forms-20261022/prepared/greninja_ash/normal_walk.gif",
+          "sha256": "62aef17884c7e0485547f3a81344472bdb641684be7349e69efa072b103d10c2",
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "size": [
+            29,
+            29
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "published-indexed-follower",
+            "file": "research/extra-battle-forms-20261022/follower/graphics/pokemon/greninja/ash/overworld.png",
+            "sha256": "25841e6cd8b9f9fe334d0010f1eb5ea5a620d8665c47492d8fb8c28c2d290fd2",
+            "palette": "research/extra-battle-forms-20261022/follower/graphics/pokemon/greninja/ash/overworld_normal.pal",
+            "paletteSha256": "1caba194c6dc5c25df3636629589fd6230807b8940a4b72d56452ac9693180e9",
+            "direction": "mirrored-native-left"
+          },
+          "staticSource": false
+        },
+        "normal_walk_left": {
+          "file": "research/extra-battle-forms-20261022/prepared/greninja_ash/normal_walk_left.gif",
+          "sha256": "c8a9e5cd5ffd7432404a746603434bdef9b936dab0e6b3655a508d8d1d288ce4",
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "size": [
+            29,
+            29
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "published-indexed-follower",
+            "file": "research/extra-battle-forms-20261022/follower/graphics/pokemon/greninja/ash/overworld.png",
+            "sha256": "25841e6cd8b9f9fe334d0010f1eb5ea5a620d8665c47492d8fb8c28c2d290fd2",
+            "palette": "research/extra-battle-forms-20261022/follower/graphics/pokemon/greninja/ash/overworld_normal.pal",
+            "paletteSha256": "1caba194c6dc5c25df3636629589fd6230807b8940a4b72d56452ac9693180e9",
+            "direction": "native-left"
+          },
+          "staticSource": false
+        },
+        "shiny_idle": {
+          "file": "research/extra-battle-forms-20261022/prepared/greninja_ash/shiny_idle.gif",
+          "sha256": "7d99cd7fdbbec450cfccf73bd76da4217e5e9fc53485bf945655952988633bff",
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "size": [
+            29,
+            29
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 1000,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "published-indexed-follower",
+            "file": "research/extra-battle-forms-20261022/follower/graphics/pokemon/greninja/ash/overworld.png",
+            "sha256": "25841e6cd8b9f9fe334d0010f1eb5ea5a620d8665c47492d8fb8c28c2d290fd2",
+            "palette": "research/extra-battle-forms-20261022/follower/graphics/pokemon/greninja/ash/overworld_shiny.pal",
+            "paletteSha256": "2cc74cebb5721d9e8e08777b92e12fc2d56d4a194cff5fecc472727c12d529df",
+            "direction": "front"
+          },
+          "staticSource": true
+        },
+        "shiny_walk": {
+          "file": "research/extra-battle-forms-20261022/prepared/greninja_ash/shiny_walk.gif",
+          "sha256": "7fe4506fb28831d67c555ecdbeeb3432a3069cc9b0654192c44866ada48fb140",
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "size": [
+            29,
+            29
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "published-indexed-follower",
+            "file": "research/extra-battle-forms-20261022/follower/graphics/pokemon/greninja/ash/overworld.png",
+            "sha256": "25841e6cd8b9f9fe334d0010f1eb5ea5a620d8665c47492d8fb8c28c2d290fd2",
+            "palette": "research/extra-battle-forms-20261022/follower/graphics/pokemon/greninja/ash/overworld_shiny.pal",
+            "paletteSha256": "2cc74cebb5721d9e8e08777b92e12fc2d56d4a194cff5fecc472727c12d529df",
+            "direction": "mirrored-native-left"
+          },
+          "staticSource": false
+        },
+        "shiny_walk_left": {
+          "file": "research/extra-battle-forms-20261022/prepared/greninja_ash/shiny_walk_left.gif",
+          "sha256": "2fa1e84708dfe451074acfa153a04213b9d24ef16b1a2e9fec89f4575b5aee3d",
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "size": [
+            29,
+            29
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "published-indexed-follower",
+            "file": "research/extra-battle-forms-20261022/follower/graphics/pokemon/greninja/ash/overworld.png",
+            "sha256": "25841e6cd8b9f9fe334d0010f1eb5ea5a620d8665c47492d8fb8c28c2d290fd2",
+            "palette": "research/extra-battle-forms-20261022/follower/graphics/pokemon/greninja/ash/overworld_shiny.pal",
+            "paletteSha256": "2cc74cebb5721d9e8e08777b92e12fc2d56d4a194cff5fecc472727c12d529df",
+            "direction": "native-left"
+          },
+          "staticSource": false
+        }
+      },
+      "layout": {
+        "canvas": 32,
+        "sourceUnion": [
+          4,
+          5,
+          28,
+          30
+        ],
+        "outputSize": 29,
+        "bottomBorder": 2
+      },
+      "metadata": {
+        "key": "greninja_ash",
+        "number": 658,
+        "name": "개굴닌자 (지우개굴닌자)",
+        "type1": "water",
+        "type2": "dark",
+        "rarity": "normal",
+        "sprite": "greninja_ash",
+        "region": "alola",
+        "generation": 7,
+        "base_key": "greninja"
+      },
+      "artReview": "pending",
+      "sourcePolicy": "both colors use same source family; no inferred colors or new poses"
+    },
+    {
+      "key": "zygarde_complete",
+      "identifier": "zygarde-complete",
+      "outputs": {
+        "normal_idle": {
+          "file": "research/extra-battle-forms-20261022/prepared/zygarde_complete/normal_idle.gif",
+          "sha256": "8bdbcbc9996c2cc1165ade475a54dd40b27faafa5c3e9f2d180f0388fd1df9c1",
+          "sourceFrames": 8,
+          "durationMs": 1870,
+          "size": [
+            78,
+            78
+          ],
+          "validation": {
+            "decodedFrames": 8,
+            "durationMs": 1870,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/zygarde-complete/normal/Idle-Anim.png",
+            "sha256": "ee12ffeb4209ac8c2b5a48d488aa4d3b1c5dbc111f2aa3afebf40727dd3adb6c",
+            "xml": "research/extra-battle-forms-20261022/pmd/zygarde-complete/normal/AnimData.xml",
+            "xmlSha256": "34c8240fbad8d24e7102f49fac2c0e6284706f63a6de5bb486262a4974c9bb03",
+            "direction": "front",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "normal_walk": {
+          "file": "research/extra-battle-forms-20261022/prepared/zygarde_complete/normal_walk.gif",
+          "sha256": "4f35cdacd77020809e64fca1da6c3c7088b532da5e1e2be5449a3c75658a1182",
+          "sourceFrames": 4,
+          "durationMs": 670,
+          "size": [
+            78,
+            78
+          ],
+          "validation": {
+            "decodedFrames": 4,
+            "durationMs": 670,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/zygarde-complete/normal/Walk-Anim.png",
+            "sha256": "dbb8faecbef077b5f1b1814e05a4a249c6f5a99696de5283a9f4906f10df879c",
+            "xml": "research/extra-battle-forms-20261022/pmd/zygarde-complete/normal/AnimData.xml",
+            "xmlSha256": "34c8240fbad8d24e7102f49fac2c0e6284706f63a6de5bb486262a4974c9bb03",
+            "direction": "native-right",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "normal_walk_left": {
+          "file": "research/extra-battle-forms-20261022/prepared/zygarde_complete/normal_walk_left.gif",
+          "sha256": "e1b048c76cdc89a6fc8c6b9913de4b805fb6ebacf5fc22a8ba675c286061adaf",
+          "sourceFrames": 4,
+          "durationMs": 670,
+          "size": [
+            78,
+            78
+          ],
+          "validation": {
+            "decodedFrames": 4,
+            "durationMs": 670,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/zygarde-complete/normal/Walk-Anim.png",
+            "sha256": "dbb8faecbef077b5f1b1814e05a4a249c6f5a99696de5283a9f4906f10df879c",
+            "xml": "research/extra-battle-forms-20261022/pmd/zygarde-complete/normal/AnimData.xml",
+            "xmlSha256": "34c8240fbad8d24e7102f49fac2c0e6284706f63a6de5bb486262a4974c9bb03",
+            "direction": "native-left",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "shiny_idle": {
+          "file": "research/extra-battle-forms-20261022/prepared/zygarde_complete/shiny_idle.gif",
+          "sha256": "e9cd4c276170b543d48262529d852e9158d66c4b99bd24fb4ca2238a45f49485",
+          "sourceFrames": 8,
+          "durationMs": 1870,
+          "size": [
+            78,
+            78
+          ],
+          "validation": {
+            "decodedFrames": 8,
+            "durationMs": 1870,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/zygarde-complete/shiny/Idle-Anim.png",
+            "sha256": "7e624483a8cf37f214ecf8ad29520d1d567070d2c4d4001efb230d55b051c669",
+            "xml": "research/extra-battle-forms-20261022/pmd/zygarde-complete/shiny/AnimData.xml",
+            "xmlSha256": "34c8240fbad8d24e7102f49fac2c0e6284706f63a6de5bb486262a4974c9bb03",
+            "direction": "front",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "shiny_walk": {
+          "file": "research/extra-battle-forms-20261022/prepared/zygarde_complete/shiny_walk.gif",
+          "sha256": "8e70db861f688cf5e324d50a7aa6069c6939ca1d19e1636f8bf397087d0a2e91",
+          "sourceFrames": 4,
+          "durationMs": 670,
+          "size": [
+            78,
+            78
+          ],
+          "validation": {
+            "decodedFrames": 4,
+            "durationMs": 670,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/zygarde-complete/shiny/Walk-Anim.png",
+            "sha256": "6916ce2078d1d5fcf509e60549193c784de921574bfc92844f5bbfef117bbb04",
+            "xml": "research/extra-battle-forms-20261022/pmd/zygarde-complete/shiny/AnimData.xml",
+            "xmlSha256": "34c8240fbad8d24e7102f49fac2c0e6284706f63a6de5bb486262a4974c9bb03",
+            "direction": "native-right",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "shiny_walk_left": {
+          "file": "research/extra-battle-forms-20261022/prepared/zygarde_complete/shiny_walk_left.gif",
+          "sha256": "eb63afd81ddf6d7d405c69f2879695209a403213a48b26789c972ca1ca37db3d",
+          "sourceFrames": 4,
+          "durationMs": 670,
+          "size": [
+            78,
+            78
+          ],
+          "validation": {
+            "decodedFrames": 4,
+            "durationMs": 670,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/zygarde-complete/shiny/Walk-Anim.png",
+            "sha256": "6916ce2078d1d5fcf509e60549193c784de921574bfc92844f5bbfef117bbb04",
+            "xml": "research/extra-battle-forms-20261022/pmd/zygarde-complete/shiny/AnimData.xml",
+            "xmlSha256": "34c8240fbad8d24e7102f49fac2c0e6284706f63a6de5bb486262a4974c9bb03",
+            "direction": "native-left",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        }
+      },
+      "layout": {
+        "canvas": 112,
+        "sourceUnion": [
+          19,
+          4,
+          93,
+          66
+        ],
+        "outputSize": 78,
+        "bottomBorder": 2
+      },
+      "metadata": {
+        "key": "zygarde_complete",
+        "number": 718,
+        "name": "지가르데 (퍼펙트폼)",
+        "type1": "dragon",
+        "type2": "ground",
+        "rarity": "legendary",
+        "sprite": "zygarde_complete",
+        "region": "alola",
+        "generation": 7,
+        "base_key": "zygarde_50"
+      },
+      "artReview": "pending",
+      "sourcePolicy": "both colors use same source family; no inferred colors or new poses"
+    },
+    {
+      "key": "wishiwashi_school",
+      "identifier": "wishiwashi-school",
+      "outputs": {
+        "normal_idle": {
+          "file": "research/extra-battle-forms-20261022/prepared/wishiwashi_school/normal_idle.gif",
+          "sha256": "69515eba8dec28defc21813fb10b6ac5064d7e4c8f558a67af888c86f5e567d7",
+          "sourceFrames": 10,
+          "durationMs": 2200,
+          "size": [
+            110,
+            110
+          ],
+          "validation": {
+            "decodedFrames": 10,
+            "durationMs": 2200,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/wishiwashi-school/normal/Idle-Anim.png",
+            "sha256": "f2083dfe08bc9ae9dabf1f41b9a6c7f35e46769ea4729210957c1f51ff6c02ed",
+            "xml": "research/extra-battle-forms-20261022/pmd/wishiwashi-school/normal/AnimData.xml",
+            "xmlSha256": "8e1d64584f6d3c7c9c8ce7d759b75608969a67c83562b1bbbb5cd19385520ed1",
+            "direction": "front",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "normal_walk": {
+          "file": "research/extra-battle-forms-20261022/prepared/wishiwashi_school/normal_walk.gif",
+          "sha256": "da5e2c5a7bff941046b2da4173ac41eeec21b33057bb12133bc2615eb595c675",
+          "sourceFrames": 12,
+          "durationMs": 1500,
+          "size": [
+            110,
+            110
+          ],
+          "validation": {
+            "decodedFrames": 12,
+            "durationMs": 1500,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/wishiwashi-school/normal/Walk-Anim.png",
+            "sha256": "c793c9d40182f8d9ce6b683478da22b1abf20fffcef4c33bd376720ec3dacbec",
+            "xml": "research/extra-battle-forms-20261022/pmd/wishiwashi-school/normal/AnimData.xml",
+            "xmlSha256": "8e1d64584f6d3c7c9c8ce7d759b75608969a67c83562b1bbbb5cd19385520ed1",
+            "direction": "native-right",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "normal_walk_left": {
+          "file": "research/extra-battle-forms-20261022/prepared/wishiwashi_school/normal_walk_left.gif",
+          "sha256": "f14a7727103492fa04541fb1b7ef56502173981166f1e9a3d36fc8168f788682",
+          "sourceFrames": 12,
+          "durationMs": 1500,
+          "size": [
+            110,
+            110
+          ],
+          "validation": {
+            "decodedFrames": 12,
+            "durationMs": 1500,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/wishiwashi-school/normal/Walk-Anim.png",
+            "sha256": "c793c9d40182f8d9ce6b683478da22b1abf20fffcef4c33bd376720ec3dacbec",
+            "xml": "research/extra-battle-forms-20261022/pmd/wishiwashi-school/normal/AnimData.xml",
+            "xmlSha256": "8e1d64584f6d3c7c9c8ce7d759b75608969a67c83562b1bbbb5cd19385520ed1",
+            "direction": "native-left",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "shiny_idle": {
+          "file": "research/extra-battle-forms-20261022/prepared/wishiwashi_school/shiny_idle.gif",
+          "sha256": "109555bbb622538e834e4cb7c4c00ee82f47f290e3a8a27a241ef896c78fea22",
+          "sourceFrames": 10,
+          "durationMs": 2200,
+          "size": [
+            110,
+            110
+          ],
+          "validation": {
+            "decodedFrames": 10,
+            "durationMs": 2200,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/wishiwashi-school/shiny/Idle-Anim.png",
+            "sha256": "5596f3b03f1ec068fdfa0ae8e2eb063596a1e229eff637913e475a662c5bd6f2",
+            "xml": "research/extra-battle-forms-20261022/pmd/wishiwashi-school/shiny/AnimData.xml",
+            "xmlSha256": "8e1d64584f6d3c7c9c8ce7d759b75608969a67c83562b1bbbb5cd19385520ed1",
+            "direction": "front",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "shiny_walk": {
+          "file": "research/extra-battle-forms-20261022/prepared/wishiwashi_school/shiny_walk.gif",
+          "sha256": "a9a562c88b0850b1921a99026b62b3404302528ea20f15489505e4ea668c49ff",
+          "sourceFrames": 12,
+          "durationMs": 1500,
+          "size": [
+            110,
+            110
+          ],
+          "validation": {
+            "decodedFrames": 12,
+            "durationMs": 1500,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/wishiwashi-school/shiny/Walk-Anim.png",
+            "sha256": "e942c45ce5349d87a0dfa706962ae7dd4a58ba30a999e9aa377df5c0bac2b68b",
+            "xml": "research/extra-battle-forms-20261022/pmd/wishiwashi-school/shiny/AnimData.xml",
+            "xmlSha256": "8e1d64584f6d3c7c9c8ce7d759b75608969a67c83562b1bbbb5cd19385520ed1",
+            "direction": "native-right",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "shiny_walk_left": {
+          "file": "research/extra-battle-forms-20261022/prepared/wishiwashi_school/shiny_walk_left.gif",
+          "sha256": "a21ceb855a543f85004fbd5f7dbdfb13499adb8b519f9676e9185ba57d38aaca",
+          "sourceFrames": 12,
+          "durationMs": 1500,
+          "size": [
+            110,
+            110
+          ],
+          "validation": {
+            "decodedFrames": 12,
+            "durationMs": 1500,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/wishiwashi-school/shiny/Walk-Anim.png",
+            "sha256": "e942c45ce5349d87a0dfa706962ae7dd4a58ba30a999e9aa377df5c0bac2b68b",
+            "xml": "research/extra-battle-forms-20261022/pmd/wishiwashi-school/shiny/AnimData.xml",
+            "xmlSha256": "8e1d64584f6d3c7c9c8ce7d759b75608969a67c83562b1bbbb5cd19385520ed1",
+            "direction": "native-left",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        }
+      },
+      "layout": {
+        "canvas": 136,
+        "sourceUnion": [
+          15,
+          3,
+          121,
+          88
+        ],
+        "outputSize": 110,
+        "bottomBorder": 2
+      },
+      "metadata": {
+        "key": "wishiwashi_school",
+        "number": 746,
+        "name": "약어리 (군집의 모습)",
+        "type1": "water",
+        "type2": "",
+        "rarity": "normal",
+        "sprite": "wishiwashi_school",
+        "region": "alola",
+        "generation": 7,
+        "base_key": "wishiwashi_solo"
+      },
+      "artReview": "pending",
+      "sourcePolicy": "both colors use same source family; no inferred colors or new poses"
+    },
+    {
+      "key": "mimikyu_busted",
+      "identifier": "mimikyu-busted",
+      "outputs": {
+        "normal_idle": {
+          "file": "research/extra-battle-forms-20261022/prepared/mimikyu_busted/normal_idle.gif",
+          "sha256": "618e0a52501eb07911a1bb2ca4153f5419f5a9a2025ff01e52dfade497b023f4",
+          "sourceFrames": 4,
+          "durationMs": 970,
+          "size": [
+            36,
+            36
+          ],
+          "validation": {
+            "decodedFrames": 4,
+            "durationMs": 970,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/mimikyu-busted/normal/Idle-Anim.png",
+            "sha256": "255ad8b241ca3d85799f1c605f9151eda80fdc7ef815700ff7cd2c9fb1d9468c",
+            "xml": "research/extra-battle-forms-20261022/pmd/mimikyu-busted/normal/AnimData.xml",
+            "xmlSha256": "a0db068319e5e782a6fdc15c14525c4f666a13f502c66ce8e39557ea32ecc3b3",
+            "direction": "front",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "normal_walk": {
+          "file": "research/extra-battle-forms-20261022/prepared/mimikyu_busted/normal_walk.gif",
+          "sha256": "f022f4394430df2f8f5a29452717c23c050a0f08ae8faabb3fd9f908f834abc6",
+          "sourceFrames": 4,
+          "durationMs": 600,
+          "size": [
+            36,
+            36
+          ],
+          "validation": {
+            "decodedFrames": 4,
+            "durationMs": 600,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/mimikyu-busted/normal/Walk-Anim.png",
+            "sha256": "b3775761932e4f7b6cd81d29d6e0c2fd4c1fec1fa367869f846680fc215afd8c",
+            "xml": "research/extra-battle-forms-20261022/pmd/mimikyu-busted/normal/AnimData.xml",
+            "xmlSha256": "a0db068319e5e782a6fdc15c14525c4f666a13f502c66ce8e39557ea32ecc3b3",
+            "direction": "native-right",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "normal_walk_left": {
+          "file": "research/extra-battle-forms-20261022/prepared/mimikyu_busted/normal_walk_left.gif",
+          "sha256": "f41c1bded5e3865feeff02af5a2a4b2406644576b254613bb210aa4bab5c328e",
+          "sourceFrames": 4,
+          "durationMs": 600,
+          "size": [
+            36,
+            36
+          ],
+          "validation": {
+            "decodedFrames": 4,
+            "durationMs": 600,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/mimikyu-busted/normal/Walk-Anim.png",
+            "sha256": "b3775761932e4f7b6cd81d29d6e0c2fd4c1fec1fa367869f846680fc215afd8c",
+            "xml": "research/extra-battle-forms-20261022/pmd/mimikyu-busted/normal/AnimData.xml",
+            "xmlSha256": "a0db068319e5e782a6fdc15c14525c4f666a13f502c66ce8e39557ea32ecc3b3",
+            "direction": "native-left",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "shiny_idle": {
+          "file": "research/extra-battle-forms-20261022/prepared/mimikyu_busted/shiny_idle.gif",
+          "sha256": "c60ec583048a01cc2314a645e6f1bc46b5393f85f6729751ea591959cddf1bd4",
+          "sourceFrames": 4,
+          "durationMs": 970,
+          "size": [
+            36,
+            36
+          ],
+          "validation": {
+            "decodedFrames": 4,
+            "durationMs": 970,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/mimikyu-busted/shiny/Idle-Anim.png",
+            "sha256": "be0ad147d10b4c39fdd596f9181b7ac4ec9292fc2465d242f4be95c0bb614095",
+            "xml": "research/extra-battle-forms-20261022/pmd/mimikyu-busted/shiny/AnimData.xml",
+            "xmlSha256": "a0db068319e5e782a6fdc15c14525c4f666a13f502c66ce8e39557ea32ecc3b3",
+            "direction": "front",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "shiny_walk": {
+          "file": "research/extra-battle-forms-20261022/prepared/mimikyu_busted/shiny_walk.gif",
+          "sha256": "d563451f0452b0bc09140ec2f62ebda1a4904e1fb534260508e3d02fdf992db5",
+          "sourceFrames": 4,
+          "durationMs": 600,
+          "size": [
+            36,
+            36
+          ],
+          "validation": {
+            "decodedFrames": 4,
+            "durationMs": 600,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/mimikyu-busted/shiny/Walk-Anim.png",
+            "sha256": "4782876df55ff826721edf23524360d4c8c6f04dfe87b0880a4e2991b27655a8",
+            "xml": "research/extra-battle-forms-20261022/pmd/mimikyu-busted/shiny/AnimData.xml",
+            "xmlSha256": "a0db068319e5e782a6fdc15c14525c4f666a13f502c66ce8e39557ea32ecc3b3",
+            "direction": "native-right",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "shiny_walk_left": {
+          "file": "research/extra-battle-forms-20261022/prepared/mimikyu_busted/shiny_walk_left.gif",
+          "sha256": "2ca04539e96bd762f99f80c8f27d7aeb6c51a7495bc99ebbb9d55b2ca0c11998",
+          "sourceFrames": 4,
+          "durationMs": 600,
+          "size": [
+            36,
+            36
+          ],
+          "validation": {
+            "decodedFrames": 4,
+            "durationMs": 600,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/mimikyu-busted/shiny/Walk-Anim.png",
+            "sha256": "4782876df55ff826721edf23524360d4c8c6f04dfe87b0880a4e2991b27655a8",
+            "xml": "research/extra-battle-forms-20261022/pmd/mimikyu-busted/shiny/AnimData.xml",
+            "xmlSha256": "a0db068319e5e782a6fdc15c14525c4f666a13f502c66ce8e39557ea32ecc3b3",
+            "direction": "native-left",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        }
+      },
+      "layout": {
+        "canvas": 32,
+        "sourceUnion": [
+          0,
+          0,
+          32,
+          23
+        ],
+        "outputSize": 36,
+        "bottomBorder": 2
+      },
+      "metadata": {
+        "key": "mimikyu_busted",
+        "number": 778,
+        "name": "따라큐 (들킨 모습)",
+        "type1": "ghost",
+        "type2": "fairy",
+        "rarity": "normal",
+        "sprite": "mimikyu_busted",
+        "region": "alola",
+        "generation": 7,
+        "base_key": "mimikyu_disguised"
+      },
+      "artReview": "pending",
+      "sourcePolicy": "both colors use same source family; no inferred colors or new poses"
+    },
+    {
+      "key": "mimikyu_totem_busted",
+      "identifier": "mimikyu-totem-busted",
+      "outputs": {
+        "normal_idle": {
+          "file": "research/extra-battle-forms-20261022/prepared/mimikyu_totem_busted/normal_idle.gif",
+          "sha256": "618e0a52501eb07911a1bb2ca4153f5419f5a9a2025ff01e52dfade497b023f4",
+          "sourceFrames": 4,
+          "durationMs": 970,
+          "size": [
+            36,
+            36
+          ],
+          "validation": {
+            "decodedFrames": 4,
+            "durationMs": 970,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/mimikyu-totem-busted/normal/Idle-Anim.png",
+            "sha256": "255ad8b241ca3d85799f1c605f9151eda80fdc7ef815700ff7cd2c9fb1d9468c",
+            "xml": "research/extra-battle-forms-20261022/pmd/mimikyu-totem-busted/normal/AnimData.xml",
+            "xmlSha256": "a0db068319e5e782a6fdc15c14525c4f666a13f502c66ce8e39557ea32ecc3b3",
+            "direction": "front",
+            "sharedTotemArt": true
+          },
+          "staticSource": false
+        },
+        "normal_walk": {
+          "file": "research/extra-battle-forms-20261022/prepared/mimikyu_totem_busted/normal_walk.gif",
+          "sha256": "f022f4394430df2f8f5a29452717c23c050a0f08ae8faabb3fd9f908f834abc6",
+          "sourceFrames": 4,
+          "durationMs": 600,
+          "size": [
+            36,
+            36
+          ],
+          "validation": {
+            "decodedFrames": 4,
+            "durationMs": 600,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/mimikyu-totem-busted/normal/Walk-Anim.png",
+            "sha256": "b3775761932e4f7b6cd81d29d6e0c2fd4c1fec1fa367869f846680fc215afd8c",
+            "xml": "research/extra-battle-forms-20261022/pmd/mimikyu-totem-busted/normal/AnimData.xml",
+            "xmlSha256": "a0db068319e5e782a6fdc15c14525c4f666a13f502c66ce8e39557ea32ecc3b3",
+            "direction": "native-right",
+            "sharedTotemArt": true
+          },
+          "staticSource": false
+        },
+        "normal_walk_left": {
+          "file": "research/extra-battle-forms-20261022/prepared/mimikyu_totem_busted/normal_walk_left.gif",
+          "sha256": "f41c1bded5e3865feeff02af5a2a4b2406644576b254613bb210aa4bab5c328e",
+          "sourceFrames": 4,
+          "durationMs": 600,
+          "size": [
+            36,
+            36
+          ],
+          "validation": {
+            "decodedFrames": 4,
+            "durationMs": 600,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/mimikyu-totem-busted/normal/Walk-Anim.png",
+            "sha256": "b3775761932e4f7b6cd81d29d6e0c2fd4c1fec1fa367869f846680fc215afd8c",
+            "xml": "research/extra-battle-forms-20261022/pmd/mimikyu-totem-busted/normal/AnimData.xml",
+            "xmlSha256": "a0db068319e5e782a6fdc15c14525c4f666a13f502c66ce8e39557ea32ecc3b3",
+            "direction": "native-left",
+            "sharedTotemArt": true
+          },
+          "staticSource": false
+        },
+        "shiny_idle": {
+          "file": "research/extra-battle-forms-20261022/prepared/mimikyu_totem_busted/shiny_idle.gif",
+          "sha256": "c60ec583048a01cc2314a645e6f1bc46b5393f85f6729751ea591959cddf1bd4",
+          "sourceFrames": 4,
+          "durationMs": 970,
+          "size": [
+            36,
+            36
+          ],
+          "validation": {
+            "decodedFrames": 4,
+            "durationMs": 970,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/mimikyu-totem-busted/shiny/Idle-Anim.png",
+            "sha256": "be0ad147d10b4c39fdd596f9181b7ac4ec9292fc2465d242f4be95c0bb614095",
+            "xml": "research/extra-battle-forms-20261022/pmd/mimikyu-totem-busted/shiny/AnimData.xml",
+            "xmlSha256": "a0db068319e5e782a6fdc15c14525c4f666a13f502c66ce8e39557ea32ecc3b3",
+            "direction": "front",
+            "sharedTotemArt": true
+          },
+          "staticSource": false
+        },
+        "shiny_walk": {
+          "file": "research/extra-battle-forms-20261022/prepared/mimikyu_totem_busted/shiny_walk.gif",
+          "sha256": "d563451f0452b0bc09140ec2f62ebda1a4904e1fb534260508e3d02fdf992db5",
+          "sourceFrames": 4,
+          "durationMs": 600,
+          "size": [
+            36,
+            36
+          ],
+          "validation": {
+            "decodedFrames": 4,
+            "durationMs": 600,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/mimikyu-totem-busted/shiny/Walk-Anim.png",
+            "sha256": "4782876df55ff826721edf23524360d4c8c6f04dfe87b0880a4e2991b27655a8",
+            "xml": "research/extra-battle-forms-20261022/pmd/mimikyu-totem-busted/shiny/AnimData.xml",
+            "xmlSha256": "a0db068319e5e782a6fdc15c14525c4f666a13f502c66ce8e39557ea32ecc3b3",
+            "direction": "native-right",
+            "sharedTotemArt": true
+          },
+          "staticSource": false
+        },
+        "shiny_walk_left": {
+          "file": "research/extra-battle-forms-20261022/prepared/mimikyu_totem_busted/shiny_walk_left.gif",
+          "sha256": "2ca04539e96bd762f99f80c8f27d7aeb6c51a7495bc99ebbb9d55b2ca0c11998",
+          "sourceFrames": 4,
+          "durationMs": 600,
+          "size": [
+            36,
+            36
+          ],
+          "validation": {
+            "decodedFrames": 4,
+            "durationMs": 600,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/mimikyu-totem-busted/shiny/Walk-Anim.png",
+            "sha256": "4782876df55ff826721edf23524360d4c8c6f04dfe87b0880a4e2991b27655a8",
+            "xml": "research/extra-battle-forms-20261022/pmd/mimikyu-totem-busted/shiny/AnimData.xml",
+            "xmlSha256": "a0db068319e5e782a6fdc15c14525c4f666a13f502c66ce8e39557ea32ecc3b3",
+            "direction": "native-left",
+            "sharedTotemArt": true
+          },
+          "staticSource": false
+        }
+      },
+      "layout": {
+        "canvas": 32,
+        "sourceUnion": [
+          0,
+          0,
+          32,
+          23
+        ],
+        "outputSize": 36,
+        "bottomBorder": 2
+      },
+      "metadata": {
+        "key": "mimikyu_totem_busted",
+        "number": 778,
+        "name": "따라큐 (주인 포켓몬 · 들킨 모습)",
+        "type1": "ghost",
+        "type2": "fairy",
+        "rarity": "normal",
+        "sprite": "mimikyu_totem_busted",
+        "region": "alola",
+        "generation": 7,
+        "base_key": "mimikyu_totem_disguised"
+      },
+      "artReview": "pending",
+      "sourcePolicy": "both colors use same source family; no inferred colors or new poses"
+    },
+    {
+      "key": "necrozma_ultra",
+      "identifier": "necrozma-ultra",
+      "outputs": {
+        "normal_idle": {
+          "file": "research/extra-battle-forms-20261022/prepared/necrozma_ultra/normal_idle.gif",
+          "sha256": "50616ff9de25b0259e7f5f10f998810c1164ee9b05d269bd153532bc9d0591a0",
+          "sourceFrames": 2,
+          "durationMs": 1170,
+          "size": [
+            69,
+            69
+          ],
+          "validation": {
+            "decodedFrames": 2,
+            "durationMs": 1170,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/necrozma-ultra/normal/Idle-Anim.png",
+            "sha256": "68f4a37e2097e434ddc161e8882dc28e31a1b8d67e938ef67645125a03c1ea28",
+            "xml": "research/extra-battle-forms-20261022/pmd/necrozma-ultra/normal/AnimData.xml",
+            "xmlSha256": "79aa2e27326a8bcb131f7f1ccaa1988078aa6418f4d3e16509cda2c77ae7dc33",
+            "direction": "front",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "normal_walk": {
+          "file": "research/extra-battle-forms-20261022/prepared/necrozma_ultra/normal_walk.gif",
+          "sha256": "baddd9ca89c674faff7136ad643acf1c5e50da201b76018a019057e849918f0d",
+          "sourceFrames": 4,
+          "durationMs": 670,
+          "size": [
+            69,
+            69
+          ],
+          "validation": {
+            "decodedFrames": 4,
+            "durationMs": 670,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/necrozma-ultra/normal/Walk-Anim.png",
+            "sha256": "aa0375a83a11cc61f8b39d22c03b013f0741ee7ceb7c66ba08ca2fba1aeefeaa",
+            "xml": "research/extra-battle-forms-20261022/pmd/necrozma-ultra/normal/AnimData.xml",
+            "xmlSha256": "79aa2e27326a8bcb131f7f1ccaa1988078aa6418f4d3e16509cda2c77ae7dc33",
+            "direction": "native-right",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "normal_walk_left": {
+          "file": "research/extra-battle-forms-20261022/prepared/necrozma_ultra/normal_walk_left.gif",
+          "sha256": "2bfe26812cd4b1419b524f23eb8eaebd7dd514abe5530263fe8b95411cb6b816",
+          "sourceFrames": 4,
+          "durationMs": 670,
+          "size": [
+            69,
+            69
+          ],
+          "validation": {
+            "decodedFrames": 4,
+            "durationMs": 670,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/necrozma-ultra/normal/Walk-Anim.png",
+            "sha256": "aa0375a83a11cc61f8b39d22c03b013f0741ee7ceb7c66ba08ca2fba1aeefeaa",
+            "xml": "research/extra-battle-forms-20261022/pmd/necrozma-ultra/normal/AnimData.xml",
+            "xmlSha256": "79aa2e27326a8bcb131f7f1ccaa1988078aa6418f4d3e16509cda2c77ae7dc33",
+            "direction": "native-left",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "shiny_idle": {
+          "file": "research/extra-battle-forms-20261022/prepared/necrozma_ultra/shiny_idle.gif",
+          "sha256": "e7bf4d10a8e0cfeef0f1978d04168e2d3c455dbcc9e32fd1afc3677584599247",
+          "sourceFrames": 2,
+          "durationMs": 1170,
+          "size": [
+            69,
+            69
+          ],
+          "validation": {
+            "decodedFrames": 2,
+            "durationMs": 1170,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/necrozma-ultra/shiny/Idle-Anim.png",
+            "sha256": "41f14b6d0474a5d1aa51cb90ad4e4bf9d58f2b6905ee75c268ce4e03470e7d83",
+            "xml": "research/extra-battle-forms-20261022/pmd/necrozma-ultra/shiny/AnimData.xml",
+            "xmlSha256": "79aa2e27326a8bcb131f7f1ccaa1988078aa6418f4d3e16509cda2c77ae7dc33",
+            "direction": "front",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "shiny_walk": {
+          "file": "research/extra-battle-forms-20261022/prepared/necrozma_ultra/shiny_walk.gif",
+          "sha256": "4f818687a3bd119dfa00410a563231443c28102e619796820c135e77ee97b390",
+          "sourceFrames": 4,
+          "durationMs": 670,
+          "size": [
+            69,
+            69
+          ],
+          "validation": {
+            "decodedFrames": 4,
+            "durationMs": 670,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/necrozma-ultra/shiny/Walk-Anim.png",
+            "sha256": "e8e43b3ee36cf589ecc1ce190b745387d46a241a43133c39ace4dced6ee5cc62",
+            "xml": "research/extra-battle-forms-20261022/pmd/necrozma-ultra/shiny/AnimData.xml",
+            "xmlSha256": "79aa2e27326a8bcb131f7f1ccaa1988078aa6418f4d3e16509cda2c77ae7dc33",
+            "direction": "native-right",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "shiny_walk_left": {
+          "file": "research/extra-battle-forms-20261022/prepared/necrozma_ultra/shiny_walk_left.gif",
+          "sha256": "5fdb88bfca286cd70d530dd2898e2442b926e5f34ec3050cc114ff9b180e3e66",
+          "sourceFrames": 4,
+          "durationMs": 670,
+          "size": [
+            69,
+            69
+          ],
+          "validation": {
+            "decodedFrames": 4,
+            "durationMs": 670,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/necrozma-ultra/shiny/Walk-Anim.png",
+            "sha256": "e8e43b3ee36cf589ecc1ce190b745387d46a241a43133c39ace4dced6ee5cc62",
+            "xml": "research/extra-battle-forms-20261022/pmd/necrozma-ultra/shiny/AnimData.xml",
+            "xmlSha256": "79aa2e27326a8bcb131f7f1ccaa1988078aa6418f4d3e16509cda2c77ae7dc33",
+            "direction": "native-left",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        }
+      },
+      "layout": {
+        "canvas": 104,
+        "sourceUnion": [
+          20,
+          3,
+          85,
+          63
+        ],
+        "outputSize": 69,
+        "bottomBorder": 2
+      },
+      "metadata": {
+        "key": "necrozma_ultra",
+        "number": 800,
+        "name": "네크로즈마 (울트라네크로즈마)",
+        "type1": "psychic",
+        "type2": "dragon",
+        "rarity": "legendary",
+        "sprite": "necrozma_ultra",
+        "region": "alola",
+        "generation": 7,
+        "base_key": "necrozma"
+      },
+      "artReview": "pending",
+      "sourcePolicy": "both colors use same source family; no inferred colors or new poses"
+    },
+    {
+      "key": "darmanitan_galar_zen",
+      "identifier": "darmanitan-galar-zen",
+      "outputs": {
+        "normal_idle": {
+          "file": "research/extra-battle-forms-20261022/prepared/darmanitan_galar_zen/normal_idle.gif",
+          "sha256": "3807097630809b8bfef4d175171378e86e6f63ab7d5bd37f0744005acef70d15",
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "size": [
+            32,
+            32
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 1000,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "published-indexed-follower",
+            "file": "research/extra-battle-forms-20261022/follower/graphics/pokemon/darmanitan/galar_zen/overworld.png",
+            "sha256": "9f328ffa90648f90242ad294cfcd98bf02bf00a5d099a0ac2f546898a2ef0ac4",
+            "palette": "research/extra-battle-forms-20261022/follower/graphics/pokemon/darmanitan/galar_zen/overworld_normal.pal",
+            "paletteSha256": "e50342b3b40b4d9b35abe7f57bfebc03e9934e9e755d6de2150c867f3c5f0f6c",
+            "direction": "front"
+          },
+          "staticSource": true
+        },
+        "normal_walk": {
+          "file": "research/extra-battle-forms-20261022/prepared/darmanitan_galar_zen/normal_walk.gif",
+          "sha256": "73c31019fa3dec294f2e67591bef28572aee143a04f8bd43e899971457b3afe1",
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "size": [
+            32,
+            32
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "published-indexed-follower",
+            "file": "research/extra-battle-forms-20261022/follower/graphics/pokemon/darmanitan/galar_zen/overworld.png",
+            "sha256": "9f328ffa90648f90242ad294cfcd98bf02bf00a5d099a0ac2f546898a2ef0ac4",
+            "palette": "research/extra-battle-forms-20261022/follower/graphics/pokemon/darmanitan/galar_zen/overworld_normal.pal",
+            "paletteSha256": "e50342b3b40b4d9b35abe7f57bfebc03e9934e9e755d6de2150c867f3c5f0f6c",
+            "direction": "mirrored-native-left"
+          },
+          "staticSource": false
+        },
+        "normal_walk_left": {
+          "file": "research/extra-battle-forms-20261022/prepared/darmanitan_galar_zen/normal_walk_left.gif",
+          "sha256": "eb6d71f590e599dcd07905a3401ec953e14ac42c3732997c605a1e22be18cac6",
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "size": [
+            32,
+            32
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "published-indexed-follower",
+            "file": "research/extra-battle-forms-20261022/follower/graphics/pokemon/darmanitan/galar_zen/overworld.png",
+            "sha256": "9f328ffa90648f90242ad294cfcd98bf02bf00a5d099a0ac2f546898a2ef0ac4",
+            "palette": "research/extra-battle-forms-20261022/follower/graphics/pokemon/darmanitan/galar_zen/overworld_normal.pal",
+            "paletteSha256": "e50342b3b40b4d9b35abe7f57bfebc03e9934e9e755d6de2150c867f3c5f0f6c",
+            "direction": "native-left"
+          },
+          "staticSource": false
+        },
+        "shiny_idle": {
+          "file": "research/extra-battle-forms-20261022/prepared/darmanitan_galar_zen/shiny_idle.gif",
+          "sha256": "a3c77686b2c31057f262d87032aeead6b7a242dfab5264bc25b42899a3358fda",
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "size": [
+            32,
+            32
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 1000,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "published-indexed-follower",
+            "file": "research/extra-battle-forms-20261022/follower/graphics/pokemon/darmanitan/galar_zen/overworld.png",
+            "sha256": "9f328ffa90648f90242ad294cfcd98bf02bf00a5d099a0ac2f546898a2ef0ac4",
+            "palette": "research/extra-battle-forms-20261022/follower/graphics/pokemon/darmanitan/galar_zen/overworld_shiny.pal",
+            "paletteSha256": "e073de54335750f94c0ec28637de28b46a51aea951a7e5c3ee51b49cb4a6187d",
+            "direction": "front"
+          },
+          "staticSource": true
+        },
+        "shiny_walk": {
+          "file": "research/extra-battle-forms-20261022/prepared/darmanitan_galar_zen/shiny_walk.gif",
+          "sha256": "f101caa8c7ac6ad86611ca10af7566859973eae7eae92542d8ded44537b5e77d",
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "size": [
+            32,
+            32
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "published-indexed-follower",
+            "file": "research/extra-battle-forms-20261022/follower/graphics/pokemon/darmanitan/galar_zen/overworld.png",
+            "sha256": "9f328ffa90648f90242ad294cfcd98bf02bf00a5d099a0ac2f546898a2ef0ac4",
+            "palette": "research/extra-battle-forms-20261022/follower/graphics/pokemon/darmanitan/galar_zen/overworld_shiny.pal",
+            "paletteSha256": "e073de54335750f94c0ec28637de28b46a51aea951a7e5c3ee51b49cb4a6187d",
+            "direction": "mirrored-native-left"
+          },
+          "staticSource": false
+        },
+        "shiny_walk_left": {
+          "file": "research/extra-battle-forms-20261022/prepared/darmanitan_galar_zen/shiny_walk_left.gif",
+          "sha256": "0be0b7e9cb7d55ab5d5e18e1f0e38845d3b52e8e8e91430eb1a2f8fc4ebe0ec5",
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "size": [
+            32,
+            32
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "published-indexed-follower",
+            "file": "research/extra-battle-forms-20261022/follower/graphics/pokemon/darmanitan/galar_zen/overworld.png",
+            "sha256": "9f328ffa90648f90242ad294cfcd98bf02bf00a5d099a0ac2f546898a2ef0ac4",
+            "palette": "research/extra-battle-forms-20261022/follower/graphics/pokemon/darmanitan/galar_zen/overworld_shiny.pal",
+            "paletteSha256": "e073de54335750f94c0ec28637de28b46a51aea951a7e5c3ee51b49cb4a6187d",
+            "direction": "native-left"
+          },
+          "staticSource": false
+        }
+      },
+      "layout": {
+        "canvas": 32,
+        "sourceUnion": [
+          2,
+          7,
+          30,
+          32
+        ],
+        "outputSize": 32,
+        "bottomBorder": 2
+      },
+      "metadata": {
+        "key": "darmanitan_galar_zen",
+        "number": 555,
+        "name": "불비달마 (가라르의 모습 · 달마모드)",
+        "type1": "ice",
+        "type2": "fire",
+        "rarity": "normal",
+        "sprite": "darmanitan_galar_zen",
+        "region": "galar",
+        "generation": 8,
+        "base_key": "darmanitan_galar_standard"
+      },
+      "artReview": "pending",
+      "sourcePolicy": "both colors use same source family; no inferred colors or new poses"
+    },
+    {
+      "key": "cramorant_gulping",
+      "identifier": "cramorant-gulping",
+      "outputs": {
+        "normal_idle": {
+          "file": "research/extra-battle-forms-20261022/prepared/cramorant_gulping/normal_idle.gif",
+          "sha256": "1bc8b9250e268ac67a21dced55a0be4315d38c67bfb50ea2260e3af281bc3011",
+          "sourceFrames": 30,
+          "durationMs": 1200,
+          "size": [
+            119,
+            119
+          ],
+          "validation": {
+            "decodedFrames": 30,
+            "durationMs": 1200,
+            "distinctCroppedPoses": 30,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "user-approved-battle-animation",
+            "file": "research/extra-battle-forms-20261022/battle/cramorant-gulping/normal.gif",
+            "sha256": "5aaec1eca0fb86579fed0d5e45098dd1560fa747ac395c85520ef5313fc1e9e5",
+            "direction": "original-front-motion",
+            "limitation": "Existing front battle motion during movement, not a newly drawn directional walking cycle"
+          },
+          "staticSource": false
+        },
+        "normal_walk": {
+          "file": "research/extra-battle-forms-20261022/prepared/cramorant_gulping/normal_walk.gif",
+          "sha256": "3799bf1a500cc7c33081188e1b5b08d8a2e509f122c14037595242f12947e928",
+          "sourceFrames": 30,
+          "durationMs": 1200,
+          "size": [
+            119,
+            119
+          ],
+          "validation": {
+            "decodedFrames": 30,
+            "durationMs": 1200,
+            "distinctCroppedPoses": 30,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "user-approved-battle-animation",
+            "file": "research/extra-battle-forms-20261022/battle/cramorant-gulping/normal.gif",
+            "sha256": "5aaec1eca0fb86579fed0d5e45098dd1560fa747ac395c85520ef5313fc1e9e5",
+            "direction": "mirrored-front-motion",
+            "limitation": "Existing front battle motion during movement, not a newly drawn directional walking cycle"
+          },
+          "staticSource": false
+        },
+        "normal_walk_left": {
+          "file": "research/extra-battle-forms-20261022/prepared/cramorant_gulping/normal_walk_left.gif",
+          "sha256": "1bc8b9250e268ac67a21dced55a0be4315d38c67bfb50ea2260e3af281bc3011",
+          "sourceFrames": 30,
+          "durationMs": 1200,
+          "size": [
+            119,
+            119
+          ],
+          "validation": {
+            "decodedFrames": 30,
+            "durationMs": 1200,
+            "distinctCroppedPoses": 30,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "user-approved-battle-animation",
+            "file": "research/extra-battle-forms-20261022/battle/cramorant-gulping/normal.gif",
+            "sha256": "5aaec1eca0fb86579fed0d5e45098dd1560fa747ac395c85520ef5313fc1e9e5",
+            "direction": "original-front-motion",
+            "limitation": "Existing front battle motion during movement, not a newly drawn directional walking cycle"
+          },
+          "staticSource": false
+        },
+        "shiny_idle": {
+          "file": "research/extra-battle-forms-20261022/prepared/cramorant_gulping/shiny_idle.gif",
+          "sha256": "dcc869f2d21c5b9998f9757d4ffdd916b8ee3c89f2ecdc85eb963faf7f146f54",
+          "sourceFrames": 30,
+          "durationMs": 1200,
+          "size": [
+            119,
+            119
+          ],
+          "validation": {
+            "decodedFrames": 30,
+            "durationMs": 1200,
+            "distinctCroppedPoses": 30,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "user-approved-battle-animation",
+            "file": "research/extra-battle-forms-20261022/battle/cramorant-gulping/shiny.gif",
+            "sha256": "6569badaca955d577c7988606d42517acc47c05cd1e5db8c00b8fdf71f730311",
+            "direction": "original-front-motion",
+            "limitation": "Existing front battle motion during movement, not a newly drawn directional walking cycle"
+          },
+          "staticSource": false
+        },
+        "shiny_walk": {
+          "file": "research/extra-battle-forms-20261022/prepared/cramorant_gulping/shiny_walk.gif",
+          "sha256": "dae674b315319296a60d6cf4d0eb980a325960b52f6534bc91fed181c49379a6",
+          "sourceFrames": 30,
+          "durationMs": 1200,
+          "size": [
+            119,
+            119
+          ],
+          "validation": {
+            "decodedFrames": 30,
+            "durationMs": 1200,
+            "distinctCroppedPoses": 30,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "user-approved-battle-animation",
+            "file": "research/extra-battle-forms-20261022/battle/cramorant-gulping/shiny.gif",
+            "sha256": "6569badaca955d577c7988606d42517acc47c05cd1e5db8c00b8fdf71f730311",
+            "direction": "mirrored-front-motion",
+            "limitation": "Existing front battle motion during movement, not a newly drawn directional walking cycle"
+          },
+          "staticSource": false
+        },
+        "shiny_walk_left": {
+          "file": "research/extra-battle-forms-20261022/prepared/cramorant_gulping/shiny_walk_left.gif",
+          "sha256": "dcc869f2d21c5b9998f9757d4ffdd916b8ee3c89f2ecdc85eb963faf7f146f54",
+          "sourceFrames": 30,
+          "durationMs": 1200,
+          "size": [
+            119,
+            119
+          ],
+          "validation": {
+            "decodedFrames": 30,
+            "durationMs": 1200,
+            "distinctCroppedPoses": 30,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "user-approved-battle-animation",
+            "file": "research/extra-battle-forms-20261022/battle/cramorant-gulping/shiny.gif",
+            "sha256": "6569badaca955d577c7988606d42517acc47c05cd1e5db8c00b8fdf71f730311",
+            "direction": "original-front-motion",
+            "limitation": "Existing front battle motion during movement, not a newly drawn directional walking cycle"
+          },
+          "staticSource": false
+        }
+      },
+      "layout": {
+        "canvas": 115,
+        "sourceUnion": [
+          15,
+          0,
+          100,
+          115
+        ],
+        "outputSize": 119,
+        "bottomBorder": 2
+      },
+      "metadata": {
+        "key": "cramorant_gulping",
+        "number": 845,
+        "name": "윽우지 (그대로 삼킨 모습)",
+        "type1": "flying",
+        "type2": "water",
+        "rarity": "normal",
+        "sprite": "cramorant_gulping",
+        "region": "galar",
+        "generation": 8,
+        "base_key": "cramorant"
+      },
+      "artReview": "pending",
+      "sourcePolicy": "both colors use same source family; no inferred colors or new poses"
+    },
+    {
+      "key": "cramorant_gorging",
+      "identifier": "cramorant-gorging",
+      "outputs": {
+        "normal_idle": {
+          "file": "research/extra-battle-forms-20261022/prepared/cramorant_gorging/normal_idle.gif",
+          "sha256": "df814e5da943946950c4b3022ca811539efa363c63e7f1bec4c3eeaa84ab9035",
+          "sourceFrames": 30,
+          "durationMs": 1200,
+          "size": [
+            122,
+            122
+          ],
+          "validation": {
+            "decodedFrames": 30,
+            "durationMs": 1200,
+            "distinctCroppedPoses": 30,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "user-approved-battle-animation",
+            "file": "research/extra-battle-forms-20261022/battle/cramorant-gorging/normal.gif",
+            "sha256": "32b46fac8535cf618ddd51aa59909db371c77aa8bc4a9ba65f4a936453e28d70",
+            "direction": "original-front-motion",
+            "limitation": "Existing front battle motion during movement, not a newly drawn directional walking cycle"
+          },
+          "staticSource": false
+        },
+        "normal_walk": {
+          "file": "research/extra-battle-forms-20261022/prepared/cramorant_gorging/normal_walk.gif",
+          "sha256": "d037731efb0bfff35fbbc1c3bc07ee2391974c3602879f80f11b1c80f24475e2",
+          "sourceFrames": 30,
+          "durationMs": 1200,
+          "size": [
+            122,
+            122
+          ],
+          "validation": {
+            "decodedFrames": 30,
+            "durationMs": 1200,
+            "distinctCroppedPoses": 30,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "user-approved-battle-animation",
+            "file": "research/extra-battle-forms-20261022/battle/cramorant-gorging/normal.gif",
+            "sha256": "32b46fac8535cf618ddd51aa59909db371c77aa8bc4a9ba65f4a936453e28d70",
+            "direction": "mirrored-front-motion",
+            "limitation": "Existing front battle motion during movement, not a newly drawn directional walking cycle"
+          },
+          "staticSource": false
+        },
+        "normal_walk_left": {
+          "file": "research/extra-battle-forms-20261022/prepared/cramorant_gorging/normal_walk_left.gif",
+          "sha256": "df814e5da943946950c4b3022ca811539efa363c63e7f1bec4c3eeaa84ab9035",
+          "sourceFrames": 30,
+          "durationMs": 1200,
+          "size": [
+            122,
+            122
+          ],
+          "validation": {
+            "decodedFrames": 30,
+            "durationMs": 1200,
+            "distinctCroppedPoses": 30,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "user-approved-battle-animation",
+            "file": "research/extra-battle-forms-20261022/battle/cramorant-gorging/normal.gif",
+            "sha256": "32b46fac8535cf618ddd51aa59909db371c77aa8bc4a9ba65f4a936453e28d70",
+            "direction": "original-front-motion",
+            "limitation": "Existing front battle motion during movement, not a newly drawn directional walking cycle"
+          },
+          "staticSource": false
+        },
+        "shiny_idle": {
+          "file": "research/extra-battle-forms-20261022/prepared/cramorant_gorging/shiny_idle.gif",
+          "sha256": "44ff33708ab93c5d10bdae987c4c7d3cdfa26186f9373e9fc753af0140e40f14",
+          "sourceFrames": 30,
+          "durationMs": 1200,
+          "size": [
+            122,
+            122
+          ],
+          "validation": {
+            "decodedFrames": 30,
+            "durationMs": 1200,
+            "distinctCroppedPoses": 30,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "user-approved-battle-animation",
+            "file": "research/extra-battle-forms-20261022/battle/cramorant-gorging/shiny.gif",
+            "sha256": "8af8a89fc9aa4b5f53bfa2dc6f83f400a4606f2ee49fd9724bd3de88052eee38",
+            "direction": "original-front-motion",
+            "limitation": "Existing front battle motion during movement, not a newly drawn directional walking cycle"
+          },
+          "staticSource": false
+        },
+        "shiny_walk": {
+          "file": "research/extra-battle-forms-20261022/prepared/cramorant_gorging/shiny_walk.gif",
+          "sha256": "82ff1ad94c925fe8d1ad1a7c3f279488912a5e2cab5af6bc2dc7ee251715fbc7",
+          "sourceFrames": 30,
+          "durationMs": 1200,
+          "size": [
+            122,
+            122
+          ],
+          "validation": {
+            "decodedFrames": 30,
+            "durationMs": 1200,
+            "distinctCroppedPoses": 30,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "user-approved-battle-animation",
+            "file": "research/extra-battle-forms-20261022/battle/cramorant-gorging/shiny.gif",
+            "sha256": "8af8a89fc9aa4b5f53bfa2dc6f83f400a4606f2ee49fd9724bd3de88052eee38",
+            "direction": "mirrored-front-motion",
+            "limitation": "Existing front battle motion during movement, not a newly drawn directional walking cycle"
+          },
+          "staticSource": false
+        },
+        "shiny_walk_left": {
+          "file": "research/extra-battle-forms-20261022/prepared/cramorant_gorging/shiny_walk_left.gif",
+          "sha256": "44ff33708ab93c5d10bdae987c4c7d3cdfa26186f9373e9fc753af0140e40f14",
+          "sourceFrames": 30,
+          "durationMs": 1200,
+          "size": [
+            122,
+            122
+          ],
+          "validation": {
+            "decodedFrames": 30,
+            "durationMs": 1200,
+            "distinctCroppedPoses": 30,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "user-approved-battle-animation",
+            "file": "research/extra-battle-forms-20261022/battle/cramorant-gorging/shiny.gif",
+            "sha256": "8af8a89fc9aa4b5f53bfa2dc6f83f400a4606f2ee49fd9724bd3de88052eee38",
+            "direction": "original-front-motion",
+            "limitation": "Existing front battle motion during movement, not a newly drawn directional walking cycle"
+          },
+          "staticSource": false
+        }
+      },
+      "layout": {
+        "canvas": 118,
+        "sourceUnion": [
+          2,
+          0,
+          116,
+          118
+        ],
+        "outputSize": 122,
+        "bottomBorder": 2
+      },
+      "metadata": {
+        "key": "cramorant_gorging",
+        "number": 845,
+        "name": "윽우지 (통째로 삼킨 모습)",
+        "type1": "flying",
+        "type2": "water",
+        "rarity": "normal",
+        "sprite": "cramorant_gorging",
+        "region": "galar",
+        "generation": 8,
+        "base_key": "cramorant"
+      },
+      "artReview": "pending",
+      "sourcePolicy": "both colors use same source family; no inferred colors or new poses"
+    },
+    {
+      "key": "eiscue_noice",
+      "identifier": "eiscue-noice",
+      "outputs": {
+        "normal_idle": {
+          "file": "research/extra-battle-forms-20261022/prepared/eiscue_noice/normal_idle.gif",
+          "sha256": "c19e8ff6ab31577b3d20784a034e7ae90f440ba2e3a3026b828458f48f2e257d",
+          "sourceFrames": 8,
+          "durationMs": 820,
+          "size": [
+            41,
+            41
+          ],
+          "validation": {
+            "decodedFrames": 8,
+            "durationMs": 820,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/eiscue-noice/normal/Idle-Anim.png",
+            "sha256": "6c7ec365375549a467628123741ae74557b0262a78c7aa24209da05932e86c82",
+            "xml": "research/extra-battle-forms-20261022/pmd/eiscue-noice/normal/AnimData.xml",
+            "xmlSha256": "3375145a6e371ba8d85326fef77bd300076d069f74e6ad3bf22afb4a27244975",
+            "direction": "front",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "normal_walk": {
+          "file": "research/extra-battle-forms-20261022/prepared/eiscue_noice/normal_walk.gif",
+          "sha256": "0462e374099f3f8954cd2a2c06442853c9e8718a42455772564cd0f2c6968394",
+          "sourceFrames": 4,
+          "durationMs": 530,
+          "size": [
+            41,
+            41
+          ],
+          "validation": {
+            "decodedFrames": 4,
+            "durationMs": 530,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/eiscue-noice/normal/Walk-Anim.png",
+            "sha256": "6872b228a0d86e549c3e9ccbfa5fac3a57756ef663b8c5b2dd8d276426bacdc5",
+            "xml": "research/extra-battle-forms-20261022/pmd/eiscue-noice/normal/AnimData.xml",
+            "xmlSha256": "3375145a6e371ba8d85326fef77bd300076d069f74e6ad3bf22afb4a27244975",
+            "direction": "native-right",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "normal_walk_left": {
+          "file": "research/extra-battle-forms-20261022/prepared/eiscue_noice/normal_walk_left.gif",
+          "sha256": "03c21c09958f6fc55f6cb1143dfe0e34dd0e2818c235a1a4e0974946996ec340",
+          "sourceFrames": 4,
+          "durationMs": 530,
+          "size": [
+            41,
+            41
+          ],
+          "validation": {
+            "decodedFrames": 4,
+            "durationMs": 530,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/eiscue-noice/normal/Walk-Anim.png",
+            "sha256": "6872b228a0d86e549c3e9ccbfa5fac3a57756ef663b8c5b2dd8d276426bacdc5",
+            "xml": "research/extra-battle-forms-20261022/pmd/eiscue-noice/normal/AnimData.xml",
+            "xmlSha256": "3375145a6e371ba8d85326fef77bd300076d069f74e6ad3bf22afb4a27244975",
+            "direction": "native-left",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "shiny_idle": {
+          "file": "research/extra-battle-forms-20261022/prepared/eiscue_noice/shiny_idle.gif",
+          "sha256": "1651fdb0ef3bf99c74ad6b8e221cd2a703d7860113bf771e15994073feb56fab",
+          "sourceFrames": 8,
+          "durationMs": 820,
+          "size": [
+            41,
+            41
+          ],
+          "validation": {
+            "decodedFrames": 8,
+            "durationMs": 820,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/eiscue-noice/shiny/Idle-Anim.png",
+            "sha256": "a0f6af65c19acb3885e3c2c5cdbf64527cfccf1af23961d2efdfd2d6afb223b7",
+            "xml": "research/extra-battle-forms-20261022/pmd/eiscue-noice/shiny/AnimData.xml",
+            "xmlSha256": "3375145a6e371ba8d85326fef77bd300076d069f74e6ad3bf22afb4a27244975",
+            "direction": "front",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "shiny_walk": {
+          "file": "research/extra-battle-forms-20261022/prepared/eiscue_noice/shiny_walk.gif",
+          "sha256": "37f26bfd736f21afb9d044143936119402ad24b549b8c5bbef92190a0b374ed2",
+          "sourceFrames": 4,
+          "durationMs": 530,
+          "size": [
+            41,
+            41
+          ],
+          "validation": {
+            "decodedFrames": 4,
+            "durationMs": 530,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/eiscue-noice/shiny/Walk-Anim.png",
+            "sha256": "379ab8836da805e7322be642aaaa5c76986336a115137ed2c41a96f9ef6ae9c6",
+            "xml": "research/extra-battle-forms-20261022/pmd/eiscue-noice/shiny/AnimData.xml",
+            "xmlSha256": "3375145a6e371ba8d85326fef77bd300076d069f74e6ad3bf22afb4a27244975",
+            "direction": "native-right",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "shiny_walk_left": {
+          "file": "research/extra-battle-forms-20261022/prepared/eiscue_noice/shiny_walk_left.gif",
+          "sha256": "e9b44bd30266fd7c033e76420fe1e73435cf1d337ed15f4a9061001b54df9867",
+          "sourceFrames": 4,
+          "durationMs": 530,
+          "size": [
+            41,
+            41
+          ],
+          "validation": {
+            "decodedFrames": 4,
+            "durationMs": 530,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/eiscue-noice/shiny/Walk-Anim.png",
+            "sha256": "379ab8836da805e7322be642aaaa5c76986336a115137ed2c41a96f9ef6ae9c6",
+            "xml": "research/extra-battle-forms-20261022/pmd/eiscue-noice/shiny/AnimData.xml",
+            "xmlSha256": "3375145a6e371ba8d85326fef77bd300076d069f74e6ad3bf22afb4a27244975",
+            "direction": "native-left",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        }
+      },
+      "layout": {
+        "canvas": 64,
+        "sourceUnion": [
+          23,
+          1,
+          42,
+          38
+        ],
+        "outputSize": 41,
+        "bottomBorder": 2
+      },
+      "metadata": {
+        "key": "eiscue_noice",
+        "number": 875,
+        "name": "빙큐보 (나이스페이스)",
+        "type1": "ice",
+        "type2": "",
+        "rarity": "normal",
+        "sprite": "eiscue_noice",
+        "region": "galar",
+        "generation": 8,
+        "base_key": "eiscue_ice"
+      },
+      "artReview": "pending",
+      "sourcePolicy": "both colors use same source family; no inferred colors or new poses"
+    },
+    {
+      "key": "morpeko_hangry",
+      "identifier": "morpeko-hangry",
+      "outputs": {
+        "normal_idle": {
+          "file": "research/extra-battle-forms-20261022/prepared/morpeko_hangry/normal_idle.gif",
+          "sha256": "f54b9e7ecfdefaf6577901e660604831a70e6daa9d04804bd14d9caf50267964",
+          "sourceFrames": 2,
+          "durationMs": 900,
+          "size": [
+            40,
+            40
+          ],
+          "validation": {
+            "decodedFrames": 2,
+            "durationMs": 900,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/morpeko-hangry/normal/Idle-Anim.png",
+            "sha256": "b77b44df4218cbc15e030eb66f032d2541a66267b7f091d4d5f2cc3dd0bf3205",
+            "xml": "research/extra-battle-forms-20261022/pmd/morpeko-hangry/normal/AnimData.xml",
+            "xmlSha256": "67420cb98307056401558027d87a6248bd2da3cc5debc25526da7de955c66e4c",
+            "direction": "front",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "normal_walk": {
+          "file": "research/extra-battle-forms-20261022/prepared/morpeko_hangry/normal_walk.gif",
+          "sha256": "04f2ff3d797e65bce57a85edc145c34ec7920e81254fb770319e590448873ecc",
+          "sourceFrames": 7,
+          "durationMs": 500,
+          "size": [
+            40,
+            40
+          ],
+          "validation": {
+            "decodedFrames": 7,
+            "durationMs": 500,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/morpeko-hangry/normal/Walk-Anim.png",
+            "sha256": "ed899556ef2fa567af1583246f8cbacda858efcdece3e5289850fae96ccacbc4",
+            "xml": "research/extra-battle-forms-20261022/pmd/morpeko-hangry/normal/AnimData.xml",
+            "xmlSha256": "67420cb98307056401558027d87a6248bd2da3cc5debc25526da7de955c66e4c",
+            "direction": "native-right",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "normal_walk_left": {
+          "file": "research/extra-battle-forms-20261022/prepared/morpeko_hangry/normal_walk_left.gif",
+          "sha256": "c3b7f802e37fc368602dd0faec39472ce9b6b1ff6de3741db55bba01af62d4aa",
+          "sourceFrames": 7,
+          "durationMs": 500,
+          "size": [
+            40,
+            40
+          ],
+          "validation": {
+            "decodedFrames": 7,
+            "durationMs": 500,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/morpeko-hangry/normal/Walk-Anim.png",
+            "sha256": "ed899556ef2fa567af1583246f8cbacda858efcdece3e5289850fae96ccacbc4",
+            "xml": "research/extra-battle-forms-20261022/pmd/morpeko-hangry/normal/AnimData.xml",
+            "xmlSha256": "67420cb98307056401558027d87a6248bd2da3cc5debc25526da7de955c66e4c",
+            "direction": "native-left",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "shiny_idle": {
+          "file": "research/extra-battle-forms-20261022/prepared/morpeko_hangry/shiny_idle.gif",
+          "sha256": "35f5fc2a0381471c4afcf6003900e821b30a117abed8f5d9eaa1ad66203ceec0",
+          "sourceFrames": 2,
+          "durationMs": 900,
+          "size": [
+            40,
+            40
+          ],
+          "validation": {
+            "decodedFrames": 2,
+            "durationMs": 900,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/morpeko-hangry/shiny/Idle-Anim.png",
+            "sha256": "9e3d3d040a98b38fb4cdf31a247bbc1fa5cc9f171bb4409089a7a0b179daaa68",
+            "xml": "research/extra-battle-forms-20261022/pmd/morpeko-hangry/shiny/AnimData.xml",
+            "xmlSha256": "67420cb98307056401558027d87a6248bd2da3cc5debc25526da7de955c66e4c",
+            "direction": "front",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "shiny_walk": {
+          "file": "research/extra-battle-forms-20261022/prepared/morpeko_hangry/shiny_walk.gif",
+          "sha256": "50e7a61cba297cd70f13c2c1f777aa34a984fc060519411e2ab2aebd47a08b19",
+          "sourceFrames": 7,
+          "durationMs": 500,
+          "size": [
+            40,
+            40
+          ],
+          "validation": {
+            "decodedFrames": 7,
+            "durationMs": 500,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/morpeko-hangry/shiny/Walk-Anim.png",
+            "sha256": "29ec7e042b784fb3a74c02305a7811d0c6f6d659fd96cbceff3be433172d6768",
+            "xml": "research/extra-battle-forms-20261022/pmd/morpeko-hangry/shiny/AnimData.xml",
+            "xmlSha256": "67420cb98307056401558027d87a6248bd2da3cc5debc25526da7de955c66e4c",
+            "direction": "native-right",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "shiny_walk_left": {
+          "file": "research/extra-battle-forms-20261022/prepared/morpeko_hangry/shiny_walk_left.gif",
+          "sha256": "b865c828f64671493b5a3c3ed909c874d6ecdbc15e2b880c12d2bc6e473d9065",
+          "sourceFrames": 7,
+          "durationMs": 500,
+          "size": [
+            40,
+            40
+          ],
+          "validation": {
+            "decodedFrames": 7,
+            "durationMs": 500,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/morpeko-hangry/shiny/Walk-Anim.png",
+            "sha256": "29ec7e042b784fb3a74c02305a7811d0c6f6d659fd96cbceff3be433172d6768",
+            "xml": "research/extra-battle-forms-20261022/pmd/morpeko-hangry/shiny/AnimData.xml",
+            "xmlSha256": "67420cb98307056401558027d87a6248bd2da3cc5debc25526da7de955c66e4c",
+            "direction": "native-left",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        }
+      },
+      "layout": {
+        "canvas": 40,
+        "sourceUnion": [
+          2,
+          6,
+          38,
+          26
+        ],
+        "outputSize": 40,
+        "bottomBorder": 2
+      },
+      "metadata": {
+        "key": "morpeko_hangry",
+        "number": 877,
+        "name": "모르페코 (배고픈 모양)",
+        "type1": "electric",
+        "type2": "dark",
+        "rarity": "normal",
+        "sprite": "morpeko_hangry",
+        "region": "galar",
+        "generation": 8,
+        "base_key": "morpeko_full_belly"
+      },
+      "artReview": "pending",
+      "sourcePolicy": "both colors use same source family; no inferred colors or new poses"
+    },
+    {
+      "key": "zacian_crowned",
+      "identifier": "zacian-crowned",
+      "outputs": {
+        "normal_idle": {
+          "file": "research/extra-battle-forms-20261022/prepared/zacian_crowned/normal_idle.gif",
+          "sha256": "bbcada4309e536a0f70bc834e0b5e09e75fa66c3388d7f7b299dfa5ab759a3bb",
+          "sourceFrames": 8,
+          "durationMs": 1070,
+          "size": [
+            58,
+            58
+          ],
+          "validation": {
+            "decodedFrames": 8,
+            "durationMs": 1070,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/zacian-crowned/normal/Idle-Anim.png",
+            "sha256": "e5ea3f7f70d2b1201c2b4c655aad124afae4709b50f8d0552bbb11a6762cb760",
+            "xml": "research/extra-battle-forms-20261022/pmd/zacian-crowned/normal/AnimData.xml",
+            "xmlSha256": "0d258b81e4a0ffb04cd8cccd4d286becb16a89f07554536f99cdf31695c4830a",
+            "direction": "front",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "normal_walk": {
+          "file": "research/extra-battle-forms-20261022/prepared/zacian_crowned/normal_walk.gif",
+          "sha256": "6ed8ce073b0238b9da76cd9c272f16a42c107cd4ab568603d1f7ab5d2e9262e2",
+          "sourceFrames": 4,
+          "durationMs": 670,
+          "size": [
+            58,
+            58
+          ],
+          "validation": {
+            "decodedFrames": 4,
+            "durationMs": 670,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/zacian-crowned/normal/Walk-Anim.png",
+            "sha256": "64a8bf270268d9b85b6658d60a6aba946dd36b3adb31c53a859e03e7aad41396",
+            "xml": "research/extra-battle-forms-20261022/pmd/zacian-crowned/normal/AnimData.xml",
+            "xmlSha256": "0d258b81e4a0ffb04cd8cccd4d286becb16a89f07554536f99cdf31695c4830a",
+            "direction": "native-right",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "normal_walk_left": {
+          "file": "research/extra-battle-forms-20261022/prepared/zacian_crowned/normal_walk_left.gif",
+          "sha256": "8acf8db684fea7e40958f8602a7f7cbecec587b147dcdd89dc1339efffb50007",
+          "sourceFrames": 4,
+          "durationMs": 670,
+          "size": [
+            58,
+            58
+          ],
+          "validation": {
+            "decodedFrames": 4,
+            "durationMs": 670,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/zacian-crowned/normal/Walk-Anim.png",
+            "sha256": "64a8bf270268d9b85b6658d60a6aba946dd36b3adb31c53a859e03e7aad41396",
+            "xml": "research/extra-battle-forms-20261022/pmd/zacian-crowned/normal/AnimData.xml",
+            "xmlSha256": "0d258b81e4a0ffb04cd8cccd4d286becb16a89f07554536f99cdf31695c4830a",
+            "direction": "native-left",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "shiny_idle": {
+          "file": "research/extra-battle-forms-20261022/prepared/zacian_crowned/shiny_idle.gif",
+          "sha256": "1baa5996eb49dd163de0fbfd2f6eb1f25bb41f17d47361b9a68d53160bfad7f2",
+          "sourceFrames": 8,
+          "durationMs": 1070,
+          "size": [
+            58,
+            58
+          ],
+          "validation": {
+            "decodedFrames": 8,
+            "durationMs": 1070,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/zacian-crowned/shiny/Idle-Anim.png",
+            "sha256": "3f755cdf7dc0a1f44a4f28aef0d0cf439a448b89eac2d7125bfa61ecc49ba30d",
+            "xml": "research/extra-battle-forms-20261022/pmd/zacian-crowned/shiny/AnimData.xml",
+            "xmlSha256": "0d258b81e4a0ffb04cd8cccd4d286becb16a89f07554536f99cdf31695c4830a",
+            "direction": "front",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "shiny_walk": {
+          "file": "research/extra-battle-forms-20261022/prepared/zacian_crowned/shiny_walk.gif",
+          "sha256": "8aad207dfee96be19e4c2becb8a82ce9c42cda14d510db3edbe1a57ee21a515d",
+          "sourceFrames": 4,
+          "durationMs": 670,
+          "size": [
+            58,
+            58
+          ],
+          "validation": {
+            "decodedFrames": 4,
+            "durationMs": 670,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/zacian-crowned/shiny/Walk-Anim.png",
+            "sha256": "ecf2bcc25b38124489a81be5d78bd4c6c3f6758b38e4e19af215e30fe944fafa",
+            "xml": "research/extra-battle-forms-20261022/pmd/zacian-crowned/shiny/AnimData.xml",
+            "xmlSha256": "0d258b81e4a0ffb04cd8cccd4d286becb16a89f07554536f99cdf31695c4830a",
+            "direction": "native-right",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "shiny_walk_left": {
+          "file": "research/extra-battle-forms-20261022/prepared/zacian_crowned/shiny_walk_left.gif",
+          "sha256": "c9fd60209b5f7077ece77a226efc26cafadd995fbb28c25b98657e53d3502a65",
+          "sourceFrames": 4,
+          "durationMs": 670,
+          "size": [
+            58,
+            58
+          ],
+          "validation": {
+            "decodedFrames": 4,
+            "durationMs": 670,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/zacian-crowned/shiny/Walk-Anim.png",
+            "sha256": "ecf2bcc25b38124489a81be5d78bd4c6c3f6758b38e4e19af215e30fe944fafa",
+            "xml": "research/extra-battle-forms-20261022/pmd/zacian-crowned/shiny/AnimData.xml",
+            "xmlSha256": "0d258b81e4a0ffb04cd8cccd4d286becb16a89f07554536f99cdf31695c4830a",
+            "direction": "native-left",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        }
+      },
+      "layout": {
+        "canvas": 88,
+        "sourceUnion": [
+          13,
+          8,
+          67,
+          55
+        ],
+        "outputSize": 58,
+        "bottomBorder": 2
+      },
+      "metadata": {
+        "key": "zacian_crowned",
+        "number": 888,
+        "name": "자시안 (검왕)",
+        "type1": "fairy",
+        "type2": "steel",
+        "rarity": "legendary",
+        "sprite": "zacian_crowned",
+        "region": "galar",
+        "generation": 8,
+        "base_key": "zacian"
+      },
+      "artReview": "pending",
+      "sourcePolicy": "both colors use same source family; no inferred colors or new poses"
+    },
+    {
+      "key": "zamazenta_crowned",
+      "identifier": "zamazenta-crowned",
+      "outputs": {
+        "normal_idle": {
+          "file": "research/extra-battle-forms-20261022/prepared/zamazenta_crowned/normal_idle.gif",
+          "sha256": "3567940c7a5921117570b7c01ad3741fc9cab825aaecdbcf623910290891a56d",
+          "sourceFrames": 8,
+          "durationMs": 1070,
+          "size": [
+            58,
+            58
+          ],
+          "validation": {
+            "decodedFrames": 8,
+            "durationMs": 1070,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/zamazenta-crowned/normal/Idle-Anim.png",
+            "sha256": "431e7549539896a87c614ab28ee0e142eeede27e19420061eedfcf38604a4a36",
+            "xml": "research/extra-battle-forms-20261022/pmd/zamazenta-crowned/normal/AnimData.xml",
+            "xmlSha256": "3b0c6e5a077732420e79f45d2495e769c6a38c2a7a0912833fce97040aa1ad60",
+            "direction": "front",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "normal_walk": {
+          "file": "research/extra-battle-forms-20261022/prepared/zamazenta_crowned/normal_walk.gif",
+          "sha256": "afa274f6fd009823084249bc366162da1c72259042874109e1a5b3c0d3fb4ff9",
+          "sourceFrames": 4,
+          "durationMs": 670,
+          "size": [
+            58,
+            58
+          ],
+          "validation": {
+            "decodedFrames": 4,
+            "durationMs": 670,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/zamazenta-crowned/normal/Walk-Anim.png",
+            "sha256": "2dc7e18a30d341d0f9eacf0cfbdf6693c7645ae6fe909f2fe832a13052771e13",
+            "xml": "research/extra-battle-forms-20261022/pmd/zamazenta-crowned/normal/AnimData.xml",
+            "xmlSha256": "3b0c6e5a077732420e79f45d2495e769c6a38c2a7a0912833fce97040aa1ad60",
+            "direction": "native-right",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "normal_walk_left": {
+          "file": "research/extra-battle-forms-20261022/prepared/zamazenta_crowned/normal_walk_left.gif",
+          "sha256": "8651fa0cd4682070a425db15b4557623f5a26b599339515791128650b52475b7",
+          "sourceFrames": 4,
+          "durationMs": 670,
+          "size": [
+            58,
+            58
+          ],
+          "validation": {
+            "decodedFrames": 4,
+            "durationMs": 670,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/zamazenta-crowned/normal/Walk-Anim.png",
+            "sha256": "2dc7e18a30d341d0f9eacf0cfbdf6693c7645ae6fe909f2fe832a13052771e13",
+            "xml": "research/extra-battle-forms-20261022/pmd/zamazenta-crowned/normal/AnimData.xml",
+            "xmlSha256": "3b0c6e5a077732420e79f45d2495e769c6a38c2a7a0912833fce97040aa1ad60",
+            "direction": "native-left",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "shiny_idle": {
+          "file": "research/extra-battle-forms-20261022/prepared/zamazenta_crowned/shiny_idle.gif",
+          "sha256": "93d21dab4fa5957b0b40ee11aa5fb1000d92a727483ab4a47d694d5e39fa9fdc",
+          "sourceFrames": 8,
+          "durationMs": 1070,
+          "size": [
+            58,
+            58
+          ],
+          "validation": {
+            "decodedFrames": 8,
+            "durationMs": 1070,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/zamazenta-crowned/shiny/Idle-Anim.png",
+            "sha256": "846464cc1901e94b93cc23a99a3fe3dcf5e2e23bb6ab8dc231db8a0ea5d7eac2",
+            "xml": "research/extra-battle-forms-20261022/pmd/zamazenta-crowned/shiny/AnimData.xml",
+            "xmlSha256": "3b0c6e5a077732420e79f45d2495e769c6a38c2a7a0912833fce97040aa1ad60",
+            "direction": "front",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "shiny_walk": {
+          "file": "research/extra-battle-forms-20261022/prepared/zamazenta_crowned/shiny_walk.gif",
+          "sha256": "611424289a4885a49efeeaef5ea39f3860c4c989d89c990f02f34057c77d910d",
+          "sourceFrames": 4,
+          "durationMs": 670,
+          "size": [
+            58,
+            58
+          ],
+          "validation": {
+            "decodedFrames": 4,
+            "durationMs": 670,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/zamazenta-crowned/shiny/Walk-Anim.png",
+            "sha256": "2ab3b5850bf6ffe5df11473fb635c56157146c82ade8e8851c8202c70a8e5373",
+            "xml": "research/extra-battle-forms-20261022/pmd/zamazenta-crowned/shiny/AnimData.xml",
+            "xmlSha256": "3b0c6e5a077732420e79f45d2495e769c6a38c2a7a0912833fce97040aa1ad60",
+            "direction": "native-right",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "shiny_walk_left": {
+          "file": "research/extra-battle-forms-20261022/prepared/zamazenta_crowned/shiny_walk_left.gif",
+          "sha256": "c9cf83c7e1668eba421accec940d5dd6ded33e1936ca63b4b869a1ce64926bfb",
+          "sourceFrames": 4,
+          "durationMs": 670,
+          "size": [
+            58,
+            58
+          ],
+          "validation": {
+            "decodedFrames": 4,
+            "durationMs": 670,
+            "distinctCroppedPoses": 3,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/zamazenta-crowned/shiny/Walk-Anim.png",
+            "sha256": "2ab3b5850bf6ffe5df11473fb635c56157146c82ade8e8851c8202c70a8e5373",
+            "xml": "research/extra-battle-forms-20261022/pmd/zamazenta-crowned/shiny/AnimData.xml",
+            "xmlSha256": "3b0c6e5a077732420e79f45d2495e769c6a38c2a7a0912833fce97040aa1ad60",
+            "direction": "native-left",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        }
+      },
+      "layout": {
+        "canvas": 72,
+        "sourceUnion": [
+          9,
+          0,
+          63,
+          48
+        ],
+        "outputSize": 58,
+        "bottomBorder": 2
+      },
+      "metadata": {
+        "key": "zamazenta_crowned",
+        "number": 889,
+        "name": "자마젠타 (방패왕)",
+        "type1": "fighting",
+        "type2": "steel",
+        "rarity": "legendary",
+        "sprite": "zamazenta_crowned",
+        "region": "galar",
+        "generation": 8,
+        "base_key": "zamazenta"
+      },
+      "artReview": "pending",
+      "sourcePolicy": "both colors use same source family; no inferred colors or new poses"
+    },
+    {
+      "key": "eternatus_eternamax",
+      "identifier": "eternatus-eternamax",
+      "outputs": {
+        "normal_idle": {
+          "file": "research/extra-battle-forms-20261022/prepared/eternatus_eternamax/normal_idle.gif",
+          "sha256": "cd7d7a85aa4b0b515dfb447c6839067466650e40a441e12b37cef5c051fc8372",
+          "sourceFrames": 599,
+          "durationMs": 17970,
+          "size": [
+            187,
+            187
+          ],
+          "validation": {
+            "decodedFrames": 598,
+            "durationMs": 17970,
+            "distinctCroppedPoses": 598,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "user-approved-battle-animation",
+            "file": "research/extra-battle-forms-20261022/battle/eternatus-eternamax/normal.gif",
+            "sha256": "12c02d5bfe165c06617347b19beda0bc4d46677c853f5e3bdb30f88cac11b36f",
+            "direction": "original-front-motion",
+            "limitation": "Existing front battle motion during movement, not a newly drawn directional walking cycle"
+          },
+          "staticSource": false
+        },
+        "normal_walk": {
+          "file": "research/extra-battle-forms-20261022/prepared/eternatus_eternamax/normal_walk.gif",
+          "sha256": "cd7d7a85aa4b0b515dfb447c6839067466650e40a441e12b37cef5c051fc8372",
+          "sourceFrames": 599,
+          "durationMs": 17970,
+          "size": [
+            187,
+            187
+          ],
+          "validation": {
+            "decodedFrames": 598,
+            "durationMs": 17970,
+            "distinctCroppedPoses": 598,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "user-approved-battle-animation",
+            "file": "research/extra-battle-forms-20261022/battle/eternatus-eternamax/normal.gif",
+            "sha256": "12c02d5bfe165c06617347b19beda0bc4d46677c853f5e3bdb30f88cac11b36f",
+            "direction": "original-front-motion",
+            "limitation": "Existing front battle motion during movement, not a newly drawn directional walking cycle"
+          },
+          "staticSource": false
+        },
+        "normal_walk_left": {
+          "file": "research/extra-battle-forms-20261022/prepared/eternatus_eternamax/normal_walk_left.gif",
+          "sha256": "cd7d7a85aa4b0b515dfb447c6839067466650e40a441e12b37cef5c051fc8372",
+          "sourceFrames": 599,
+          "durationMs": 17970,
+          "size": [
+            187,
+            187
+          ],
+          "validation": {
+            "decodedFrames": 598,
+            "durationMs": 17970,
+            "distinctCroppedPoses": 598,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "user-approved-battle-animation",
+            "file": "research/extra-battle-forms-20261022/battle/eternatus-eternamax/normal.gif",
+            "sha256": "12c02d5bfe165c06617347b19beda0bc4d46677c853f5e3bdb30f88cac11b36f",
+            "direction": "original-front-motion",
+            "limitation": "Existing front battle motion during movement, not a newly drawn directional walking cycle"
+          },
+          "staticSource": false
+        },
+        "shiny_idle": {
+          "file": "research/extra-battle-forms-20261022/prepared/eternatus_eternamax/shiny_idle.gif",
+          "sha256": "357edd49ee36db708dbdccc68807b8c9810a3a90b432f775042f4f444eca2601",
+          "sourceFrames": 600,
+          "durationMs": 18000,
+          "size": [
+            187,
+            187
+          ],
+          "validation": {
+            "decodedFrames": 598,
+            "durationMs": 18000,
+            "distinctCroppedPoses": 598,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "user-approved-battle-animation",
+            "file": "research/extra-battle-forms-20261022/battle/eternatus-eternamax/shiny.gif",
+            "sha256": "56f8da3ad2e3cc8508e3d0fbddf5c409dcb5728fcbaca0fb599e9ce7126fbf80",
+            "direction": "original-front-motion",
+            "limitation": "Existing front battle motion during movement, not a newly drawn directional walking cycle"
+          },
+          "staticSource": false
+        },
+        "shiny_walk": {
+          "file": "research/extra-battle-forms-20261022/prepared/eternatus_eternamax/shiny_walk.gif",
+          "sha256": "357edd49ee36db708dbdccc68807b8c9810a3a90b432f775042f4f444eca2601",
+          "sourceFrames": 600,
+          "durationMs": 18000,
+          "size": [
+            187,
+            187
+          ],
+          "validation": {
+            "decodedFrames": 598,
+            "durationMs": 18000,
+            "distinctCroppedPoses": 598,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "user-approved-battle-animation",
+            "file": "research/extra-battle-forms-20261022/battle/eternatus-eternamax/shiny.gif",
+            "sha256": "56f8da3ad2e3cc8508e3d0fbddf5c409dcb5728fcbaca0fb599e9ce7126fbf80",
+            "direction": "original-front-motion",
+            "limitation": "Existing front battle motion during movement, not a newly drawn directional walking cycle"
+          },
+          "staticSource": false
+        },
+        "shiny_walk_left": {
+          "file": "research/extra-battle-forms-20261022/prepared/eternatus_eternamax/shiny_walk_left.gif",
+          "sha256": "357edd49ee36db708dbdccc68807b8c9810a3a90b432f775042f4f444eca2601",
+          "sourceFrames": 600,
+          "durationMs": 18000,
+          "size": [
+            187,
+            187
+          ],
+          "validation": {
+            "decodedFrames": 598,
+            "durationMs": 18000,
+            "distinctCroppedPoses": 598,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "user-approved-battle-animation",
+            "file": "research/extra-battle-forms-20261022/battle/eternatus-eternamax/shiny.gif",
+            "sha256": "56f8da3ad2e3cc8508e3d0fbddf5c409dcb5728fcbaca0fb599e9ce7126fbf80",
+            "direction": "original-front-motion",
+            "limitation": "Existing front battle motion during movement, not a newly drawn directional walking cycle"
+          },
+          "staticSource": false
+        }
+      },
+      "layout": {
+        "canvas": 183,
+        "sourceUnion": [
+          0,
+          16,
+          183,
+          167
+        ],
+        "outputSize": 187,
+        "bottomBorder": 2
+      },
+      "metadata": {
+        "key": "eternatus_eternamax",
+        "number": 890,
+        "name": "무한다이노 (무한다이맥스)",
+        "type1": "poison",
+        "type2": "dragon",
+        "rarity": "legendary",
+        "sprite": "eternatus_eternamax",
+        "region": "galar",
+        "generation": 8,
+        "base_key": "eternatus"
+      },
+      "artReview": "pending",
+      "sourcePolicy": "both colors use same source family; no inferred colors or new poses"
+    },
+    {
+      "key": "palafin_hero",
+      "identifier": "palafin-hero",
+      "outputs": {
+        "normal_idle": {
+          "file": "research/extra-battle-forms-20261022/prepared/palafin_hero/normal_idle.gif",
+          "sha256": "a319cc4ec6c48734e7be723e1822ab0b6e71e36352f57d8ab4db5ff55db2ace4",
+          "sourceFrames": 8,
+          "durationMs": 1200,
+          "size": [
+            45,
+            45
+          ],
+          "validation": {
+            "decodedFrames": 8,
+            "durationMs": 1200,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/palafin-hero/normal/Idle-Anim.png",
+            "sha256": "4fee31fe1302bb356a2ae09bef5e652da6f41912af68835a256297102c220552",
+            "xml": "research/extra-battle-forms-20261022/pmd/palafin-hero/normal/AnimData.xml",
+            "xmlSha256": "67c1d2bee3744665865117f0e0bb96ad175b17dca869ec1b47137ddcd539cf64",
+            "direction": "front",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "normal_walk": {
+          "file": "research/extra-battle-forms-20261022/prepared/palafin_hero/normal_walk.gif",
+          "sha256": "02974a706241fabdbfb0133d766bec13419cefb86b40559ec271de4864fe3b5d",
+          "sourceFrames": 17,
+          "durationMs": 1600,
+          "size": [
+            45,
+            45
+          ],
+          "validation": {
+            "decodedFrames": 17,
+            "durationMs": 1600,
+            "distinctCroppedPoses": 4,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/palafin-hero/normal/Walk-Anim.png",
+            "sha256": "ff5502803bd01e716027fc66b3dd04c25e91f24d041ad7e90f0edc6b7f63e6a8",
+            "xml": "research/extra-battle-forms-20261022/pmd/palafin-hero/normal/AnimData.xml",
+            "xmlSha256": "67c1d2bee3744665865117f0e0bb96ad175b17dca869ec1b47137ddcd539cf64",
+            "direction": "native-right",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "normal_walk_left": {
+          "file": "research/extra-battle-forms-20261022/prepared/palafin_hero/normal_walk_left.gif",
+          "sha256": "4d07b929c7c0e5eb86d98a12863e343b8239a5bc2e09b5e4b7d183deac049a63",
+          "sourceFrames": 17,
+          "durationMs": 1600,
+          "size": [
+            45,
+            45
+          ],
+          "validation": {
+            "decodedFrames": 17,
+            "durationMs": 1600,
+            "distinctCroppedPoses": 4,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/palafin-hero/normal/Walk-Anim.png",
+            "sha256": "ff5502803bd01e716027fc66b3dd04c25e91f24d041ad7e90f0edc6b7f63e6a8",
+            "xml": "research/extra-battle-forms-20261022/pmd/palafin-hero/normal/AnimData.xml",
+            "xmlSha256": "67c1d2bee3744665865117f0e0bb96ad175b17dca869ec1b47137ddcd539cf64",
+            "direction": "native-left",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "shiny_idle": {
+          "file": "research/extra-battle-forms-20261022/prepared/palafin_hero/shiny_idle.gif",
+          "sha256": "5324d6ff42208a9d3abc66097e97ad9e91472e2866f0e133c204406c99c16661",
+          "sourceFrames": 8,
+          "durationMs": 1200,
+          "size": [
+            45,
+            45
+          ],
+          "validation": {
+            "decodedFrames": 8,
+            "durationMs": 1200,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/palafin-hero/shiny/Idle-Anim.png",
+            "sha256": "9c736c86de7d0eafa8b518a8d2159f5358984055913c94f76b02aa3f9d7da206",
+            "xml": "research/extra-battle-forms-20261022/pmd/palafin-hero/shiny/AnimData.xml",
+            "xmlSha256": "67c1d2bee3744665865117f0e0bb96ad175b17dca869ec1b47137ddcd539cf64",
+            "direction": "front",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "shiny_walk": {
+          "file": "research/extra-battle-forms-20261022/prepared/palafin_hero/shiny_walk.gif",
+          "sha256": "c73e02b760b997c718cc3e26da425b0c175c790dea991358391256912462e37d",
+          "sourceFrames": 17,
+          "durationMs": 1600,
+          "size": [
+            45,
+            45
+          ],
+          "validation": {
+            "decodedFrames": 17,
+            "durationMs": 1600,
+            "distinctCroppedPoses": 4,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/palafin-hero/shiny/Walk-Anim.png",
+            "sha256": "73d795a04bd8b9324d25888b928fc0513b85e50444d3ff6346bac3ea4e6d91f3",
+            "xml": "research/extra-battle-forms-20261022/pmd/palafin-hero/shiny/AnimData.xml",
+            "xmlSha256": "67c1d2bee3744665865117f0e0bb96ad175b17dca869ec1b47137ddcd539cf64",
+            "direction": "native-right",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        },
+        "shiny_walk_left": {
+          "file": "research/extra-battle-forms-20261022/prepared/palafin_hero/shiny_walk_left.gif",
+          "sha256": "fe6b958af7e932520c4cc1c948c0e00c63b15ee3ed2c4d1f94f297bea41d0ca4",
+          "sourceFrames": 17,
+          "durationMs": 1600,
+          "size": [
+            45,
+            45
+          ],
+          "validation": {
+            "decodedFrames": 17,
+            "durationMs": 1600,
+            "distinctCroppedPoses": 4,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "exact-pmd-source",
+            "file": "research/extra-battle-forms-20261022/pmd/palafin-hero/shiny/Walk-Anim.png",
+            "sha256": "73d795a04bd8b9324d25888b928fc0513b85e50444d3ff6346bac3ea4e6d91f3",
+            "xml": "research/extra-battle-forms-20261022/pmd/palafin-hero/shiny/AnimData.xml",
+            "xmlSha256": "67c1d2bee3744665865117f0e0bb96ad175b17dca869ec1b47137ddcd539cf64",
+            "direction": "native-left",
+            "sharedTotemArt": false
+          },
+          "staticSource": false
+        }
+      },
+      "layout": {
+        "canvas": 72,
+        "sourceUnion": [
+          18,
+          4,
+          54,
+          45
+        ],
+        "outputSize": 45,
+        "bottomBorder": 2
+      },
+      "metadata": {
+        "key": "palafin_hero",
+        "number": 964,
+        "name": "돌핀맨 (마이티폼)",
+        "type1": "water",
+        "type2": "",
+        "rarity": "normal",
+        "sprite": "palafin_hero",
+        "region": "paldea",
+        "generation": 9,
+        "base_key": "palafin_zero"
+      },
+      "artReview": "pending",
+      "sourcePolicy": "both colors use same source family; no inferred colors or new poses"
+    },
+    {
+      "key": "terapagos_terastal",
+      "identifier": "terapagos-terastal",
+      "outputs": {
+        "normal_idle": {
+          "file": "research/extra-battle-forms-20261022/prepared/terapagos_terastal/normal_idle.gif",
+          "sha256": "0ad968de12723892b506f2628d309000d80b5d17cb1709877d1c40751aa6a39a",
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "size": [
+            36,
+            36
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 1000,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "published-indexed-follower",
+            "file": "research/extra-battle-forms-20261022/alternatives/graphics/pokemon/terapagos/terastal/overworld.png",
+            "sha256": "b6be50bc951108b57ecff9bdd12828f64e1b929d5c1a0636567899c70fd54d1b",
+            "palette": "research/extra-battle-forms-20261022/alternatives/graphics/pokemon/terapagos/terastal/overworld_normal.pal",
+            "paletteSha256": "9dbff93da4ef350d11c89fb74742de9151e704d694dd8c7a93058384a8688961",
+            "direction": "front"
+          },
+          "staticSource": true
+        },
+        "normal_walk": {
+          "file": "research/extra-battle-forms-20261022/prepared/terapagos_terastal/normal_walk.gif",
+          "sha256": "9c593e04a28bb29ed5635d8e25ddf3fbacfbf8c784b2f9c699883e7b8fa16dd6",
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "size": [
+            36,
+            36
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "published-indexed-follower",
+            "file": "research/extra-battle-forms-20261022/alternatives/graphics/pokemon/terapagos/terastal/overworld.png",
+            "sha256": "b6be50bc951108b57ecff9bdd12828f64e1b929d5c1a0636567899c70fd54d1b",
+            "palette": "research/extra-battle-forms-20261022/alternatives/graphics/pokemon/terapagos/terastal/overworld_normal.pal",
+            "paletteSha256": "9dbff93da4ef350d11c89fb74742de9151e704d694dd8c7a93058384a8688961",
+            "direction": "mirrored-native-left"
+          },
+          "staticSource": false
+        },
+        "normal_walk_left": {
+          "file": "research/extra-battle-forms-20261022/prepared/terapagos_terastal/normal_walk_left.gif",
+          "sha256": "2445fe88e75ce679e9971ae37205ace1cbef327e8496d02321ec6f710c14e692",
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "size": [
+            36,
+            36
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "published-indexed-follower",
+            "file": "research/extra-battle-forms-20261022/alternatives/graphics/pokemon/terapagos/terastal/overworld.png",
+            "sha256": "b6be50bc951108b57ecff9bdd12828f64e1b929d5c1a0636567899c70fd54d1b",
+            "palette": "research/extra-battle-forms-20261022/alternatives/graphics/pokemon/terapagos/terastal/overworld_normal.pal",
+            "paletteSha256": "9dbff93da4ef350d11c89fb74742de9151e704d694dd8c7a93058384a8688961",
+            "direction": "native-left"
+          },
+          "staticSource": false
+        },
+        "shiny_idle": {
+          "file": "research/extra-battle-forms-20261022/prepared/terapagos_terastal/shiny_idle.gif",
+          "sha256": "ee7fe7a11d58803102062c2037f94efd4fbde72e8d683cc019742f32b8e043c4",
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "size": [
+            36,
+            36
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 1000,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "published-indexed-follower",
+            "file": "research/extra-battle-forms-20261022/alternatives/graphics/pokemon/terapagos/terastal/overworld.png",
+            "sha256": "b6be50bc951108b57ecff9bdd12828f64e1b929d5c1a0636567899c70fd54d1b",
+            "palette": "research/extra-battle-forms-20261022/alternatives/graphics/pokemon/terapagos/terastal/overworld_shiny.pal",
+            "paletteSha256": "f28546affe59fe3d72a024f815ba217cd3a3566b13412c3b678d273dc82f5788",
+            "direction": "front"
+          },
+          "staticSource": true
+        },
+        "shiny_walk": {
+          "file": "research/extra-battle-forms-20261022/prepared/terapagos_terastal/shiny_walk.gif",
+          "sha256": "6fdfdf2670684d847b26d42a6bb5158182c90fefb676e640e2c1a88f1e9a8f0e",
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "size": [
+            36,
+            36
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "published-indexed-follower",
+            "file": "research/extra-battle-forms-20261022/alternatives/graphics/pokemon/terapagos/terastal/overworld.png",
+            "sha256": "b6be50bc951108b57ecff9bdd12828f64e1b929d5c1a0636567899c70fd54d1b",
+            "palette": "research/extra-battle-forms-20261022/alternatives/graphics/pokemon/terapagos/terastal/overworld_shiny.pal",
+            "paletteSha256": "f28546affe59fe3d72a024f815ba217cd3a3566b13412c3b678d273dc82f5788",
+            "direction": "mirrored-native-left"
+          },
+          "staticSource": false
+        },
+        "shiny_walk_left": {
+          "file": "research/extra-battle-forms-20261022/prepared/terapagos_terastal/shiny_walk_left.gif",
+          "sha256": "2ec75c705cd14fb60a6a726a82ff113337adc2f84865d5c4065a835bf07c400b",
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "size": [
+            36,
+            36
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "published-indexed-follower",
+            "file": "research/extra-battle-forms-20261022/alternatives/graphics/pokemon/terapagos/terastal/overworld.png",
+            "sha256": "b6be50bc951108b57ecff9bdd12828f64e1b929d5c1a0636567899c70fd54d1b",
+            "palette": "research/extra-battle-forms-20261022/alternatives/graphics/pokemon/terapagos/terastal/overworld_shiny.pal",
+            "paletteSha256": "f28546affe59fe3d72a024f815ba217cd3a3566b13412c3b678d273dc82f5788",
+            "direction": "native-left"
+          },
+          "staticSource": false
+        }
+      },
+      "layout": {
+        "canvas": 32,
+        "sourceUnion": [
+          0,
+          3,
+          32,
+          32
+        ],
+        "outputSize": 36,
+        "bottomBorder": 2
+      },
+      "metadata": {
+        "key": "terapagos_terastal",
+        "number": 1024,
+        "name": "테라파고스 (테라스탈폼)",
+        "type1": "normal",
+        "type2": "",
+        "rarity": "legendary",
+        "sprite": "terapagos_terastal",
+        "region": "paldea",
+        "generation": 9,
+        "base_key": "terapagos"
+      },
+      "artReview": "pending",
+      "sourcePolicy": "both colors use same source family; no inferred colors or new poses"
+    },
+    {
+      "key": "terapagos_stellar",
+      "identifier": "terapagos-stellar",
+      "outputs": {
+        "normal_idle": {
+          "file": "research/extra-battle-forms-20261022/prepared/terapagos_stellar/normal_idle.gif",
+          "sha256": "8c2db5ad0e4b9013eb923bd53a025da778c863684a8315f37d9b76b4fd2aa6ea",
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "size": [
+            67,
+            67
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 1000,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "published-indexed-follower",
+            "file": "research/extra-battle-forms-20261022/follower/graphics/pokemon/terapagos/stellar/overworld.png",
+            "sha256": "1ee204ad06b6efee390f52763cbe2a6e6c71325261aeedf790da29050b9e2aa0",
+            "palette": "research/extra-battle-forms-20261022/follower/graphics/pokemon/terapagos/stellar/overworld_normal.pal",
+            "paletteSha256": "9b6dce49b5a6484a5c87941e5fe2041e35f1892236f0e0a61f96f0d824cac952",
+            "direction": "front"
+          },
+          "staticSource": true
+        },
+        "normal_walk": {
+          "file": "research/extra-battle-forms-20261022/prepared/terapagos_stellar/normal_walk.gif",
+          "sha256": "20d1dfa834e2a5a3d221fdb681c2ff81d6b92a616cf9af4c027eaf25c24b125c",
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "size": [
+            67,
+            67
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "published-indexed-follower",
+            "file": "research/extra-battle-forms-20261022/follower/graphics/pokemon/terapagos/stellar/overworld.png",
+            "sha256": "1ee204ad06b6efee390f52763cbe2a6e6c71325261aeedf790da29050b9e2aa0",
+            "palette": "research/extra-battle-forms-20261022/follower/graphics/pokemon/terapagos/stellar/overworld_normal.pal",
+            "paletteSha256": "9b6dce49b5a6484a5c87941e5fe2041e35f1892236f0e0a61f96f0d824cac952",
+            "direction": "mirrored-native-left"
+          },
+          "staticSource": false
+        },
+        "normal_walk_left": {
+          "file": "research/extra-battle-forms-20261022/prepared/terapagos_stellar/normal_walk_left.gif",
+          "sha256": "9461c48423f58d4a3fec7d3ccc12b7e137f45fc199b317e45f8129febebdd61e",
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "size": [
+            67,
+            67
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "published-indexed-follower",
+            "file": "research/extra-battle-forms-20261022/follower/graphics/pokemon/terapagos/stellar/overworld.png",
+            "sha256": "1ee204ad06b6efee390f52763cbe2a6e6c71325261aeedf790da29050b9e2aa0",
+            "palette": "research/extra-battle-forms-20261022/follower/graphics/pokemon/terapagos/stellar/overworld_normal.pal",
+            "paletteSha256": "9b6dce49b5a6484a5c87941e5fe2041e35f1892236f0e0a61f96f0d824cac952",
+            "direction": "native-left"
+          },
+          "staticSource": false
+        },
+        "shiny_idle": {
+          "file": "research/extra-battle-forms-20261022/prepared/terapagos_stellar/shiny_idle.gif",
+          "sha256": "fee7b2c0d9342d0948e16a12be119dc4c0e91970c898e7ffadb1ce3bca486519",
+          "sourceFrames": 1,
+          "durationMs": 1000,
+          "size": [
+            67,
+            67
+          ],
+          "validation": {
+            "decodedFrames": 1,
+            "durationMs": 1000,
+            "distinctCroppedPoses": 1,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "published-indexed-follower",
+            "file": "research/extra-battle-forms-20261022/follower/graphics/pokemon/terapagos/stellar/overworld.png",
+            "sha256": "1ee204ad06b6efee390f52763cbe2a6e6c71325261aeedf790da29050b9e2aa0",
+            "palette": "research/extra-battle-forms-20261022/follower/graphics/pokemon/terapagos/stellar/overworld_shiny.pal",
+            "paletteSha256": "19a54caeffdda7d219582dd453458722a77a5347978bad89dff521e25c40a668",
+            "direction": "front"
+          },
+          "staticSource": true
+        },
+        "shiny_walk": {
+          "file": "research/extra-battle-forms-20261022/prepared/terapagos_stellar/shiny_walk.gif",
+          "sha256": "40ea80dfa887fdd0c176d9c44a93f83fd6a805b46910fca9a007621ec9799d57",
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "size": [
+            67,
+            67
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "published-indexed-follower",
+            "file": "research/extra-battle-forms-20261022/follower/graphics/pokemon/terapagos/stellar/overworld.png",
+            "sha256": "1ee204ad06b6efee390f52763cbe2a6e6c71325261aeedf790da29050b9e2aa0",
+            "palette": "research/extra-battle-forms-20261022/follower/graphics/pokemon/terapagos/stellar/overworld_shiny.pal",
+            "paletteSha256": "19a54caeffdda7d219582dd453458722a77a5347978bad89dff521e25c40a668",
+            "direction": "mirrored-native-left"
+          },
+          "staticSource": false
+        },
+        "shiny_walk_left": {
+          "file": "research/extra-battle-forms-20261022/prepared/terapagos_stellar/shiny_walk_left.gif",
+          "sha256": "b4069f4b7e4187ea68a0c482cb5202ffd5b8738a130c17ada03132cfe6e53587",
+          "sourceFrames": 4,
+          "durationMs": 400,
+          "size": [
+            67,
+            67
+          ],
+          "validation": {
+            "decodedFrames": 3,
+            "durationMs": 400,
+            "distinctCroppedPoses": 2,
+            "pixelTimelineMatchesSource": true,
+            "emptyFrames": 0,
+            "edgePixels": 0
+          },
+          "source": {
+            "method": "published-indexed-follower",
+            "file": "research/extra-battle-forms-20261022/follower/graphics/pokemon/terapagos/stellar/overworld.png",
+            "sha256": "1ee204ad06b6efee390f52763cbe2a6e6c71325261aeedf790da29050b9e2aa0",
+            "palette": "research/extra-battle-forms-20261022/follower/graphics/pokemon/terapagos/stellar/overworld_shiny.pal",
+            "paletteSha256": "19a54caeffdda7d219582dd453458722a77a5347978bad89dff521e25c40a668",
+            "direction": "native-left"
+          },
+          "staticSource": false
+        }
+      },
+      "layout": {
+        "canvas": 64,
+        "sourceUnion": [
+          2,
+          1,
+          62,
+          64
+        ],
+        "outputSize": 67,
+        "bottomBorder": 2
+      },
+      "metadata": {
+        "key": "terapagos_stellar",
+        "number": 1024,
+        "name": "테라파고스 (스텔라폼)",
+        "type1": "normal",
+        "type2": "",
+        "rarity": "legendary",
+        "sprite": "terapagos_stellar",
+        "region": "paldea",
+        "generation": 9,
+        "base_key": "terapagos"
+      },
+      "artReview": "pending",
+      "sourcePolicy": "both colors use same source family; no inferred colors or new poses"
+    }
+  ]
+}

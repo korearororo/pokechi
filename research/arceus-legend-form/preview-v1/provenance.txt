@@ -1,0 +1,9 @@
+Preview only. No app integration or new generated body pixels.
+Source: assets/pokemon/gen4/arceus/default_idle_8fps.gif
+Source SHA256: BB1139D7A3A6DEAB99EF0DF87E54D63F27F123674AB24BE2489A0CD057CBF17C
+Source frames: 2; delays(ms): 300,300
+Mask: gold/yellow pixels only, including forehead accent. White body/eyes/outlines unchanged.
+120 frames x50ms = 6 seconds; infinite GIF loop.
+Native SHA256: 7E94C286EBADB20D6EB1404818C8C94295914507265455DF941C788DA97E1015
+Zoom SHA256: 419002C6FEDDBD93E9E20CCBACB4F974448B143BB52A36AB1663896EC46A8F11
+Mask pixels at t0: 118; verified pixel/frame cases: 491520

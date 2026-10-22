@@ -1,0 +1,18 @@
+App-specific Legend Arceus cosmetic form (not an official Pokemon form).
+
+Sources: assets/pokemon/gen4/arceus/default_idle_8fps.gif,
+default_walk_8fps.gif, shiny_idle_8fps.gif, shiny_walk_8fps.gif.
+No new body/silhouette pixels. Original source copyright/attribution conditions
+continue to apply; this transformation grants no additional distribution rights.
+
+User-approved color profile: light-gold-v3, 2026-10-22.
+Normal-source yellow/gold mask only; original white/shiny body, eyes and outlines
+are preserved. HSV saturation 0.60 with pale-gold highlights on bright pixels.
+120 frames x 50ms; 6-second infinite loop. Original 300ms idle/walk poses repeat.
+Left walking is the exact horizontal mirror of the original right walk.
+Shiny uses the same normal-source mask, not a whole-yellow-body selection.
+
+Rebuild: tools/PrepareArceusLegend.ps1 -OutputRoot <new-folder> -Promote
+Algorithm: tools/MakeArceusLegendPreview.cs
+Per-file hashes and source/mask records: provenance.json in this directory.
+Preview history and preparation evidence: research/arceus-legend-form/.
