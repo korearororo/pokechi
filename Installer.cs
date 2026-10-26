@@ -1,4 +1,5 @@
 ﻿using System;
+using System.Collections.Generic;
 using System.Diagnostics;
 using System.Drawing;
 using System.IO;
@@ -22,6 +23,7 @@ namespace PokechiInstaller
     internal static class Program
     {
         internal const string UninstallKey = @"Software\Microsoft\Windows\CurrentVersion\Uninstall\PokechiDesktop";
+        internal const string AliasManifestName = "PokechiAssetAliases.tsv";
         internal static string InstallDir = GetDefaultInstallDir();
         internal static string AppPath { get { return Path.Combine(InstallDir, "Pokechi.exe"); } }
 
@@ -56,7 +58,18 @@ namespace PokechiInstaller
         private static int Main(string[] args)
         {
             if (args.Length > 0 && args[0] == "/verify")
-                return Assembly.GetExecutingAssembly().GetManifestResourceStream("PokechiPayload.zip") == null ? 1 : 0;
+            {
+                try
+                {
+                    using (var payload = Assembly.GetExecutingAssembly().GetManifestResourceStream("PokechiPayload.zip"))
+                    {
+                        if (payload == null) return 1;
+                        using (var archive = new ZipArchive(payload, ZipArchiveMode.Read)) ReadAssetAliases(archive);
+                    }
+                    return 0;
+                }
+                catch { return 1; }
+            }
             if (args.Length > 0 && args[0] == "/install-current-user")
             {
                 Install(File.Exists(DesktopShortcut));
@@ -151,6 +164,7 @@ namespace PokechiInstaller
                     Directory.CreateDirectory(Path.GetDirectoryName(destination));
                     entry.ExtractToFile(destination, true);
                 }
+                RestoreAssetAliases(root, archive);
             }
             string installedSetup = Path.Combine(InstallDir, "PokechiSetup.exe");
             WriteGen5Mode(InstallDir, mode);
@@ -285,6 +299,67 @@ namespace PokechiInstaller
                     parent = Path.GetDirectoryName(parent);
                 }
             }
+        }
+
+        internal static int RestoreAssetAliases(string root, ZipArchive archive)
+        {
+            var aliases = ReadAssetAliases(archive);
+            foreach (var pair in aliases)
+            {
+                string source = ResolveAliasPath(root, pair.Item2);
+                string destination = ResolveAliasPath(root, pair.Item1);
+                if (!File.Exists(source)) throw new InvalidDataException("Missing packaged asset: " + pair.Item2);
+                File.Copy(source, destination, true);
+            }
+            return aliases.Count;
+        }
+
+        internal static List<Tuple<string, string>> ReadAssetAliases(ZipArchive archive)
+        {
+            var aliases = new List<Tuple<string, string>>();
+            var manifest = archive.GetEntry(AliasManifestName);
+            if (manifest == null) return aliases; // Older installers contain complete files and no alias map.
+            var seen = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+            using (var reader = new StreamReader(manifest.Open(), Encoding.UTF8))
+            {
+                if (reader.ReadLine() != "# Pokechi asset aliases v1")
+                    throw new InvalidDataException("Invalid asset alias manifest.");
+                string line;
+                while ((line = reader.ReadLine()) != null)
+                {
+                    string[] fields = line.Split('\t');
+                    if (fields.Length != 2 || !ValidAliasName(fields[0]) || !ValidAliasName(fields[1]) ||
+                        string.Equals(fields[0], fields[1], StringComparison.OrdinalIgnoreCase) || !seen.Add(fields[0]))
+                        throw new InvalidDataException("Invalid asset alias entry.");
+                    var aliasEntry = archive.GetEntry(fields[0]);
+                    var sourceEntry = archive.GetEntry(fields[1]);
+                    if (aliasEntry == null || aliasEntry.Length != 0 || sourceEntry == null || sourceEntry.Length == 0)
+                        throw new InvalidDataException("Asset alias points to a missing package entry.");
+                    aliases.Add(Tuple.Create(fields[0], fields[1]));
+                }
+            }
+            foreach (var pair in aliases)
+                if (seen.Contains(pair.Item2)) throw new InvalidDataException("Asset aliases cannot form a chain.");
+            return aliases;
+        }
+
+        private static bool ValidAliasName(string name)
+        {
+            if (string.IsNullOrEmpty(name) || !name.StartsWith("assets/", StringComparison.Ordinal) ||
+                name.IndexOfAny(new[] { '\\', ':', '\r', '\n' }) >= 0 || name.EndsWith("/", StringComparison.Ordinal))
+                return false;
+            foreach (string part in name.Split('/'))
+                if (part.Length == 0 || part == "." || part == "..") return false;
+            return true;
+        }
+
+        private static string ResolveAliasPath(string root, string relative)
+        {
+            string fullRoot = Path.GetFullPath(root).TrimEnd('\\') + "\\";
+            string path = Path.GetFullPath(Path.Combine(fullRoot, relative.Replace('/', '\\')));
+            if (!path.StartsWith(fullRoot, StringComparison.OrdinalIgnoreCase))
+                throw new InvalidDataException("Invalid asset alias path.");
+            return path;
         }
 
         [DllImport("kernel32.dll", CharSet = CharSet.Unicode, SetLastError = true)]
