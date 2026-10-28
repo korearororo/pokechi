@@ -59,6 +59,8 @@ namespace PokechiDesktop
         public readonly List<EvolutionPath> Paths = new List<EvolutionPath>();
         private readonly Dictionary<string, PokemonSpecies> byKey = new Dictionary<string, PokemonSpecies>(StringComparer.OrdinalIgnoreCase);
         private readonly Dictionary<string, EvolutionPath> byPath = new Dictionary<string, EvolutionPath>(StringComparer.OrdinalIgnoreCase);
+        private readonly Dictionary<string, HashSet<string>> alternateFinalsByFinal =
+            new Dictionary<string, HashSet<string>>(StringComparer.OrdinalIgnoreCase);
         private readonly Random random = new Random();
         private readonly string root;
 
@@ -141,6 +143,33 @@ namespace PokechiDesktop
                 LoadSpecialForms(basePath);
             }
             Gen5Only = includeGen5 && IsGen5Only(basePath);
+            IndexAlternateFinals();
+        }
+
+        private void IndexAlternateFinals()
+        {
+            foreach (var family in Paths.Where(path => path.Keys.Length > 1)
+                .GroupBy(path => path.Keys[0], StringComparer.OrdinalIgnoreCase))
+            {
+                var paths = family.ToList();
+                // Some source lists include both a partial route and its longer
+                // continuation. Only terminal routes count as separate branches.
+                var finals = paths.Where(path => !paths.Any(other => other.Keys.Length > path.Keys.Length &&
+                    path.Keys.SequenceEqual(other.Keys.Take(path.Keys.Length), StringComparer.OrdinalIgnoreCase)))
+                    .Select(path => path.Keys[path.Keys.Length - 1])
+                    .Distinct(StringComparer.OrdinalIgnoreCase).ToList();
+                if (finals.Count < 2) continue;
+                foreach (string final in finals)
+                {
+                    HashSet<string> siblings;
+                    if (!alternateFinalsByFinal.TryGetValue(final, out siblings))
+                    {
+                        siblings = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+                        alternateFinalsByFinal.Add(final, siblings);
+                    }
+                    siblings.UnionWith(finals.Where(other => !string.Equals(other, final, StringComparison.OrdinalIgnoreCase)));
+                }
+            }
         }
 
         private void LoadGen5Assets(string basePath)
@@ -500,7 +529,7 @@ namespace PokechiDesktop
         {
             bool legendUnlocked = IsLegendFormUnlocked(discovered, null, false);
             return DrawCandidates(AvailableSpecies.Where(species => !discovered.Contains(species.Key) &&
-                (species.Key != "arceus_legend" || legendUnlocked)).ToList());
+                (species.Key != "arceus_legend" || legendUnlocked)).ToList(), discovered);
         }
 
         // Collection gates affect new acquisitions, never revoke saved discoveries.
@@ -528,8 +557,8 @@ namespace PokechiDesktop
                 (species.Key != "arceus_legend" || normalLegendUnlocked)).ToList();
             var shinyRemaining = available.Where(species => !discoveredShiny.Contains(species.Key) &&
                 (species.Key != "arceus_legend" || shinyLegendUnlocked)).ToList();
-            var normalTier = FirstTier(normalRemaining);
-            var shinyTier = FirstTier(shinyRemaining);
+            var normalTier = EggTierCandidates(normalRemaining, discovered);
+            var shinyTier = EggTierCandidates(shinyRemaining, discoveredShiny);
             var groups = new[]
             {
                 normalTier.Where(species => !species.IsRare).ToList(),
@@ -562,6 +591,21 @@ namespace PokechiDesktop
             return remaining.Where(species => species.Tier == tier).ToList();
         }
 
+        // An obtained final form opens the other terminal branches of that
+        // family in the same color pool, even while other Tier-0 eggs remain.
+        internal List<PokemonSpecies> EggTierCandidates(List<PokemonSpecies> remaining, ISet<string> collected)
+        {
+            var candidates = FirstTier(remaining);
+            if (collected == null || alternateFinalsByFinal.Count == 0) return candidates;
+            var eligible = new HashSet<string>(candidates.Select(species => species.Key), StringComparer.OrdinalIgnoreCase);
+            foreach (string key in collected)
+            {
+                HashSet<string> siblings;
+                if (alternateFinalsByFinal.TryGetValue(key, out siblings)) eligible.UnionWith(siblings);
+            }
+            return remaining.Where(species => eligible.Contains(species.Key)).ToList();
+        }
+
         private PokemonSpecies PickSpecies(List<PokemonSpecies> candidates, bool rare)
         {
             if (!rare) return candidates[random.Next(candidates.Count)];
@@ -570,10 +614,10 @@ namespace PokechiDesktop
             return group[random.Next(group.Count)];
         }
 
-        private PokemonSpecies DrawCandidates(List<PokemonSpecies> remaining)
+        private PokemonSpecies DrawCandidates(List<PokemonSpecies> remaining, ISet<string> collected)
         {
             if (remaining.Count == 0) return null;
-            var candidates = FirstTier(remaining);
+            var candidates = EggTierCandidates(remaining, collected);
             var common = candidates.Where(species => !species.IsRare).ToList();
             var rare = candidates.Where(species => species.IsRare).ToList();
             if (rare.Count == 0) return PickSpecies(common, false);
