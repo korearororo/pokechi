@@ -22,7 +22,8 @@ namespace PokechiDesktop
         private CancellationTokenSource realtimeStop;
         private Task realtimeTask;
         private bool cloudBusy, cloudRequested, cloudDialogOpen;
-        private DateTime cloudNextPoll, cloudRetryAfter;
+        private DateTime cloudNextPoll, cloudRetryAfter, cloudDebounceUntil, cloudHardDeadline;
+        private int cloudFailures;
 
         partial void InitializeCloud(bool enabled)
         {
@@ -71,15 +72,23 @@ namespace PokechiDesktop
             UpdateAutoRerollButton(); UpdateSprite();
             dirty = true; cloudRequested = true;
             cloudNeedsLogin = false; lastCloudSuccess = null;
-            cloudRetryAfter = DateTime.MinValue;
+            cloudRetryAfter = cloudDebounceUntil = cloudHardDeadline = DateTime.MinValue;
+            cloudFailures = 0;
             cloudMenu.Text = "계정 · 동기화 (연결 중)";
         }
 
         partial void SaveCloudProgress()
         {
             if (displayedAccount == null || cloudAccount == null) return;
-            cloudAccount.Remember(displayedAccount, CloudProgress.Capture(state, catalog));
+            var current = CloudProgress.Capture(state, catalog);
+            var previous = cloudAccount.Snapshot(displayedAccount);
+            if (!cloudAccount.Remember(displayedAccount, current)) return;
+            bool discovery = !current.Discovered.IsSubsetOf(previous.Discovered) ||
+                !current.Shiny.IsSubsetOf(previous.Shiny);
+            bool alreadyUrgent = cloudRequested && cloudHardDeadline == DateTime.MinValue;
             cloudRequested = true;
+            CloudSyncTiming.Queue(ref cloudDebounceUntil, ref cloudHardDeadline,
+                DateTime.UtcNow, discovery || alreadyUrgent);
         }
         partial void RestoreCloudSelection()
         {
@@ -92,6 +101,7 @@ namespace PokechiDesktop
             if (cloudBusy || cloudDialogOpen || displayedAccount == null || cloudLifetime.IsCancellationRequested) return;
             if (DateTime.UtcNow < cloudRetryAfter) return;
             if (!cloudRequested && DateTime.UtcNow < cloudNextPoll) return;
+            if (cloudRequested && CloudSyncTiming.Deferred(cloudDebounceUntil, cloudHardDeadline, DateTime.UtcNow)) return;
             cloudBusy = true; cloudRequested = false;
             string user = displayedAccount;
             try
@@ -109,8 +119,11 @@ namespace PokechiDesktop
                 Invalidate();
                 cloudMenu.Text = "계정 · 동기화 (연결됨)";
                 lastCloudSuccess = DateTime.UtcNow; cloudNeedsLogin = false;
-                EnsureRealtime();
-                cloudNextPoll = DateTime.UtcNow.AddSeconds(30);
+                // Ten-minute fallback catches remote edits without a full-row Realtime subscription.
+                cloudNextPoll = DateTime.UtcNow.Add(CloudSyncTiming.IdlePoll);
+                if (cloudRequested) cloudHardDeadline = DateTime.UtcNow.Add(CloudSyncTiming.MaximumPending);
+                else cloudDebounceUntil = cloudHardDeadline = DateTime.MinValue;
+                cloudFailures = 0;
             }
             catch (OperationCanceledException) { }
             catch (Exception ex)
@@ -118,7 +131,9 @@ namespace PokechiDesktop
                 var request = ex as CloudRequestException;
                 cloudNeedsLogin = request != null && (request.StatusCode == 401 || request.Code == "invalid_grant" || request.Code == "refresh_token_not_found");
                 if (!IsDisposed) cloudMenu.Text = cloudNeedsLogin ? "계정 · 동기화 (로그인 만료 · 다시 로그인)" : "계정 · 동기화 (오프라인 · 로컬 보관 · 재시도 중)";
-                cloudRetryAfter = DateTime.UtcNow.AddSeconds(10);
+                cloudFailures = Math.Min(cloudFailures + 1, 6);
+                cloudRetryAfter = DateTime.UtcNow.Add(CloudSyncTiming.RetryDelay(cloudFailures,
+                    request == null ? 0 : request.StatusCode));
                 cloudNextPoll = cloudRetryAfter;
             }
             finally { cloudBusy = false; }

@@ -161,6 +161,15 @@ namespace PokechiDesktop
                 new { p_mode = mode, p_expected_revision = revision, p_snapshot = snapshot }, session, cancellation);
         }
 
+        internal Task<string> SynchronizeV2(string mode, long revision, object snapshot, CloudSession session, CancellationToken cancellation)
+        {
+            ValidateMode(mode);
+            ValidateSession(session);
+            if (revision < -1 || (revision < 0 && snapshot != null)) throw new ArgumentOutOfRangeException("revision");
+            return Send("rest/v1/rpc/pokechi_sync_v2", HttpMethod.Post,
+                new { p_mode = mode, p_expected_revision = revision, p_snapshot = snapshot }, session, cancellation);
+        }
+
         internal Task<string> ClaimReward(string[] keys, CloudSession session, CancellationToken cancellation)
         {
             ValidateSession(session);

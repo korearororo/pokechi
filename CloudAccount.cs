@@ -27,6 +27,9 @@ namespace PokechiDesktop
         private readonly object stateLock = new object();
         private CloudSession session;
         private CloudProgress pending;
+        private CloudProgress confirmed;
+        private long revision = -1;
+        private bool legacySync;
 
         internal CloudAccount(CloudApi api, CloudLocalStore store, PokemonCatalog catalog, string mode)
         {
@@ -62,7 +65,7 @@ namespace PokechiDesktop
                 var saved = store.LoadSession();
                 if (saved == null) return false;
                 var progress = store.LoadProgress(saved.UserId, mode, catalog) ?? new CloudProgress();
-                lock (stateLock) { session = saved; pending = progress; }
+                lock (stateLock) { session = saved; pending = progress; confirmed = null; revision = -1; legacySync = false; }
                 return true;
             }
             finally { network.Release(); }
@@ -82,7 +85,7 @@ namespace PokechiDesktop
                     // while its authentication request was in flight.
                     if (session != null && session.UserId == signedIn.UserId) progress = CloudProgress.Merge(progress, pending);
                     store.SaveSession(signedIn);
-                    session = signedIn; pending = progress;
+                    session = signedIn; pending = progress; confirmed = null; revision = -1; legacySync = false;
                 }
                 return signedIn.UserId;
             }
@@ -105,23 +108,24 @@ namespace PokechiDesktop
                 {
                     if (session != null && session.UserId == signedIn.UserId) progress = CloudProgress.Merge(progress, pending);
                     store.SaveSession(signedIn);
-                    session = signedIn; pending = progress;
+                    session = signedIn; pending = progress; confirmed = null; revision = -1; legacySync = false;
                 }
                 return signedIn.UserId;
             }
             finally { network.Release(); }
         }
 
-        internal void Remember(string expectedUser, CloudProgress local)
+        internal bool Remember(string expectedUser, CloudProgress local)
         {
             var validated = CloudSyncProtocol.Parse(CloudSyncProtocol.Serialize(local), catalog, mode);
             lock (stateLock)
             {
                 RequireUser(expectedUser);
                 var merged = CloudProgress.Merge(pending, validated);
-                if (CloudSyncProtocol.Serialize(merged) == CloudSyncProtocol.Serialize(pending)) return;
+                if (CloudSyncProtocol.Serialize(merged) == CloudSyncProtocol.Serialize(pending)) return false;
                 store.SaveProgress(expectedUser, mode, merged);
                 pending = merged;
+                return true;
             }
         }
 
@@ -144,7 +148,9 @@ namespace PokechiDesktop
                     await RefreshSession(cancellation).ConfigureAwait(false);
                 CloudProgress outgoing = Snapshot(expectedUser);
                 CloudProgress received = null;
-                try { received = await Send(outgoing, cancellation).ConfigureAwait(false); }
+                CloudProgress serverConfirmed = null;
+                long serverRevision = -1;
+                try { await Send(outgoing, cancellation, result => { received = result.Progress; serverConfirmed = result.Confirmed; serverRevision = result.Revision; }).ConfigureAwait(false); }
                 catch (CloudRequestException ex)
                 {
                     if (ex.StatusCode != 401) throw;
@@ -152,7 +158,7 @@ namespace PokechiDesktop
                 if (received == null)
                 {
                     await RefreshSession(cancellation).ConfigureAwait(false);
-                    received = await Send(outgoing, cancellation).ConfigureAwait(false);
+                    await Send(outgoing, cancellation, result => { received = result.Progress; serverConfirmed = result.Confirmed; serverRevision = result.Revision; }).ConfigureAwait(false);
                 }
                 lock (stateLock)
                 {
@@ -160,16 +166,34 @@ namespace PokechiDesktop
                     var merged = CloudProgress.Merge(pending, received);
                     store.SaveProgress(expectedUser, mode, merged);
                     pending = merged;
+                    confirmed = serverConfirmed;
+                    revision = serverRevision;
                     return CloudProgress.Merge(new CloudProgress(), pending);
                 }
             }
             finally { network.Release(); }
         }
 
-        private Task<CloudProgress> Send(CloudProgress outgoing, CancellationToken cancellation)
+        private async Task Send(CloudProgress outgoing, CancellationToken cancellation, Action<CloudSyncProtocol.SyncResult> receive)
         {
-            return CloudSyncProtocol.Synchronize(outgoing, catalog, mode,
-                (revision, snapshot, token) => api.CompareAndSet(mode, revision, snapshot, session, token), cancellation);
+            if (!legacySync)
+            {
+                try
+                {
+                    receive(await CloudSyncProtocol.SynchronizeV2(outgoing, confirmed, revision, catalog, mode,
+                        (version, snapshot, token) => api.SynchronizeV2(mode, version, snapshot, session, token), cancellation).ConfigureAwait(false));
+                    return;
+                }
+                catch (CloudRequestException ex)
+                {
+                    if (ex.StatusCode != 404 || ex.Code != "PGRST202") throw;
+                    // Old servers keep the original RPC until migration 003 is installed.
+                    legacySync = true;
+                }
+            }
+            var progress = await CloudSyncProtocol.Synchronize(outgoing, catalog, mode,
+                (version, snapshot, token) => api.CompareAndSet(mode, version, snapshot, session, token), cancellation).ConfigureAwait(false);
+            receive(new CloudSyncProtocol.SyncResult { Progress = progress, Confirmed = progress, Revision = -1 });
         }
 
         internal async Task<CloudRewardClaim> ClaimReward(string expectedUser, string[] proposedKeys, CancellationToken cancellation)
@@ -230,7 +254,7 @@ namespace PokechiDesktop
         internal async Task SignOut(CancellationToken cancellation)
         {
             await network.WaitAsync(cancellation).ConfigureAwait(false);
-            try { lock (stateLock) { store.ClearSession(); session = null; pending = null; } }
+            try { lock (stateLock) { store.ClearSession(); session = null; pending = null; confirmed = null; revision = -1; legacySync = false; } }
             finally { network.Release(); }
         }
 
@@ -244,7 +268,7 @@ namespace PokechiDesktop
                     await RefreshSession(cancellation).ConfigureAwait(false);
                 await api.DeleteAccount(session, cancellation).ConfigureAwait(false);
                 // A failed/unsupported server request must never erase the local account.
-                lock (stateLock) { session = null; pending = null; }
+                lock (stateLock) { session = null; pending = null; confirmed = null; revision = -1; legacySync = false; }
                 try { store.ClearSession(); store.ForgetAccount(expectedUser); return true; }
                 catch (IOException) { return false; }
                 catch (UnauthorizedAccessException) { return false; }

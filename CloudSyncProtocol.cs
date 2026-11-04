@@ -12,6 +12,12 @@ namespace PokechiDesktop
 {
     internal static class CloudSyncProtocol
     {
+        internal sealed class SyncResult
+        {
+            internal CloudProgress Progress;
+            internal CloudProgress Confirmed;
+            internal long Revision;
+        }
         internal const int MaxBytes = 1024 * 1024;
         private static JavaScriptSerializer Serializer()
         {
@@ -109,6 +115,43 @@ namespace PokechiDesktop
                 }
                 pending = CloudProgress.Merge(pending, remote);
                 revision = next;
+            }
+            throw new IOException("다른 기기의 저장과 충돌했습니다. 로컬 기록을 유지하고 다시 시도합니다.");
+        }
+
+        // V2 only returns a full snapshot when the server revision differs.
+        // Confirmed is the last server state, excluding edits made while the request was in flight.
+        internal static async Task<SyncResult> SynchronizeV2(CloudProgress local, CloudProgress confirmed,
+            long knownRevision, PokemonCatalog catalog, string mode,
+            Func<long, object, CancellationToken, Task<string>> request, CancellationToken cancellation)
+        {
+            var pending = Parse(Serialize(local), catalog, mode);
+            var baseline = confirmed == null ? null : Parse(Serialize(confirmed), catalog, mode);
+            long revision = knownRevision;
+            for (int attempt = 0; attempt < 8; attempt++)
+            {
+                cancellation.ThrowIfCancellationRequested();
+                bool write = revision >= 0 && (baseline == null || Serialize(pending) != Serialize(baseline));
+                var response = ReadObject(await request(revision, write ? Encode(pending) : null, cancellation).ConfigureAwait(false));
+                object accepted, serverRevision, snapshot;
+                if (!response.TryGetValue("accepted", out accepted) || !(accepted is bool) ||
+                    !response.TryGetValue("revision", out serverRevision) || !(serverRevision is int || serverRevision is long))
+                    throw new InvalidDataException("동기화 서버 응답 형식 오류");
+                long next = Convert.ToInt64(serverRevision);
+                if (next < revision) throw new InvalidDataException("동기화 버전이 이전으로 돌아갔습니다.");
+                if ((bool)accepted)
+                {
+                    if (revision < 0 || response.ContainsKey("snapshot")) throw new InvalidDataException("동기화 서버 응답 형식 오류");
+                    return new SyncResult { Progress = pending, Confirmed = write ? pending : baseline, Revision = next };
+                }
+                if (!response.TryGetValue("snapshot", out snapshot) || !(snapshot is Dictionary<string, object>))
+                    throw new InvalidDataException("동기화 서버 응답 형식 오류");
+                var remote = Decode((Dictionary<string, object>)snapshot, catalog, mode);
+                pending = CloudProgress.Merge(pending, remote);
+                revision = next;
+                baseline = remote;
+                if (Serialize(pending) == Serialize(remote))
+                    return new SyncResult { Progress = pending, Confirmed = remote, Revision = revision };
             }
             throw new IOException("다른 기기의 저장과 충돌했습니다. 로컬 기록을 유지하고 다시 시도합니다.");
         }

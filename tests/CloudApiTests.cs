@@ -87,6 +87,15 @@ namespace PokechiDesktop
                 var result = await api.CompareAndSet("gen5-test", 7, new { version = 1 }, session, CancellationToken.None);
                 Check(result.Contains("false"), "Conflict response lost");
                 server.Handle = async request => {
+                    Check(request.RequestUri.AbsolutePath == "/rest/v1/rpc/pokechi_sync_v2", "Wrong V2 RPC endpoint");
+                    var body = json.Deserialize<Dictionary<string, object>>(await request.Content.ReadAsStringAsync());
+                    Check((string)body["p_mode"] == "normal" && Convert.ToInt64(body["p_expected_revision"]) == -1 &&
+                        body["p_snapshot"] == null, "Initial V2 check must not upload progress");
+                    return Reply("{\"accepted\":false,\"revision\":2,\"snapshot\":{}}");
+                };
+                Check((await api.SynchronizeV2("normal", -1, null, session, CancellationToken.None)).Contains("snapshot"),
+                    "V2 revision check response lost");
+                server.Handle = async request => {
                     Check(request.RequestUri.AbsolutePath == "/rest/v1/rpc/pokechi_claim_reward" &&
                         request.Headers.Authorization.Parameter == "fake-access", "Reward claim must use authenticated RPC");
                     var body = json.Deserialize<Dictionary<string, object>>(await request.Content.ReadAsStringAsync());

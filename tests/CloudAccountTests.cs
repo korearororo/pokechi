@@ -17,10 +17,12 @@ namespace PokechiDesktop
         sealed class Backend : HttpMessageHandler
         {
             internal bool Offline;
+            internal bool LegacyOnly;
             internal int DeleteStatus = 200;
             internal bool WrongDeleteIdentity;
             internal TaskCompletionSource<bool> Entered, Release;
             internal int Refreshes;
+            internal int V2Calls, V2FullResponses;
             readonly JavaScriptSerializer json = new JavaScriptSerializer();
             readonly Dictionary<string, object> states = new Dictionary<string, object>();
             readonly Dictionary<string, long> revisions = new Dictionary<string, long>();
@@ -29,6 +31,9 @@ namespace PokechiDesktop
             protected override async Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken token)
             {
                 if (Offline) throw new HttpRequestException("Simulated offline");
+                if (LegacyOnly && request.RequestUri.AbsolutePath.EndsWith("pokechi_sync_v2"))
+                    return new HttpResponseMessage(HttpStatusCode.NotFound) { Content = new StringContent(
+                        "{\"code\":\"PGRST202\",\"message\":\"Function not found\"}") };
                 var body = json.Deserialize<Dictionary<string, object>>(await request.Content.ReadAsStringAsync());
                 object result;
                 if (request.RequestUri.AbsolutePath == "/auth/v1/token")
@@ -65,9 +70,26 @@ namespace PokechiDesktop
                     if (Entered != null) { Entered.TrySetResult(true); await Release.Task; Entered = null; }
                     string key = request.Headers.Authorization.Parameter + ":" + body["p_mode"];
                     long revision; revisions.TryGetValue(key, out revision);
+                    object snapshot;
+                    if (!states.TryGetValue(key, out snapshot)) snapshot = new Dictionary<string, object>();
                     bool accepted = revision == Convert.ToInt64(body["p_expected_revision"]);
-                    if (accepted) { states[key] = body["p_snapshot"]; revisions[key] = ++revision; }
-                    result = new { accepted = accepted, revision = revision, snapshot = states[key] };
+                    if (request.RequestUri.AbsolutePath.EndsWith("pokechi_sync_v2"))
+                    {
+                        V2Calls++;
+                        if (!accepted) { V2FullResponses++; result = new { accepted = false, revision = revision, snapshot = snapshot }; }
+                        else
+                        {
+                            object proposed = body["p_snapshot"];
+                            if (proposed != null && json.Serialize(proposed) != json.Serialize(snapshot))
+                            { states[key] = proposed; revisions[key] = ++revision; }
+                            result = new { accepted = true, revision = revision };
+                        }
+                    }
+                    else
+                    {
+                        if (accepted) { states[key] = body["p_snapshot"]; revisions[key] = ++revision; }
+                        result = new { accepted = accepted, revision = revision, snapshot = accepted ? states[key] : snapshot };
+                    }
                 }
                 return new HttpResponseMessage(HttpStatusCode.OK) { Content = new StringContent(json.Serialize(result)) };
             }
@@ -105,6 +127,17 @@ namespace PokechiDesktop
                 server.Offline = false;
                 await restart.Synchronize(A, CancellationToken.None);
                 Check(server.Refreshes == 1, "Restored session not refreshed");
+                int callsBeforeIdle = server.V2Calls, fullBeforeIdle = server.V2FullResponses;
+                await restart.Synchronize(A, CancellationToken.None);
+                Check(server.V2Calls == callsBeforeIdle + 1 && server.V2FullResponses == fullBeforeIdle,
+                    "Unchanged account downloaded a full snapshot or made multiple RPC calls");
+                server.LegacyOnly = true;
+                var oldServerClient = new CloudAccount(api,
+                    new CloudLocalStore(Path.Combine(folder, "old-server-client"), url), catalog, "normal");
+                await oldServerClient.SignIn("a@example.invalid", "fake", CancellationToken.None);
+                Check((await oldServerClient.Synchronize(A, CancellationToken.None)).Discovered.Contains("snivy"),
+                    "Missing V2 function did not fall back to the old RPC");
+                server.LegacyOnly = false;
                 pc2.Remember(A, Progress("tepig"));
                 var combined = await pc2.Synchronize(A, CancellationToken.None);
                 Check(combined.Discovered.SetEquals(new[] { "snivy", "tepig" }), "Two-client merge failed");

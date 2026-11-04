@@ -4,6 +4,11 @@ $compiler = 'C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe'
 if (-not (Test-Path -LiteralPath $compiler)) { throw 'Windows .NET Framework C# compiler was not found' }
 Push-Location $projectRoot
 try {
+    & $compiler /nologo /codepage:65001 /target:exe /out:tests\CloudSyncTimingTests.exe CloudSyncTiming.cs tests\CloudSyncTimingTests.cs
+    if ($LASTEXITCODE -ne 0) { throw 'Cloud timing test compilation failed' }
+    & .\tests\CloudSyncTimingTests.exe
+    if ($LASTEXITCODE -ne 0) { throw 'Cloud timing tests failed' }
+
     & $compiler /nologo /codepage:65001 /target:exe /main:PokechiDesktop.CloudProgressTests /out:tests\CloudProgressTests.exe /reference:System.dll /reference:System.Core.dll /reference:System.Drawing.dll /reference:System.Windows.Forms.dll /reference:System.Web.Extensions.dll Pokechi.cs PokemonCatalog.cs CloudProgress.cs CloudSyncProtocol.cs CloudStateBridge.cs tests\CloudProgressTests.cs
     if ($LASTEXITCODE -ne 0) { throw 'Cloud progress test compilation failed' }
     & .\tests\CloudProgressTests.exe $projectRoot

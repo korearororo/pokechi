@@ -26,6 +26,8 @@ namespace PokechiDesktop
         {
             internal int Requests;
             internal bool Offline;
+            readonly Dictionary<string, object> snapshots = new Dictionary<string, object>();
+            readonly Dictionary<string, long> revisions = new Dictionary<string, long>();
             protected override async Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken token)
             {
                 Requests++;
@@ -38,7 +40,26 @@ namespace PokechiDesktop
                     string id = (string)body["email"] == "other@example.invalid" ? Other : User;
                     response = new { user = new { id = id }, access_token = id, refresh_token = id, expires_in = 3600 };
                 }
-                else response = new { accepted = true, revision = 1, snapshot = body["p_snapshot"] };
+                else
+                {
+                    string key = request.Headers.Authorization.Parameter + ":" + body["p_mode"];
+                    long revision; revisions.TryGetValue(key, out revision);
+                    object snapshot;
+                    if (!snapshots.TryGetValue(key, out snapshot)) snapshot = new Dictionary<string, object>();
+                    bool accepted = revision == Convert.ToInt64(body["p_expected_revision"]);
+                    if (!accepted) response = new { accepted = false, revision = revision, snapshot = snapshot };
+                    else if (request.RequestUri.AbsolutePath.EndsWith("pokechi_sync_v2"))
+                    {
+                        object proposed = body["p_snapshot"];
+                        if (proposed != null) { snapshots[key] = proposed; revisions[key] = ++revision; }
+                        response = new { accepted = true, revision = revision };
+                    }
+                    else
+                    {
+                        snapshots[key] = body["p_snapshot"]; revisions[key] = ++revision;
+                        response = new { accepted = true, revision = revision, snapshot = snapshots[key] };
+                    }
+                }
                 return new HttpResponseMessage(HttpStatusCode.OK) { Content = new StringContent(json.Serialize(response)) };
             }
         }
@@ -86,6 +107,7 @@ namespace PokechiDesktop
                     Call(window, "SelectPokemonFromPokedex", "servine", false);
                     Check(state.Xp == 140 && !state.ActiveShiny, "UI selection mixed colors");
                     Check(account.Snapshot(User).Experience[CloudProgress.ProgressId(path, "snivy", true, false)] == 95, "Selection lost typing before save timer");
+                    Set(window, "cloudDebounceUntil", DateTime.MinValue);
                     Wait((Task)Call(window, "SyncCloud"));
                     Check(File.ReadAllText(guestPath) == original, "Account sync overwrote original guest state");
                     server.Offline = true; Set(window, "cloudRequested", true);

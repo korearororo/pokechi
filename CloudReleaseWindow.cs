@@ -155,7 +155,10 @@ namespace PokechiDesktop
             }
             catch (Exception) { MessageBox.Show(this, "계정 작업을 완료하지 못했습니다. 연결 상태를 확인한 뒤 다시 시도해 주세요.", "Pokechi 계정"); }
             finally { cloudDialogOpen = false; }
-            if (result == DialogResult.Retry) { cloudRetryAfter = DateTime.MinValue; cloudRequested = true; await SyncCloud(); }
+            if (result == DialogResult.Retry) {
+                cloudRetryAfter = cloudDebounceUntil = cloudHardDeadline = DateTime.MinValue;
+                cloudRequested = true; await SyncCloud();
+            }
             else if (result == DialogResult.Yes) ShowCloudAccount(true);
         }
 
