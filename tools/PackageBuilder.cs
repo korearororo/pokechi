@@ -39,8 +39,6 @@ namespace PokechiBuild
             AddFile(files, root, Path.Combine(root, "Pokechi.exe"));
             AddFile(files, root, Path.Combine(root, "LICENSE.txt"));
             AddFile(files, root, Path.Combine(root, "README.md"));
-            string cloudConfig = Path.Combine(root, "pokechi-cloud.json");
-            if (File.Exists(cloudConfig)) AddFile(files, root, cloudConfig);
             foreach (string path in Directory.GetFiles(Path.Combine(root, "assets"), "*", SearchOption.AllDirectories))
                 AddFile(files, root, path);
             files.Sort((left, right) => StringComparer.Ordinal.Compare(left.RelativePath, right.RelativePath));

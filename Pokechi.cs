@@ -1643,7 +1643,11 @@ namespace PokechiDesktop
             ContextMenuStrip = menu;
             tray.Visible = true;
             tray.MouseClick += delegate(object sender, MouseEventArgs e) { if (e.Button == MouseButtons.Left) RestoreWindow(); };
+#if POKECHI_LOCAL
+            if (enableKeyboard) InitializeReleaseMenus();
+#else
             InitializeCloud(enableKeyboard);
+#endif
 
             saveTimer.Interval = 1000;
             saveTimer.Tick += delegate { ProcessAutoReroll(DateTime.UtcNow); if (dirty) SaveState(); };

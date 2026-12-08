@@ -62,6 +62,18 @@ namespace PokechiDesktop
             return Parse((string)payload, catalog);
         }
 
+        internal static void RestoreLocal(string statePath, string backupDirectory, PetState current,
+            PetState incoming, PokemonCatalog catalog)
+        {
+            string rollback = Path.Combine(backupDirectory, "before-restore-" +
+                DateTime.UtcNow.ToString("yyyyMMdd-HHmmss") + "-" + Guid.NewGuid().ToString("N") + ".pokechi-backup");
+            Export(rollback, current, catalog);
+            incoming.Left = current.Left;
+            incoming.Top = current.Top;
+            incoming.UpdateRewardClaimed |= current.UpdateRewardClaimed;
+            incoming.Save(statePath);
+        }
+
         private static PetState Parse(string text, PokemonCatalog catalog)
         { return WithTemporaryState(path => { File.WriteAllText(path, text); return PetState.Load(path, catalog); }); }
 

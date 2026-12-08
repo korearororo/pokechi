@@ -20,8 +20,6 @@ try {
     foreach ($name in @('LICENSE.txt', 'README.md')) {
         $source[$name] = Join-Path $projectRoot $name
     }
-    $cloudConfig = Join-Path $projectRoot 'pokechi-cloud.json'
-    if (Test-Path -LiteralPath $cloudConfig) { $source['pokechi-cloud.json'] = $cloudConfig }
     $expected = @{}
     foreach ($file in Get-ChildItem -LiteralPath $distRoot -Recurse -File) {
         $relative = $file.FullName.Substring($distRoot.Length + 1).Replace('\', '/')
