@@ -20,7 +20,7 @@ if ($LASTEXITCODE -ne 0) { throw "Icon builder failed with exit code $LASTEXITCO
 & $iconBuilder (Join-Path $projectRoot 'assets\icon.png') $iconPath
 if ($LASTEXITCODE -ne 0) { throw "Icon generation failed with exit code $LASTEXITCODE" }
 
-$appSources = @('Pokechi.cs','PokemonCatalog.cs','CloudBackup.cs','CloudReleaseWindow.cs') | ForEach-Object { Join-Path $projectRoot $_ }
+$appSources = @('Pokechi.cs','PokemonCatalog.cs','CloudBackup.cs','CloudBackupWindow.cs') | ForEach-Object { Join-Path $projectRoot $_ }
 & $compiler /nologo /codepage:65001 /define:POKECHI_LOCAL /target:winexe /optimize+ /platform:anycpu /win32icon:"$iconPath" /out:"$outputPath" /reference:System.dll /reference:System.Core.dll /reference:System.Security.dll /reference:System.Web.Extensions.dll /reference:System.Drawing.dll /reference:System.Windows.Forms.dll @appSources
 if ($LASTEXITCODE -ne 0) { throw "Build failed with exit code $LASTEXITCODE" }
 

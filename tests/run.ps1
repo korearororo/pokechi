@@ -3,12 +3,24 @@ $projectRoot = Split-Path -Parent $PSScriptRoot
 $compiler = 'C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe'
 Push-Location $projectRoot
 try {
-    foreach ($test in @(@{ File = 'CatalogTests'; Main = 'Tests' }, @{ File = 'AutoRerollTests'; Main = 'AutoRerollTests' }, @{ File = 'Gen5PreviewTests'; Main = 'Gen5PreviewTests' }, @{ File = 'Gen6CatalogTests'; Main = 'Gen6CatalogTests' }, @{ File = 'NameLayoutTests'; Main = 'NameLayoutTests' }, @{ File = 'SpriteDirectionTests'; Main = 'SpriteDirectionTests' }, @{ File = 'SpriteAnimationTests'; Main = 'SpriteAnimationTests' }, @{ File = 'PokedexScrollTests'; Main = 'PokedexScrollTests' })) {
-        $output = Join-Path $PSScriptRoot ($test.File + '.exe')
-        & $compiler /nologo /codepage:65001 /target:exe "/main:PokechiDesktop.$($test.Main)" "/out:$output" /reference:System.dll /reference:System.Core.dll /reference:System.Drawing.dll /reference:System.Windows.Forms.dll Pokechi.cs PokemonCatalog.cs "tests\$($test.File).cs"
-        if ($LASTEXITCODE -ne 0) { throw "$($test.File) compilation failed" }
+    $testNames = @(
+        'CatalogTests'
+        'AutoRerollTests'
+        'Gen5PreviewTests'
+        'Gen6CatalogTests'
+        'NameLayoutTests'
+        'SpriteDirectionTests'
+        'SpriteAnimationTests'
+        'PokedexScrollTests'
+        'PokedexAnimationFallbackTests'
+    )
+    foreach ($name in $testNames) {
+        $entryPoint = if ($name -eq 'CatalogTests') { 'Tests' } else { $name }
+        $output = Join-Path $PSScriptRoot ($name + '.exe')
+        & $compiler /nologo /codepage:65001 /target:exe "/main:PokechiDesktop.$entryPoint" "/out:$output" /reference:System.dll /reference:System.Core.dll /reference:System.Drawing.dll /reference:System.Windows.Forms.dll Pokechi.cs PokemonCatalog.cs "tests\$name.cs"
+        if ($LASTEXITCODE -ne 0) { throw "$name compilation failed" }
         & $output
-        if ($LASTEXITCODE -ne 0) { throw "$($test.File) failed" }
+        if ($LASTEXITCODE -ne 0) { throw "$name failed" }
     }
 }
 finally { Pop-Location }

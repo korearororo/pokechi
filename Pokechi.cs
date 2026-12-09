@@ -2373,7 +2373,8 @@ namespace PokechiDesktop
             {
                 var card = new PokedexCard(species.Key, species.Number, species.Name,
                     species.Generation, species.Types, themes[species.ThemeIndex], catalog.Sprite(species.Key, false),
-                    catalog.Sprite(species.Key, false, true), selectPokemon, species.Region)
+                    catalog.Sprite(species.Key, false, true), selectPokemon, species.Region,
+                    catalog.Sprite(species.Key, true), catalog.Sprite(species.Key, true, true))
                 { Size = new Size(260, 109), Margin = new Padding(4, 4, 4, 8), Visible = false };
                 cards.Add(card);
                 searchNames.Add(species.Key, NormalizeSearchName(species.Name));
@@ -2721,6 +2722,8 @@ namespace PokechiDesktop
         public void SetCards(IEnumerable<PokedexCard> cards)
         {
             filtered = cards.ToArray();
+            // Reset the logical viewport even before WinForms creates all child controls.
+            SetDisplayRectLocation(0, 0);
             base.AutoScrollPosition = Point.Empty;
             if (scrolling == 0) ArrangeCards();
             Invalidate();
@@ -2854,6 +2857,8 @@ namespace PokechiDesktop
         private readonly Image theme;
         private readonly string imagePath;
         private readonly string shinyImagePath;
+        private readonly string walkImagePath;
+        private readonly string shinyWalkImagePath;
         private readonly Action<string, bool> selectPokemon;
         private readonly Button shinyToggle = new PokedexShinyButton();
         private readonly EventHandler spriteFrameChanged;
@@ -2871,7 +2876,9 @@ namespace PokechiDesktop
         internal bool HasLoadedSprite { get { return sprite != null; } }
         internal bool IsAnimating { get { return animating; } }
 
-        public PokedexCard(string key, int number, string pokemonName, int generation, string[] types, Image theme, string imagePath, string shinyImagePath, Action<string, bool> selectPokemon, string region = null)
+        public PokedexCard(string key, int number, string pokemonName, int generation, string[] types, Image theme,
+            string imagePath, string shinyImagePath, Action<string, bool> selectPokemon, string region = null,
+            string walkImagePath = null, string shinyWalkImagePath = null)
         {
             Key = key;
             this.number = number;
@@ -2882,6 +2889,8 @@ namespace PokechiDesktop
             this.theme = theme;
             this.imagePath = imagePath;
             this.shinyImagePath = shinyImagePath;
+            this.walkImagePath = walkImagePath;
+            this.shinyWalkImagePath = shinyWalkImagePath;
             this.selectPokemon = selectPokemon;
             spriteFrameChanged = OnSpriteFrameChanged;
             DoubleBuffered = true;
@@ -2956,6 +2965,18 @@ namespace PokechiDesktop
             if (discovered && Visible && File.Exists(path))
             {
                 sprite = Image.FromFile(path);
+                string walkPath = showingShiny ? shinyWalkImagePath : walkImagePath;
+                if (!ImageAnimator.CanAnimate(sprite) && !string.Equals(path, walkPath, StringComparison.OrdinalIgnoreCase) &&
+                    File.Exists(walkPath))
+                {
+                    var walk = Image.FromFile(walkPath);
+                    if (ImageAnimator.CanAnimate(walk))
+                    {
+                        sprite.Dispose();
+                        sprite = walk;
+                    }
+                    else walk.Dispose();
+                }
                 StartSpriteAnimation();
             }
         }
