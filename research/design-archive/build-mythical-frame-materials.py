@@ -8,7 +8,7 @@ from PIL import Image
 
 
 HERE = Path(__file__).resolve().parent
-ROOT = Path(r"C:\Projects\pokechi")
+ROOT = Path(__file__).resolve().parents[2]
 template = (HERE / "mythical-frame-materials-template.html").read_text(encoding="utf-8")
 
 for species, generation in (("mew", 1), ("jirachi", 3), ("darkrai", 4)):

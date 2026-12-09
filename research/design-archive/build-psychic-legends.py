@@ -7,7 +7,7 @@ from pathlib import Path
 from PIL import Image
 
 
-ROOT = Path(r"C:\Projects\pokechi")
+ROOT = Path(__file__).resolve().parents[2]
 HERE = Path(__file__).resolve().parent
 fragment = (HERE / "psychic-legends-template.html").read_text(encoding="utf-8")
 
