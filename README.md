@@ -51,9 +51,9 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\build.ps1
 
 `build.ps1 -LocalOnly`는 `dist`만 갱신합니다. 기본 빌드는 앱·설치기·압축 파일을 모두 만듭니다. 백업 파일 처리와 화면은 `CloudBackup.cs`, `CloudBackupWindow.cs`에 있습니다. 현재 제품 빌드는 구버전 계정 관리 코드를 포함하지 않습니다.
 
-창 없는 오프라인 저장 검사는 빌드 뒤 `tests\local-backup-offline.ps1`로 실행합니다. 전체 회귀 스크립트 `tests\run.ps1`에는 실제 테스트 창을 여는 항목도 있습니다. [로컬판 검수 기록](docs/LOCAL_ONLY_RELEASE_20261209.md) · [작업 인수인계](WORK_SUMMARY.md)
+창 없는 오프라인 저장 검사는 빌드 뒤 `tests\local-backup-offline.ps1`로 실행합니다. 전체 회귀 스크립트 `tests\run.ps1`에는 실제 테스트 창을 여는 항목도 있습니다.
 
-앱 패키지에는 실행 자산과 안내 문서가 들어갑니다. 연구 폴더는 스프라이트의 출처를 확인하거나 검수를 재현할 때 사용합니다. 예전 임시 검수 사본과 설치 파일은 별도 비공개 백업에 보관했습니다.
+[research/](research/)에는 스프라이트 출처와 검수 재현 자료가 있습니다.
 
 ## 개인정보와 자산 출처
 
